@@ -1,7 +1,7 @@
 {
   "retailerId": "ibraq",
-  "updatedAt": "2026-11-28T23:40:23.836Z",
-  "seenAt": "2026-11-28T23:40:23.836Z",
+  "updatedAt": "2026-11-29T03:17:20.752Z",
+  "seenAt": "2026-11-29T03:17:20.752Z",
   "source": "live",
   "listings": [
     {
@@ -750,7 +750,7 @@
       "priceGbp": 29.99,
       "wasPriceGbp": 34.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A soft, elegant scent full of lightness and freshness that combines pure Musk and the pure flavor of pomegranate, echoing with the delicious notes of fruit, flowers, and currant aromas. The scent will take you into a world of endless beauty and elegance and refresh your senses as soon as it first appears. Use it immediately after taking a shower and mix it with your favourite perfume for a stronger fragrance and longer stability. . Notes: . Top notes: Bergamot, Black Currant, Apple. Heart notes: Cedarwood, Patchouli, Caramel. Base notes: Musk, Amber, Pomegranate.",
       "productType": "Arabic Perfumes",
