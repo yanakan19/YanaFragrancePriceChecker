@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-11-29T07:15:39.646Z",
-  "seenAt": "2026-11-29T07:15:39.646Z",
+  "updatedAt": "2026-11-29T11:15:34.301Z",
+  "seenAt": "2026-11-29T11:15:34.301Z",
   "source": "live",
   "listings": [
     {
@@ -5235,7 +5235,7 @@
       "priceGbp": 92,
       "wasPriceGbp": 115,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover the distinctive character of Kilian Paris Midnight Espresso Eau De Parfum, a sophisticated unisex fragrance with an expressive and refined presence. Presented in a generous 75ml size, it offers a luxurious addition to an everyday or evening fragrance collection..",
       "productType": "Unisex Fragrance",
@@ -13262,7 +13262,7 @@
       "priceGbp": 161.5,
       "wasPriceGbp": 190,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover Maison Crivelli Bois Datchai Eau De Parfum, a distinctive unisex fragrance with a refined and expressive character. Sophisticated and contemporary, it creates a memorable scent experience with elegant depth..",
       "productType": "Unisex Fragrance",
@@ -14872,7 +14872,7 @@
       "priceGbp": 182.75,
       "wasPriceGbp": 215,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Initio Can't Get Enough Eau de Parfum is a captivating fragrance with a refined composition designed for long-lasting wear. Presented in a 50ml bottle, it delivers an elegant scent for any occasion..",
       "productType": "Unisex Fragrance",

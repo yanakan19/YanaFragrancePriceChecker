@@ -1,7 +1,7 @@
 {
   "retailerId": "les-senteurs",
-  "updatedAt": "2026-11-29T07:15:17.733Z",
-  "seenAt": "2026-11-29T07:15:17.733Z",
+  "updatedAt": "2026-11-29T11:14:53.588Z",
+  "seenAt": "2026-11-29T11:14:53.588Z",
   "source": "live",
   "listings": [
     {
@@ -32237,7 +32237,7 @@
       "priceGbp": 175,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Rather than cognac itself, VSOP recreates an impossibly seductive setting in which it is being drunk. A green citrus top note melts into a simmering warm base of spices, woods, musks and a cognac accord.. \"You don't have to like drinking cognac, nor will you smell as if it has been dabbed about your person. VSOP is the romance of when you might drink a glass; a toast to special moments with those dear to you; warm and contented.\" - Tom Daxon . Top Notes: Bergamot, Geranium, Cognac Heart Notes: Elemi, Pink Pepper, Black Pepper, Ginger, Cinnamon Base Notes: Sandalwood, Vetiver, Cashmeran, Warm Musks.",
       "productType": "Fragrance",

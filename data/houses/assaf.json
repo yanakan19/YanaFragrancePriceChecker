@@ -1,9 +1,35 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2026-11-29T07:15:17.718Z",
-  "seenAt": "2026-11-29T07:15:17.718Z",
+  "updatedAt": "2026-11-29T11:14:47.866Z",
+  "seenAt": "2026-11-29T11:14:47.866Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "SEW-75-001100",
+      "url": "https://assaf.ae/products/sea-waves-perfume",
+      "rawTitle": "SEA WAVES PERFUME 75 ml",
+      "rawBrand": "Assaf",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/e34eb197-0707-4c59-948d-a9e22ff10343-1000x1000-24y6POnapjfNzG9yzVX9i1SzUH61ZeJnuG8XGjcJ.jpg?v=1741867937",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "Order your Sea Waves perfume and you can try it for two years with Asaf's special guarantee , which allows you to return the bottle if you do not like it, regardless of the quantity used, if necessary , and get the money back. . . Waves of the sea in one package . . Sources of inspiration and naming . Sea Waves perfume invites you to go out and enjoy moments that make us forget time and transport us to the world of dreams in a magical haven that we dream of living in forever. This fragrant perfume sends out an aromatic bouquet that reflects a very modern character, with a new, contemporary and sharp look that is fragrant with marine notes with a mixture of aromatic concentrates and a marine woody scent that returns to the sea. It comes in an elegant bottle in light blue to celebrate the color of the blue sea waves. . . Size: 75 ml . Fragrance type: Unisex . . The composition . The dominant marine notes of Sea Waves are crowned with a unique modern touch, as they are enhanced with the advanced aquatic molecule Aquozone, which gives it a dynamic touch that refreshes the senses. It also includes a distinctive blend of bergamot and green Brazilian mandarin, shining with a captivating, explosive and vibrant note. The fragrance is not complete without being adorned with a modern amber mineral note, simulating the saltiness of the depths of the sea, and soon caresses it with a soft note with captivating patchouli from Guatemala and fragrant musk. . . . Warranty and the art of applying perfume: . For a more lasting and intense fragrance and to fully enjoy the rich notes of the fragrance, it is best to spray the fragrance directly onto the warmer areas of the skin (neck and wrists). . .",
+      "productType": "unisex",
+      "nativePrice": {
+        "amount": 112.17,
+        "currency": "AED"
+      },
+      "retailerId": "assaf",
+      "firstSeenAt": "2026-11-29T11:14:47.866Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "PKG-TRY-SF-00094",
       "url": "https://assaf.ae/products/pink-strike-gift-collection",

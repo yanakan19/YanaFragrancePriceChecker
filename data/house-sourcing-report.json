@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T07:20:29.934Z",
+  "checkedAt": "2026-11-29T11:19:37.713Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -76,9 +76,9 @@
       "origin": "https://assaf.ae",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 203,
+      "listings": 204,
       "pricedInGbp": 0,
-      "withPhoto": 203,
+      "withPhoto": 204,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -163,9 +163,9 @@
       "origin": "https://surrati.ae",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 97,
+      "listings": 109,
       "pricedInGbp": 0,
-      "withPhoto": 97,
+      "withPhoto": 109,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
