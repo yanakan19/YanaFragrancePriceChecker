@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-11-28T19:50:38.033Z",
-  "seenAt": "2026-11-28T19:50:38.033Z",
+  "updatedAt": "2026-11-28T23:40:23.836Z",
+  "seenAt": "2026-11-28T23:40:23.836Z",
   "source": "live",
   "listings": [
     {
@@ -2408,7 +2408,7 @@
       "priceGbp": 7.49,
       "wasPriceGbp": 8.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Add a stylish touch to your home with the Yankee Candle Facet Pattern Scent Plug. Featuring an elegant faceted design, this decorative plug-in fragrance diffuser combines modern style with everyday practicality. Designed for use with compatible Yankee Candle Scent Plug refills, it gently releases your favourite fragrance throughout your space. Perfect for bedrooms, hallways or living areas, this convenient accessory keeps your home smelling fresh while complementing your interior décor beautifully.. Dimensions: H 9.5 x L 13.5 x W 9.5 cm.",
       "productType": "Candle",
@@ -26382,7 +26382,7 @@
       "priceGbp": 65.99,
       "wasPriceGbp": 80,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Hugo Boss Bottled Beyond Eau de Parfum is a modern, ambitious fragrance that captures a powerful duality: the fresh, energising spark of ginger meets the refined, sensual depth of leather. This bold scent is crafted for the man who constantly pushes his boundaries and believes in shared success. Housed in a sleek, black gradient bottle embossed with a double-leather trim and the signature Double B logo, it’s a statement of strength, confidence and sophistication.. Fragrance Type: Leather, Fresh Spicy. Fragrance Notes: - Top notes: Ginger - Middle notes: Leather - Base notes: Woody Notes. Launched: 2025.",
       "productType": "Men's Aftershave",
@@ -64625,7 +64625,7 @@
       "priceGbp": 34.99,
       "wasPriceGbp": 76,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About the Product: . Dolce by Dolce & Gabbana is a floral fragrance for women. A soft and feminine scent for a light-hearted woman who commands the room she walks in. Dolce represents an emotional and sensual journey through Sicily, which is the origin and inspiration for the fragrance. Fresh neroli leaf with papaya flower open the composition making an introduction to the heart that dominates with white amaryllis, narcissus and white water lily. The base is soft with cashmere and musk.. Fragrance Type: . Floral Fragrance Notes: - Top notes: Neroli, Papaya Flower - Middle notes: Water Lily, Narcissus, Amaryllis - Base notes: Musk, Cashmeran . Launched: . 2014.",
       "productType": "Women's Perfume",

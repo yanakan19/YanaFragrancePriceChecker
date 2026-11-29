@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-11-28T19:54:46.545Z",
-  "seenAt": "2026-11-28T19:54:46.545Z",
+  "updatedAt": "2026-11-28T23:44:53.505Z",
+  "seenAt": "2026-11-28T23:44:53.505Z",
   "source": "live",
   "listings": [
     {
@@ -17139,7 +17139,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Our new + improved conditioner addresses the concerns for fine to medium hair: damage repair, dryness, frizz, split ends, and hair weighed down by heavy formulas. Sulfate-free and color-safe. .",
       "productType": "Hair",

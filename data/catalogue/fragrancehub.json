@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-11-28T19:50:38.033Z",
-  "seenAt": "2026-11-28T19:50:38.033Z",
+  "updatedAt": "2026-11-28T23:40:23.836Z",
+  "seenAt": "2026-11-28T23:40:23.836Z",
   "source": "live",
   "listings": [
     {
@@ -2222,7 +2222,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": 44.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "California Blue Extrait de Parfum 100ml. The essence of playful freedom, California Blue captures the feeling of a bright, sunlit day at the beach, where the salty ocean breeze mingles with the playful energy of laughter and adventure.. A burst of juicy pear, grapefruit, and pink salt mirrors the thrill of the first dive into cool waves, while rhubarb and water blossoms carry the carefree spirit of sun-kissed fun. The scent settles into a comforting blend of softwood, moos, and caramel, reminiscent of golden beach sunsets.. This is the fragrance for the free-spirited drifter, someone who finds joy in the ocean's embrace and lives for spontaneous moments of adventure and excitement. Lighthearted, fruity, fresh, and aquatic.. California Blue embodies the soul of summer and the endless call of the waves.. Top Notes: Lavender, Pear, Grapefruit, Pink Salt. Middle Notes : Rhubarb, Water Blossoms, Marine Notes. Base Notes: Moss, Softwood, Caramel.",
       "productType": null,
@@ -9513,7 +9513,7 @@
       "priceGbp": 44.99,
       "wasPriceGbp": 62.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Imagine a symphony of 59 perfumes from across the world, harmoniously blending to create the epitome of luxury. REEF 33 White captures this celestial fusion in a bottle, crafted with meticulously selected, exceptional ingredients inspired by the full moon's radiance. . A Captivating Blend:. Celestial Top Notes: The vibrant essence of Mulberry Fruit awakens the senses, hinting at the journey to come. Enchanted Heart: Saffron reveals its exotic and warm embrace, adding a touch of sophistication and timeless elegance. Dreamy Base: Oud weaves a trail of rich mystery, leaving a lingering warmth like moonlight casting shadows on a tranquil night..",
       "productType": null,
@@ -13837,7 +13837,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": 54.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Heading for a date, a party, or just meeting some friends? Supremacy in Oud Perfume / Extrait De Parfum by Afnan unisex is the right choice. Discover a fragrance that will always bring out your unique charisma.. NOTES . TOP NOTES: SAFFRON, LAVENDER, NUTMEG . MIDDLE NOTES: AGARWOOD, SWEET . BASE NOTES: MUSK, PATCHOULI.",
       "productType": null,
