@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-11-29T03:16:52.905Z",
-  "seenAt": "2026-11-29T03:16:52.905Z",
+  "updatedAt": "2026-11-29T07:15:17.733Z",
+  "seenAt": "2026-11-29T07:15:17.733Z",
   "source": "live",
   "listings": [
     {
@@ -44565,7 +44565,7 @@
       "priceGbp": 12,
       "wasPriceGbp": 17,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About me: Sparkling citrus and luscious berries blended with creamy white florals and warm sandalwood. 50ml.. TAKE NOTE. OUR FRAGRANCE EXPERTS SAY! . Top: Pink Pepper. Heart: Nutmeg. Base: Sandalwood Essence.",
       "productType": "FRAGRANCE",
