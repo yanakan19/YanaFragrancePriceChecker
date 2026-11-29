@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-11-29T11:15:34.301Z",
-  "seenAt": "2026-11-29T11:15:34.301Z",
+  "updatedAt": "2026-11-29T15:10:46.741Z",
+  "seenAt": "2026-11-29T15:10:46.741Z",
   "source": "live",
   "listings": [
     {
@@ -198,7 +198,7 @@
       "priceGbp": 125,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Spiced Medieval Vanilla. Strange spices and rich breads. Leather and warm bodies. Lead us not into temptation. . Cumin, Nutmeg, Saffron,. Molasses, Bran, Tonka Bean, Vanilla,. Cedar, Incense, Patchouli. . Paraphrase Perfume is an independent North American perfume house, blending, bottling & labelling perfumes by hand in Canada. . Scents for exploring yourself. Inspired by storytelling and of the contradictions of being human. .",
       "productType": "Perfume",

@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-11-29T11:15:34.301Z",
-  "seenAt": "2026-11-29T11:15:34.301Z",
+  "updatedAt": "2026-11-29T15:10:46.741Z",
+  "seenAt": "2026-11-29T15:10:46.741Z",
   "source": "live",
   "listings": [
     {
@@ -3947,7 +3947,7 @@
       "priceGbp": 52.5,
       "wasPriceGbp": 75,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Looking for a daily dose of sunshine? One spritz of Clinique Happy and you'll be halfway there – even on the dullest of days. Top zesty notes of blood grapefruit, orange and bergamot burst onto the scene for a fresh and fruity opening. At its heart are rose, freesia and orchid for a floral twist that'll have you feeling like you're wandering through a summer garden..",
       "productType": "Women's Fragrances",
@@ -13308,7 +13308,7 @@
       "priceGbp": 318.75,
       "wasPriceGbp": 375,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Experience the powerful character of Maison Crivelli Oud Stallion Extrait De Parfum. Rich and concentrated, this sophisticated unisex fragrance offers an expressive scent with striking depth and a polished contemporary finish..",
       "productType": "Unisex Fragrance",

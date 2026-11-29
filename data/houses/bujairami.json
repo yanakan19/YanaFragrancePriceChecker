@@ -1,7 +1,7 @@
 {
   "retailerId": "bujairami",
-  "updatedAt": "2026-11-29T11:16:37.934Z",
-  "seenAt": "2026-11-29T11:16:37.934Z",
+  "updatedAt": "2026-11-29T15:14:19.418Z",
+  "seenAt": "2026-11-29T15:14:19.418Z",
   "source": "live",
   "listings": [
     {
@@ -1132,7 +1132,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "A warm and sophisticated fragrance opening with juicy tangerine, sparkling bergamot, and spicy pink pepper. The heart blends aromatic nutmeg with cedar and patchouli, while amber, sandalwood, vanilla, and musk create a smooth, rich, and sensual finish.. Fragrance Notes Top: Tangerine, Bergamot, Pink Pepper Heart: Nutmeg, Cedar, Patchouli Base: Amber, Sandalwood, Vanilla, Musk Profile: Woody • Spicy • Citrus • Amber • Musky.",
       "productType": null,
