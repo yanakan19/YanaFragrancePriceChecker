@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-11-29T15:10:46.741Z",
-  "seenAt": "2026-11-29T15:10:46.741Z",
+  "updatedAt": "2026-11-29T19:17:16.716Z",
+  "seenAt": "2026-11-29T19:17:16.716Z",
   "source": "live",
   "listings": [
     {
@@ -681,7 +681,7 @@
       "priceGbp": 59.99,
       "wasPriceGbp": 69.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": null,
       "productType": null,
@@ -3349,7 +3349,7 @@
       "priceGbp": 49.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover the luxurious and captivating scent of Ahmed Al Maghribi Marj EDP 60ml, exclusively available at Saad Fragrance. This premium fragrance embodies elegance and sophistication, blending exquisite oriental notes for a truly unforgettable experience. Whether you’re looking to enhance your personal scent collection or find the perfect gift, Marj EDP offers a unique and timeless fragrance that lingers throughout the day.. .",
       "productType": null,
@@ -3553,7 +3553,7 @@
       "rawBrand": "Ahmed Al Maghribi",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0820/7997/3699/files/Artboard-31-1_1.png?v=1761506695",
-      "priceGbp": 39.99,
+      "priceGbp": 34.99,
       "wasPriceGbp": 45.99,
       "promoEndsAt": null,
       "inStock": true,

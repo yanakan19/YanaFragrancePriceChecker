@@ -1,7 +1,7 @@
 {
   "retailerId": "ibraq",
-  "updatedAt": "2026-11-29T15:10:46.741Z",
-  "seenAt": "2026-11-29T15:10:46.741Z",
+  "updatedAt": "2026-11-29T19:17:16.716Z",
+  "seenAt": "2026-11-29T19:17:16.716Z",
   "source": "live",
   "listings": [
     {
@@ -1486,7 +1486,7 @@
       "priceGbp": 49.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Spiced Jamaican Tobacco Perfume . Mysterious aromatic contrasts reveal the strength of the dark aromatic notes of cinnamon, tobacco and saffron in a soft harmony between orchid and woods mixed with a refreshing aura of orange flower and bergamot to whisk you away on a bold and mysterious aromatic journey. . Notes . Top notes: Cinnamon, Lavender, Dominican Tobacco . Middle notes: Guaiac Woods, Orchid . Base notes: Bergamot, Neroli, Saffron . . .",
       "productType": "Arabic Perfumes",

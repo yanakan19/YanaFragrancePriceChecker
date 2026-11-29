@@ -1,7 +1,7 @@
 {
   "retailerId": "french-avenue",
-  "updatedAt": "2026-11-29T15:10:56.133Z",
-  "seenAt": "2026-11-29T15:10:56.133Z",
+  "updatedAt": "2026-11-29T19:17:22.552Z",
+  "seenAt": "2026-11-29T19:17:22.552Z",
   "source": "live",
   "listings": [
     {
@@ -3277,7 +3277,7 @@
       "rawBrand": "French Avenue UK",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0665/3919/2408/files/1_e4ab2d2b-c345-4edc-a4d9-52be3eb20674.jpg?v=1756996710",
-      "priceGbp": 30,
+      "priceGbp": 25,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,

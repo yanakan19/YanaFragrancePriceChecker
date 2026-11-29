@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-11-29T15:17:28.210Z",
-  "seenAt": "2026-11-29T15:17:28.210Z",
+  "updatedAt": "2026-11-29T19:23:40.908Z",
+  "seenAt": "2026-11-29T19:23:40.908Z",
   "source": "live",
   "listings": [
     {
@@ -2590,7 +2590,7 @@
       "priceGbp": 100,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Experience the vibrant fusion of tropical mango and zesty lime in Jo Loves's Mango Thai Lime Fragrance Diffuser, a stunning sculptural piece that brings Jo's artistic vision to life and fills your space with a captivating scent journey.",
       "productType": null,

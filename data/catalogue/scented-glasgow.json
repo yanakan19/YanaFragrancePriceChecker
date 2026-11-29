@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-11-29T15:10:46.741Z",
-  "seenAt": "2026-11-29T15:10:46.741Z",
+  "updatedAt": "2026-11-29T19:17:16.716Z",
+  "seenAt": "2026-11-29T19:17:16.716Z",
   "source": "live",
   "listings": [
     {
@@ -1394,7 +1394,7 @@
       "priceGbp": 119,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "An ethereal yet grounded fragrance. Inspired by Prague and the earliest references to oxygen, then described as “Aereo Nitro.” Aereo is a return to one’s own rhythm — a fragrance built around focus, calm, and inner integrity. It comes from the understanding that our value does not lie in the eyes of others, but within ourselves. . The composition is crafted in a highly contemporary, almost linear way, evolving only subtly over time. Its central motif is soft, almost tactile cashmeran, whose mineral depth evokes warm soil after rain. An airy accord of pink pepper brings clarity and lightness, while soothing myrrh anchors the fragrance in a clean, almost meditative dimension. . COMPOSITION: cashmeran, pink pepper, myrrh .",
       "productType": "Perfume",
