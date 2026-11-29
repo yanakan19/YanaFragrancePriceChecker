@@ -1,13 +1,13 @@
 {
   "region": "US",
   "currency": "USD",
-  "ranAt": "2026-11-28T16:28:23.246Z",
-  "minutes": 56.97,
+  "ranAt": "2026-11-29T16:34:10.439Z",
+  "minutes": 57.04,
   "dryRun": false,
   "shopsWired": 29,
   "shopsEnabled": 26,
-  "shopsPriced": 24,
-  "listingsKept": 61296,
+  "shopsPriced": 25,
+  "listingsKept": 61530,
   "shops": [
     {
       "id": "perfumania",
@@ -46,11 +46,11 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 2447,
-      "priced": 2447,
-      "kept": 2429,
-      "withBarcode": 1017,
-      "pagesFetched": 1258,
+      "listingsRead": 2678,
+      "priced": 2678,
+      "kept": 2658,
+      "withBarcode": 1049,
+      "pagesFetched": 1373,
       "seconds": 2101,
       "currency": "JSON-LD offers named: USD",
       "errors": [
@@ -67,7 +67,7 @@
         "https://www.luckyscent.com/products/akatsuki-by-tada-parfumeur: HTTP 404",
         "https://www.luckyscent.com/products/aoud-extraordinaire-by-roja-parfums: HTTP 404",
         "https://www.luckyscent.com/products/no02-le-long-fond-eau-de-parfum-by-maison-louis-marie: HTTP 404",
-        "sitemap: 3492 product address(es) found, first read https://www.luckyscent.com/products/black-dragon-by-byron-parfums"
+        "sitemap: 3490 product address(es) found, first read https://www.luckyscent.com/products/black-dragon-by-byron-parfums"
       ]
     },
     {
@@ -81,7 +81,7 @@
       "kept": 714,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 16,
+      "seconds": 15,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -106,12 +106,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1544,
-      "priced": 1544,
-      "kept": 542,
+      "listingsRead": 1546,
+      "priced": 1546,
+      "kept": 543,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 10,
+      "seconds": 9,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -121,12 +121,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 12155,
-      "priced": 12154,
+      "listingsRead": 12151,
+      "priced": 12150,
       "kept": 646,
       "withBarcode": 0,
       "pagesFetched": 26,
-      "seconds": 43,
+      "seconds": 44,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -136,12 +136,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6820,
-      "priced": 6820,
+      "listingsRead": 6805,
+      "priced": 6805,
       "kept": 853,
       "withBarcode": 0,
-      "pagesFetched": 29,
-      "seconds": 50,
+      "pagesFetched": 28,
+      "seconds": 48,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -195,18 +195,15 @@
       "name": "Ellis Brooklyn",
       "route": "shopify",
       "singleBrand": true,
-      "status": "refused",
-      "listingsRead": 0,
-      "priced": 0,
-      "kept": 0,
+      "status": "priced",
+      "listingsRead": 165,
+      "priced": 165,
+      "kept": 43,
       "withBarcode": 0,
-      "pagesFetched": 0,
-      "seconds": 0,
-      "currency": "",
-      "errors": [
-        "robots.txt https://www.ellisbrooklyn.com/robots.txt: 0 TypeError: fetch failed (AggregateError)",
-        "robots.txt https://www.www.ellisbrooklyn.com/robots.txt: 0 TypeError: fetch failed (Error: getaddrinfo ENOTFOUND www.www.ellisbrooklyn.com)"
-      ]
+      "pagesFetched": 4,
+      "seconds": 5,
+      "currency": "the storefront publishes USD at rate 1, settles in USD",
+      "errors": []
     },
     {
       "id": "boy-smells",
@@ -229,8 +226,8 @@
       "route": "shopify",
       "singleBrand": true,
       "status": "priced",
-      "listingsRead": 710,
-      "priced": 697,
+      "listingsRead": 708,
+      "priced": 695,
       "kept": 353,
       "withBarcode": 0,
       "pagesFetched": 4,
@@ -249,7 +246,7 @@
       "kept": 5142,
       "withBarcode": 4528,
       "pagesFetched": 26,
-      "seconds": 41,
+      "seconds": 43,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -279,7 +276,7 @@
       "kept": 4765,
       "withBarcode": 0,
       "pagesFetched": 22,
-      "seconds": 36,
+      "seconds": 38,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -319,12 +316,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 3172,
-      "priced": 3086,
-      "kept": 1631,
+      "listingsRead": 3170,
+      "priced": 3084,
+      "kept": 1630,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 15,
+      "seconds": 16,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -334,9 +331,9 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 5713,
-      "priced": 5713,
-      "kept": 4910,
+      "listingsRead": 5719,
+      "priced": 5719,
+      "kept": 4915,
       "withBarcode": 0,
       "pagesFetched": 26,
       "seconds": 42,
@@ -349,12 +346,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 2384,
-      "priced": 1024,
-      "kept": 994,
-      "withBarcode": 964,
-      "pagesFetched": 1048,
-      "seconds": 3302,
+      "listingsRead": 2245,
+      "priced": 958,
+      "kept": 931,
+      "withBarcode": 926,
+      "pagesFetched": 982,
+      "seconds": 3303,
       "currency": "JSON-LD offers named: USD, none",
       "errors": [
         "https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093: HTTP 404",
@@ -370,7 +367,7 @@
         "https://www.ulta.com/p/kimono-yui-eau-de-toilette-mkt77002726?sku=77004845: HTTP 404",
         "https://www.ulta.com/p/kimono-kihin-eau-de-toilette-mkt77002727?sku=77004846: HTTP 404",
         "https://www.ulta.com/p/kimono-urara-eau-de-toilette-mkt77002728?sku=77004847: HTTP 404",
-        "sitemap: 3062 product address(es) found, first read https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093"
+        "sitemap: 3070 product address(es) found, first read https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093"
       ]
     },
     {
@@ -379,12 +376,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 585,
-      "priced": 585,
-      "kept": 585,
-      "withBarcode": 536,
-      "pagesFetched": 905,
-      "seconds": 1502,
+      "listingsRead": 600,
+      "priced": 600,
+      "kept": 600,
+      "withBarcode": 566,
+      "pagesFetched": 925,
+      "seconds": 1501,
       "currency": "JSON-LD offers named: USD",
       "errors": [
         "https://theperfumespot.com/good-girl-midnight-by-carolina-herrera-2-7-oz-eau-de-parfum-spray-for-women-outlet/: HTTP 404",
@@ -413,14 +410,14 @@
       "priced": 0,
       "kept": 0,
       "withBarcode": 0,
-      "pagesFetched": 1164,
-      "seconds": 2402,
+      "pagesFetched": 1162,
+      "seconds": 2401,
       "currency": "JSON-LD offers named: nothing read",
       "errors": [
         "stopped early: exceeded this shop's time budget"
       ],
       "diagnostics": [
-        "sitemap: 1731 product address(es) found, first read https://www.dillards.com/p/givenchy-eaudemoiselle-eau-florale-eau-de-toilette/518984263"
+        "sitemap: 1729 product address(es) found, first read https://www.dillards.com/p/givenchy-eaudemoiselle-eau-florale-eau-de-toilette/518984263"
       ]
     },
     {
@@ -461,12 +458,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 8534,
-      "priced": 8534,
-      "kept": 5539,
+      "listingsRead": 8540,
+      "priced": 8540,
+      "kept": 5544,
       "withBarcode": 0,
       "pagesFetched": 36,
-      "seconds": 76,
+      "seconds": 78,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -481,7 +478,7 @@
       "kept": 4674,
       "withBarcode": 0,
       "pagesFetched": 30,
-      "seconds": 73,
+      "seconds": 75,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -496,7 +493,7 @@
       "kept": 17454,
       "withBarcode": 0,
       "pagesFetched": 102,
-      "seconds": 222,
+      "seconds": 227,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     }
