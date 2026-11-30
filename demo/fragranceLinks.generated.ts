@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-11-29T11:57:53.371Z";
+export const FRAGRANCE_LINKS_AT = "2026-11-30T13:41:49.414Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -7829,6 +7829,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "shayblue|watermelons|edp": ["","https://www.shayandblue.com/products/watermelons-fragrance-100ml"],
   "shayblue|whitepeaches": ["","https://www.shayandblue.com/products/white-peaches-fragrance-100ml"],
   "shayblue|whitepeaches|edp": ["","https://www.shayandblue.com/products/white-peaches-fragrance-100ml"],
+  "shiseido|ginzadatura|edp": ["","https://www.shiseido.co.uk/gb/en/ginza-datura-eau-de-parfum-10122047101SHI.html"],
   "shiseido|ginzanightintense|edp": ["","https://www.shiseido.co.uk/gb/en/shiseido-ginza-night-eau-de-parfum-intense-10121249101SHI.html"],
   "shiseido|zen": ["","https://www.shiseido.co.uk/gb/en/products/fragrance/women/zen/"],
   "shiseido|zengoldelixir|edp": ["","https://www.shiseido.co.uk/gb/en/zen-gold-elixir-eau-de-parfum-768614152392.html"],
@@ -7975,6 +7976,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "surrati|fabrica|extrait": ["","https://surrati.ae/products/fabrica-1929"],
   "surrati|goldmusk": ["","https://surrati.ae/products/gold-musk"],
   "surrati|goldmusk|edp": ["","https://surrati.ae/products/gold-musk"],
+  "surrati|grayoud": ["","https://surrati.ae/products/gray-oud"],
+  "surrati|grayoud|extrait": ["","https://surrati.ae/products/gray-oud"],
   "surrati|ladyrose": ["","https://surrati.ae/products/lady-rose"],
   "surrati|ladyrose|edp": ["","https://surrati.ae/products/lady-rose"],
   "surrati|luxuryoud": ["","https://surrati.ae/products/luxury-oud"],
