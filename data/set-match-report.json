@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 384,
+ "folded": 391,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -302,6 +302,65 @@
      "signature": "10x10fragrance",
      "shops": [
       "emirates-oud"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0022548427026",
+   "absorbed": [
+    "set-dkny-be-delicious-2-piece-gift-set-eau-de-parfum-30ml-pouch",
+    "set-dkny-be-delicious-gift-set-30ml-edp-pouch",
+    "set-dkny-be-delicious-gift-set-eau-de-parfum-spray-30ml-pouch"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0022548427026",
+     "brand": "DKNY",
+     "name": "Be Delicious Gift Set 30ml EDP + Pouch",
+     "concentration": "Eau de Parfum",
+     "ean": "0022548427026",
+     "scent": "be delicious",
+     "signature": "1x30fragrance|1x?other",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-dkny-be-delicious-2-piece-gift-set-eau-de-parfum-30ml-pouch",
+     "brand": "DKNY",
+     "name": "Be Delicious 2 Piece Gift set: Eau De Parfum 30ml + Pouch",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "be delicious",
+     "signature": "1x30fragrance|1x?other",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    },
+    {
+     "id": "set-dkny-be-delicious-gift-set-30ml-edp-pouch",
+     "brand": "DKNY",
+     "name": "Be Delicious Gift Set 30ml EDP + Pouch",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "be delicious",
+     "signature": "1x30fragrance|1x?other",
+     "shops": [
+      "beaute-boulevard",
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-dkny-be-delicious-gift-set-eau-de-parfum-spray-30ml-pouch",
+     "brand": "DKNY",
+     "name": "Be Delicious Gift Set Eau de Parfum Spray 30ml + Pouch",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "be delicious",
+     "signature": "1x30fragrance|1x?other",
+     "shops": [
+      "the-beauty-store-uk"
      ]
     }
    ]
@@ -1176,6 +1235,39 @@
    ]
   },
   {
+   "canonical": "set-ean-0783320427749",
+   "absorbed": [
+    "set-bvlgari-omnia-crystalline-gift-set-100ml-edt-15ml-edt-40ml-handcream"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0783320427749",
+     "brand": "Bvlgari",
+     "name": "Omnia Crystalline Gift Set 100ml EDT + 15ml EDT + 40ml Handcream",
+     "concentration": "Eau de Toilette",
+     "ean": "0783320427749",
+     "scent": "crystalline omnia",
+     "signature": "1x100fragrance|1x15fragrance|1x40body",
+     "shops": [
+      "perfume-click",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-bvlgari-omnia-crystalline-gift-set-100ml-edt-15ml-edt-40ml-handcream",
+     "brand": "Bvlgari",
+     "name": "Omnia Crystalline Gift Set 100ml Edt + 15ml Edt + 40ml Handcream",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "crystalline omnia",
+     "signature": "1x100fragrance|1x15fragrance|1x40body",
+     "shops": [
+      "beaute-boulevard"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-0810023673644",
    "absorbed": [
     "set-kylie-minogue-disco-darling-gift-set-75ml-edp-8ml-edp",
@@ -1484,6 +1576,38 @@
    ]
   },
   {
+   "canonical": "set-ean-0849017015566",
+   "absorbed": [
+    "set-ford-legacy-gift-set-20ml-cougar-edt-20ml-gran-torino-edt-20ml-falcon-edt-20ml-thunderbird-edt"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0849017015566",
+     "brand": "Mustang",
+     "name": "Ford Legacy Gift Set 20ml Cougar EDT + 20ml Gran Torino EDT + 20ml Falcon EDT + 20ml Thunderbird EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "0849017015566",
+     "scent": "cougar falcon ford gran legacy thunderbird torino",
+     "signature": "4x20fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-ford-legacy-gift-set-20ml-cougar-edt-20ml-gran-torino-edt-20ml-falcon-edt-20ml-thunderbird-edt",
+     "brand": "Mustang",
+     "name": "Ford Legacy Gift Set 20ml Cougar Edt + 20ml Gran Torino Edt + 20ml Falcon Edt + 20ml Thunderbird Edt",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "cougar falcon ford gran legacy thunderbird torino",
+     "signature": "4x20fragrance",
+     "shops": [
+      "beaute-boulevard"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-0849017016037",
    "absorbed": [
     "set-mustang-gift-set-50ml-black-edt-50ml-white-edt"
@@ -1509,6 +1633,38 @@
      "ean": null,
      "scent": "black white",
      "signature": "2x50fragrance",
+     "shops": [
+      "beaute-boulevard"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0849017016242",
+   "absorbed": [
+    "set-dodge-legacy-fever-gift-set-20ml-demon-edt-20ml-charger-edt-20ml-super-bee-edt-20ml-hellcat-edt"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0849017016242",
+     "brand": "Dodge",
+     "name": "Legacy Fever Gift Set 20ml Demon EDT + 20ml Charger EDT + 20ml Super Bee EDT + 20ml Hellcat EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "0849017016242",
+     "scent": "bee charger demon fever hellcat legacy super",
+     "signature": "4x20fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-dodge-legacy-fever-gift-set-20ml-demon-edt-20ml-charger-edt-20ml-super-bee-edt-20ml-hellcat-edt",
+     "brand": "Dodge",
+     "name": "Legacy Fever Gift Set 20ml Demon Edt + 20ml Charger Edt + 20ml Super Bee Edt + 20ml Hellcat Edt",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "bee charger demon fever hellcat legacy super",
+     "signature": "4x20fragrance",
      "shops": [
       "beaute-boulevard"
      ]
@@ -4021,38 +4177,6 @@
      "signature": "1x50body|1x50fragrance|1x50wash",
      "shops": [
       "the-beauty-store-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3423222121860",
-   "absorbed": [
-    "set-narciso-rodriguez-all-of-me-gift-set-50ml-edp-50ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3423222121860",
-     "brand": "Narciso Rodriguez",
-     "name": "All Of Me Gift Set 50ml EDP + 50ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "3423222121860",
-     "scent": "all me",
-     "signature": "1x50body|1x50fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-narciso-rodriguez-all-of-me-gift-set-50ml-edp-50ml-body-lotion",
-     "brand": "Narciso Rodriguez",
-     "name": "All Of Me Gift Set 50ml EDP + 50ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "all me",
-     "signature": "1x50body|1x50fragrance",
-     "shops": [
-      "p-eleven"
      ]
     }
    ]
@@ -7821,6 +7945,38 @@
    ]
   },
   {
+   "canonical": "set-ean-6286645458886",
+   "absorbed": [
+    "set-ard-al-zaafaran-rose-paris-gift-set-100ml-edp-50ml-deodorant-spray"
+   ],
+   "members": [
+    {
+     "id": "set-ean-6286645458886",
+     "brand": "Ard Al Zaafaran",
+     "name": "Rose Paris Gift Set 100ml EDP + 50ml Deodorant Spray",
+     "concentration": "Eau de Parfum",
+     "ean": "6286645458886",
+     "scent": "paris rose",
+     "signature": "1x100fragrance|1x50deo",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-ard-al-zaafaran-rose-paris-gift-set-100ml-edp-50ml-deodorant-spray",
+     "brand": "Ard Al Zaafaran",
+     "name": "Rose Paris Gift Set 100ml EDP + 50ml Deodorant Spray",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "paris rose",
+     "signature": "1x100fragrance|1x50deo",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-6287020283666",
    "absorbed": [
     "set-tobacco-collection-set-9x20ml"
@@ -8793,38 +8949,6 @@
    ]
   },
   {
-   "canonical": "set-ean-8011003862733",
-   "absorbed": [
-    "set-dsquared-red-wood-gift-set-50ml-edt-50ml-body-lotion-50ml-shower-gel"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8011003862733",
-     "brand": "Dsquared2",
-     "name": "DSquared² Red Wood Gift Set 50ml EDT + 50ml Body Lotion + 50ml Shower Gel",
-     "concentration": "Eau de Toilette",
-     "ean": "8011003862733",
-     "scent": "dsquared red wood",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-dsquared-red-wood-gift-set-50ml-edt-50ml-body-lotion-50ml-shower-gel",
-     "brand": "Dsquared2",
-     "name": "DSquared² Red Wood Gift Set 50ml EDT + 50ml Body Lotion + 50ml Shower Gel",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "dsquared red wood",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-8011003862740",
    "absorbed": [
     "set-dsquared-red-wood-gift-set-100ml-edt-150ml-body-lotion"
@@ -9728,6 +9852,38 @@
    ]
   },
   {
+   "canonical": "set-ean-8059124002263",
+   "absorbed": [
+    "set-trussardi-primo-gift-set-100ml-edp-50ml-beard-oil"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8059124002263",
+     "brand": "Trussardi",
+     "name": "Primo Gift Set 100ml EDP + 50ml Beard Oil",
+     "concentration": "Eau de Parfum",
+     "ean": "8059124002263",
+     "scent": "beard oil primo",
+     "signature": "1x100fragrance|1x50fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-trussardi-primo-gift-set-100ml-edp-50ml-beard-oil",
+     "brand": "Trussardi",
+     "name": "Primo Gift Set 100ml EDP + 50ml Beard Oil",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "beard oil primo",
+     "signature": "1x100fragrance|1x50fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-8059293003955",
    "absorbed": [
     "set-trussardi-primo-gift-set-100ml-eau-de-parfum-100ml-shower-gel-pouch"
@@ -10133,6 +10289,38 @@
      "ean": null,
      "scent": "212 forever heroes young",
      "signature": "1x100wash|1x90fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-8411061101865",
+   "absorbed": [
+    "set-carolina-herrera-212-heroes-forever-young-gift-set-80ml-edp-100ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8411061101865",
+     "brand": "Carolina Herrera",
+     "name": "212 Heroes Forever Young Gift Set 80ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "8411061101865",
+     "scent": "212 forever heroes young",
+     "signature": "1x100body|1x80fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-carolina-herrera-212-heroes-forever-young-gift-set-80ml-edp-100ml-body-lotion",
+     "brand": "Carolina Herrera",
+     "name": "212 Heroes Forever Young Gift Set 80ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "212 forever heroes young",
+     "signature": "1x100body|1x80fragrance",
      "shops": [
       "p-eleven"
      ]
@@ -11719,7 +11907,7 @@
   },
   {
    "reasons": [
-    "price spread 2.04 is over 1.5"
+    "price spread 2.01 is over 1.5"
    ],
    "members": [
     {
@@ -11750,7 +11938,7 @@
   },
   {
    "reasons": [
-    "price spread 1.95 is over 1.5"
+    "price spread 1.91 is over 1.5"
    ],
    "members": [
     {
@@ -11773,37 +11961,6 @@
      "ean": "0085715163394",
      "scent": "first instinct",
      "signature": "1x100fragrance|1x200wash",
-     "shops": [
-      "perfume-click"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.65 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ard-al-zaafaran-rose-paris-gift-set-100ml-edp-50ml-deodorant-spray",
-     "brand": "Ard Al Zaafaran",
-     "name": "Rose Paris Gift Set 100ml EDP + 50ml Deodorant Spray",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "paris rose",
-     "signature": "1x100fragrance|1x50deo",
-     "shops": [
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-ean-6286645458886",
-     "brand": "Ard Al Zaafaran",
-     "name": "Rose Paris Gift Set 100ml EDP + 50ml Deodorant Spray",
-     "concentration": "Eau de Parfum",
-     "ean": "6286645458886",
-     "scent": "paris rose",
-     "signature": "1x100fragrance|1x50deo",
      "shops": [
       "perfume-click"
      ]
@@ -12152,38 +12309,6 @@
   },
   {
    "reasons": [
-    "price spread 1.50 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-bvlgari-omnia-crystalline-gift-set-100ml-edt-15ml-edt-40ml-handcream",
-     "brand": "Bvlgari",
-     "name": "Omnia Crystalline Gift Set 100ml Edt + 15ml Edt + 40ml Handcream",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "crystalline omnia",
-     "signature": "1x100fragrance|1x15fragrance|1x40body",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    },
-    {
-     "id": "set-ean-0783320427749",
-     "brand": "Bvlgari",
-     "name": "Omnia Crystalline Gift Set 100ml EDT + 15ml EDT + 40ml Handcream",
-     "concentration": "Eau de Toilette",
-     "ean": "0783320427749",
-     "scent": "crystalline omnia",
-     "signature": "1x100fragrance|1x15fragrance|1x40body",
-     "shops": [
-      "perfume-click",
-      "perfume-direct"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "two different barcodes: 783320423413, 783320424243",
     "a shop lists more than one: perfume-click",
     "price spread 1.82 is over 1.5"
@@ -12316,38 +12441,7 @@
   },
   {
    "reasons": [
-    "price spread 1.52 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-carolina-herrera-212-heroes-forever-young-gift-set-80ml-edp-100ml-body-lotion",
-     "brand": "Carolina Herrera",
-     "name": "212 Heroes Forever Young Gift Set 80ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "212 forever heroes young",
-     "signature": "1x100body|1x80fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-ean-8411061101865",
-     "brand": "Carolina Herrera",
-     "name": "212 Heroes Forever Young Gift Set 80ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "8411061101865",
-     "scent": "212 forever heroes young",
-     "signature": "1x100body|1x80fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.66 is over 1.5"
+    "price spread 1.63 is over 1.5"
    ],
    "members": [
     {
@@ -12710,62 +12804,6 @@
   },
   {
    "reasons": [
-    "price spread 1.56 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-dkny-be-delicious-2-piece-gift-set-eau-de-parfum-30ml-pouch",
-     "brand": "DKNY",
-     "name": "Be Delicious 2 Piece Gift set: Eau De Parfum 30ml + Pouch",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "be delicious",
-     "signature": "1x30fragrance|1x?other",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    },
-    {
-     "id": "set-dkny-be-delicious-gift-set-30ml-edp-pouch",
-     "brand": "DKNY",
-     "name": "Be Delicious Gift Set 30ml EDP + Pouch",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "be delicious",
-     "signature": "1x30fragrance|1x?other",
-     "shops": [
-      "beaute-boulevard",
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-dkny-be-delicious-gift-set-eau-de-parfum-spray-30ml-pouch",
-     "brand": "DKNY",
-     "name": "Be Delicious Gift Set Eau de Parfum Spray 30ml + Pouch",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "be delicious",
-     "signature": "1x30fragrance|1x?other",
-     "shops": [
-      "the-beauty-store-uk"
-     ]
-    },
-    {
-     "id": "set-ean-0022548427026",
-     "brand": "DKNY",
-     "name": "Be Delicious Gift Set 30ml EDP + Pouch",
-     "concentration": "Eau de Parfum",
-     "ean": "0022548427026",
-     "scent": "be delicious",
-     "signature": "1x30fragrance|1x?other",
-     "shops": [
-      "perfume-click"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "two different barcodes: 22548432655, 22548436820",
     "price spread 1.68 is over 1.5"
    ],
@@ -12854,38 +12892,7 @@
   },
   {
    "reasons": [
-    "price spread 1.50 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-dodge-legacy-fever-gift-set-20ml-demon-edt-20ml-charger-edt-20ml-super-bee-edt-20ml-hellcat-edt",
-     "brand": "Dodge",
-     "name": "Legacy Fever Gift Set 20ml Demon Edt + 20ml Charger Edt + 20ml Super Bee Edt + 20ml Hellcat Edt",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "bee charger demon fever hellcat legacy super",
-     "signature": "4x20fragrance",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    },
-    {
-     "id": "set-ean-0849017016242",
-     "brand": "Dodge",
-     "name": "Legacy Fever Gift Set 20ml Demon EDT + 20ml Charger EDT + 20ml Super Bee EDT + 20ml Hellcat EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "0849017016242",
-     "scent": "bee charger demon fever hellcat legacy super",
-     "signature": "4x20fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.57 is over 1.5"
+    "price spread 1.54 is over 1.5"
    ],
    "members": [
     {
@@ -13355,7 +13362,7 @@
   },
   {
    "reasons": [
-    "price spread 2.14 is over 1.5"
+    "price spread 2.10 is over 1.5"
    ],
    "members": [
     {
@@ -13419,7 +13426,7 @@
   },
   {
    "reasons": [
-    "price spread 2.57 is over 1.5"
+    "price spread 2.53 is over 1.5"
    ],
    "members": [
     {
@@ -13493,7 +13500,7 @@
   },
   {
    "reasons": [
-    "price spread 2.16 is over 1.5"
+    "price spread 2.12 is over 1.5"
    ],
    "members": [
     {
@@ -13567,7 +13574,7 @@
   },
   {
    "reasons": [
-    "price spread 1.53 is over 1.5"
+    "price spread 1.50 is over 1.5"
    ],
    "members": [
     {
@@ -13642,7 +13649,7 @@
   },
   {
    "reasons": [
-    "price spread 1.57 is over 1.5"
+    "price spread 1.54 is over 1.5"
    ],
    "members": [
     {
@@ -13685,7 +13692,7 @@
   },
   {
    "reasons": [
-    "price spread 1.89 is over 1.5"
+    "price spread 1.54 is over 1.5"
    ],
    "members": [
     {
@@ -13716,38 +13723,7 @@
   },
   {
    "reasons": [
-    "price spread 1.50 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0849017015566",
-     "brand": "Mustang",
-     "name": "Ford Legacy Gift Set 20ml Cougar EDT + 20ml Gran Torino EDT + 20ml Falcon EDT + 20ml Thunderbird EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "0849017015566",
-     "scent": "cougar falcon ford gran legacy thunderbird torino",
-     "signature": "4x20fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-ford-legacy-gift-set-20ml-cougar-edt-20ml-gran-torino-edt-20ml-falcon-edt-20ml-thunderbird-edt",
-     "brand": "Mustang",
-     "name": "Ford Legacy Gift Set 20ml Cougar Edt + 20ml Gran Torino Edt + 20ml Falcon Edt + 20ml Thunderbird Edt",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "cougar falcon ford gran legacy thunderbird torino",
-     "signature": "4x20fragrance",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.57 is over 1.5"
+    "price spread 1.54 is over 1.5"
    ],
    "members": [
     {
@@ -13778,7 +13754,7 @@
   },
   {
    "reasons": [
-    "price spread 1.63 is over 1.5"
+    "price spread 1.60 is over 1.5"
    ],
    "members": [
     {
@@ -13833,7 +13809,7 @@
   },
   {
    "reasons": [
-    "price spread 2.01 is over 1.5"
+    "price spread 2.05 is over 1.5"
    ],
    "members": [
     {
@@ -14006,7 +13982,7 @@
   },
   {
    "reasons": [
-    "two different barcodes: 3349668571819, 3349668626861, 3349668628681"
+    "two different barcodes: 3349668571819, 3349668626861"
    ],
    "members": [
     {
@@ -14032,18 +14008,6 @@
      "signature": "1x100fragrance|1x20fragrance",
      "shops": [
       "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-ean-3349668628681",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Invictus Gift Set 100ml EDT + 20ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "3349668628681",
-     "scent": "invictus paco rabanne",
-     "signature": "1x100fragrance|1x20fragrance",
-     "shops": [
-      "perfume-click"
      ]
     },
     {
@@ -14710,7 +14674,7 @@
   },
   {
    "reasons": [
-    "price spread 1.60 is over 1.5"
+    "price spread 1.57 is over 1.5"
    ],
    "members": [
     {
@@ -15274,7 +15238,7 @@
   },
   {
    "reasons": [
-    "price spread 1.59 is over 1.5"
+    "price spread 1.57 is over 1.5"
    ],
    "members": [
     {
@@ -15305,7 +15269,7 @@
   },
   {
    "reasons": [
-    "price spread 1.66 is over 1.5"
+    "price spread 1.64 is over 1.5"
    ],
    "members": [
     {
@@ -16202,7 +16166,7 @@
   },
   {
    "reasons": [
-    "price spread 1.63 is over 1.5"
+    "price spread 1.60 is over 1.5"
    ],
    "members": [
     {
@@ -16295,7 +16259,7 @@
   },
   {
    "reasons": [
-    "price spread 4.35 is over 1.5"
+    "price spread 4.27 is over 1.5"
    ],
    "members": [
     {
@@ -16415,7 +16379,7 @@
   },
   {
    "reasons": [
-    "price spread 1.64 is over 1.5"
+    "price spread 1.61 is over 1.5"
    ],
    "members": [
     {
@@ -16675,37 +16639,6 @@
   },
   {
    "reasons": [
-    "price spread 1.50 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8059124002263",
-     "brand": "Trussardi",
-     "name": "Primo Gift Set 100ml EDP + 50ml Beard Oil",
-     "concentration": "Eau de Parfum",
-     "ean": "8059124002263",
-     "scent": "beard oil primo",
-     "signature": "1x100fragrance|1x50fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-trussardi-primo-gift-set-100ml-edp-50ml-beard-oil",
-     "brand": "Trussardi",
-     "name": "Primo Gift Set 100ml EDP + 50ml Beard Oil",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "beard oil primo",
-     "signature": "1x100fragrance|1x50fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "two different barcodes: 8411061028438, 8411061046241",
     "a shop lists more than one: paco-perfumerias-uk"
    ],
@@ -16916,7 +16849,7 @@
   {
    "reasons": [
     "two different barcodes: 8435415081269, 8435415092630",
-    "price spread 1.55 is over 1.5"
+    "price spread 1.52 is over 1.5"
    ],
    "members": [
     {
