@@ -1,7 +1,7 @@
 {
   "retailerId": "amouage",
-  "updatedAt": "2026-11-30T15:17:48.001Z",
-  "seenAt": "2026-11-30T15:17:48.001Z",
+  "updatedAt": "2026-11-30T19:25:58.584Z",
+  "seenAt": "2026-11-30T19:25:58.584Z",
   "source": "live",
   "listings": [
     {
@@ -898,7 +898,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "An elegant coffret containing two 10ml Exceptional Extrait travel sprays of the House of Amouage featuring Guidance 46 & Reflection 45 Man .. Available exclusively only on Amouage.com. . Size: 2 x 10ml travel sprays .",
       "productType": "SET",

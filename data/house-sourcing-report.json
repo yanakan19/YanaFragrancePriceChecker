@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T15:17:52.668Z",
+  "checkedAt": "2026-11-30T19:26:06.334Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -59,9 +59,9 @@
       "origin": "https://www.pairfum.com",
       "routeUsed": "sitemap-jsonld",
       "currency": "GBP",
-      "listings": 574,
+      "listings": 556,
       "pricedInGbp": 0,
-      "withPhoto": 556,
+      "withPhoto": 537,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -75,9 +75,9 @@
       "origin": "https://assaf.ae",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 204,
+      "listings": 198,
       "pricedInGbp": 0,
-      "withPhoto": 204,
+      "withPhoto": 198,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",

@@ -1,7 +1,7 @@
 {
   "retailerId": "les-senteurs",
-  "updatedAt": "2026-11-30T15:11:33.346Z",
-  "seenAt": "2026-11-30T15:11:33.346Z",
+  "updatedAt": "2026-11-30T19:19:45.005Z",
+  "seenAt": "2026-11-30T19:19:45.005Z",
   "source": "live",
   "listings": [
     {
@@ -16551,7 +16551,7 @@
       "priceGbp": 225,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Saffron is the red gold of the Middle East, derived from the beautiful Crocus flower.. This precious spice is first adorned with aromatic notes of thyme and sage. Then raspberry, round and sensual, enters the scene and lifts the veil on the precious woods of guaiac and cedar. The scent of suede puts the final touch on a perfume that looks like a work of art.. Top Notes: Incense, Thyme, Clary Sage. Heart Notes: Raspberry, Blackcurrant, Jasmine, Lily of the valley. Base Notes: Saffron, Cedarwood, Guaiac Wood, Deer musk. .",
       "productType": "Fragrance",

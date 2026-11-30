@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-11-30T15:10:58.102Z",
-  "finishedAt": "2026-11-30T16:15:59.682Z",
+  "startedAt": "2026-11-30T19:19:22.845Z",
+  "finishedAt": "2026-11-30T20:24:46.468Z",
   "complete": true,
   "endedReason": "swept-every-shop",
   "planned": [
@@ -87,7 +87,7 @@
         "gone": 0
       },
       "seconds": 21,
-      "finishedAt": "2026-11-30T15:11:55.628Z"
+      "finishedAt": "2026-11-30T19:20:07.129Z"
     },
     {
       "retailerId": "aromique",
@@ -105,15 +105,15 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 42,
-      "finishedAt": "2026-11-30T15:12:37.508Z"
+      "seconds": 43,
+      "finishedAt": "2026-11-30T19:20:49.988Z"
     },
     {
       "retailerId": "space-nk",
       "name": "Space NK",
       "urlsDiscovered": 537,
-      "pagesFetched": 254,
-      "priced": 555,
+      "pagesFetched": 208,
+      "priced": 439,
       "tier": "free",
       "renderer": null,
       "errorCount": 0,
@@ -121,11 +121,11 @@
       "refreshed": {
         "platform": null,
         "fromFeed": 0,
-        "due": 212,
+        "due": 166,
         "gone": 0
       },
-      "seconds": 726,
-      "finishedAt": "2026-11-30T15:23:40.614Z"
+      "seconds": 536,
+      "finishedAt": "2026-11-30T19:28:42.120Z"
     },
     {
       "retailerId": "glossier-uk",
@@ -144,14 +144,14 @@
         "gone": 0
       },
       "seconds": 3,
-      "finishedAt": "2026-11-30T15:23:43.349Z"
+      "finishedAt": "2026-11-30T19:28:44.639Z"
     },
     {
       "retailerId": "rowlands-pharmacy",
       "name": "Rowlands Pharmacy",
-      "urlsDiscovered": 42,
+      "urlsDiscovered": 39,
       "pagesFetched": 8,
-      "priced": 42,
+      "priced": 39,
       "tier": "free",
       "renderer": null,
       "errorCount": 0,
@@ -162,8 +162,8 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 14,
-      "finishedAt": "2026-11-30T15:23:57.098Z"
+      "seconds": 15,
+      "finishedAt": "2026-11-30T19:28:59.769Z"
     },
     {
       "retailerId": "beaute-boulevard",
@@ -181,8 +181,8 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 30,
-      "finishedAt": "2026-11-30T15:24:26.763Z"
+      "seconds": 33,
+      "finishedAt": "2026-11-30T19:29:32.635Z"
     },
     {
       "retailerId": "perfume-closet",
@@ -201,7 +201,7 @@
         "gone": 0
       },
       "seconds": 6,
-      "finishedAt": "2026-11-30T15:24:32.846Z"
+      "finishedAt": "2026-11-30T19:29:39.078Z"
     },
     {
       "retailerId": "sainte-cellier",
@@ -219,15 +219,15 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 33,
-      "finishedAt": "2026-11-30T15:25:05.885Z"
+      "seconds": 34,
+      "finishedAt": "2026-11-30T19:30:13.476Z"
     },
     {
-      "retailerId": "bloom-perfumery",
-      "name": "Bloom Perfumery",
-      "urlsDiscovered": 2313,
-      "pagesFetched": 9,
-      "priced": 2313,
+      "retailerId": "cult-beauty-global",
+      "name": "Cult Beauty Global",
+      "urlsDiscovered": 1393,
+      "pagesFetched": 503,
+      "priced": 519,
       "tier": "free",
       "renderer": null,
       "errorCount": 0,
@@ -235,11 +235,11 @@
       "refreshed": {
         "platform": null,
         "fromFeed": 0,
-        "due": 0,
+        "due": 472,
         "gone": 0
       },
-      "seconds": 1353,
-      "finishedAt": "2026-11-30T15:35:10.231Z"
+      "seconds": 1085,
+      "finishedAt": "2026-11-30T19:37:51.273Z"
     },
     {
       "retailerId": "rasasi-uk-store",
@@ -257,8 +257,8 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 69,
-      "finishedAt": "2026-11-30T15:36:18.879Z"
+      "seconds": 58,
+      "finishedAt": "2026-11-30T19:38:48.902Z"
     },
     {
       "retailerId": "beautybase",
@@ -276,91 +276,15 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 120,
-      "finishedAt": "2026-11-30T15:38:18.431Z"
+      "seconds": 124,
+      "finishedAt": "2026-11-30T19:40:52.901Z"
     },
     {
-      "retailerId": "perfumeuk",
-      "name": "PerfumeUK",
-      "urlsDiscovered": 1133,
-      "pagesFetched": 430,
-      "priced": 430,
-      "tier": "free",
-      "renderer": null,
-      "errorCount": 0,
-      "errors": [],
-      "refreshed": {
-        "platform": null,
-        "fromFeed": 0,
-        "due": 388,
-        "gone": 0
-      },
-      "seconds": 978,
-      "finishedAt": "2026-11-30T15:41:23.723Z"
-    },
-    {
-      "retailerId": "the-fragrance-counter",
-      "name": "The Fragrance Counter",
-      "urlsDiscovered": 380,
-      "pagesFetched": 97,
-      "priced": 55,
-      "tier": "free",
-      "renderer": null,
-      "errorCount": 0,
-      "errors": [],
-      "refreshed": {
-        "platform": null,
-        "fromFeed": 0,
-        "due": 55,
-        "gone": 0
-      },
-      "seconds": 242,
-      "finishedAt": "2026-11-30T15:42:20.728Z"
-    },
-    {
-      "retailerId": "lookfantastic",
-      "name": "LOOKFANTASTIC",
-      "urlsDiscovered": 2201,
-      "pagesFetched": 873,
-      "priced": 869,
-      "tier": "free",
-      "renderer": null,
-      "errorCount": 0,
-      "errors": [],
-      "refreshed": {
-        "platform": null,
-        "fromFeed": 0,
-        "due": 833,
-        "gone": 17
-      },
-      "seconds": 1863,
-      "finishedAt": "2026-11-30T15:42:37.541Z"
-    },
-    {
-      "retailerId": "cult-beauty-global",
-      "name": "Cult Beauty Global",
-      "urlsDiscovered": 1415,
-      "pagesFetched": 854,
-      "priced": 872,
-      "tier": "free",
-      "renderer": null,
-      "errorCount": 0,
-      "errors": [],
-      "refreshed": {
-        "platform": null,
-        "fromFeed": 0,
-        "due": 828,
-        "gone": 0
-      },
-      "seconds": 1883,
-      "finishedAt": "2026-11-30T15:42:57.601Z"
-    },
-    {
-      "retailerId": "french-avenue",
-      "name": "French Avenue",
-      "urlsDiscovered": 143,
-      "pagesFetched": 2,
-      "priced": 143,
+      "retailerId": "bloom-perfumery",
+      "name": "Bloom Perfumery",
+      "urlsDiscovered": 2313,
+      "pagesFetched": 9,
+      "priced": 2313,
       "tier": "free",
       "renderer": null,
       "errorCount": 0,
@@ -371,27 +295,8 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 2,
-      "finishedAt": "2026-11-30T15:42:59.905Z"
-    },
-    {
-      "retailerId": "armaf",
-      "name": "Armaf",
-      "urlsDiscovered": 379,
-      "pagesFetched": 3,
-      "priced": 379,
-      "tier": "free",
-      "renderer": null,
-      "errorCount": 0,
-      "errors": [],
-      "refreshed": {
-        "platform": null,
-        "fromFeed": 0,
-        "due": 0,
-        "gone": 0
-      },
-      "seconds": 4,
-      "finishedAt": "2026-11-30T15:43:04.102Z"
+      "seconds": 1375,
+      "finishedAt": "2026-11-30T19:43:44.779Z"
     },
     {
       "retailerId": "glorious-beauty",
@@ -410,7 +315,26 @@
         "gone": 0
       },
       "seconds": 107,
-      "finishedAt": "2026-11-30T15:43:10.621Z"
+      "finishedAt": "2026-11-30T19:45:32.290Z"
+    },
+    {
+      "retailerId": "escentual",
+      "name": "Escentual",
+      "urlsDiscovered": 7942,
+      "pagesFetched": 21,
+      "priced": 7942,
+      "tier": "free",
+      "renderer": null,
+      "errorCount": 0,
+      "errors": [],
+      "refreshed": {
+        "platform": null,
+        "fromFeed": 0,
+        "due": 0,
+        "gone": 0
+      },
+      "seconds": 87,
+      "finishedAt": "2026-11-30T19:46:59.502Z"
     },
     {
       "retailerId": "les-senteurs",
@@ -428,15 +352,15 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 40,
-      "finishedAt": "2026-11-30T15:43:17.992Z"
+      "seconds": 42,
+      "finishedAt": "2026-11-30T19:47:41.298Z"
     },
     {
-      "retailerId": "escentual",
-      "name": "Escentual",
-      "urlsDiscovered": 7935,
-      "pagesFetched": 21,
-      "priced": 7935,
+      "retailerId": "french-avenue",
+      "name": "French Avenue",
+      "urlsDiscovered": 143,
+      "pagesFetched": 2,
+      "priced": 143,
       "tier": "free",
       "renderer": null,
       "errorCount": 0,
@@ -447,8 +371,27 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 79,
-      "finishedAt": "2026-11-30T15:43:39.314Z"
+      "seconds": 2,
+      "finishedAt": "2026-11-30T19:47:43.742Z"
+    },
+    {
+      "retailerId": "armaf",
+      "name": "Armaf",
+      "urlsDiscovered": 380,
+      "pagesFetched": 3,
+      "priced": 380,
+      "tier": "free",
+      "renderer": null,
+      "errorCount": 0,
+      "errors": [],
+      "refreshed": {
+        "platform": null,
+        "fromFeed": 0,
+        "due": 0,
+        "gone": 0
+      },
+      "seconds": 4,
+      "finishedAt": "2026-11-30T19:47:48.031Z"
     },
     {
       "retailerId": "al-haramain",
@@ -466,8 +409,65 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 37,
-      "finishedAt": "2026-11-30T15:43:41.454Z"
+      "seconds": 38,
+      "finishedAt": "2026-11-30T19:48:26.372Z"
+    },
+    {
+      "retailerId": "gorgeous-shop",
+      "name": "Gorgeous Shop",
+      "urlsDiscovered": 283,
+      "pagesFetched": 183,
+      "priced": 184,
+      "tier": "free",
+      "renderer": null,
+      "errorCount": 0,
+      "errors": [],
+      "refreshed": {
+        "platform": null,
+        "fromFeed": 0,
+        "due": 141,
+        "gone": 0
+      },
+      "seconds": 1793,
+      "finishedAt": "2026-11-30T19:49:39.146Z"
+    },
+    {
+      "retailerId": "bellavita-luxury",
+      "name": "BellaVita Luxury",
+      "urlsDiscovered": 115,
+      "pagesFetched": 42,
+      "priced": 42,
+      "tier": "free",
+      "renderer": null,
+      "errorCount": 0,
+      "errors": [],
+      "refreshed": {
+        "platform": "shopify",
+        "fromFeed": 16,
+        "due": 0,
+        "gone": 0
+      },
+      "seconds": 79,
+      "finishedAt": "2026-11-30T19:49:45.813Z"
+    },
+    {
+      "retailerId": "the-fragrance-counter",
+      "name": "The Fragrance Counter",
+      "urlsDiscovered": 378,
+      "pagesFetched": 274,
+      "priced": 232,
+      "tier": "free",
+      "renderer": null,
+      "errorCount": 0,
+      "errors": [],
+      "refreshed": {
+        "platform": null,
+        "fromFeed": 0,
+        "due": 232,
+        "gone": 0
+      },
+      "seconds": 571,
+      "finishedAt": "2026-11-30T19:50:23.995Z"
     },
     {
       "retailerId": "zimaya",
@@ -486,7 +486,7 @@
         "gone": 0
       },
       "seconds": 2,
-      "finishedAt": "2026-11-30T15:43:43.644Z"
+      "finishedAt": "2026-11-30T19:50:26.213Z"
     },
     {
       "retailerId": "avon",
@@ -504,48 +504,8 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 9,
-      "finishedAt": "2026-11-30T15:43:52.756Z"
-    },
-    {
-      "retailerId": "direct-cosmetics",
-      "name": "Direct Cosmetics",
-      "urlsDiscovered": 1438,
-      "pagesFetched": 606,
-      "priced": 605,
-      "tier": "free",
-      "renderer": null,
-      "errorCount": 1,
-      "errors": [
-        "https://www.directcosmetics.com/cool-water-reborn-for-her-eau-de-toilette-spray-100ml-tester-davidoff-p12486: HTTP 0"
-      ],
-      "refreshed": {
-        "platform": null,
-        "fromFeed": 0,
-        "due": 564,
-        "gone": 0
-      },
-      "seconds": 1939,
-      "finishedAt": "2026-11-30T15:43:53.655Z"
-    },
-    {
-      "retailerId": "bellavita-luxury",
-      "name": "BellaVita Luxury",
-      "urlsDiscovered": 115,
-      "pagesFetched": 42,
-      "priced": 42,
-      "tier": "free",
-      "renderer": null,
-      "errorCount": 0,
-      "errors": [],
-      "refreshed": {
-        "platform": "shopify",
-        "fromFeed": 12,
-        "due": 0,
-        "gone": 0
-      },
-      "seconds": 79,
-      "finishedAt": "2026-11-30T15:44:29.990Z"
+      "seconds": 10,
+      "finishedAt": "2026-11-30T19:50:35.906Z"
     },
     {
       "retailerId": "the-beauty-store-uk",
@@ -563,15 +523,15 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 74,
-      "finishedAt": "2026-11-30T15:44:53.224Z"
+      "seconds": 75,
+      "finishedAt": "2026-11-30T19:51:00.829Z"
     },
     {
-      "retailerId": "marks-and-spencer",
-      "name": "Marks & Spencer",
-      "urlsDiscovered": 185,
-      "pagesFetched": 152,
-      "priced": 152,
+      "retailerId": "perfume-market-uk",
+      "name": "Perfume Market UK",
+      "urlsDiscovered": 384,
+      "pagesFetched": 42,
+      "priced": 40,
       "tier": "free",
       "renderer": null,
       "errorCount": 0,
@@ -579,18 +539,77 @@
       "refreshed": {
         "platform": null,
         "fromFeed": 0,
-        "due": 110,
+        "due": 0,
         "gone": 0
       },
-      "seconds": 332,
-      "finishedAt": "2026-11-30T15:49:25.526Z"
+      "seconds": 86,
+      "finishedAt": "2026-11-30T19:52:01.561Z"
+    },
+    {
+      "retailerId": "marks-and-spencer",
+      "name": "Marks & Spencer",
+      "urlsDiscovered": 185,
+      "pagesFetched": 48,
+      "priced": 48,
+      "tier": "free",
+      "renderer": null,
+      "errorCount": 0,
+      "errors": [],
+      "refreshed": {
+        "platform": null,
+        "fromFeed": 0,
+        "due": 6,
+        "gone": 0
+      },
+      "seconds": 107,
+      "finishedAt": "2026-11-30T19:52:47.807Z"
+    },
+    {
+      "retailerId": "direct-cosmetics",
+      "name": "Direct Cosmetics",
+      "urlsDiscovered": 1436,
+      "pagesFetched": 698,
+      "priced": 697,
+      "tier": "free",
+      "renderer": null,
+      "errorCount": 1,
+      "errors": [
+        "https://www.directcosmetics.com/burberry-eau-de-parfum-spray-50ml-p6750: HTTP 0"
+      ],
+      "refreshed": {
+        "platform": null,
+        "fromFeed": 0,
+        "due": 656,
+        "gone": 0
+      },
+      "seconds": 2003,
+      "finishedAt": "2026-11-30T19:53:08.611Z"
+    },
+    {
+      "retailerId": "perfumeuk",
+      "name": "PerfumeUK",
+      "urlsDiscovered": 1133,
+      "pagesFetched": 703,
+      "priced": 703,
+      "tier": "free",
+      "renderer": null,
+      "errorCount": 0,
+      "errors": [],
+      "refreshed": {
+        "platform": null,
+        "fromFeed": 0,
+        "due": 661,
+        "gone": 0
+      },
+      "seconds": 1413,
+      "finishedAt": "2026-11-30T19:53:46.178Z"
     },
     {
       "retailerId": "perfumeo",
       "name": "Perfumeo",
       "urlsDiscovered": 1456,
-      "pagesFetched": 62,
-      "priced": 60,
+      "pagesFetched": 42,
+      "priced": 40,
       "tier": "free",
       "renderer": null,
       "errorCount": 1,
@@ -600,18 +619,18 @@
       "refreshed": {
         "platform": "woocommerce",
         "fromFeed": 99,
-        "due": 20,
+        "due": 0,
         "gone": 0
       },
-      "seconds": 397,
-      "finishedAt": "2026-11-30T15:49:55.112Z"
+      "seconds": 249,
+      "finishedAt": "2026-11-30T19:53:48.528Z"
     },
     {
-      "retailerId": "perfume-market-uk",
-      "name": "Perfume Market UK",
-      "urlsDiscovered": 384,
-      "pagesFetched": 346,
-      "priced": 344,
+      "retailerId": "john-lewis",
+      "name": "John Lewis",
+      "urlsDiscovered": 2311,
+      "pagesFetched": 826,
+      "priced": 1048,
       "tier": "free",
       "renderer": null,
       "errorCount": 0,
@@ -619,74 +638,52 @@
       "refreshed": {
         "platform": null,
         "fromFeed": 0,
-        "due": 304,
-        "gone": 0
+        "due": 784,
+        "gone": 1
       },
-      "seconds": 734,
-      "finishedAt": "2026-11-30T15:56:06.987Z"
+      "seconds": 2511,
+      "finishedAt": "2026-11-30T20:01:36.877Z"
     },
     {
-      "retailerId": "john-lewis",
-      "name": "John Lewis",
-      "urlsDiscovered": 2311,
-      "pagesFetched": 975,
-      "priced": 1345,
+      "retailerId": "lookfantastic",
+      "name": "LOOKFANTASTIC",
+      "urlsDiscovered": 2180,
+      "pagesFetched": 1394,
+      "priced": 1390,
       "tier": "free",
       "renderer": null,
-      "errorCount": 1,
-      "errors": [
-        "stopped early: exceeded this shop's time budget"
-      ],
+      "errorCount": 0,
+      "errors": [],
       "refreshed": {
         "platform": null,
         "fromFeed": 0,
-        "due": 1611,
-        "gone": 0
+        "due": 1354,
+        "gone": 15
       },
-      "seconds": 3002,
-      "finishedAt": "2026-11-30T16:01:36.566Z"
-    },
-    {
-      "retailerId": "gorgeous-shop",
-      "name": "Gorgeous Shop",
-      "urlsDiscovered": 279,
-      "pagesFetched": 320,
-      "priced": 321,
-      "tier": "free",
-      "renderer": null,
-      "errorCount": 1,
-      "errors": [
-        "stopped early: exceeded this shop's time budget"
-      ],
-      "refreshed": {
-        "platform": null,
-        "fromFeed": 0,
-        "due": 280,
-        "gone": 0
-      },
-      "seconds": 3002,
-      "finishedAt": "2026-11-30T16:01:36.678Z"
+      "seconds": 2873,
+      "finishedAt": "2026-11-30T20:07:39.156Z"
     },
     {
       "retailerId": "niche-beauty-uk",
       "name": "Niche Beauty UK",
-      "urlsDiscovered": 3221,
-      "pagesFetched": 1699,
-      "priced": 1647,
+      "urlsDiscovered": 5475,
+      "pagesFetched": 2007,
+      "priced": 1936,
       "tier": "free",
       "renderer": null,
-      "errorCount": 1,
+      "errorCount": 2,
       "errors": [
+        "https://www.niche-beauty.com/en-gb/products/thameen-discovery-set-treasure-collection/550-230: HTTP 0",
         "stopped early: exceeded this shop's time budget"
       ],
       "refreshed": {
         "platform": null,
         "fromFeed": 0,
-        "due": 3572,
+        "due": 3299,
         "gone": 0
       },
-      "seconds": 3601,
-      "finishedAt": "2026-11-30T16:11:36.091Z"
+      "seconds": 3900,
+      "finishedAt": "2026-11-30T20:24:46.389Z"
     },
     {
       "retailerId": "beauty-pie",
@@ -704,8 +701,8 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 62,
-      "finishedAt": "2026-11-30T15:11:59.814Z"
+      "seconds": 66,
+      "finishedAt": "2026-11-30T19:20:29.270Z"
     },
     {
       "retailerId": "beevora",
@@ -723,8 +720,8 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 22,
-      "finishedAt": "2026-11-30T15:12:21.638Z"
+      "seconds": 23,
+      "finishedAt": "2026-11-30T19:20:52.747Z"
     },
     {
       "retailerId": "beauty-bay",
@@ -742,15 +739,15 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 49,
-      "finishedAt": "2026-11-30T15:13:10.436Z"
+      "seconds": 50,
+      "finishedAt": "2026-11-30T19:21:42.553Z"
     },
     {
       "retailerId": "perfume-direct",
       "name": "Perfume Direct",
-      "urlsDiscovered": 4209,
+      "urlsDiscovered": 4208,
       "pagesFetched": 13,
-      "priced": 4209,
+      "priced": 4208,
       "tier": "free",
       "renderer": null,
       "errorCount": 0,
@@ -761,8 +758,8 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 30,
-      "finishedAt": "2026-11-30T15:13:40.691Z"
+      "seconds": 31,
+      "finishedAt": "2026-11-30T19:22:13.237Z"
     },
     {
       "retailerId": "p-eleven",
@@ -780,8 +777,27 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 167,
-      "finishedAt": "2026-11-30T15:13:44.627Z"
+      "seconds": 175,
+      "finishedAt": "2026-11-30T19:22:17.554Z"
+    },
+    {
+      "retailerId": "scentsational",
+      "name": "Scentsational",
+      "urlsDiscovered": 814,
+      "pagesFetched": 49,
+      "priced": 49,
+      "tier": "free",
+      "renderer": null,
+      "errorCount": 0,
+      "errors": [],
+      "refreshed": {
+        "platform": null,
+        "fromFeed": 0,
+        "due": 7,
+        "gone": 0
+      },
+      "seconds": 207,
+      "finishedAt": "2026-11-30T19:22:50.334Z"
     },
     {
       "retailerId": "lloyds-pharmacy",
@@ -799,8 +815,8 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 42,
-      "finishedAt": "2026-11-30T15:14:27.009Z"
+      "seconds": 47,
+      "finishedAt": "2026-11-30T19:23:05.098Z"
     },
     {
       "retailerId": "scent-warehouse",
@@ -818,8 +834,8 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 19,
-      "finishedAt": "2026-11-30T15:14:46.181Z"
+      "seconds": 21,
+      "finishedAt": "2026-11-30T19:23:11.769Z"
     },
     {
       "retailerId": "roullier-white",
@@ -837,8 +853,8 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 9,
-      "finishedAt": "2026-11-30T15:14:55.548Z"
+      "seconds": 11,
+      "finishedAt": "2026-11-30T19:23:15.660Z"
     },
     {
       "retailerId": "scented-glasgow",
@@ -857,26 +873,7 @@
         "gone": 0
       },
       "seconds": 5,
-      "finishedAt": "2026-11-30T15:15:00.091Z"
-    },
-    {
-      "retailerId": "opulensi",
-      "name": "Opulensi",
-      "urlsDiscovered": 674,
-      "pagesFetched": 4,
-      "priced": 674,
-      "tier": "free",
-      "renderer": null,
-      "errorCount": 0,
-      "errors": [],
-      "refreshed": {
-        "platform": null,
-        "fromFeed": 0,
-        "due": 0,
-        "gone": 0
-      },
-      "seconds": 38,
-      "finishedAt": "2026-11-30T15:15:38.389Z"
+      "finishedAt": "2026-11-30T19:23:17.218Z"
     },
     {
       "retailerId": "perfumoi",
@@ -894,8 +891,8 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 5,
-      "finishedAt": "2026-11-30T15:15:43.611Z"
+      "seconds": 6,
+      "finishedAt": "2026-11-30T19:23:22.795Z"
     },
     {
       "retailerId": "saad-fragrance",
@@ -914,7 +911,26 @@
         "gone": 0
       },
       "seconds": 3,
-      "finishedAt": "2026-11-30T15:15:46.194Z"
+      "finishedAt": "2026-11-30T19:23:25.731Z"
+    },
+    {
+      "retailerId": "opulensi",
+      "name": "Opulensi",
+      "urlsDiscovered": 674,
+      "pagesFetched": 4,
+      "priced": 674,
+      "tier": "free",
+      "renderer": null,
+      "errorCount": 0,
+      "errors": [],
+      "refreshed": {
+        "platform": null,
+        "fromFeed": 0,
+        "due": 0,
+        "gone": 0
+      },
+      "seconds": 41,
+      "finishedAt": "2026-11-30T19:23:56.521Z"
     },
     {
       "retailerId": "nicchia-luxury-uk",
@@ -932,15 +948,15 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 75,
-      "finishedAt": "2026-11-30T15:17:01.423Z"
+      "seconds": 83,
+      "finishedAt": "2026-11-30T19:24:49.099Z"
     },
     {
-      "retailerId": "fenwick",
-      "name": "Fenwick",
-      "urlsDiscovered": 1213,
-      "pagesFetched": 100,
-      "priced": 1213,
+      "retailerId": "home-bargains",
+      "name": "Home Bargains",
+      "urlsDiscovered": 807,
+      "pagesFetched": 42,
+      "priced": 21,
       "tier": "free",
       "renderer": null,
       "errorCount": 0,
@@ -951,15 +967,15 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 234,
-      "finishedAt": "2026-11-30T15:17:35.020Z"
+      "seconds": 83,
+      "finishedAt": "2026-11-30T19:25:19.323Z"
     },
     {
-      "retailerId": "scentsational",
-      "name": "Scentsational",
-      "urlsDiscovered": 805,
-      "pagesFetched": 141,
-      "priced": 141,
+      "retailerId": "fenwick",
+      "name": "Fenwick",
+      "urlsDiscovered": 1266,
+      "pagesFetched": 100,
+      "priced": 1266,
       "tier": "free",
       "renderer": null,
       "errorCount": 0,
@@ -967,36 +983,17 @@
       "refreshed": {
         "platform": null,
         "fromFeed": 0,
-        "due": 99,
+        "due": 0,
         "gone": 0
       },
-      "seconds": 474,
-      "finishedAt": "2026-11-30T15:18:52.262Z"
-    },
-    {
-      "retailerId": "home-bargains",
-      "name": "Home Bargains",
-      "urlsDiscovered": 807,
-      "pagesFetched": 64,
-      "priced": 43,
-      "tier": "free",
-      "renderer": null,
-      "errorCount": 0,
-      "errors": [],
-      "refreshed": {
-        "platform": null,
-        "fromFeed": 0,
-        "due": 22,
-        "gone": 0
-      },
-      "seconds": 119,
-      "finishedAt": "2026-11-30T15:19:00.774Z"
+      "seconds": 243,
+      "finishedAt": "2026-11-30T19:26:16.121Z"
     },
     {
       "retailerId": "allbeauty",
       "name": "Allbeauty",
       "urlsDiscovered": 3969,
-      "pagesFetched": 42,
+      "pagesFetched": 52,
       "priced": 42,
       "tier": "free",
       "renderer": null,
@@ -1005,11 +1002,11 @@
       "refreshed": {
         "platform": "shopify",
         "fromFeed": 3972,
-        "due": 0,
-        "gone": 0
+        "due": 10,
+        "gone": 10
       },
-      "seconds": 123,
-      "finishedAt": "2026-11-30T15:19:38.305Z"
+      "seconds": 145,
+      "finishedAt": "2026-11-30T19:27:14.617Z"
     },
     {
       "retailerId": "ibraq",
@@ -1028,26 +1025,7 @@
         "gone": 0
       },
       "seconds": 3,
-      "finishedAt": "2026-11-30T15:19:40.895Z"
-    },
-    {
-      "retailerId": "oud-arabian",
-      "name": "Oud Arabian",
-      "urlsDiscovered": 195,
-      "pagesFetched": 42,
-      "priced": 42,
-      "tier": "free",
-      "renderer": null,
-      "errorCount": 0,
-      "errors": [],
-      "refreshed": {
-        "platform": "shopify",
-        "fromFeed": 195,
-        "due": 0,
-        "gone": 0
-      },
-      "seconds": 80,
-      "finishedAt": "2026-11-30T15:21:00.597Z"
+      "finishedAt": "2026-11-30T19:27:17.537Z"
     },
     {
       "retailerId": "justmylook",
@@ -1065,8 +1043,27 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 171,
-      "finishedAt": "2026-11-30T15:21:43.547Z"
+      "seconds": 195,
+      "finishedAt": "2026-11-30T19:28:34.293Z"
+    },
+    {
+      "retailerId": "oud-arabian",
+      "name": "Oud Arabian",
+      "urlsDiscovered": 195,
+      "pagesFetched": 42,
+      "priced": 42,
+      "tier": "free",
+      "renderer": null,
+      "errorCount": 0,
+      "errors": [],
+      "refreshed": {
+        "platform": "shopify",
+        "fromFeed": 195,
+        "due": 0,
+        "gone": 0
+      },
+      "seconds": 85,
+      "finishedAt": "2026-11-30T19:28:42.714Z"
     },
     {
       "retailerId": "emirates-oud",
@@ -1084,27 +1081,27 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 47,
-      "finishedAt": "2026-11-30T15:22:30.371Z"
+      "seconds": 51,
+      "finishedAt": "2026-11-30T19:29:34.016Z"
     },
     {
-      "retailerId": "manchester-ouds",
-      "name": "Manchester Ouds",
-      "urlsDiscovered": 104,
-      "pagesFetched": 42,
-      "priced": 41,
+      "retailerId": "parfumdreams-uk",
+      "name": "Parfumdreams UK",
+      "urlsDiscovered": 2451,
+      "pagesFetched": 239,
+      "priced": 367,
       "tier": "free",
       "renderer": null,
       "errorCount": 0,
       "errors": [],
       "refreshed": {
-        "platform": "shopify",
-        "fromFeed": 101,
-        "due": 0,
-        "gone": 0
+        "platform": null,
+        "fromFeed": 0,
+        "due": 288,
+        "gone": 1
       },
-      "seconds": 107,
-      "finishedAt": "2026-11-30T15:22:47.194Z"
+      "seconds": 626,
+      "finishedAt": "2026-11-30T19:29:49.149Z"
     },
     {
       "retailerId": "fragrancehub",
@@ -1122,8 +1119,8 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 6,
-      "finishedAt": "2026-11-30T15:22:53.382Z"
+      "seconds": 7,
+      "finishedAt": "2026-11-30T19:29:56.592Z"
     },
     {
       "retailerId": "escentric-molecules",
@@ -1141,33 +1138,27 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 34,
-      "finishedAt": "2026-11-30T15:23:04.224Z"
+      "seconds": 37,
+      "finishedAt": "2026-11-30T19:30:10.712Z"
     },
     {
-      "retailerId": "scentstore",
-      "name": "ScentStore",
-      "urlsDiscovered": 733,
-      "pagesFetched": 50,
-      "priced": 73,
+      "retailerId": "manchester-ouds",
+      "name": "Manchester Ouds",
+      "urlsDiscovered": 104,
+      "pagesFetched": 42,
+      "priced": 41,
       "tier": "free",
       "renderer": null,
-      "errorCount": 5,
-      "errors": [
-        "https://www.scentstore.com/product/valentino-born-in-roma-donna-eau-de-parfum-discovery-gift-set/: HTTP 404",
-        "https://www.scentstore.com/product/free-gift-mon-guerlain-eau-de-parfum-5ml/: HTTP 404",
-        "https://www.scentstore.com/product/valentino-uomo-born-in-roma-intense-eau-de-parfum-50ml-gift-set/: HTTP 404",
-        "https://www.scentstore.com/product/valentino-donna-born-in-roma-eau-de-parfum-100ml-gift-set/: HTTP 404",
-        "https://www.scentstore.com/product/valentino-donna-born-in-roma-eau-de-parfum-50ml-gift-set/: HTTP 404"
-      ],
+      "errorCount": 0,
+      "errors": [],
       "refreshed": {
-        "platform": "woocommerce",
-        "fromFeed": 427,
-        "due": 8,
-        "gone": 5
+        "platform": "shopify",
+        "fromFeed": 102,
+        "due": 0,
+        "gone": 0
       },
-      "seconds": 267,
-      "finishedAt": "2026-11-30T15:23:27.387Z"
+      "seconds": 113,
+      "finishedAt": "2026-11-30T19:30:26.864Z"
     },
     {
       "retailerId": "kayali",
@@ -1185,15 +1176,40 @@
         "due": 0,
         "gone": 0
       },
-      "seconds": 69,
-      "finishedAt": "2026-11-30T15:24:02.223Z"
+      "seconds": 72,
+      "finishedAt": "2026-11-30T19:31:08.493Z"
+    },
+    {
+      "retailerId": "scentstore",
+      "name": "ScentStore",
+      "urlsDiscovered": 733,
+      "pagesFetched": 87,
+      "priced": 167,
+      "tier": "free",
+      "renderer": null,
+      "errorCount": 5,
+      "errors": [
+        "https://www.scentstore.com/product/valentino-born-in-roma-donna-eau-de-parfum-discovery-gift-set/: HTTP 404",
+        "https://www.scentstore.com/product/free-gift-mon-guerlain-eau-de-parfum-5ml/: HTTP 404",
+        "https://www.scentstore.com/product/valentino-uomo-born-in-roma-intense-eau-de-parfum-50ml-gift-set/: HTTP 404",
+        "https://www.scentstore.com/product/valentino-donna-born-in-roma-eau-de-parfum-100ml-gift-set/: HTTP 404",
+        "https://www.scentstore.com/product/valentino-donna-born-in-roma-eau-de-parfum-50ml-gift-set/: HTTP 404"
+      ],
+      "refreshed": {
+        "platform": "woocommerce",
+        "fromFeed": 427,
+        "due": 45,
+        "gone": 5
+      },
+      "seconds": 383,
+      "finishedAt": "2026-11-30T19:32:39.310Z"
     },
     {
       "retailerId": "liberty-london",
       "name": "Liberty London",
       "urlsDiscovered": 1679,
-      "pagesFetched": 908,
-      "priced": 908,
+      "pagesFetched": 400,
+      "priced": 400,
       "tier": "free",
       "renderer": null,
       "errorCount": 0,
@@ -1201,138 +1217,111 @@
       "refreshed": {
         "platform": null,
         "fromFeed": 0,
-        "due": 808,
+        "due": 300,
         "gone": 0
       },
-      "seconds": 1798,
-      "finishedAt": "2026-11-30T15:40:55.626Z"
-    },
-    {
-      "retailerId": "parfumdreams-uk",
-      "name": "Parfumdreams UK",
-      "urlsDiscovered": 2451,
-      "pagesFetched": 1150,
-      "priced": 2176,
-      "tier": "free",
-      "renderer": null,
-      "errorCount": 0,
-      "errors": [],
-      "refreshed": {
-        "platform": null,
-        "fromFeed": 0,
-        "due": 2083,
-        "gone": 2
-      },
-      "seconds": 2894,
-      "finishedAt": "2026-11-30T15:59:12.529Z"
+      "seconds": 802,
+      "finishedAt": "2026-11-30T19:32:44.979Z"
     },
     {
       "retailerId": "paco-perfumerias-uk",
       "name": "Paco Perfumerías UK",
       "urlsDiscovered": 3802,
-      "pagesFetched": 1347,
-      "priced": 1347,
+      "pagesFetched": 1174,
+      "priced": 1171,
       "tier": "free",
       "renderer": null,
-      "errorCount": 1,
+      "errorCount": 3,
       "errors": [
-        "stopped early: exceeded this shop's time budget"
+        "https://www.pacoperfumerias.co.uk/moschino-toy-2-gummy-eau-de-parfum-100ml-spray-gift-set.html: HTTP 500",
+        "https://www.pacoperfumerias.co.uk/moschino-toy-2-yummy-eau-de-parfum-50ml-spray-gift-set.html: HTTP 500",
+        "https://www.pacoperfumerias.co.uk/dsquared2-wood-pour-homme-eau-de-toilette-100ml-spray-gift-set.html: HTTP 500"
       ],
       "refreshed": {
         "platform": null,
         "fromFeed": 0,
-        "due": 2440,
+        "due": 1132,
         "gone": 0
       },
-      "seconds": 3001,
-      "finishedAt": "2026-11-30T16:00:59.553Z"
+      "seconds": 2572,
+      "finishedAt": "2026-11-30T20:02:14.805Z"
     },
     {
       "retailerId": "beauty-flash",
       "name": "Beauty Flash",
-      "urlsDiscovered": 21,
-      "pagesFetched": 329,
-      "priced": 329,
+      "urlsDiscovered": 308,
+      "pagesFetched": 280,
+      "priced": 280,
       "tier": "free",
       "renderer": null,
-      "errorCount": 2,
-      "errors": [
-        "https://www.beautyflash.co.uk/fragrance?p=4: HTTP 0",
-        "stopped early: exceeded this shop's time budget"
-      ],
+      "errorCount": 0,
+      "errors": [],
       "refreshed": {
         "platform": null,
         "fromFeed": 0,
-        "due": 342,
+        "due": 238,
         "gone": 0
       },
-      "seconds": 3006,
-      "finishedAt": "2026-11-30T16:01:04.187Z"
+      "seconds": 2574,
+      "finishedAt": "2026-11-30T20:02:17.216Z"
     },
     {
       "retailerId": "debenhams",
       "name": "Debenhams",
       "urlsDiscovered": 945,
-      "pagesFetched": 1415,
-      "priced": 1415,
+      "pagesFetched": 1227,
+      "priced": 1227,
       "tier": "free",
       "renderer": null,
-      "errorCount": 2,
+      "errorCount": 1,
       "errors": [
-        "https://www.debenhams.com/sitemap.xml: HTTP 404",
-        "stopped early: exceeded this shop's time budget"
+        "https://www.debenhams.com/sitemap.xml: HTTP 404"
       ],
       "refreshed": {
         "platform": null,
         "fromFeed": 0,
-        "due": 1771,
-        "gone": 48
+        "due": 1185,
+        "gone": 40
       },
-      "seconds": 3902,
-      "finishedAt": "2026-11-30T16:15:59.611Z"
+      "seconds": 3396,
+      "finishedAt": "2026-11-30T20:15:58.491Z"
     }
   ],
   "groups": [
     {
       "group": 0,
-      "startedAt": "2026-11-30T15:11:34.796Z",
-      "finishedAt": "2026-11-30T16:11:36.158Z",
-      "minutes": 60,
+      "startedAt": "2026-11-30T19:19:45.983Z",
+      "finishedAt": "2026-11-30T20:24:46.468Z",
+      "minutes": 65,
       "shops": 32,
       "endedReason": "swept-every-shop",
       "stoppedOnBudget": [
-        "john-lewis",
-        "gorgeous-shop",
         "niche-beauty-uk"
       ]
     },
     {
       "group": 1,
-      "startedAt": "2026-11-30T15:10:58.102Z",
-      "finishedAt": "2026-11-30T16:15:59.682Z",
-      "minutes": 65,
+      "startedAt": "2026-11-30T19:19:22.845Z",
+      "finishedAt": "2026-11-30T20:15:58.557Z",
+      "minutes": 57,
       "shops": 31,
       "endedReason": "swept-every-shop",
-      "stoppedOnBudget": [
-        "paco-perfumerias-uk",
-        "beauty-flash",
-        "debenhams"
-      ]
+      "stoppedOnBudget": []
     }
   ],
   "freshness": {
     "allbeauty": {
-      "shown": 3982,
+      "shown": 3972,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T07:13:49.427Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "justmylook": {
       "shown": 2087,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "notino-uk": {
@@ -1346,30 +1335,29 @@
     "john-lewis": {
       "shown": 3771,
       "over24h": 12,
-      "over48h": 11,
+      "over48h": 12,
       "oldestShownAt": "2026-11-24T13:40:57.794Z",
-      "answered": true,
-      "timeBudget": true
+      "answered": true
     },
     "beautybase": {
       "shown": 3241,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "lookfantastic": {
-      "shown": 2838,
+      "shown": 2840,
       "over24h": 1,
       "over48h": 1,
       "oldestShownAt": "2026-11-26T05:10:28.922Z",
       "answered": true
     },
     "fragrance-click": {
-      "shown": 885,
+      "shown": 873,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T11:08:45.348Z",
+      "oldestShownAt": "2026-11-30T19:13:35.336Z",
       "answered": false,
       "source": "feed"
     },
@@ -1382,87 +1370,87 @@
       "source": "feed"
     },
     "escentual": {
-      "shown": 7935,
+      "shown": 7942,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "the-fragrance-counter": {
       "shown": 287,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T07:13:25.206Z",
+      "oldestShownAt": "2026-11-30T15:11:33.346Z",
       "answered": true
     },
     "scentstore": {
       "shown": 1717,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T07:13:49.427Z",
+      "oldestShownAt": "2026-11-30T11:14:37.640Z",
       "answered": true
     },
     "glorious-beauty": {
       "shown": 53,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "french-avenue": {
       "shown": 143,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "armaf": {
-      "shown": 379,
+      "shown": 380,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "al-haramain": {
       "shown": 595,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "ibraq": {
       "shown": 97,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "bellavita-luxury": {
       "shown": 28,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T11:14:38.538Z",
+      "oldestShownAt": "2026-11-30T15:11:33.346Z",
       "answered": true
     },
     "oud-arabian": {
       "shown": 195,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "manchester-ouds": {
       "shown": 102,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "emirates-oud": {
       "shown": 2226,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "perfumeo": {
@@ -1476,42 +1464,41 @@
       "shown": 6287,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "zimaya": {
       "shown": 87,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "kayali": {
       "shown": 196,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "escentric-molecules": {
       "shown": 117,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "debenhams": {
-      "shown": 3833,
+      "shown": 3875,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T03:06:13.589Z",
-      "answered": true,
-      "timeBudget": true
+      "oldestShownAt": "2026-11-30T11:14:37.640Z",
+      "answered": true
     },
     "niche-beauty-uk": {
       "shown": 6752,
-      "over24h": 24,
-      "over48h": 6,
+      "over24h": 28,
+      "over48h": 7,
       "oldestShownAt": "2026-11-26T20:43:09.436Z",
       "answered": true,
       "timeBudget": true
@@ -1520,58 +1507,56 @@
       "shown": 7950,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "beauty-pie": {
       "shown": 552,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "gorgeous-shop": {
       "shown": 774,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T07:13:25.206Z",
-      "answered": true,
-      "timeBudget": true
+      "oldestShownAt": "2026-11-30T11:14:38.538Z",
+      "answered": true
     },
     "beauty-flash": {
       "shown": 877,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T03:06:13.589Z",
-      "answered": true,
-      "timeBudget": true
+      "oldestShownAt": "2026-11-30T11:14:37.640Z",
+      "answered": true
     },
     "scentsational": {
-      "shown": 1077,
+      "shown": 1093,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T07:13:49.427Z",
+      "oldestShownAt": "2026-11-30T11:14:37.640Z",
       "answered": true
     },
     "perfume-market-uk": {
       "shown": 382,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T11:14:38.538Z",
+      "oldestShownAt": "2026-11-30T15:11:33.346Z",
       "answered": true
     },
     "parfumdreams-uk": {
-      "shown": 4653,
+      "shown": 4655,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T07:13:49.427Z",
+      "oldestShownAt": "2026-11-30T11:14:37.640Z",
       "answered": true
     },
     "perfume-click": {
-      "shown": 11631,
+      "shown": 11649,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T11:08:45.348Z",
+      "oldestShownAt": "2026-11-30T19:13:35.336Z",
       "answered": false,
       "source": "feed"
     },
@@ -1586,64 +1571,63 @@
       "shown": 1801,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-29T19:17:22.552Z",
+      "oldestShownAt": "2026-11-29T23:09:45.572Z",
       "answered": true
     },
     "fragrancehub": {
       "shown": 610,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "avon": {
       "shown": 2055,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "space-nk": {
       "shown": 1114,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T07:13:25.206Z",
+      "oldestShownAt": "2026-11-30T11:14:38.538Z",
       "answered": true
     },
     "marks-and-spencer": {
       "shown": 201,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T07:13:25.206Z",
+      "oldestShownAt": "2026-11-30T11:14:38.538Z",
       "answered": true
     },
     "les-senteurs": {
       "shown": 1403,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "bloom-perfumery": {
       "shown": 2313,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "paco-perfumerias-uk": {
       "shown": 3799,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T03:06:13.589Z",
-      "answered": true,
-      "timeBudget": true
+      "oldestShownAt": "2026-11-30T11:14:37.640Z",
+      "answered": true
     },
     "perfume-direct": {
-      "shown": 4209,
+      "shown": 4208,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "home-bargains": {
@@ -1657,147 +1641,147 @@
       "shown": 674,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "perfume-closet": {
       "shown": 1071,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "perfumoi": {
       "shown": 493,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "saad-fragrance": {
       "shown": 164,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "sainte-cellier": {
       "shown": 286,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "fenwick": {
-      "shown": 1213,
+      "shown": 1266,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "perfumeuk": {
       "shown": 1132,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T07:13:25.206Z",
+      "oldestShownAt": "2026-11-30T15:11:33.346Z",
       "answered": true
     },
     "liberty-london": {
       "shown": 1977,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T07:13:49.427Z",
+      "oldestShownAt": "2026-11-30T11:14:37.640Z",
       "answered": true
     },
     "rasasi-uk-store": {
       "shown": 27,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "direct-cosmetics": {
       "shown": 1783,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T03:06:09.853Z",
+      "oldestShownAt": "2026-11-30T07:13:25.206Z",
       "answered": true
     },
     "glossier-uk": {
       "shown": 28,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "rowlands-pharmacy": {
-      "shown": 42,
+      "shown": 39,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "lloyds-pharmacy": {
       "shown": 299,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "beaute-boulevard": {
       "shown": 5039,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "scent-warehouse": {
       "shown": 2417,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "roullier-white": {
       "shown": 259,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "scented-glasgow": {
       "shown": 333,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "p-eleven": {
       "shown": 4399,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "soghaat": {
       "shown": 2360,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     },
     "beevora": {
       "shown": 2157,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:10:56.692Z",
+      "oldestShownAt": "2026-11-30T19:19:21.697Z",
       "answered": true
     },
     "aromique": {
       "shown": 1508,
       "over24h": 0,
       "over48h": 0,
-      "oldestShownAt": "2026-11-30T15:11:33.346Z",
+      "oldestShownAt": "2026-11-30T19:19:45.005Z",
       "answered": true
     }
   }
