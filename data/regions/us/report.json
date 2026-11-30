@@ -1,24 +1,24 @@
 {
   "region": "US",
   "currency": "USD",
-  "builtAt": "2026-11-29T17:31:13.203Z",
+  "builtAt": "2026-11-30T21:30:47.720Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /us/ pages are built from these files at deploy time.",
   "shopsWired": 29,
   "shopsEnabled": 26,
   "shopsPriced": 25,
-  "crawlMinutes": 57.04,
-  "harvestRanAt": "2026-11-29T16:34:10.439Z",
-  "listingsPriced": 108626,
-  "listingsKept": 61530,
+  "crawlMinutes": 57.02,
+  "harvestRanAt": "2026-11-30T20:33:45.630Z",
+  "listingsPriced": 108521,
+  "listingsKept": 61428,
   "staleAfterDays": 7,
-  "products": 40064,
+  "products": 40035,
   "productsWithTwoOrMoreShops": 10687,
   "shareWithTwoOrMoreShops": 0.267,
-  "productsWithTwoOrMoreIndependentShops": 7692,
+  "productsWithTwoOrMoreIndependentShops": 7693,
   "shareWithTwoOrMoreIndependentShops": 0.192,
   "productsWithThreeOrMoreShops": 6168,
-  "medianPriceGap": 0.415,
+  "medianPriceGap": 0.408,
   "listingBarcodeShare": 0.129,
   "productsMatchingUkByBarcode": 2674,
   "shops": [
@@ -84,7 +84,7 @@
     },
     {
       "id": "microperfumes",
-      "products": 513,
+      "products": 512,
       "shared": 400
     },
     {
@@ -104,13 +104,13 @@
     },
     {
       "id": "perfumes-america",
-      "products": 5516,
+      "products": 5518,
       "shared": 3827
     },
     {
       "id": "perfumes4all",
-      "products": 15246,
-      "shared": 4642
+      "products": 15212,
+      "shared": 4637
     },
     {
       "id": "sol-de-janeiro",
@@ -119,13 +119,13 @@
     },
     {
       "id": "the-perfume-spot",
-      "products": 846,
+      "products": 844,
       "shared": 728
     },
     {
       "id": "triple-traders",
-      "products": 4652,
-      "shared": 1284
+      "products": 4659,
+      "shared": 1290
     },
     {
       "id": "twisted-lily",
@@ -138,13 +138,13 @@
       "shared": 576
     }
   ],
-  "productsShown": 39954,
-  "productsWithUkPhoto": 6857,
-  "productsWithUkPhotoByBarcode": 2026,
-  "productsWithUkPhotoByName": 4831,
-  "listingsWithReference": 36188,
-  "offersWithCorroboratedReference": 15265,
-  "deals": 2978,
+  "productsShown": 39925,
+  "productsWithUkPhoto": 6850,
+  "productsWithUkPhotoByBarcode": 2024,
+  "productsWithUkPhotoByName": 4826,
+  "listingsWithReference": 36185,
+  "offersWithCorroboratedReference": 15230,
+  "deals": 2446,
   "shareWithUkPhoto": 0.172,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
