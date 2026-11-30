@@ -1,7 +1,7 @@
 {
   "retailerId": "sainte-cellier",
-  "updatedAt": "2026-11-29T23:09:45.572Z",
-  "seenAt": "2026-11-29T23:09:45.572Z",
+  "updatedAt": "2026-11-30T03:06:09.853Z",
+  "seenAt": "2026-11-30T03:06:09.853Z",
   "source": "live",
   "listings": [
     {
@@ -83,7 +83,7 @@
       "priceGbp": 139,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Eau de Parfum. . DATE WITH A SHAMAN , the emotional arc of a date that unsettles you in the best possible way.. The anticipation before you arrive. The surreal lucidity of sitting across from someone who seems to read the spaces between your thoughts. The quiet shift afterwards, when the world feels slightly rearranged. It catches the moment you realise the encounter was never just external, that it was a guided trip into the unlit corners of yourself.. . Composition: . Pink Pepper. Rose, Ylang-Ylang, Jasmine. Amber, Tonka Bean, Sandalwood. Perfumer: Alina Miron, 2024. . Dor Olfactory is a small, independent, perfumer-owned brand. Every fragrance is made in small batches in a North London studio. Because of the high concentration of natural materials, which can vary in colour and odour profile from one harvest to the next, batches differ slightly. The caps are 3d printed locally in London, so small variations occur there too.. . inci list: Alcohol Denat., Parfum, Tetramethyl acetyloctahydronaphthalenes*, Hexamethylindanopyran*, Rose Flower Oil/Extract*, Santalum Album Oil*, Santalol*, Coumarin*, Cananga Odorata Oil/Extract*, Linalool*, Pinene*, Citronellol*, Geraniol*, Beta-Caryophyllene*, Geranyl Acetate*, Jasmine Oil/Extract*, Benzyl benzoate*, Farnesol*, Eugenol*, Benzyl salicylate*, Rose Ketones*, Isoeugenol*, Methyl Salicylate*, Citral*, Benzaldehyde*. *Present as part of parfum. .",
       "productType": "EAU DE PARFUM",

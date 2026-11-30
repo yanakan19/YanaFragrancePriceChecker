@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-11-29T23:09:36.707Z",
-  "seenAt": "2026-11-29T23:09:36.707Z",
+  "updatedAt": "2026-11-30T03:06:13.589Z",
+  "seenAt": "2026-11-30T03:06:13.589Z",
   "source": "live",
   "listings": [
     {
@@ -54175,7 +54175,7 @@
       "priceGbp": 22.99,
       "wasPriceGbp": 42,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Hugo Man by Hugo Boss is a fresh-aromatic fragrance for men. Opening with fruity top notes of green apple, mint, grapefruit leading to woody notes of fir and cedar.. Fragrance Type: Aromatic. Fragrance Notes: - Top notes: Green Apple, Mint, Lavender, Grapefruit, Basil - Middle notes: Sage, Geranium, Carnation, Jasmine - Base notes: Fir, Cedar, Patchouli. Launched: 1995.",
       "productType": "Men's Aftershave",
