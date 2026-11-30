@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-11-30T03:13:01.911Z",
-  "seenAt": "2026-11-30T03:13:01.911Z",
+  "updatedAt": "2026-11-30T07:18:03.667Z",
+  "seenAt": "2026-11-30T07:18:03.667Z",
   "source": "live",
   "listings": [
     {
@@ -1831,7 +1831,7 @@
       "priceGbp": 42,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Experience the Mediterranean charm and treat your senses to this delightful Seville Orange & Neroli Hand Wash: a non-drying foaming hand wash inspired by the enchanting Hacienda de San Rafael in Seville, Spain. Indulge in the captivating scent of Seville orange, neroli, and a blend of citrus notes. Gently cleanse and scent your skin with this everyday essential, capturing the essence of those cherished moments.",
       "productType": null,

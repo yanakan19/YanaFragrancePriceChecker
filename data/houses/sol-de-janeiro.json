@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-11-30T03:12:58.919Z",
-  "seenAt": "2026-11-30T03:12:58.919Z",
+  "updatedAt": "2026-11-30T07:17:59.028Z",
+  "seenAt": "2026-11-30T07:17:59.028Z",
   "source": "live",
   "listings": [
     {
@@ -66,7 +66,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Size: 90ml . . You said 67. We said…sure, why not—and made a fragrance that actually makes sense. The mango sensation sold out in hours and now it's back in super limited quantities. . . Mango-first, fun-always. Limited Edition Cheirosa 67 is the layered fruity amber perfume mist you asked for (literally). The hand-drawn sunray says it all. Bright and playful, we've captured the easy, unexpected energy of 67 in a bottle. Inside? A juicy burst of mango juice, pear nectar, black currant, and vanilla crème with a warm, intoxicating finish of amber woods. Senseless? Yes. Delicious? Absolutely. . . Fun fact: To reduce waste and bring this mist to life fast, we repurposed unused Cheirosa 71 bottles just for this drop. Each bottle comes with a custom label applied by hand, so every single one is a little quirky, a little imperfect, and entirely one of a kind. . . .",
       "productType": "Fragrance",
@@ -2981,7 +2981,7 @@
       "description": "Cheiroso 7 Cologne Mist is an amber aromatic scent for guys. Sun-drenched & adventurous, this men’s cologne mist goes all out with wild lavender, salted macadamia nut, vanilla woods, and vetiver fragrance notes. Plus, it's boosted with freshness tech to keep odor in check. Th e futebol - inspired fragrance draws from the 7 jersey––the star who lights it up with speed and flair. Vibing with the energy . Shared rhythm. The game is on with our cologne mist for men. . .",
       "productType": "Fragrance",
       "nativePrice": {
-        "amount": 18,
+        "amount": 20,
         "currency": "USD"
       },
       "nativeWasPrice": 26,
@@ -3008,7 +3008,7 @@
       "description": "Cheiroso 10 Cologne Mist is an aromatic gourmand fragrance for guys. Fresh & energized, this men’s cologne mist taps in with Brazilian pineapple, smooth cedarwood, and crushed cardamom fragrance notes. Plus, it's boosted with freshness tech to keep odor in check. Sand flying around you. An adrenaline rush. Unscripted rhythm. This f utebol -inspired fragrance draws from the 10 jersey––the visionary playmaker who defines the game. . .",
       "productType": "Fragrance",
       "nativePrice": {
-        "amount": 18,
+        "amount": 20,
         "currency": "USD"
       },
       "nativeWasPrice": 26,
@@ -10809,7 +10809,7 @@
       "description": "Milky & fruity, Leite Néctar Perfume Mist blends juicy peach, coconut milk, and sweet cream to satisfy your craving. This fruity gourmand perfume mist is inspired by Brazilian pavê de pêssego , a peach dessert with layers of biscuits ( think: ladyfingers). This coconut milk and peach perfume mist is your midday spritz me up. .",
       "productType": "Fragrance",
       "nativePrice": {
-        "amount": 20,
+        "amount": 13,
         "currency": "USD"
       },
       "nativeWasPrice": 26,
@@ -10836,7 +10836,7 @@
       "description": "Milky & rich, Leite Café Perfume Mist serves up latte accord, while coconut milk notes and lychee sorbet blend into frothy deliciousness. This milky, creamy gourmand fragrance is inspired by the classic Brazilian cafezinho — a tiny, hot, sweetened coffee known for its bold flavor and often enjoyed with milk ( café com leite in Portuguese). A cozy perfume mist that feels like your first sip. .",
       "productType": "Fragrance",
       "nativePrice": {
-        "amount": 20,
+        "amount": 13,
         "currency": "USD"
       },
       "nativeWasPrice": 26,
