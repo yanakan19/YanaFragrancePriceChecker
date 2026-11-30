@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-11-30T04:10:50.313Z";
+export const DEALS_GENERATED_AT = "2026-11-30T08:08:23.386Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -2803,11 +2803,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-088300104406",
-    "price": 17.7,
+    "price": 22,
     "delivered": true,
-    "wasPrice": 58,
-    "percentOff": 69,
-    "retailerId": "the-beauty-store-uk",
+    "wasPrice": 78,
+    "percentOff": 71,
+    "retailerId": "perfume-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -6543,11 +6543,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3614274104448",
-    "price": 53,
+    "price": 65.6,
     "delivered": true,
-    "wasPrice": 106,
-    "percentOff": 50,
-    "retailerId": "escentual",
+    "wasPrice": 105,
+    "percentOff": 37,
+    "retailerId": "perfume-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -15643,11 +15643,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-8411061137970",
-    "price": 57.5,
+    "price": 67.2,
     "delivered": true,
     "wasPrice": 70,
-    "percentOff": 17,
-    "retailerId": "fenwick",
+    "percentOff": 4,
+    "retailerId": "perfume-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -21588,16 +21588,6 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 44,
     "percentOff": 43,
     "retailerId": "scent-warehouse",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-5203069123146",
-    "price": 31.99,
-    "delivered": true,
-    "wasPrice": 38.99,
-    "percentOff": 17,
-    "retailerId": "beaute-boulevard",
     "kind": "retailer",
     "houseName": null
   },
@@ -27566,16 +27556,6 @@ export const DEALS_RAW: RawDeal[] = [
     "price": 149.6,
     "delivered": true,
     "wasPrice": 176,
-    "percentOff": 15,
-    "retailerId": "fenwick",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-842185115809",
-    "price": 207.4,
-    "delivered": true,
-    "wasPrice": 244,
     "percentOff": 15,
     "retailerId": "fenwick",
     "kind": "retailer",
@@ -33857,16 +33837,6 @@ export const DEALS_RAW: RawDeal[] = [
     "delivered": true,
     "wasPrice": 115,
     "percentOff": 15,
-    "retailerId": "fenwick",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-3700550218159",
-    "price": 172,
-    "delivered": true,
-    "wasPrice": 215,
-    "percentOff": 20,
     "retailerId": "fenwick",
     "kind": "retailer",
     "houseName": null
@@ -44032,16 +44002,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3760394881629",
-    "price": 318.75,
-    "delivered": true,
-    "wasPrice": 375,
-    "percentOff": 15,
-    "retailerId": "fenwick",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3700559630976",
     "price": 199.75,
     "delivered": true,
@@ -44057,16 +44017,6 @@ export const DEALS_RAW: RawDeal[] = [
     "delivered": true,
     "wasPrice": 360,
     "percentOff": 15,
-    "retailerId": "fenwick",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-8563590089418",
-    "price": 70.8,
-    "delivered": true,
-    "wasPrice": 94,
-    "percentOff": 24,
     "retailerId": "fenwick",
     "kind": "retailer",
     "houseName": null
@@ -48752,16 +48702,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "beevora-16321910833484-default-title",
-    "price": 33.98,
-    "delivered": true,
-    "wasPrice": 40,
-    "percentOff": 15,
-    "retailerId": "emirates-oud",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-9362014012518",
     "price": 33.98,
     "delivered": true,
@@ -50538,6 +50478,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 160,
     "percentOff": 27,
     "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "mybeauty-boutique-shopify-gb-8338344968329-44927258984585",
+    "price": 22.78,
+    "delivered": true,
+    "wasPrice": 40,
+    "percentOff": 43,
+    "retailerId": "scent-warehouse",
     "kind": "retailer",
     "houseName": null
   },
@@ -55086,16 +55036,6 @@ export const DEALS_RAW: RawDeal[] = [
     "price": 161.5,
     "delivered": true,
     "wasPrice": 190,
-    "percentOff": 15,
-    "retailerId": "fenwick",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-3760394880264",
-    "price": 318.75,
-    "delivered": true,
-    "wasPrice": 375,
     "percentOff": 15,
     "retailerId": "fenwick",
     "kind": "retailer",
@@ -59906,16 +59846,6 @@ export const DEALS_RAW: RawDeal[] = [
     "price": 56,
     "delivered": true,
     "wasPrice": 80,
-    "percentOff": 30,
-    "retailerId": "cult-beauty-global",
-    "kind": "house",
-    "houseName": "Kayali"
-  },
-  {
-    "fragranceId": "cult-beauty-global-13318424",
-    "price": 77,
-    "delivered": true,
-    "wasPrice": 110,
     "percentOff": 30,
     "retailerId": "cult-beauty-global",
     "kind": "house",
