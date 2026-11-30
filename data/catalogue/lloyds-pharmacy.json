@@ -1,7 +1,7 @@
 {
   "retailerId": "lloyds-pharmacy",
-  "updatedAt": "2026-11-30T11:14:37.640Z",
-  "seenAt": "2026-11-30T11:14:37.640Z",
+  "updatedAt": "2026-11-30T15:10:56.692Z",
+  "seenAt": "2026-11-30T15:10:56.692Z",
   "source": "live",
   "listings": [
     {
@@ -4568,7 +4568,7 @@
       "priceGbp": 9.5,
       "wasPriceGbp": 19.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Product features. ##features##. A sophisticated and feminine Eau de Parfum spray. 30ml volume. Produced by popular actress Sarah Jessica Parker. ##end-features##. Product description. Beautifully crafted and effortlessly chic, Sarah Jessica Parker Lovely EDP Spray is a must-have for elegant women everywhere. This sophisticated fragrance bursts with charm and femininity, perfect for day or night. Comes in a 30ml volume. . The Lovely fragrance is a spellbinding blend of stylish simplicity and extraordinary complexity. It promotes not just an aura of beauty, but an enduring, timeless elegance.. . Features of Sarah Jessica Parker Lovely EDP Spray 30ml. Fragrance type: Eau de Parfum. Volume: 30ml. Blend of stylish simplicity and extraordinary complexity. Perfect for any occasion. ##accordion-start##. Specifications. Fragrance volume: 30ml. ##accordion-item-end##. Suitable for. Women of all ages. ##accordion-item-end##. Warnings and cautions. Avoid contact with eyes. Store in a cool, dry place away from direct sunlight. Keep out of reach of children. Do not apply to broken or irritated skin. ##accordion-item-end##. How to use. Spray on pulse points like your neck, wrists, and behind the ears. Avoid rubbing the fragrance onto your skin, allow it to absorb naturally. ##accordion-item-end##. Ingredients. Please refer to packaging for full list of ingredients.. ##accordion-item-end##. ##delivery-accordion##. ##accordion-end##.",
       "productType": "Fragrance",

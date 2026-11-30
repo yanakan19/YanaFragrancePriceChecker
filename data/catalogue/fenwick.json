@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-11-30T11:14:37.640Z",
-  "seenAt": "2026-11-30T11:14:37.640Z",
+  "updatedAt": "2026-11-30T15:10:56.692Z",
+  "seenAt": "2026-11-30T15:10:56.692Z",
   "source": "live",
   "listings": [
     {
@@ -21795,7 +21795,7 @@
       "priceGbp": 26.6,
       "wasPriceGbp": 38,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The Cannabis Perfume Oil 7ml by Malin + Goetz delivers a modern herbal profile created to feel clean, smoky and atmospheric on pulse points. A sensual skin-scent approach in a concentrated oil format..",
       "productType": "Unisex Fragrance",
@@ -22715,7 +22715,7 @@
       "priceGbp": 148,
       "wasPriceGbp": 185,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "The Angels' Share Paradis Eau de Parfum 30ml by Kilian Paris offers a more intense expression of the original composition, enriched with deeper gourmand notes. Smooth and enveloping, it balances warmth with refined complexity. A bold interpretation with lasting presence..",
       "productType": "Unisex Fragrance",
@@ -26625,7 +26625,7 @@
       "priceGbp": 16.8,
       "wasPriceGbp": 21,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Wrap skin and hair in the soft, comforting scent of Vanilla Dew Hair & Body Mist. Its lightweight formula is ideal for everyday fragrance layering and on-the-go refreshment..",
       "productType": "Women's Fragrances",
