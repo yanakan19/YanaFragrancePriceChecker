@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-11-29T19:17:16.716Z",
-  "seenAt": "2026-11-29T19:17:16.716Z",
+  "updatedAt": "2026-11-29T23:09:36.707Z",
+  "seenAt": "2026-11-29T23:09:36.707Z",
   "source": "live",
   "listings": [
     {
@@ -313,7 +313,7 @@
       "priceGbp": 91,
       "wasPriceGbp": 130,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Share happiness with this majestic reinterpretation of a signature fragrance that now captures the luminosity of Magnolia Essence. Spread happiness with La vie est belle, Lancôme’s selling feminine fragrance. Incarnated by Julia Roberts, La vie est belle is a universal declaration to the beauty of life..",
       "productType": "Women's Fragrances",
@@ -11560,7 +11560,7 @@
       "priceGbp": 84,
       "wasPriceGbp": 112,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Vendetta Uomo Eau De Parfum is a men's fragrance presented in a 90ml bottle..",
       "productType": "Men's Fragrances",
@@ -16206,7 +16206,7 @@
       "priceGbp": 54.4,
       "wasPriceGbp": 68,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Eau Dynamisante by Clarins is a refreshing 200ml citrus-scented fragrance that energizes your senses while moisturizing and toning the skin. This lightly scented body mist blends invigorating citrus notes with herbal extracts to help uplift your mood and revive your skin throughout the day. Ideal for a quick freshness boost, it leaves a subtle, natural aroma perfect for everyday use..",
       "productType": "Women's Fragrances",

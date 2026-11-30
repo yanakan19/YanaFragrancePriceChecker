@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-11-29T19:17:22.552Z",
-  "seenAt": "2026-11-29T19:17:22.552Z",
+  "updatedAt": "2026-11-29T23:09:45.572Z",
+  "seenAt": "2026-11-29T23:09:45.572Z",
   "source": "live",
   "listings": [
     {
@@ -1164,7 +1164,7 @@
       "priceGbp": 4,
       "wasPriceGbp": 9.5,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About me: . It’s time for you to shimmer from sunset to sunrise with this light-reflecting Glow On Highlighter. All it takes it a few simple sweeps and you’re good to glow!. . Product Specification: . Illuminating highlighter builds to a luminous glow with a silky feel. Weightless formula lasts all day*. Infused with light-reflecting pearls for a dewy radiance.. . How to use me: . Sweep across your cheekbones, brow bones and the bridge of your nose with our Fan Brush to illuminate and accentuate.. . . *Based on a consumer study with 123 participants..",
       "productType": "COLOR",
@@ -12549,7 +12549,7 @@
       "priceGbp": 4.5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "All you need to know: Enjoy true hydration power with coconut oil-enriched Avon Care Coconut Hydrating Multipurpose Cream - our bestseller, *now even better* due to Adaptive Moisture Complex* which adapts to your skin’s needs, when and where you need it.. The Complex connects to your skin, immediately delivers the moisture needed to your hands, body and face (hello balanced hydration)… and then locks it in for up to 48 hours**.. Think of it as an adaptive ‘moisture reservoir’ for your skin that keeps it hydrated and prevents dryness from returning, no matter what the day brings your way.. Locked-in hydration for soft, nourished, velvety smooth skin that smells like coconut all day long… what more could you ask for!. Your search for the best moisturiser is over. Say hi to Avon’s new generation of moisture***!. 400 ml. Why you’ll love it: • This multitasking moisturiser is formulated with skin-loving coconut oil; and smart, skin-hydrating Adaptive Moisture Complex. • It gives you 6-in-1 benefits: all-day moisture, intensely nourished skin, softening moisture, healthy-looking skin, and it’s quick-absorbing and non-greasy too. • 100% of users confirmed that after 1 use, it improves and soothes rough, dry and chapped skin****.. *Comparing to previous version of Avon Care Coconut Multipurpose Cream **Based on a clinical efficacy study ***Compared to Avon inline hydrating products without Adaptive Moisture Technology ****Based on a perception questionnaire answered by 30 users. What’s in: Adaptive Moisture Complex - smart moisture that adapts to every skin type.. What’s out: Stopping at three different hydration stations for your face, hands and body..",
       "productType": "BODY",

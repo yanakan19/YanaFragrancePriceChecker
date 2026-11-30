@@ -1,7 +1,7 @@
 {
   "retailerId": "ibraq",
-  "updatedAt": "2026-11-29T19:17:16.716Z",
-  "seenAt": "2026-11-29T19:17:16.716Z",
+  "updatedAt": "2026-11-29T23:09:36.707Z",
+  "seenAt": "2026-11-29T23:09:36.707Z",
   "source": "live",
   "listings": [
     {
@@ -425,8 +425,8 @@
       "rawBrand": "Ibrahim Al Qurashi (IBRAQ)",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0993/0922/4284/files/twilight-secrets-elixir-de-bronze-quentin-bisch-ibrahim-al-qurashi-ibraq-9718454.webp?v=1786419122",
-      "priceGbp": 69.99,
-      "wasPriceGbp": null,
+      "priceGbp": 59.99,
+      "wasPriceGbp": 69.99,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",
@@ -448,8 +448,8 @@
       "rawBrand": "Ibrahim Al Qurashi (IBRAQ)",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0993/0922/4284/files/twilight-secrets-dor-tresor-jordi-fernandez-ibrahim-al-qurashi-ibraq-9609259.webp?v=1786419121",
-      "priceGbp": 69.99,
-      "wasPriceGbp": null,
+      "priceGbp": 59.99,
+      "wasPriceGbp": 69.99,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",
