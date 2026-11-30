@@ -560,6 +560,38 @@
    ]
   },
   {
+   "canonical": "set-ean-0085715676641",
+   "absorbed": [
+    "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0085715676641",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": "0085715676641",
+     "scent": "s",
+     "signature": "4x18travel",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "s",
+     "signature": "4x18travel",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-0085715952172",
    "absorbed": [
     "set-dkny-be-delicious-gift-set-30ml-be-delicious-edp-30ml-fresh-blossom-edp"
@@ -2739,39 +2771,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3349668597185",
-   "absorbed": [
-    "set-paco-rabanne-olympea-gift-set-80ml-edp-100ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668597185",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Olympea Gift Set 80ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "3349668597185",
-     "scent": "olympea paco rabanne",
-     "signature": "1x100body|1x80fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-olympea-gift-set-80ml-edp-100ml-body-lotion",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Olympea Gift Set 80ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "olympea paco rabanne",
-     "signature": "1x100body|1x80fragrance",
-     "shops": [
-      "beaute-boulevard",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3349668604036",
    "absorbed": [
     "set-paco-rabanne-invictus-gift-set-2-x-50ml-edt"
@@ -2972,6 +2971,39 @@
      "scent": "paco phantom rabanne",
      "signature": "1x100fragrance|1x100wash",
      "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3349668628353",
+   "absorbed": [
+    "set-paco-rabanne-olympea-gift-set-80ml-edp-100ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668628353",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Olympea Gift Set 80ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "3349668628353",
+     "scent": "olympea paco rabanne",
+     "signature": "1x100body|1x80fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-olympea-gift-set-80ml-edp-100ml-body-lotion",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Olympea Gift Set 80ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "olympea paco rabanne",
+     "signature": "1x100body|1x80fragrance",
+     "shops": [
+      "beaute-boulevard",
       "p-eleven"
      ]
     }
@@ -10058,38 +10090,6 @@
    ]
   },
   {
-   "canonical": "set-ean-8411061074831",
-   "absorbed": [
-    "set-carolina-herrera-212-heroes-gift-set-90ml-edt-100ml-shower-gel-10ml-edt"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8411061074831",
-     "brand": "Carolina Herrera",
-     "name": "212 Heroes Gift Set 90ml EDT + 100ml Shower Gel + 10ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "8411061074831",
-     "scent": "212 heroes",
-     "signature": "1x100wash|1x10fragrance|1x90fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-carolina-herrera-212-heroes-gift-set-90ml-edt-100ml-shower-gel-10ml-edt",
-     "brand": "Carolina Herrera",
-     "name": "212 Heroes Gift Set 90ml EDT + 100ml Shower Gel + 10ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "212 heroes",
-     "signature": "1x100wash|1x10fragrance|1x90fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-8411061091647",
    "absorbed": [
     "set-antonio-banderas-diavolo-2-piece-gift-set-eau-de-toilette-50ml-aftershave-balm-75ml",
@@ -11875,6 +11875,37 @@
   },
   {
    "reasons": [
+    "price spread 2.00 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-abercrombie-fitch-first-instinct-blue-for-her-gift-set-100ml-edp-15ml-edp-200ml-body-lotion",
+     "brand": "Abercrombie & Fitch",
+     "name": "First Instinct Blue for Her Gift Set 100ml EDP + 15ml EDP + 200ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "blue first instinct",
+     "signature": "1x100fragrance|1x15fragrance|1x200body",
+     "shops": [
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-ean-0085715167323",
+     "brand": "Abercrombie & Fitch",
+     "name": "First Instinct Blue for Her Gift Set 100ml EDP + 15ml EDP + 200ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "0085715167323",
+     "scent": "blue first instinct",
+     "signature": "1x100fragrance|1x15fragrance|1x200body",
+     "shops": [
+      "perfume-click"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "price spread 2.01 is over 1.5"
    ],
    "members": [
@@ -13185,37 +13216,6 @@
   },
   {
    "reasons": [
-    "price spread 1.63 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0085715676641",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": "0085715676641",
-     "scent": "s",
-     "signature": "4x18travel",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "s",
-     "signature": "4x18travel",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "two different barcodes: 85715676726, 85715676733",
     "a shop lists more than one: p-eleven, perfume-click"
    ],
@@ -14120,7 +14120,8 @@
      "signature": "1x100fragrance|1x10?|1x150deo",
      "shops": [
       "fragrance-click",
-      "justmylook"
+      "justmylook",
+      "perfume-click"
      ]
     }
    ]
@@ -14866,7 +14867,7 @@
   },
   {
    "reasons": [
-    "two different barcodes: 3423222089337, 3423222118778",
+    "two different barcodes: 3423222089337, 3423222134655",
     "price spread 1.52 is over 1.5"
    ],
    "members": [
@@ -14883,11 +14884,11 @@
      ]
     },
     {
-     "id": "set-ean-3423222118778",
+     "id": "set-ean-3423222134655",
      "brand": "Issey Miyake",
      "name": "L'Eau d'Issey Pour Homme Gift Set 75ml EDT + 75g Deodorant Stick",
      "concentration": "Eau de Toilette",
-     "ean": "3423222118778",
+     "ean": "3423222134655",
      "scent": "d eau homme issey l pour",
      "signature": "1x75fragrance|1x?deo",
      "shops": [
@@ -15206,7 +15207,7 @@
   },
   {
    "reasons": [
-    "price spread 1.57 is over 1.5"
+    "price spread 1.70 is over 1.5"
    ],
    "members": [
     {
