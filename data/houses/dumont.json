@@ -1,9 +1,35 @@
 {
   "retailerId": "dumont",
-  "updatedAt": "2026-11-30T07:16:41.217Z",
-  "seenAt": "2026-11-30T07:16:41.217Z",
+  "updatedAt": "2026-11-30T11:20:51.835Z",
+  "seenAt": "2026-11-30T11:20:51.835Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "3770004268207",
+      "url": "https://dumontparfums.com/products/nitro-red-intensely-nitro-discovery-set",
+      "rawTitle": "Nitro Red Intensely + Nitro Discovery Set 100ml",
+      "rawBrand": "Dumont Paris",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0742/3105/4646/files/Bundle_Red_Intensely_7be72059-d1b1-4e2e-90b3-11a8102300c7.jpg?v=1793172726",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "You will get on this offer: Nitro Red Intensely + Nitro Discovery Set. Nitro Red Intensely is a fragrance that exudes confidence, allure, and unyielding spirit. Its Distinctive composition fuses freshness with warmth, making it perfect for those who dare to stand out. Ignite your senses with Nitro Red Intensely and leave a trail of unforgettable passion wherever you go.. Fragrance Notes: . Top Notes: BERGAMOT, APPLE, PEACH, MELON. Heart Notes: AMBER, SEA SALT, CEDARWOOD, LILY OF THE VALLEY. Base Notes: SANDALWOOD, PATCHOULI, AMBER, MOSS.",
+      "productType": "Perfume",
+      "nativePrice": {
+        "amount": 350,
+        "currency": "AED"
+      },
+      "retailerId": "dumont",
+      "firstSeenAt": "2026-08-05T18:10:57.418Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": false,
+      "variantId": null
+    },
     {
       "retailerSku": "15543117054262-Default Title",
       "url": "https://dumontparfums.com/products/white-friday-trio-clauda-elara-clauda-vivette-clauda-nirelle",
@@ -627,32 +653,6 @@
       "productType": "Perfume",
       "nativePrice": {
         "amount": 190,
-        "currency": "AED"
-      },
-      "retailerId": "dumont",
-      "firstSeenAt": "2026-08-05T18:10:57.418Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
-      "retailerSku": "3770004268207",
-      "url": "https://dumontparfums.com/products/nitro-red-intensely",
-      "rawTitle": "Nitro Red Intensely + Nitro Discovery Set 100ml",
-      "rawBrand": "Dumont Paris",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0742/3105/4646/files/Bundle_Red_Intensely_7be72059-d1b1-4e2e-90b3-11a8102300c7.jpg?v=1793172726",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "house-direct",
-      "description": "Nitro Red Intensely is a fragrance that exudes confidence, allure, and unyielding spirit. Its distinctive composition fuses freshness with warmth, making it perfect for those who dare to stand out. Ignite your senses with Nitro Red Intensely and leave a trail of unforgettable passion wherever you go.. Fragrance Notes: . Top Notes: BERGAMOT, APPLE, PEACH, MELON. Heart Notes: AMBER, SEA SALT, CEDARWOOD, LILY OF THE VALLEY. Base Notes: SANDALWOOD, PATCHOULI, AMBER, MOSS.",
-      "productType": "Perfume",
-      "nativePrice": {
-        "amount": 350,
         "currency": "AED"
       },
       "retailerId": "dumont",

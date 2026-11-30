@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-11-30T07:17:56.541Z",
-  "seenAt": "2026-11-30T07:17:56.541Z",
+  "updatedAt": "2026-11-30T11:22:06.007Z",
+  "seenAt": "2026-11-30T11:22:06.007Z",
   "source": "live",
   "listings": [
     {
@@ -689,7 +689,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Inspired by the mystery of midnight, Kayaan Midnight embodies confidence, refinement, and modern elegance. A signature scent designed for those who leave a lasting impression..",
       "productType": null,

@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-11-30T07:13:25.206Z",
-  "seenAt": "2026-11-30T07:13:25.206Z",
+  "updatedAt": "2026-11-30T11:14:38.538Z",
+  "seenAt": "2026-11-30T11:14:38.538Z",
   "source": "live",
   "listings": [
     {
@@ -1601,7 +1601,7 @@
       "priceGbp": 6,
       "wasPriceGbp": 15,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "All you need to know: . However far apart, always stay connected with our LOV|U Connected women’s fragrance. A unique and vibrant floriental fruit blend, this fragrance melts into your skin to evoke feelings of joy and spontaneity, making you instantly smile and feel connected to that special person.. Scent type: . Notes of tangerine oil reveal a sparkling fruity scent, embracing a floral bouquet of delicate upcycled rose and waterlily, enveloped in a long-lasting creamy note of sandalwood oil from New Caledonia. . Key notes: Top notes: Fresh Water Pear, Lemon, Tangerine. Middle notes: Rose Essential Oil, Orris, Pink Pearl Waterlily. Bottom notes: Fluffy Cotton, Amberwood, Sandalwood Oil.. How to use it: . Spritz it on After showering and getting dressed, spray the perfume on your neck and wrists.. Let it breathe Don’t rub the perfume in. Just spray it, leave it alone and let your body heat diffuse the scent.. Make it last Use the matching products from the LOV|U Connected range to make your scent last even longer - or get them all and gift someone special a perfumes gift set that will leave them head over heels..",
       "productType": "FRAGRANCE",
@@ -7972,7 +7972,7 @@
       "priceGbp": 2.5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About me: . Want a smooth shave without the sting? Our Sensitive 2-in-1 After Shave Balm & Moisturiser is mild, fragrance-free and protects skin from irritation. Loaded with soothing chamomile and aloe, this lightweight, non-greasy formula leaves skin feeling soft, refreshed and moisturised.. Product specification: . • 2-in-1 aftershave balm and moisturiser for sensitive skin. • With chamomile and aloe. • 100ml.. How to use me: . After shaving, apply a small amount to your hands and gently massage it into your face and neck.. .",
       "productType": "TOILETRIES",
