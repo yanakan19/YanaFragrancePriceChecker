@@ -1,7 +1,7 @@
 {
   "retailerId": "zimaya",
-  "updatedAt": "2026-12-01T07:14:21.764Z",
-  "seenAt": "2026-12-01T07:14:21.764Z",
+  "updatedAt": "2026-12-01T11:15:43.129Z",
+  "seenAt": "2026-12-01T11:15:43.129Z",
   "source": "live",
   "listings": [
     {
@@ -1785,7 +1785,7 @@
       "priceGbp": 29.75,
       "wasPriceGbp": 35,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Fatima Pink - A modern floral bouquet, this fragrance is highly nuanced with both sweet and sensual scent notes. This perfume relishes in its floral accords, which are dominated by rose and jasmine blended with rhubarb, bergamot, and nutmeg. Vanilla accentuates the sensuality of the composition at the base along with musk, ambergris, and vetiver. . TOP NOTE Nutmeg - Bergamot - Grapefruit - Rhubarb MID NOTE Jasmine - Rose BASE NOTE Musk - Ambergris - Vanilla - Vetiver - Woody . .",
       "productType": "Perfume",

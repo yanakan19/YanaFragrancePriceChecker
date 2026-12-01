@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-01T07:20:29.250Z",
-  "seenAt": "2026-12-01T07:20:29.250Z",
+  "updatedAt": "2026-12-01T11:22:19.264Z",
+  "seenAt": "2026-12-01T11:22:19.264Z",
   "source": "live",
   "listings": [
     {
@@ -1060,10 +1060,9 @@
       "description": "Bask in the glow of an endless summer with our limited-edition Cheirosa 62™ Candle. Inspired by the Brazilian word cheirosa , a celebration of smelling incredibly delicious, it’s more than a scent—it’s a way of life. This candle fills the air with irresistible & sunny notes of pistachio, salted caramel, and vanilla—our iconic fragrance, like you’ve never experienced before. .",
       "productType": "Candle",
       "nativePrice": {
-        "amount": 36,
+        "amount": 48,
         "currency": "USD"
       },
-      "nativeWasPrice": 48,
       "retailerId": "sol-de-janeiro",
       "firstSeenAt": "2026-09-12T07:02:47.785Z",
       "status": "active",
@@ -1087,10 +1086,9 @@
       "description": "Bring the glow of go lden hour home with our limited-edition Cheirosa 59 Candle. Inspired by the Brazilian word c heirosa , a celebration of smelling incredibly delicious, it’s more than scent—it’s a way of life. This candle envelops your space with blissful & comforting notes of vanilla orchid, sugared violet, and sheer sandalwood. It’s our mood-boosting fragrance, now in an immersive candle. .",
       "productType": "Candle",
       "nativePrice": {
-        "amount": 36,
+        "amount": 48,
         "currency": "USD"
       },
-      "nativeWasPrice": 48,
       "retailerId": "sol-de-janeiro",
       "firstSeenAt": "2026-09-12T07:02:47.785Z",
       "status": "active",
@@ -1114,10 +1112,9 @@
       "description": "Set the scene for anything that follows with our limited-edition Cheirosa 40 Candle. Inspired by the Brazilian word c heirosa , a celebration of smelling incredibly delicious, it’s more than scent—it’s a way of life. This candle fills the room with sultry & delicate notes of Black Amber plum, jasmine blooms, and vanilla woods. It’s our alluring fragrance, now in a standout candle. .",
       "productType": "Candle",
       "nativePrice": {
-        "amount": 36,
+        "amount": 48,
         "currency": "USD"
       },
-      "nativeWasPrice": 48,
       "retailerId": "sol-de-janeiro",
       "firstSeenAt": "2026-09-11T15:33:24.488Z",
       "status": "active",
@@ -1141,10 +1138,9 @@
       "description": "Perk things up with the collectible limited edition version of our cult classic Brazilian Bum Bum® Cream—now in a refillable glass jar that's so iconic it deserves to be in display. A worldwide obsession since 2015, this award-winning body cream visibly firms, smooths, and addresses the look of cellulite with powerhouse ingredients like caffeine-rich guaraná extract, cupuaçu butter, and plant squalane. It's fast-absorbing, helps replenish and lock in moisture, and gives skin a delicious glow. Plus, it’s scented with our best-selling Cheirosa 62™ fragrance with irresistible & sunny notes of pistachio, salted caramel, and vanilla. A true icon. Forever obsessed. . 1 BRAZILIAN BUM BUM CREAM® SOLD EVERY 4 SECONDS* *Based on 2024 internal global sales data. .",
       "productType": "Body Cream",
       "nativePrice": {
-        "amount": 44,
+        "amount": 58,
         "currency": "USD"
       },
-      "nativeWasPrice": 58,
       "retailerId": "sol-de-janeiro",
       "firstSeenAt": "2026-09-08T07:16:10.230Z",
       "status": "active",
@@ -17753,7 +17749,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Our hand cream is now more moisturizing than ever to nourish even the driest hands – delivering everything from instant dry skin rescue to spa-like pampering, any time. .",
       "productType": "Body Cream",

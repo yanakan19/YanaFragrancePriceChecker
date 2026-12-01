@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T07:20:31.660Z",
+  "checkedAt": "2026-12-01T11:22:22.863Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -59,9 +59,9 @@
       "origin": "https://www.pairfum.com",
       "routeUsed": "sitemap-jsonld",
       "currency": "GBP",
-      "listings": 538,
+      "listings": 488,
       "pricedInGbp": 0,
-      "withPhoto": 518,
+      "withPhoto": 456,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -516,9 +516,9 @@
       "origin": "https://www.thebodyshop.com",
       "routeUsed": "shopify-products-json",
       "currency": "GBP",
-      "listings": 372,
-      "pricedInGbp": 372,
-      "withPhoto": 372,
+      "listings": 354,
+      "pricedInGbp": 354,
+      "withPhoto": 354,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -533,9 +533,9 @@
       "origin": "https://www.joloves.com",
       "routeUsed": "shopify-products-json",
       "currency": "GBP",
-      "listings": 143,
-      "pricedInGbp": 143,
-      "withPhoto": 142,
+      "listings": 170,
+      "pricedInGbp": 170,
+      "withPhoto": 169,
       "errors": [],
       "blockers": [
         "UK delivery terms not yet established (currency now is: confirmed 2026-08-12, joloves.com carts in GBP)",
