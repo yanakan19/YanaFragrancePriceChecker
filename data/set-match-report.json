@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 391,
+ "folded": 393,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -4209,6 +4209,38 @@
      "signature": "1x50body|1x50fragrance|1x50wash",
      "shops": [
       "the-beauty-store-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3423222138318",
+   "absorbed": [
+    "set-zadig-voltaire-zadig-gift-set-50ml-edp-50ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3423222138318",
+     "brand": "Zadig & Voltaire",
+     "name": "Zadig Gift Set 50ml EDP + 50ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "3423222138318",
+     "scent": "zadig",
+     "signature": "1x50body|1x50fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-zadig-voltaire-zadig-gift-set-50ml-edp-50ml-body-lotion",
+     "brand": "Zadig & Voltaire",
+     "name": "Zadig Gift Set 50ml EDP + 50ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "zadig",
+     "signature": "1x50body|1x50fragrance",
+     "shops": [
+      "p-eleven"
      ]
     }
    ]
@@ -10160,6 +10192,38 @@
      "ean": null,
      "scent": "diavolo",
      "signature": "1x50fragrance|1x75body",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-8411061092354",
+   "absorbed": [
+    "set-carolina-herrera-212-heroes-gift-set-90ml-edt-100ml-shower-gel"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8411061092354",
+     "brand": "Carolina Herrera",
+     "name": "212 Heroes Gift Set 90ml EDT + 100ml Shower Gel",
+     "concentration": "Eau de Toilette",
+     "ean": "8411061092354",
+     "scent": "212 heroes",
+     "signature": "1x100wash|1x90fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-carolina-herrera-212-heroes-gift-set-90ml-edt-100ml-shower-gel",
+     "brand": "Carolina Herrera",
+     "name": "212 Heroes Gift Set 90ml EDT + 100ml Shower Gel",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "212 heroes",
+     "signature": "1x100wash|1x90fragrance",
      "shops": [
       "p-eleven"
      ]
@@ -16450,6 +16514,38 @@
      "shops": [
       "beaute-boulevard",
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
      ]
     }
    ]
