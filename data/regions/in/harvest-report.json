@@ -1,37 +1,42 @@
 {
   "region": "IN",
   "currency": "INR",
-  "ranAt": "2026-11-30T02:00:41.933Z",
-  "minutes": 55.04,
+  "ranAt": "2026-12-01T09:26:30.832Z",
+  "minutes": 55.33,
   "dryRun": false,
   "shopsWired": 21,
   "shopsEnabled": 18,
-  "shopsPriced": 17,
-  "listingsKept": 22652,
+  "shopsPriced": 18,
+  "listingsKept": 23649,
   "shops": [
     {
       "id": "nykaa",
       "name": "Nykaa",
       "route": "sitemap",
       "singleBrand": false,
-      "status": "no-prices",
-      "listingsRead": 0,
-      "priced": 0,
-      "kept": 0,
-      "withBarcode": 0,
-      "pagesFetched": 0,
-      "seconds": 0,
-      "currency": "JSON-LD offers named: nothing read",
+      "status": "priced",
+      "listingsRead": 1197,
+      "priced": 1197,
+      "kept": 1159,
+      "withBarcode": 159,
+      "pagesFetched": 1287,
+      "seconds": 3302,
+      "currency": "JSON-LD offers named: INR",
       "errors": [
-        "https://www.nykaa.com/sitemap-v2/sitemap-products-index.xml: HTTP 403",
-        "stopped early: the shop began refusing requests",
-        "not re-reading 2290 stored page(s): the shop refused its sitemap"
+        "https://www.nykaa.com/calvin-klein-eternity-for-men-eau-de-parfum/p/697987: HTTP 404",
+        "https://www.nykaa.com/azha-perfumes-eternal-nights-eau-de-parfum/p/22163370: HTTP 404",
+        "https://www.nykaa.com/fw-faun-walk-passion-bomb-by-faunwalk-similar-to-bombshell-long-lasting-women-perfume/p/17109806: HTTP 404",
+        "https://www.nykaa.com/giorgio-armani-si-eau-de-parfum-gift-set/p/17695472: HTTP 404",
+        "https://www.nykaa.com/ulric-de-varens-flash-eau-de-toilette-natural-spray-for-men/p/9329009: HTTP 404"
       ],
       "diagnostics": [
-        "https://www.nykaa.com/robots.txt: HTTP 403",
-        "https://www.www.nykaa.com/robots.txt: HTTP 0 (TypeError: fetch failed (Error: getaddrinfo ENOTFOUND www.www.nykaa.com))",
-        "https://www.nykaa.com/sitemap-v2/sitemap-products-index.xml: HTTP 403",
-        "sitemap: 0 product address(es) found"
+        "https://www.nykaa.com/calvin-klein-eternity-for-men-eau-de-parfum/p/697987: HTTP 404",
+        "https://www.nykaa.com/azha-perfumes-eternal-nights-eau-de-parfum/p/22163370: HTTP 404",
+        "https://www.nykaa.com/fw-faun-walk-passion-bomb-by-faunwalk-similar-to-bombshell-long-lasting-women-perfume/p/17109806: HTTP 404",
+        "https://www.nykaa.com/giorgio-armani-si-eau-de-parfum-gift-set/p/17695472: HTTP 404",
+        "https://www.nykaa.com/ulric-de-varens-flash-eau-de-toilette-natural-spray-for-men/p/9329009: HTTP 404",
+        "https://www.nykaa.com/giorgio-armani-si-passione-eau-de-parfum-100ml/p/363622: HTTP 404",
+        "sitemap: 3173 product address(es) found, first read https://www.nykaa.com/yves-saint-laurent-libre-eau-de-parfum/p/709516"
       ]
     },
     {
@@ -61,7 +66,7 @@
       "kept": 6761,
       "withBarcode": 0,
       "pagesFetched": 36,
-      "seconds": 68,
+      "seconds": 66,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -76,7 +81,7 @@
       "kept": 6473,
       "withBarcode": 0,
       "pagesFetched": 31,
-      "seconds": 55,
+      "seconds": 58,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -91,7 +96,7 @@
       "kept": 1905,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 18,
+      "seconds": 19,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -101,18 +106,18 @@
       "route": "og-price",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1103,
-      "priced": 1103,
-      "kept": 1050,
+      "listingsRead": 942,
+      "priced": 942,
+      "kept": 889,
       "withBarcode": 0,
-      "pagesFetched": 1104,
-      "seconds": 3302,
+      "pagesFetched": 943,
+      "seconds": 3301,
       "currency": "og:price tags named: INR",
       "errors": [
         "stopped early: exceeded this shop's time budget"
       ],
       "diagnostics": [
-        "sitemap: 2377 product address(es)"
+        "sitemap: 2380 product address(es)"
       ]
     },
     {
@@ -141,7 +146,7 @@
       "kept": 377,
       "withBarcode": 0,
       "pagesFetched": 8,
-      "seconds": 12,
+      "seconds": 13,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -151,9 +156,9 @@
       "route": "shopify",
       "singleBrand": true,
       "status": "priced",
-      "listingsRead": 232,
-      "priced": 232,
-      "kept": 103,
+      "listingsRead": 231,
+      "priced": 231,
+      "kept": 102,
       "withBarcode": 0,
       "pagesFetched": 4,
       "seconds": 6,
@@ -216,7 +221,7 @@
       "kept": 2,
       "withBarcode": 0,
       "pagesFetched": 12,
-      "seconds": 35,
+      "seconds": 37,
       "currency": "JSON-LD offers named: INR",
       "errors": [],
       "diagnostics": [
@@ -250,7 +255,7 @@
       "kept": 0,
       "withBarcode": 0,
       "pagesFetched": 7,
-      "seconds": 10,
+      "seconds": 11,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -341,7 +346,7 @@
       "kept": 504,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 10,
+      "seconds": 11,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     }
