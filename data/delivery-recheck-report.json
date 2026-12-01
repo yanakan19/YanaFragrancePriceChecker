@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-11-01T11:30:33.719Z",
-  "month": "2026-11",
+  "checkedAt": "2026-12-01T23:13:31.757Z",
+  "month": "2026-12",
   "staleAfterDays": 60,
   "summary": {
-    "shops": 62,
-    "same": 38,
-    "changed": 4,
+    "shops": 66,
+    "same": 41,
+    "changed": 6,
     "blocked": 4,
-    "unreadable": 16,
-    "stale": 0
+    "unreadable": 15,
+    "stale": 13
   },
   "rows": [
     {
@@ -22,8 +22,8 @@
         "verifiedAt": "2026-10-01",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 31,
-      "stale": false,
+      "verifiedAgeDays": 61,
+      "stale": true,
       "found": {
         "standardGbp": 3.95,
         "freeOverGbp": 25,
@@ -62,7 +62,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": 2.99,
@@ -96,8 +96,8 @@
         "verifiedAt": "2026-10-01",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 31,
-      "stale": false,
+      "verifiedAgeDays": 61,
+      "stale": true,
       "found": {
         "standardGbp": 4.5,
         "freeOverGbp": 50,
@@ -128,8 +128,8 @@
         "verifiedAt": "2026-10-01",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 31,
-      "stale": false,
+      "verifiedAgeDays": 61,
+      "stale": true,
       "found": {
         "standardGbp": 4.95,
         "freeOverGbp": 45,
@@ -162,8 +162,8 @@
         "verifiedAt": "2026-10-01",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 31,
-      "stale": false,
+      "verifiedAgeDays": 61,
+      "stale": true,
       "found": {
         "standardGbp": 3.95,
         "freeOverGbp": 25,
@@ -178,9 +178,9 @@
         "freeUnconditional": false
       },
       "evidence": [
+        "Free Standard Delivery on Orders Over £25 Download our App 12-months Premier Delivery - Only £5.95 Join LF Beauty Plus+",
         "Premier Delivery - £5.95",
-        "Premier Delivery cost is £5.95.",
-        "Same Day Delivery £5.95 (limited time offer)"
+        "Premier Delivery cost is £5.95."
       ],
       "httpStatus": 200,
       "status": "same",
@@ -197,8 +197,8 @@
         "verifiedAt": "2026-10-01",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 31,
-      "stale": false,
+      "verifiedAgeDays": 61,
+      "stale": true,
       "found": {
         "standardGbp": 0,
         "freeOverGbp": 0,
@@ -223,10 +223,10 @@
         "standardGbp": 3.99,
         "freeOverGbp": 60,
         "standardRateNotPublished": false,
-        "verifiedAt": "2026-10-03",
+        "verifiedAt": "2026-11-17",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 14,
       "stale": false,
       "found": {
         "standardGbp": 3.99,
@@ -255,10 +255,10 @@
         "standardGbp": 3.5,
         "freeOverGbp": 30,
         "standardRateNotPublished": false,
-        "verifiedAt": "2026-10-01",
+        "verifiedAt": "2026-11-15",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 31,
+      "verifiedAgeDays": 16,
       "stale": false,
       "found": {
         "standardGbp": 3.5,
@@ -273,8 +273,8 @@
       },
       "evidence": [
         "Standard Delivery ~ £3.50 / free on orders over £30 ~ 3-5 working days*",
-        "Free UK delivery on orders over £30 (from £3.50 under £30)",
-        "Free UK Delivery"
+        "Standard Delivery : £3.50, or free on orders over £30.",
+        "Free UK delivery on orders over £30 (from £3.50 under £30)"
       ],
       "httpStatus": 200,
       "status": "same",
@@ -291,8 +291,8 @@
         "verifiedAt": "2026-10-01",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 31,
-      "stale": false,
+      "verifiedAgeDays": 61,
+      "stale": true,
       "found": {
         "standardGbp": 3.95,
         "freeOverGbp": 100,
@@ -320,8 +320,8 @@
         "verifiedAt": "2026-10-01",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 31,
-      "stale": false,
+      "verifiedAgeDays": 61,
+      "stale": true,
       "found": {
         "standardGbp": 2.95,
         "freeOverGbp": 30,
@@ -351,7 +351,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": null,
@@ -383,7 +383,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": 4.99,
@@ -412,19 +412,21 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
-        "standardGbp": null,
-        "freeOverGbp": null,
+        "standardGbp": 0,
+        "freeOverGbp": 0,
         "standardCandidates": [],
         "thresholdCandidates": [],
-        "freeUnconditional": false
+        "freeUnconditional": true
       },
-      "evidence": [],
+      "evidence": [
+        "Free shipping on all amount"
+      ],
       "httpStatus": 200,
-      "status": "unreadable",
-      "reason": "page fetched but no delivery terms recognised (moved, or drawn by script)"
+      "status": "same",
+      "reason": "page still says free"
     },
     {
       "retailerId": "al-haramain",
@@ -437,7 +439,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": null,
@@ -449,7 +451,6 @@
         "freeUnconditional": false
       },
       "evidence": [
-        "FREE UK Delivery on orders over £50",
         "FREE UK Delivery on orders over £50 (Royal Mail Standard Service)"
       ],
       "httpStatus": 200,
@@ -467,7 +468,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": null,
@@ -498,8 +499,8 @@
         "verifiedAt": "2026-10-01",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 31,
-      "stale": false,
+      "verifiedAgeDays": 61,
+      "stale": true,
       "found": {
         "standardGbp": 3.99,
         "freeOverGbp": 30,
@@ -528,10 +529,10 @@
         "standardGbp": 3.99,
         "freeOverGbp": 30,
         "standardRateNotPublished": false,
-        "verifiedAt": "2026-10-03",
+        "verifiedAt": "2026-11-17",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 14,
       "stale": false,
       "found": {
         "standardGbp": 3.99,
@@ -564,7 +565,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": null,
@@ -593,7 +594,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": null,
@@ -622,23 +623,25 @@
         "verifiedAt": "2026-10-01",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 31,
-      "stale": false,
+      "verifiedAgeDays": 61,
+      "stale": true,
       "found": {
-        "standardGbp": 0,
-        "freeOverGbp": 0,
+        "standardGbp": null,
+        "freeOverGbp": 50,
         "standardCandidates": [],
-        "thresholdCandidates": [],
-        "freeUnconditional": true
+        "thresholdCandidates": [
+          50
+        ],
+        "freeUnconditional": false
       },
       "evidence": [
-        "Delivery Information - Perfumeo Fast & Free UK Delivery &mdash; No Minimum Spend",
-        "Fast + Free Tracked Delivery on All UK Orders 100% Genuine — Sealed & Batch-Coded Up to 40% Off Lattafa Best Sellers — While Stock Lasts",
-        "Free tracked delivery on every order &middot; No spam"
+        "Delivery Information - Perfumeo Free UK Delivery &mdash; On Orders Over £50",
+        "Free UK Delivery Over £50 100% Genuine — Sealed & Batch-Coded Up to 40% Off Lattafa Best Sellers — While Stock Lasts",
+        "£3.99 per order, free on orders over £50."
       ],
       "httpStatus": 200,
-      "status": "same",
-      "reason": "page still says free"
+      "status": "changed",
+      "reason": "free over: recorded free, page names £50.00"
     },
     {
       "retailerId": "the-beauty-store-uk",
@@ -651,7 +654,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": 2.95,
@@ -680,8 +683,8 @@
         "verifiedAt": "2026-10-01",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 31,
-      "stale": false,
+      "verifiedAgeDays": 61,
+      "stale": true,
       "found": null,
       "evidence": [],
       "httpStatus": null,
@@ -699,7 +702,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": null,
       "evidence": [],
@@ -718,8 +721,8 @@
         "verifiedAt": "2026-10-01",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 31,
-      "stale": false,
+      "verifiedAgeDays": 61,
+      "stale": true,
       "found": {
         "standardGbp": 7.5,
         "freeOverGbp": 80,
@@ -747,27 +750,30 @@
         "verifiedAt": "2026-10-04",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 28,
+      "verifiedAgeDays": 58,
       "stale": false,
       "found": {
         "standardGbp": 2.99,
-        "freeOverGbp": null,
+        "freeOverGbp": 30,
         "standardCandidates": [
+          1.49,
           2.99,
           3.99,
           4.99
         ],
-        "thresholdCandidates": [],
+        "thresholdCandidates": [
+          30
+        ],
         "freeUnconditional": false
       },
       "evidence": [
         "UK Standard Delivery ~ £3.99 per order ~ ⭐ FREE with Debenhams UNLIMITED",
-        "UK Supersaver Delivery ~ £2.99 per order.",
+        "UK Supersaver Delivery ~ £2.99 per order or £1.49 Over £30 ~ ⭐ FREE with Debenhams UNLIMITED",
         "Bulky Item Delivery ~ £4.99 per order ~ ⭐ FREE with Debenhams UNLIMITED"
       ],
       "httpStatus": 200,
-      "status": "same",
-      "reason": "page still says £2.99"
+      "status": "changed",
+      "reason": "free over: recorded none, page names £30.00"
     },
     {
       "retailerId": "niche-beauty-uk",
@@ -780,7 +786,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": null,
       "evidence": [],
@@ -799,7 +805,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": null,
@@ -826,7 +832,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": 7.95,
@@ -857,7 +863,7 @@
         "verifiedAt": "2026-10-08",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 24,
+      "verifiedAgeDays": 54,
       "stale": false,
       "found": {
         "standardGbp": 2.95,
@@ -890,7 +896,7 @@
         "verifiedAt": "2026-10-08",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 24,
+      "verifiedAgeDays": 54,
       "stale": false,
       "found": {
         "standardGbp": 2.95,
@@ -923,7 +929,7 @@
         "verifiedAt": "2026-10-08",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 24,
+      "verifiedAgeDays": 54,
       "stale": false,
       "found": {
         "standardGbp": 2.95,
@@ -955,7 +961,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": null,
       "evidence": [],
@@ -974,7 +980,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": null,
@@ -998,10 +1004,10 @@
         "standardGbp": 2.95,
         "freeOverGbp": 50,
         "standardRateNotPublished": false,
-        "verifiedAt": "2026-10-03",
+        "verifiedAt": "2026-11-17",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 14,
       "stale": false,
       "found": {
         "standardGbp": 2.95,
@@ -1035,7 +1041,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": null,
@@ -1060,14 +1066,13 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": 3.95,
         "freeOverGbp": 30,
         "standardCandidates": [
           3.95,
-          5.95,
           9.95,
           15,
           200
@@ -1083,7 +1088,7 @@
       "evidence": [
         "STANDARD DELIVERY - £3.95",
         "To help keep your order secure, some deliveries over £200 require a PIN.",
-        "SAME DAY DELIVERY - £5.95 for a limited time only!"
+        "ECO DELIVERY - £3.95"
       ],
       "httpStatus": 200,
       "status": "same",
@@ -1100,7 +1105,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": null,
@@ -1129,8 +1134,8 @@
         "verifiedAt": "2026-10-01",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 31,
-      "stale": false,
+      "verifiedAgeDays": 61,
+      "stale": true,
       "found": {
         "standardGbp": null,
         "freeOverGbp": 25,
@@ -1157,24 +1162,21 @@
         "standardGbp": null,
         "freeOverGbp": 25,
         "standardRateNotPublished": true,
-        "verifiedAt": "2026-10-26",
+        "verifiedAt": "2026-11-24",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 6,
+      "verifiedAgeDays": 7,
       "stale": false,
       "found": {
         "standardGbp": null,
         "freeOverGbp": 25,
         "standardCandidates": [],
         "thresholdCandidates": [
-          25,
-          220
+          25
         ],
         "freeUnconditional": false
       },
       "evidence": [
-        "Skip to main content Skip to footer content Receive a FREE Gift Worth Over £350 When You Spend £220 - WHAT'S IN THE GIFT",
-        "Receive a FREE Gift Worth Over £350 When You Spend £220 - WHAT'S IN THE GIFT",
         "FREE UK STANDARD DELIVERY on all orders over £25"
       ],
       "httpStatus": 200,
@@ -1192,7 +1194,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": 3.99,
@@ -1227,7 +1229,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": 3.95,
@@ -1259,7 +1261,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": null,
@@ -1284,7 +1286,7 @@
         "verifiedAt": "2026-10-03",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 59,
       "stale": false,
       "found": {
         "standardGbp": 2.95,
@@ -1311,10 +1313,10 @@
         "standardGbp": 2.99,
         "freeOverGbp": 50,
         "standardRateNotPublished": false,
-        "verifiedAt": "2026-10-03",
+        "verifiedAt": "2026-11-17",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 29,
+      "verifiedAgeDays": 14,
       "stale": false,
       "found": {
         "standardGbp": 2.99,
@@ -1347,8 +1349,8 @@
         "verifiedAt": "2026-10-01",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 31,
-      "stale": false,
+      "verifiedAgeDays": 61,
+      "stale": true,
       "found": null,
       "evidence": [],
       "httpStatus": 403,
@@ -1366,7 +1368,7 @@
         "verifiedAt": "2026-10-08",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 24,
+      "verifiedAgeDays": 54,
       "stale": false,
       "found": {
         "standardGbp": null,
@@ -1394,7 +1396,7 @@
         "verifiedAt": "2026-10-08",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 24,
+      "verifiedAgeDays": 54,
       "stale": false,
       "found": {
         "standardGbp": null,
@@ -1419,7 +1421,7 @@
         "verifiedAt": "2026-10-08",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 24,
+      "verifiedAgeDays": 54,
       "stale": false,
       "found": {
         "standardGbp": 0,
@@ -1446,7 +1448,7 @@
         "verifiedAt": "2026-10-08",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 24,
+      "verifiedAgeDays": 54,
       "stale": false,
       "found": {
         "standardGbp": 0,
@@ -1475,7 +1477,7 @@
         "verifiedAt": "2026-10-08",
         "confidence": "unverified"
       },
-      "verifiedAgeDays": 24,
+      "verifiedAgeDays": 54,
       "stale": false,
       "found": null,
       "evidence": [],
@@ -1494,31 +1496,30 @@
         "verifiedAt": "2026-10-08",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 24,
+      "verifiedAgeDays": 54,
       "stale": false,
       "found": {
-        "standardGbp": 8,
+        "standardGbp": 6,
         "freeOverGbp": 100,
         "standardCandidates": [
+          6,
           8,
           19.95,
-          29,
-          79
+          29
         ],
         "thresholdCandidates": [
-          100,
-          1000
+          100
         ],
         "freeUnconditional": false
       },
       "evidence": [
-        "delivery) £0.00",
-        "Nominated Day Delivery (Mon-Fri) £8 — Choose a delivery date up to 7 days in advance.",
-        "Furniture & Garden Furniture Delivery £19.95, or FREE on orders over £1,000 — Delivered within 7-10 working days."
+        "Nominated day delivery — £8.00 ~ Order Monday to Friday ~ Choose a delivery date up to 7 days ahead, excluding weekends and bank holidays.",
+        "Outdoor furniture delivery — £19.95 or Free² ~ Delivered in 7–10 working days, excluding weekends and bank holidays.",
+        "Barker & Stonehouse delivery — £29.00 ~ Delivered within 10 working days of coming into stock."
       ],
       "httpStatus": 200,
       "status": "changed",
-      "reason": "standard delivery: recorded £5.00, page names £8.00 / £19.95 / £29.00 / £79.00"
+      "reason": "standard delivery: recorded £5.00, page names £6.00 / £8.00 / £19.95 / £29.00"
     },
     {
       "retailerId": "perfumeuk",
@@ -1531,7 +1532,7 @@
         "verifiedAt": "2026-10-08",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 24,
+      "verifiedAgeDays": 54,
       "stale": false,
       "found": {
         "standardGbp": 0,
@@ -1560,7 +1561,7 @@
         "verifiedAt": "2026-10-08",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 24,
+      "verifiedAgeDays": 54,
       "stale": false,
       "found": {
         "standardGbp": 5.95,
@@ -1569,8 +1570,7 @@
           5.95,
           10,
           15,
-          20,
-          135
+          20
         ],
         "thresholdCandidates": [
           100,
@@ -1579,9 +1579,9 @@
         "freeUnconditional": true
       },
       "evidence": [
-        "delivery) £135.00",
         "Standard Delivery £5.95 3-5 working days",
-        "£10 OR FREE DELIVERY OVER £150*"
+        "£10 OR FREE DELIVERY OVER £150*",
+        "£15 OR FREE DELIVERY OVER £150"
       ],
       "httpStatus": 200,
       "status": "same",
@@ -1598,7 +1598,7 @@
         "verifiedAt": "2026-10-08",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 24,
+      "verifiedAgeDays": 54,
       "stale": false,
       "found": {
         "standardGbp": 0,
@@ -1608,8 +1608,7 @@
         "freeUnconditional": true
       },
       "evidence": [
-        "FREE UK DELIVERY · ORDER BEFORE 11AM FOR SAME-DAY DISPATCH",
-        "Free on every order, delivered in 2–4 working days."
+        "FREE UK DELIVERY · ORDER BEFORE 11AM FOR SAME-DAY DISPATCH"
       ],
       "httpStatus": 200,
       "status": "same",
@@ -1626,26 +1625,26 @@
         "verifiedAt": "2026-10-08",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 24,
+      "verifiedAgeDays": 54,
       "stale": false,
       "found": {
         "standardGbp": 35,
-        "freeOverGbp": 50,
+        "freeOverGbp": 40,
         "standardCandidates": [
           35
         ],
         "thresholdCandidates": [
-          50
+          40
         ],
         "freeUnconditional": false
       },
       "evidence": [
         "If you would like us to re-send the item a delivery charge will applicable based on the service you request (orders over the value of £35 will have to be sent recorded delivery).",
-        "Fast & Free UK Delivery Over £50 Code: SHIPFREE50"
+        "Fast & Free UK Delivery Over £40 Code: FREEDEL40"
       ],
       "httpStatus": 200,
       "status": "changed",
-      "reason": "standard delivery: recorded £2.95, page names £35.00; free over: recorded none, page names £50.00"
+      "reason": "standard delivery: recorded £2.95, page names £35.00; free over: recorded none, page names £40.00"
     },
     {
       "retailerId": "glossier-uk",
@@ -1658,7 +1657,7 @@
         "verifiedAt": "2026-10-09",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 23,
+      "verifiedAgeDays": 53,
       "stale": false,
       "found": {
         "standardGbp": null,
@@ -1683,7 +1682,7 @@
         "verifiedAt": "2026-10-09",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 23,
+      "verifiedAgeDays": 53,
       "stale": false,
       "found": {
         "standardGbp": 3.5,
@@ -1717,7 +1716,7 @@
         "verifiedAt": "2026-10-09",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 23,
+      "verifiedAgeDays": 53,
       "stale": false,
       "found": {
         "standardGbp": null,
@@ -1746,7 +1745,7 @@
         "verifiedAt": "2026-10-09",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 23,
+      "verifiedAgeDays": 53,
       "stale": false,
       "found": {
         "standardGbp": 0,
@@ -1773,7 +1772,7 @@
         "verifiedAt": "2026-10-09",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 23,
+      "verifiedAgeDays": 53,
       "stale": false,
       "found": {
         "standardGbp": 2.99,
@@ -1806,10 +1805,10 @@
         "standardGbp": 6.75,
         "freeOverGbp": 175,
         "standardRateNotPublished": false,
-        "verifiedAt": "2026-10-09",
+        "verifiedAt": "2026-11-23",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 23,
+      "verifiedAgeDays": 8,
       "stale": false,
       "found": {
         "standardGbp": 6.75,
@@ -1842,7 +1841,7 @@
         "verifiedAt": "2026-10-09",
         "confidence": "confirmed"
       },
-      "verifiedAgeDays": 23,
+      "verifiedAgeDays": 53,
       "stale": false,
       "found": {
         "standardGbp": 5,
@@ -1865,6 +1864,128 @@
       "httpStatus": 200,
       "status": "same",
       "reason": "page still says £5.00, free over £50.00"
+    },
+    {
+      "retailerId": "p-eleven",
+      "name": "P-Eleven",
+      "url": "https://p-eleven.com/policies/shipping-policy",
+      "recorded": {
+        "standardGbp": 4.99,
+        "freeOverGbp": 75,
+        "standardRateNotPublished": false,
+        "verifiedAt": "2026-11-04",
+        "confidence": "confirmed"
+      },
+      "verifiedAgeDays": 27,
+      "stale": false,
+      "found": {
+        "standardGbp": 4.99,
+        "freeOverGbp": 75,
+        "standardCandidates": [
+          75
+        ],
+        "thresholdCandidates": [
+          75
+        ],
+        "freeUnconditional": false
+      },
+      "evidence": [
+        "Add £75.00 more to unlock Free Tracked UK Delivery.",
+        "£4.99 or FREE on orders over £75."
+      ],
+      "httpStatus": 200,
+      "status": "same",
+      "reason": "page still says £4.99, free over £75.00"
+    },
+    {
+      "retailerId": "soghaat",
+      "name": "Soghaat",
+      "url": "https://soghaat.co.uk/policies/shipping-policy",
+      "recorded": {
+        "standardGbp": null,
+        "freeOverGbp": 40,
+        "standardRateNotPublished": true,
+        "verifiedAt": "2026-11-04",
+        "confidence": "confirmed"
+      },
+      "verifiedAgeDays": 27,
+      "stale": false,
+      "found": {
+        "standardGbp": null,
+        "freeOverGbp": 40,
+        "standardCandidates": [],
+        "thresholdCandidates": [
+          40
+        ],
+        "freeUnconditional": true
+      },
+      "evidence": [
+        "You’ve unlocked Free UK Delivery",
+        "Spend more for Free UK Delivery",
+        "Free UK Shipping: Available for UK orders over £40, excluding ZamZam Water."
+      ],
+      "httpStatus": 200,
+      "status": "same",
+      "reason": "page still says no standard rate, free over £40.00"
+    },
+    {
+      "retailerId": "beevora",
+      "name": "Beevora",
+      "url": "https://beevora.co.uk/",
+      "recorded": {
+        "standardGbp": null,
+        "freeOverGbp": 50,
+        "standardRateNotPublished": true,
+        "verifiedAt": "2026-11-11",
+        "confidence": "unverified"
+      },
+      "verifiedAgeDays": 20,
+      "stale": false,
+      "found": {
+        "standardGbp": null,
+        "freeOverGbp": 50,
+        "standardCandidates": [],
+        "thresholdCandidates": [
+          50
+        ],
+        "freeUnconditional": true
+      },
+      "evidence": [
+        "FREE DELIVERY",
+        "FREE UK DELIVERY OVER £50"
+      ],
+      "httpStatus": 200,
+      "status": "same",
+      "reason": "page still says no standard rate, free over £50.00"
+    },
+    {
+      "retailerId": "aromique",
+      "name": "Aromique",
+      "url": "https://aromique.co.uk/policies/refund-policy",
+      "recorded": {
+        "standardGbp": null,
+        "freeOverGbp": 50,
+        "standardRateNotPublished": true,
+        "verifiedAt": "2026-11-29",
+        "confidence": "confirmed"
+      },
+      "verifiedAgeDays": 2,
+      "stale": false,
+      "found": {
+        "standardGbp": null,
+        "freeOverGbp": 50,
+        "standardCandidates": [],
+        "thresholdCandidates": [
+          50
+        ],
+        "freeUnconditional": false
+      },
+      "evidence": [
+        "FREE UK DELIVERY ON ORDERS OVER £50"
+      ],
+      "httpStatus": 200,
+      "status": "same",
+      "reason": "page still says no standard rate, free over £50.00"
     }
   ]
 }
