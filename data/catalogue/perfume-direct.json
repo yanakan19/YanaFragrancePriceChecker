@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-01T03:15:41.984Z",
-  "seenAt": "2026-12-01T03:15:41.984Z",
+  "updatedAt": "2026-12-01T07:14:41.558Z",
+  "seenAt": "2026-12-01T07:14:41.558Z",
   "source": "live",
   "listings": [
     {
@@ -736,7 +736,7 @@
       "priceGbp": 44.99,
       "wasPriceGbp": 75,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About This Product: . Jimmy Choo Man Intense, launched in 2016, is a fragrance that oozes masculinity.. . With an accent of black pepper, honeydew melon adds a watery freshness whilst davana oil (artemisia) gives a sensual quality and tonka bean brings an almond-meets-tobacco edge that’s warm and intensely masculine.. . Fragrance Type: . Spicy, Aromatic. . Fragrance Notes: . - Top notes: Lavender, Melon, Mandarin Orange. - Middle notes: Artemisia, Black Pepper. - Base notes: Tonka Bean, Patchouli, Labdanum. . Launched: . 2016. . Gift Set Includes: . - 100ml EDT. - 100ml All Over Shower Gel. - 7.5ml EDT. .",
       "productType": "Men's Aftershave",
@@ -95960,7 +95960,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": 95,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: . Launched in 2015, named after the existing collection of accessories. Designed for the modern women, Bamboo is a multi-faceted scent, intense and gentle at the same time, emulating confidence and femininity.. . The floral-woody fragrance opens with accords of bergamot, leading to an exotic floral heart of ylang-ylang, casablanca lily and orange blossom, with a base of sandalwood, Tahitian vanilla and amber.. . Fragrance Type: . Floral, Woody. . Fragrance Notes: . - Top notes: Bergamot. - Middle notes: Ylang-Ylang, Casablanca Lily, Orange Blossom. - Base notes: Amber, Sandalwood, Tahitian Vanilla. . Launched: . 2015.",
       "productType": "Women's Perfume",

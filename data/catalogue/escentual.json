@@ -1,7 +1,7 @@
 {
   "retailerId": "escentual",
-  "updatedAt": "2026-12-01T03:15:34.988Z",
-  "seenAt": "2026-12-01T03:15:34.988Z",
+  "updatedAt": "2026-12-01T07:14:21.764Z",
+  "seenAt": "2026-12-01T07:14:21.764Z",
   "source": "live",
   "listings": [
     {
@@ -35710,7 +35710,7 @@
       "priceGbp": 160,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Red Tobacco Eau de Parfum . Red Tobacco is a woody-spicy scent. A luxurious blend of warm and feisty accords brings the heat to those long, chilly fall and winter nights. . HEAD NOTES Saffron, Cinnamon, Incense, Nutmeg, White Peach, Green Apple & Nepalese Oud.. HEART NOTES Leaves of Patchouli & Delicate Jasmine.. BASE NOTES Precious Tobacco, Amber, Woody Notes, Vetiver, Vanilla Pods & White Musk.. Red Tobacco is an incredibly potent and sexy fragrance that mixes Cuban tobacco and spices. A true heat wave. .",
       "productType": "Fragrance",
@@ -163242,8 +163242,8 @@
       "rawBrand": "GUERLAIN",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/GuerlainShalimarEaudeParfumSpray30ml.png?v=1729190301",
-      "priceGbp": 50.7,
-      "wasPriceGbp": 78,
+      "priceGbp": 78,
+      "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",
