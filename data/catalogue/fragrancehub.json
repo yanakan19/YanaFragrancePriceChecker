@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-11-30T23:10:49.193Z",
-  "seenAt": "2026-11-30T23:10:49.193Z",
+  "updatedAt": "2026-12-01T03:15:41.984Z",
+  "seenAt": "2026-12-01T03:15:41.984Z",
   "source": "live",
   "listings": [
     {
@@ -290,7 +290,7 @@
       "priceGbp": 52.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Qasida Sahm opens with black pepper, cardamom, and bergamot for a sharp, powerful start. French lavender, geranium, and nutmeg create a refined aromatic heart. Vetiver, cedarwood, ambroxan, and patchouli provide a deep, commanding finish with lasting projection. . Top Notes: Black Pepper, Cardamom and Calabrian Bergamot Heart Notes: French Lavender, Geranium Leaf and Nutmeg Base Notes: Vetiver, Cedarwood, Ambroxan and Patchouli.",
       "productType": null,
