@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-01T15:16:08.876Z",
-  "seenAt": "2026-12-01T15:16:08.876Z",
+  "updatedAt": "2026-12-01T19:27:25.980Z",
+  "seenAt": "2026-12-01T19:27:25.980Z",
   "source": "live",
   "listings": [
     {
@@ -899,7 +899,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Cheirosa means to smell incredibly delicious. It’s also an invitation to live your most delicious life. Spritz your fave, try something new, or layer for nonstop compliments. . . Our legendary Cheirosa perfume mist wardrobe features 9 full-sized options, from delicate florals to cozy woods and indulgent gourmands—perfect for gifting, colllecting, and obsessing over. .",
       "productType": "Holiday Set-dg",

@@ -1,7 +1,7 @@
 {
   "retailerId": "surrati",
-  "updatedAt": "2026-12-01T15:11:11.426Z",
-  "seenAt": "2026-12-01T15:11:11.426Z",
+  "updatedAt": "2026-12-01T19:22:22.953Z",
+  "seenAt": "2026-12-01T19:22:22.953Z",
   "source": "live",
   "listings": [
     {
@@ -1508,7 +1508,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Indulge in the luxurious essence of this oriental woody / floral fragrance. It introduces itself with oud, spicy, blooming into an elegant mix of cedarwood, rosewood, and leaves a memorable trail of floral, sweet. An exceptional unisex choice for any occasion.. Fragrance profile: Oriental Woody / Floral. Top notes: Oud, Spicy. Heart notes: Cedarwood, Rosewood. Base notes: Floral, Sweet. For: Unisex.",
       "productType": "Unisex Attar",

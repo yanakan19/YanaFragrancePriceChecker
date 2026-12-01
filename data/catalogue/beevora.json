@@ -1,7 +1,7 @@
 {
   "retailerId": "beevora",
-  "updatedAt": "2026-12-01T15:09:53.398Z",
-  "seenAt": "2026-12-01T15:09:53.398Z",
+  "updatedAt": "2026-12-01T19:21:35.435Z",
+  "seenAt": "2026-12-01T19:21:35.435Z",
   "source": "live",
   "listings": [
     {
@@ -25797,7 +25797,7 @@
       "priceGbp": 4.49,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "ASpecifications:. Suitable for: Women. Brand: Lattafa. Fragrance Type: Eau de Parfum. Size: 50ml. Perfume Notes:. Top Notes: Citruses, Bergamot. Middle Notes: White Musk, Aloe Vera. Base Notes: Jasmine, Musk, Woody Notes, Oud. .",
       "productType": "Perfume",

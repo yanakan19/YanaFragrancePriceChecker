@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-01T15:10:23.970Z",
-  "seenAt": "2026-12-01T15:10:23.970Z",
+  "updatedAt": "2026-12-01T19:21:51.211Z",
+  "seenAt": "2026-12-01T19:21:51.211Z",
   "source": "live",
   "listings": [
     {
@@ -31087,7 +31087,7 @@
       "priceGbp": 9.5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "All you need to know:?. PSA: Power Stay 24-Hour Gel Eyeliner is back like it never left with 24 hours of life-proof definition and fade-proof-wear!*. Now with Colour Lock Technology, this powerfully pigmented waterproof gel eyeliner gives you a high-impact look that stands up to water, sweat, tears and humidity - basically whatever life throws at you.. The best part of this on-trend make-up… it’s super smooth, super blendable, and super versatile so you can create bold, crisp lines for striking definition; or blend out for a smokey look.. Why you’ll love it:? • Gives you an even, smooth, mess-free application. • Power-grips to your eye area for 24 hours without fading or smudging. • Comes in 13 new powered-up shades? so you can really make a lasting impression.. What’s in: Colour Lock Technology for longwear, life-proof definition for up to 24 hours. What’s out: Gel eyeliners that make a mess from start to finish.. How to use it:. Go bold and classic Add a bold twist to a classic cat-eye by sporting a bright and popping hue.. Switch to intensely smokey Blend 2 or more contrasting shades (like you would an eyeshadow) for a trendy smokey look.. Finish it off Swipe on your favourite mascara and you’re good to go!. *Based on a consumer study with 137 participants.",
       "productType": "COLOR",
@@ -44404,7 +44404,7 @@
       "priceGbp": 15,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About me: . Designed for everybody, the ever-comfortable One Bra has a new and improved fit – thanks to your feedback! With a lighter weight under band, new wide adjustable straps and a new pull-on design (wow!), stay comfy and supported at home.. . Product specification: . • Improved fit.. • Lightweight under band.. • Adjustable straps.. • Secure cups with removable pads.. • Pull-on design.. • Not visible through clothing.. . How to wear me: . Wear me out and about or in bed – it's so comfy!. . Additional info: . Nylon and elastane..",
       "productType": "INNERWEAR",

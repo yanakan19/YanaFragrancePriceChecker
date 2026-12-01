@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-01T15:09:53.398Z",
-  "seenAt": "2026-12-01T15:09:53.398Z",
+  "updatedAt": "2026-12-01T19:21:35.435Z",
+  "seenAt": "2026-12-01T19:21:35.435Z",
   "source": "live",
   "listings": [
     {
@@ -4863,7 +4863,7 @@
       "rawTitle": "Super Healthy Skin The Next-Gen Vitamin Enriched Ultimate Anti-Aging Cream",
       "rawBrand": "Beauty Pie",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/NEW_PLP_SHS_2.0.jpg?v=1782416926",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/V2_SuperHealthySkin_UltimateAnti-AgingVitaminCreamV2.0_67119_PDP_Packshot_1x1_2025_Web_21446755-1e2e-4ed4-85a5-3e87d92d932c.jpg?v=1782391406",
       "priceGbp": 130,
       "wasPriceGbp": null,
       "promoEndsAt": null,
@@ -12342,7 +12342,7 @@
       "priceGbp": 30,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Powered by active-intensive microdarts that dissolve into the epidermis and deliver targeted breakout-tackling Salicylic Acid, Madecassoside and Niacinamide, they’re engineered to literally ‘hit the spot’. Every bathroom needs a box..",
       "productType": "Skincare",
