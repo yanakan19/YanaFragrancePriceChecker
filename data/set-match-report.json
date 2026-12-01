@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 393,
+ "folded": 394,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -4214,6 +4214,38 @@
    ]
   },
   {
+   "canonical": "set-ean-3423222121860",
+   "absorbed": [
+    "set-narciso-rodriguez-all-of-me-gift-set-50ml-edp-50ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3423222121860",
+     "brand": "Narciso Rodriguez",
+     "name": "All Of Me Gift Set 50ml EDP + 50ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "3423222121860",
+     "scent": "all me",
+     "signature": "1x50body|1x50fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-narciso-rodriguez-all-of-me-gift-set-50ml-edp-50ml-body-lotion",
+     "brand": "Narciso Rodriguez",
+     "name": "All Of Me Gift Set 50ml EDP + 50ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "all me",
+     "signature": "1x50body|1x50fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3423222138318",
    "absorbed": [
     "set-zadig-voltaire-zadig-gift-set-50ml-edp-50ml-body-lotion"
@@ -4607,38 +4639,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3508440251176",
-   "absorbed": [
-    "set-creed-women-s-gift-set-10ml-aventus-for-her-edp-10ml-wind-flowers-edp-10ml-royal-princess-oud-edp-10ml-spring-flower-edp-10ml-carmina-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3508440251176",
-     "brand": "Creed",
-     "name": "Women's Gift Set 10ml Aventus for Her EDP + 10ml Wind Flowers EDP + 10ml Royal Princess Oud EDP + 10ml Spring Flower EDP + 10ml Carmina EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "3508440251176",
-     "scent": "aventus carmina flower flowers oud princess royal spring wind",
-     "signature": "5x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-creed-women-s-gift-set-10ml-aventus-for-her-edp-10ml-wind-flowers-edp-10ml-royal-princess-oud-edp-10ml-spring-flower-edp-10ml-carmina-edp",
-     "brand": "Creed",
-     "name": "Women's Gift Set 10ml Aventus for Her EDP + 10ml Wind Flowers EDP + 10ml Royal Princess Oud EDP + 10ml Spring Flower EDP + 10ml Carmina EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "aventus carmina flower flowers oud princess royal spring wind",
-     "signature": "5x10fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3581000022942",
    "absorbed": [
     "set-nicolai-parfumeur-createur-gift-set-15ml-rose-pivoine-edp-15ml-fig-tea-edp-15ml-cap-neroli-edp"
@@ -4766,6 +4766,39 @@
       "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3614274093117",
+   "absorbed": [
+    "set-yves-saint-laurent-la-nuit-de-l-homme-gift-set-100ml-edt-50ml-shower-gel"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3614274093117",
+     "brand": "Yves Saint Laurent",
+     "name": "La Nuit de L'Homme Eau de Toilette 100ml Gift Set",
+     "concentration": "Eau de Toilette",
+     "ean": "3614274093117",
+     "scent": "de homme l la nuit",
+     "signature": "1x100fragrance|1x50wash",
+     "shops": [
+      "paco-perfumerias-uk",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-yves-saint-laurent-la-nuit-de-l-homme-gift-set-100ml-edt-50ml-shower-gel",
+     "brand": "Yves Saint Laurent",
+     "name": "La Nuit de L'Homme Gift Set 100ml EDT + 50ml Shower Gel",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "de homme l la nuit",
+     "signature": "1x100fragrance|1x50wash",
+     "shops": [
+      "mybeauty-boutique"
      ]
     }
    ]
@@ -15392,53 +15425,6 @@
      "signature": "1x100fragrance|1x10fragrance",
      "shops": [
       "paco-perfumerias-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "two different barcodes: 3614274093117, 3660732601493",
-    "a shop lists more than one: paco-perfumerias-uk"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3614274093117",
-     "brand": "Yves Saint Laurent",
-     "name": "La Nuit de L'Homme Eau de Toilette 100ml Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": "3614274093117",
-     "scent": "de homme l la nuit",
-     "signature": "1x100fragrance|1x50wash",
-     "shops": [
-      "paco-perfumerias-uk",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-ean-3660732601493",
-     "brand": "Yves Saint Laurent",
-     "name": "La Nuit de L'Homme Eau de Toilette 100ml Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": "3660732601493",
-     "scent": "de homme l la nuit",
-     "signature": "1x100fragrance|1x50wash",
-     "shops": [
-      "fragrance-click",
-      "paco-perfumerias-uk",
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-yves-saint-laurent-la-nuit-de-l-homme-gift-set-100ml-edt-50ml-shower-gel",
-     "brand": "Yves Saint Laurent",
-     "name": "La Nuit de L'Homme Gift Set 100ml EDT + 50ml Shower Gel",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "de homme l la nuit",
-     "signature": "1x100fragrance|1x50wash",
-     "shops": [
-      "mybeauty-boutique"
      ]
     }
    ]
