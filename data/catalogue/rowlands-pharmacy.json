@@ -1,7 +1,7 @@
 {
   "retailerId": "rowlands-pharmacy",
-  "updatedAt": "2026-11-30T19:19:45.005Z",
-  "seenAt": "2026-11-30T19:19:45.005Z",
+  "updatedAt": "2026-11-30T23:11:44.877Z",
+  "seenAt": "2026-11-30T23:11:44.877Z",
   "source": "live",
   "listings": [
     {
@@ -14,7 +14,7 @@
       "priceGbp": 17.99,
       "wasPriceGbp": 19.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Hugo Boss Dark Blue Eau de Toilette 75ml. Key Features. ##features##. Distinctive amber spicy fragrance for men.. Fresh opening with lime, grapefruit and ginger notes.. Aromatic heart featuring sage and cypress accords.. Warm base of patchouli, suede and benzoin.. Ideal for evenings and cooler weather.. Presented in the iconic cocktail shaker-inspired bottle.. ##end-features##. ##accordion-start##. ##accordion-item-start##. Product Details. Hugo Boss Dark Blue Eau de Toilette is a bold and energetic men's fragrance that combines vibrant citrus notes with warm spices and rich woody accords. Fresh lime and ginger create an invigorating opening, while sage and cypress add aromatic depth. A smooth base of patchouli, suede and resins delivers a confident masculine finish that is ideal for evening wear and special occasions.. ##accordion-item-end##. ##accordion-item-start##. How To Use. Spray onto pulse points such as wrists, neck and behind the ears. Reapply as desired.. ##accordion-item-end##. ##accordion-item-start##. Safety Information. For external use only. Avoid contact with eyes. Keep away from heat, sparks and open flames. Do not spray onto irritated or broken skin. Keep out of reach of children.. ##accordion-item-end##. ##accordion-item-start##. Ingredients. Alcohol Denat., Aqua/Water, Parfum/Fragrance, Limonene, Linalool, Citronellol, Coumarin, Citral, Geraniol, Eugenol.. ##accordion-item-end##. ##accordion-end##.",
       "productType": "Fragrance",
@@ -267,7 +267,7 @@
       "priceGbp": 18,
       "wasPriceGbp": 20,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "DKNY Be Delicious Blossom Eau de Parfum 100ml. Key Features. ##features##. Fresh floral fruity fragrance for women.. Inspired by spring blossom and blooming flowers.. Delicate combination of rose, jasmine and crisp fruit notes.. Feminine fragrance suitable for everyday wear.. Light, uplifting and modern scent profile.. Large 100ml bottle.. ##end-features##. ##accordion-start##. ##accordion-item-start##. Product Details. DKNY Be Delicious Blossom Eau de Parfum is a vibrant floral fragrance inspired by the beauty of springtime in New York. Bursting with fresh fruit notes and elegant florals, it delivers a light, uplifting scent that's perfect for women who enjoy fresh, feminine fragrances with a modern twist.. ##accordion-item-end##. ##accordion-item-start##. How To Use. Spray onto pulse points such as wrists, neck and behind the ears. Reapply as desired.. ##accordion-item-end##. ##accordion-item-start##. Safety Information. For external use only. Avoid contact with eyes. Keep away from heat, sparks and open flames. Do not spray onto irritated or broken skin. Keep out of reach of children.. ##accordion-item-end##. ##accordion-item-start##. Ingredients. Alcohol Denat., Fragrance (Parfum), Water/Aqua/Eau, Geraniol, Linalool, Benzyl Benzoate, Citral, Benzyl Cinnamate, Eugenol, Alpha-Isomethyl Ionone, Citronellol, Limonene, Benzyl Alcohol, Ethylhexyl Methoxycinnamate, Butyl Methoxydibenzoylmethane, Ethylhexyl Salicylate, Ext. Violet 2 (CI 60730), Red 33 (CI 17200), Yellow 5 (CI 19140). ##accordion-item-end##. ##accordion-end##.",
       "productType": "Fragrance",
@@ -382,7 +382,7 @@
       "priceGbp": 17.99,
       "wasPriceGbp": 19.99,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "DKNY Be Delicious Fresh Blossom Eau de Parfum 50ml. Key Features. ##features##. Delicate floral fruity fragrance for women.. Notes of grapefruit, apricot and blackcurrant.. Floral heart featuring rose, jasmine and lily of the valley.. Soft red apple and woody finish.. Fresh, feminine fragrance inspired by spring blossoms.. Ideal for daytime and everyday wear.. ##end-features##. ##accordion-start##. ##accordion-item-start##. Product Details. DKNY Be Delicious Fresh Blossom Eau de Parfum captures the beauty of spring in a fresh and uplifting fragrance. Juicy fruit notes blend effortlessly with delicate florals and soft woods to create a feminine scent that feels light, elegant and effortlessly wearable throughout the day.. ##accordion-item-end##. ##accordion-item-start##. How To Use. Spray onto pulse points including wrists, neck and behind the ears. Reapply as desired throughout the day.. ##accordion-item-end##. ##accordion-item-start##. Safety Information. For external use only. Avoid contact with eyes. Keep away from heat, sparks and open flames. Do not spray onto irritated or broken skin. Keep out of reach of children.. ##accordion-item-end##. ##accordion-item-start##. Ingredients. Alcohol Denat., Aqua/Water, Parfum/Fragrance, Limonene, Linalool, Citronellol, Geraniol, Citral, Benzyl Salicylate.. ##accordion-item-end##. ##accordion-end##.",
       "productType": "Fragrance",

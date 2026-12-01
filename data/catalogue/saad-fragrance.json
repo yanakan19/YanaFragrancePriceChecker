@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-11-30T19:19:21.697Z",
-  "seenAt": "2026-11-30T19:19:21.697Z",
+  "updatedAt": "2026-11-30T23:10:49.193Z",
+  "seenAt": "2026-11-30T23:10:49.193Z",
   "source": "live",
   "listings": [
     {
@@ -1923,7 +1923,7 @@
       "priceGbp": 34.99,
       "wasPriceGbp": 49.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Liquid Brun French Avenue 100ml Eau de Parfum features a complex scent profile, beginning with top notes of Cinnamon, Orange Blossom, Cardamom, and Bergamot. The heart reveals Bourbon Vanilla and Elemi, leading to a rich base of Praline, Ambroxan, Guaiac Wood, and Musk. This composition offers an elegant, long-lasting fragrance experience. .",
       "productType": null,
@@ -3556,7 +3556,7 @@
       "priceGbp": 34.99,
       "wasPriceGbp": 45.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The Oud Lavender manifests the most ethereal olfactory experience of the sweet playfulness of spring reflected in the quirky diamond shape of its vial. The rich and chirpy head notes of fruit and hyacinth are balanced by the more mature iris and pink pepper heart notes and finally beautifully fused together with the enveloping rawness of the base agarwood oil notes creating a powerful yet soothing scent. Feel the revitalizing cool mist of the ocean against your skin on a lazy beach with this bottle.. Experience the empowering aroma of our Oud Lavender scent..",
       "productType": null,
