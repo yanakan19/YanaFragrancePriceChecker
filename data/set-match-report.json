@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 396,
+ "folded": 398,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -3083,6 +3083,38 @@
      "shops": [
       "beaute-boulevard",
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3349668628551",
+   "absorbed": [
+    "set-paco-rabanne-fame-gift-set-80ml-edp-100ml-body-lotion-4ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668628551",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Fame Women's Perfume Gift Set (80ml EDP + 100ml Body Lotion + 4ml EDP)",
+     "concentration": "Eau de Parfum",
+     "ean": "3349668628551",
+     "scent": "fame paco rabanne",
+     "signature": "1x100body|1x4fragrance|1x80fragrance",
+     "shops": [
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-fame-gift-set-80ml-edp-100ml-body-lotion-4ml-edp",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Fame Gift Set 80ml EDP + 100ml Body Lotion + 4ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "fame paco rabanne",
+     "signature": "1x100body|1x4fragrance|1x80fragrance",
+     "shops": [
+      "p-eleven"
      ]
     }
    ]
@@ -11270,6 +11302,38 @@
    ]
   },
   {
+   "canonical": "set-eau-de-parfum-discovery-set-8x1-5-ml",
+   "absorbed": [
+    "set-maison-crivelli-eau-de-parfum-discovery-fragrance-gift-set-8-x-1-5ml"
+   ],
+   "members": [
+    {
+     "id": "set-eau-de-parfum-discovery-set-8x1-5-ml",
+     "brand": "Maison Crivelli",
+     "name": "Eau de Parfum Discovery set 8x1.5 ml",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "discovery",
+     "signature": "8x1.5fragrance",
+     "shops": [
+      "nicchia-luxury-uk"
+     ]
+    },
+    {
+     "id": "set-maison-crivelli-eau-de-parfum-discovery-fragrance-gift-set-8-x-1-5ml",
+     "brand": "Maison Crivelli",
+     "name": "Eau de Parfum Discovery Fragrance Gift Set, 8 x 1.5ml",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "discovery",
+     "signature": "8x1.5fragrance",
+     "shops": [
+      "john-lewis"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-elizabeth-arden-red-door-eau-de-toilette-women-s-gift-set-perfume-spray-100ml-with-100ml-body-lotion-100ml-shower-gel",
    "absorbed": [
     "set-elizabeth-arden-red-door-gift-set-100ml-edt-100ml-shower-gel-100ml-body-lotion"
@@ -14538,49 +14602,6 @@
   },
   {
    "reasons": [
-    "two different barcodes: 3349668628551, 3349668667079"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668628551",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Fame Women's Perfume Gift Set (80ml EDP + 100ml Body Lotion + 4ml EDP)",
-     "concentration": "Eau de Parfum",
-     "ean": "3349668628551",
-     "scent": "fame paco rabanne",
-     "signature": "1x100body|1x4fragrance|1x80fragrance",
-     "shops": [
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-ean-3349668667079",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Paco Rabanne Fame Set 80ml EDP + 100ml Body Lotion + 4ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "3349668667079",
-     "scent": "fame paco rabanne",
-     "signature": "1x100body|1x4fragrance|1x80fragrance",
-     "shops": [
-      "scentsational"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-fame-gift-set-80ml-edp-100ml-body-lotion-4ml-edp",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Fame Gift Set 80ml EDP + 100ml Body Lotion + 4ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "fame paco rabanne",
-     "signature": "1x100body|1x4fragrance|1x80fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "two different barcodes: 3349668643127, 3349668666836"
    ],
    "members": [
@@ -16518,6 +16539,38 @@
   },
   {
    "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "price spread 2.12 is over 1.5"
    ],
    "members": [
@@ -17094,50 +17147,6 @@
      "signature": "1x7fragrance|3x7fragrance",
      "shops": [
       "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "strengths differ: Eau de Parfum, Extrait de Parfum",
-    "a shop lists more than one: john-lewis"
-   ],
-   "members": [
-    {
-     "id": "set-eau-de-parfum-discovery-set-8x1-5-ml",
-     "brand": "Maison Crivelli",
-     "name": "Eau de Parfum Discovery set 8x1.5 ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "discovery",
-     "signature": "8x1.5fragrance",
-     "shops": [
-      "nicchia-luxury-uk"
-     ]
-    },
-    {
-     "id": "set-maison-crivelli-eau-de-parfum-discovery-fragrance-gift-set-8-x-1-5ml",
-     "brand": "Maison Crivelli",
-     "name": "Eau de Parfum Discovery Fragrance Gift Set, 8 x 1.5ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "discovery",
-     "signature": "8x1.5fragrance",
-     "shops": [
-      "john-lewis"
-     ]
-    },
-    {
-     "id": "set-maison-crivelli-extrait-discovery-fragrance-gift-set-8-x-1-5ml",
-     "brand": "Maison Crivelli",
-     "name": "Extrait Discovery Fragrance Gift Set, 8 x 1.5ml",
-     "concentration": "Extrait de Parfum",
-     "ean": null,
-     "scent": "discovery",
-     "signature": "8x1.5fragrance",
-     "shops": [
-      "john-lewis"
      ]
     }
    ]
