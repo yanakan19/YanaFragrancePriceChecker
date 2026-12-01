@@ -1,7 +1,7 @@
 {
   "retailerId": "ibraq",
-  "updatedAt": "2026-12-01T11:15:56.848Z",
-  "seenAt": "2026-12-01T11:15:56.848Z",
+  "updatedAt": "2026-12-01T15:09:53.398Z",
+  "seenAt": "2026-12-01T15:09:53.398Z",
   "source": "live",
   "listings": [
     {
@@ -1509,7 +1509,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": 49.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover Balas Rose Perfume. In a luxurious royal hall, the scent of pure royal roses welcomes you from the first moment you step into the corridors of the place, and the scent of saffron begins to wrap around you like an embroidered royal gown, followed by puffs of refreshing and cool red fruits that cling to the fragrance, and as your eyes move exploring the place, the luxurious chamois walls extend their hands to welcome you To reveal to you what is inside the fragrant jasmine flowers. As soon as it takes a little while, strong notes of birch wood imbued with musk adorn the place, embracing you, leaving you with a feeling of strength and authority within a luxurious aristocratic atmosphere.. The fragrance of kings and the most precious perfume for a unique experience.. Notes . Top notes: Rose, Saffron, Raspberry. Heart notes: Suede, Jasmine and Vanilla. Base notes: Cedar wood, Musk and Birch wood. . .",
       "productType": "Arabic Perfumes",
@@ -2008,7 +2008,7 @@
     {
       "retailerSku": "FF-Mini Summer Collection-60",
       "url": "https://ibraquk.com/products/mini-summer-collection-6x10ml",
-      "rawTitle": "Mini Summer Collection (6x10ml)",
+      "rawTitle": "Mini Summer Collection (6x20ml)",
       "rawBrand": "Ibrahim Al Qurashi (IBRAQ)",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0993/0922/4284/files/IBRAQ_1.2-19_7d634190-60a5-4c4a-a98b-9bd8db57bb42.webp?v=1772281688",
@@ -2017,7 +2017,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",
-      "description": "From the first shimmer of sunrise to the last golden flicker of dusk, the Mini Summer Collection by IBRAQ (Ibrahim Al Qurashi) captures six moments from a life lived by the sea, where breeze and memory intertwine. . Each 10ml bottle is a postcard in scent. Damask rose drifting over sunlit tides, spices dancing on wind-chased waves, mint and mandarin glowing under a Riviera sunset.. Whether you’re chasing horizons or holding on to fleeting moments, this set is your invitation to explore… to experience summer, one note at a time.. Includes 10ml bottles:. · Sea Breeze : Damask rose, sandalwood, cashmeran, amber, musk. · Chasing Waves : Bergamot, cardamom, lavender, vetiver, cinnamon, black pepper, vanilla, tonka, cedarwood. · Riviera Sunset : Mandarin, grapefruit, mint, cinnamon, spices, rose, leather, amber, woods, patchouli. · Ocean Whisper : Peach, rose, amber, musk, patchouli.. · Sunrise Melody : Mandarin, blackcurrant, jasmine, vanilla, amber.. · Red Coral : Coriander, peach, rose, clove, vanilla, white musk..",
+      "description": "From the first shimmer of sunrise to the last golden flicker of dusk, the Mini Summer Collection by IBRAQ (Ibrahim Al Qurashi) captures six moments from a life lived by the sea, where breeze and memory intertwine. . Each 20ml bottle is a postcard in scent. Damask rose drifting over sunlit tides, spices dancing on wind-chased waves, mint and mandarin glowing under a Riviera sunset.. Whether you’re chasing horizons or holding on to fleeting moments, this set is your invitation to explore… to experience summer, one note at a time.. Includes 20ml bottles:. · Sea Breeze : Damask rose, sandalwood, cashmeran, amber, musk. · Chasing Waves : Bergamot, cardamom, lavender, vetiver, cinnamon, black pepper, vanilla, tonka, cedarwood. · Riviera Sunset : Mandarin, grapefruit, mint, cinnamon, spices, rose, leather, amber, woods, patchouli. · Ocean Whisper : Peach, rose, amber, musk, patchouli.. · Sunrise Melody : Mandarin, blackcurrant, jasmine, vanilla, amber.. · Red Coral : Coriander, peach, rose, clove, vanilla, white musk..",
       "productType": "Arabic Perfumes",
       "nativePrice": null,
       "retailerId": "ibraq",

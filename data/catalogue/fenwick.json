@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-01T11:15:56.848Z",
-  "seenAt": "2026-12-01T11:15:56.848Z",
+  "updatedAt": "2026-12-01T15:09:53.398Z",
+  "seenAt": "2026-12-01T15:09:53.398Z",
   "source": "live",
   "listings": [
     {
@@ -8800,7 +8800,7 @@
       "priceGbp": 134.3,
       "wasPriceGbp": 158,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "BLEU DE CHANEL Exclusif 60ml is a refined woody fragrance from CHANEL, designed for those who appreciate timeless elegance. This intense scent blends rich woody notes with subtle spice, creating a sophisticated and lasting impression. Perfect for evening wear or special occasions, it offers a distinctive and memorable aroma that enhances your presence with understated confidence..",
       "productType": "Men's Fragrances",

@@ -1,7 +1,7 @@
 {
   "retailerId": "amouage",
-  "updatedAt": "2026-12-01T11:22:17.633Z",
-  "seenAt": "2026-12-01T11:22:17.633Z",
+  "updatedAt": "2026-12-01T15:16:07.247Z",
+  "seenAt": "2026-12-01T15:16:07.247Z",
   "source": "live",
   "listings": [
     {
@@ -889,32 +889,6 @@
       "variantId": null
     },
     {
-      "retailerSku": "12609",
-      "url": "https://amouage.com/products/extrait-duo-set-2",
-      "rawTitle": "Extrait Duo Set 2 2x10ml",
-      "rawBrand": "The House of Amouage",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Amouage_ExceptionnalExtrait_CS_Photo_10ML_DuoSet_Open.jpg?v=1778071490",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "house-direct",
-      "description": "An elegant coffret containing two 10ml Exceptional Extrait travel sprays of the House of Amouage featuring Guidance 46 & Reflection 45 Man .. Available exclusively only on Amouage.com. . Size: 2 x 10ml travel sprays .",
-      "productType": "SET",
-      "nativePrice": {
-        "amount": 165,
-        "currency": "USD"
-      },
-      "retailerId": "amouage",
-      "firstSeenAt": "2026-08-05T18:12:05.174Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
       "retailerSku": "41031",
       "url": "https://amouage.com/products/sunshine-woman",
       "rawTitle": "Sunshine Woman 100ml",
@@ -1461,32 +1435,6 @@
       "variantId": null
     },
     {
-      "retailerSku": "92822",
-      "url": "https://amouage.com/products/new-mens-collection-sampler-set",
-      "rawTitle": "Men's Sampler Set 6x2ml",
-      "rawBrand": "The House of Amouage",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Man_s_Coll_Sampler_set_IN_x6_2025_1a3b6663-9838-4101-8d57-3a5f6c0f6d4a.jpg?v=1759214256",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "house-direct",
-      "description": "An exclusive discovery sampler set , containing six spray samples of the House of Amouage's Men's Collection. The curated selection includes: Reflection Man , Interlude Man , Purpose , Meander , Royal Tobacco and Epic Man .. Size: 6 x 2ml individual samples.",
-      "productType": "SET",
-      "nativePrice": {
-        "amount": 80,
-        "currency": "USD"
-      },
-      "retailerId": "amouage",
-      "firstSeenAt": "2026-08-05T18:12:05.174Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
       "retailerSku": "41118",
       "url": "https://amouage.com/products/new-decision",
       "rawTitle": "Decision 100ml",
@@ -2022,32 +1970,6 @@
       "productType": "SET",
       "nativePrice": {
         "amount": 220,
-        "currency": "USD"
-      },
-      "retailerId": "amouage",
-      "firstSeenAt": "2026-08-05T18:12:05.174Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
-      "retailerSku": "44003",
-      "url": "https://amouage.com/products/odyssey-travel-spray",
-      "rawTitle": "ESCAPE TRAVEL SET 4X10ml",
-      "rawBrand": "vendor-unknown",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/ODYSSEY_COLLECTION_TRAVEL_SET_BOX_IN.jpg?v=1758878855",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "house-direct",
-      "description": ". . This set contains 4 travel sprays presented in elegant leather holders (4 x 10 ml Eau de Parfum) of the following universal fragrances from the Escape Collection: Lineage , Search , Guidance and Purpose ..",
-      "productType": "SET",
-      "nativePrice": {
-        "amount": 260,
         "currency": "USD"
       },
       "retailerId": "amouage",
@@ -2886,6 +2808,87 @@
       "firstSeenAt": "2026-08-05T18:12:05.174Z",
       "status": "active",
       "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
+      "retailerSku": "12609",
+      "url": "https://amouage.com/products/extrait-duo-set-2",
+      "rawTitle": "Extrait Duo Set 2 2x10ml",
+      "rawBrand": "The House of Amouage",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Amouage_ExceptionnalExtrait_CS_Photo_10ML_DuoSet_Open.jpg?v=1778071490",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "house-direct",
+      "description": "An elegant coffret containing two 10ml Exceptional Extrait travel sprays of the House of Amouage featuring Guidance 46 & Reflection 45 Man .. Available exclusively only on Amouage.com. . Size: 2 x 10ml travel sprays .",
+      "productType": "SET",
+      "nativePrice": {
+        "amount": 165,
+        "currency": "USD"
+      },
+      "retailerId": "amouage",
+      "firstSeenAt": "2026-08-05T18:12:05.174Z",
+      "lastSeenAt": "2026-12-01T11:22:17.633Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-01T15:16:07.247Z",
+      "relistedAt": null,
+      "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
+      "retailerSku": "92822",
+      "url": "https://amouage.com/products/new-mens-collection-sampler-set",
+      "rawTitle": "Men's Sampler Set 6x2ml",
+      "rawBrand": "The House of Amouage",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Man_s_Coll_Sampler_set_IN_x6_2025_1a3b6663-9838-4101-8d57-3a5f6c0f6d4a.jpg?v=1759214256",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "house-direct",
+      "description": "An exclusive discovery sampler set , containing six spray samples of the House of Amouage's Men's Collection. The curated selection includes: Reflection Man , Interlude Man , Purpose , Meander , Royal Tobacco and Epic Man .. Size: 6 x 2ml individual samples.",
+      "productType": "SET",
+      "nativePrice": {
+        "amount": 80,
+        "currency": "USD"
+      },
+      "retailerId": "amouage",
+      "firstSeenAt": "2026-08-05T18:12:05.174Z",
+      "lastSeenAt": "2026-12-01T11:22:17.633Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-01T15:16:07.247Z",
+      "relistedAt": null,
+      "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
+      "retailerSku": "44003",
+      "url": "https://amouage.com/products/odyssey-travel-spray",
+      "rawTitle": "ESCAPE TRAVEL SET 4X10ml",
+      "rawBrand": "vendor-unknown",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/ODYSSEY_COLLECTION_TRAVEL_SET_BOX_IN.jpg?v=1758878855",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "house-direct",
+      "description": ". . This set contains 4 travel sprays presented in elegant leather holders (4 x 10 ml Eau de Parfum) of the following universal fragrances from the Escape Collection: Lineage , Search , Guidance and Purpose ..",
+      "productType": "SET",
+      "nativePrice": {
+        "amount": 260,
+        "currency": "USD"
+      },
+      "retailerId": "amouage",
+      "firstSeenAt": "2026-08-05T18:12:05.174Z",
+      "lastSeenAt": "2026-12-01T11:22:17.633Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-01T15:16:07.247Z",
       "relistedAt": null,
       "eligibleForNewBadge": false,
       "variantId": null

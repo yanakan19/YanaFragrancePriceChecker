@@ -1,7 +1,7 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2026-12-01T11:17:15.256Z",
-  "seenAt": "2026-12-01T11:17:15.256Z",
+  "updatedAt": "2026-12-01T15:11:07.420Z",
+  "seenAt": "2026-12-01T15:11:07.420Z",
   "source": "live",
   "listings": [
     {
@@ -355,18 +355,18 @@
       "variantId": null
     },
     {
-      "retailerSku": "PKG-SMP-6-ON-0050",
+      "retailerSku": "PKG-NSP-6-ON-00510",
       "url": "https://assaf.ae/products/discover-box-strike",
       "rawTitle": "Discovery box 6PCS 3ML",
       "rawBrand": "Assaf Trading LLC",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/strikebundle_jpg.jpg?v=1794926325",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/hf_20261201_135446_8c3b17ef-2f3f-452e-94a5-1f721d6cf09e.png?v=1796136552",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
-      "description": ". المجموعة تحتوي: . مس ساكورا . بينك ليدي . مس فلورا . مس قريس . فرانكل أفينتوس . توباكو جام 50 .",
+      "description": ". المجموعة تحتوي: . مس ساكورا . بينك ليدي . قريس ايرك . مس قريس . فرانكل أفينتوس . توباكو جام 50 .",
       "productType": null,
       "nativePrice": {
         "amount": 75,
@@ -374,7 +374,7 @@
       },
       "nativeWasPrice": 499,
       "retailerId": "assaf",
-      "firstSeenAt": "2026-11-17T16:15:52.577Z",
+      "firstSeenAt": "2026-12-01T15:11:07.420Z",
       "status": "active",
       "delistedAt": null,
       "relistedAt": null,
@@ -5336,6 +5336,34 @@
       "delistedAt": null,
       "relistedAt": "2026-10-24T14:21:19.119Z",
       "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
+      "retailerSku": "PKG-SMP-6-ON-0050",
+      "url": "https://assaf.ae/products/discover-box-strike",
+      "rawTitle": "Discovery box 6PCS 3ML",
+      "rawBrand": "Assaf Trading LLC",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/strikebundle_jpg.jpg?v=1794926325",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "house-direct",
+      "description": ". المجموعة تحتوي: . مس ساكورا . بينك ليدي . مس فلورا . مس قريس . فرانكل أفينتوس . توباكو جام 50 .",
+      "productType": null,
+      "nativePrice": {
+        "amount": 75,
+        "currency": "AED"
+      },
+      "nativeWasPrice": 499,
+      "retailerId": "assaf",
+      "firstSeenAt": "2026-11-17T16:15:52.577Z",
+      "lastSeenAt": "2026-12-01T11:17:15.256Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-01T15:11:07.420Z",
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
       "variantId": null
     },
     {
