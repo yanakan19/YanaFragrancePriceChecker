@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-01T23:17:57.814Z",
-  "seenAt": "2026-12-01T23:17:57.814Z",
+  "updatedAt": "2026-12-02T03:25:09.032Z",
+  "seenAt": "2026-12-02T03:25:09.032Z",
   "source": "live",
   "listings": [
     {
@@ -359,7 +359,7 @@
       "priceGbp": 22,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Inspired by sun-kissed beaches, this travel-friendly gel blends rose, pomelo, and vetiver for a fresh, uplifting cleanse wherever you go.",
       "productType": null,
