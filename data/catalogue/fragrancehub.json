@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-01T19:21:35.435Z",
-  "seenAt": "2026-12-01T19:21:35.435Z",
+  "updatedAt": "2026-12-01T23:13:22.766Z",
+  "seenAt": "2026-12-01T23:13:22.766Z",
   "source": "live",
   "listings": [
     {
@@ -5672,7 +5672,7 @@
       "priceGbp": 34.5,
       "wasPriceGbp": 44.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "9PM Night Out is a statement of confidence, created for nights that leave a lasting impression. From the first moment, it feels energetic and polished - bright, vibrant, and immediately captivating, setting the tone for what’s to come. As the fragrance unfolds, it reveals a smooth, modern warmth with an elegant edge. There’s a refined sensuality at its core - confident, stylish, and magnetic, balancing freshness with depth in a way that feels effortless and contemporary. When it settles on the skin, the scent becomes deeper and more intense, wrapping itself in warmth and richness that lingers long after the moment has passed. Bold yet refined, 9PM Night Out leaves a powerful signature, one that speaks without words and defines the night as yours. . Top Notes: Dragon Fruit, Bergamot, Cognac, Lavender, Apple . Heart Notes: Cardamom, Mahonial, Suede, Toffee, Cedar . Base Notes: Tonka Bean, Akigalawood, Ambrofix, Patchouli. . .",
       "productType": null,
@@ -11123,7 +11123,7 @@
       "priceGbp": 19.99,
       "wasPriceGbp": 49.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Angham is a symphony of elegance and warmth, a fragrance that perfectly balances sparkling freshness, sensual sweetness, and creamy depth. Crafted for those who exude confidence and sophistication, this scent is a harmonious blend of contrasting yet complementary notes.. Top Notes: Mandarin, Ginger, Pink Pepper Middle Notes: Praline, Lavender, Cacao Base Notes: Musk, Amber, Vanilla. The opening of Angham is bright and invigorating, with the zesty tang of mandarin complemented by the spicy warmth of ginger and the vibrant kick of pink pepper. This lively introduction instantly energizes the senses, creating a sparkling and memorable first impression.. At the heart, the fragrance softens into a sweet and comforting blend of praline and cacao, balanced by the aromatic elegance of lavender. This combination creates a rich, indulgent layer that is both sensual and inviting.. The base provides a warm and lasting finish, as creamy vanilla blends seamlessly with the velvety softness of musk and the golden glow of amber. Together, they create a luxurious and long-lasting trail that lingers beautifully on the skin.. Angham is versatile enough for both day and evening wear, making it ideal for special occasions, romantic evenings, or as a daily signature scent.. .",
       "productType": null,
@@ -11442,7 +11442,7 @@
       "rawBrand": "Afnan",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/07799e2b-bbd1-4ee2-9d59-d15203c4fecf.png?v=1743863116",
-      "priceGbp": 47.5,
+      "priceGbp": 44.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
       "inStock": true,

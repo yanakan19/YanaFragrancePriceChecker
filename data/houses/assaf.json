@@ -1,7 +1,7 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2026-12-01T19:22:18.062Z",
-  "seenAt": "2026-12-01T19:22:18.062Z",
+  "updatedAt": "2026-12-01T23:12:43.301Z",
+  "seenAt": "2026-12-01T23:12:43.301Z",
   "source": "live",
   "listings": [
     {
@@ -639,7 +639,7 @@
       "description": null,
       "productType": null,
       "nativePrice": {
-        "amount": 39,
+        "amount": 65,
         "currency": "AED"
       },
       "nativeWasPrice": 109,
@@ -747,7 +747,7 @@
       "description": "Order your own Deep Amber perfume , where you can try it for two years with Asaf’s special guarantee , which allows you to return the bottle if you do not like it, regardless of the quantity used, if necessary , and get the amount refunded to you. . . Deep Amber Perfume . You can't beat the power of amber in this fragrance! . . The composition . An aromatic combination that takes you to the world of amber full of luxury. The top notes start with refreshing scents of bergamot, mint, and berries, then the heart of the fragrance begins to appear with a sweet floral scent of caramel and lavender, then amber, cedarwood, tonka, and patchouli appear in the base of the fragrance. . . Size: 200 ml. Fragrance type: Unisex. . Warranty and the art of applying perfume: . For a more lasting and intense fragrance and to fully enjoy the rich notes of the fragrance, it is best to spray the perfume directly onto the warmer areas of the skin (neck and wrists). .",
       "productType": "unisex",
       "nativePrice": {
-        "amount": 69,
+        "amount": 75,
         "currency": "AED"
       },
       "retailerId": "assaf",
@@ -2334,7 +2334,7 @@
       "description": ".",
       "productType": null,
       "nativePrice": {
-        "amount": 49,
+        "amount": 65,
         "currency": "AED"
       },
       "nativeWasPrice": 115,
@@ -2927,7 +2927,7 @@
       "description": ". .",
       "productType": null,
       "nativePrice": {
-        "amount": 55,
+        "amount": 65,
         "currency": "AED"
       },
       "nativeWasPrice": 150,
@@ -4488,7 +4488,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Order your own Wild Big Ass perfume and you can try it for Seven days with Asaf's special guarantee , which allows you to return the bottle if you do not like it, regardless of the quantity used, if necessary , and get the money back. . . You can't defeat him. . You will find him always winning in every situation! . . Sources of inspiration and naming . Wild Pegasus, a perfume that makes you always victorious, as the name inspired by it, the name of the perfume is inspired by the legendary horse \"Pegasus\", a horse from Greek mythology, a horse known that if it entered any battle it would not be defeated! . . . The composition . It is a fragrance that embodies the legendary and magical spirit of this imaginary wild horse. . The fragrance opens with a fresh and bright touch of refreshing Italian bergamot and sweet lemon blossom blended with a light smoky scent of frankincense and delicate fruity notes of apple. . At the heart of the fragrance, a charming floral bouquet unfolds with soft orange blossom and romantic rose scent, blended with touches of warm caramel, vibrant cinnamon and aromatic cardamom from Guatemala. . The base of the fragrance is elegantly and attractively established with a bouquet of rich and beloved vanilla, with warm touches of ambrox, precious woods and warm and affectionate musk, which gives the fragrance a long-lasting depth and warmth. . . . Warranty and the art of applying perfume: . For a more lasting and intense fragrance and to fully enjoy the rich notes of the fragrance, it is best to spray the fragrance directly onto the warmer areas of the skin (neck and wrists). .",
       "productType": "unisex",
@@ -5191,7 +5191,7 @@
       "description": "Charlotte is a women's perfume available in a 100ml bottle..",
       "productType": "women",
       "nativePrice": {
-        "amount": 59.99,
+        "amount": 75,
         "currency": "AED"
       },
       "nativeWasPrice": 259,

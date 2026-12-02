@@ -1,7 +1,7 @@
 {
   "retailerId": "escentual",
-  "updatedAt": "2026-12-01T19:21:51.211Z",
-  "seenAt": "2026-12-01T19:21:51.211Z",
+  "updatedAt": "2026-12-01T23:17:06.509Z",
+  "seenAt": "2026-12-01T23:17:06.509Z",
   "source": "live",
   "listings": [
     {
@@ -1693,7 +1693,7 @@
       "priceGbp": 50,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Transform your daily skincare routine with this expertly curated trio, crafted to restore youthful bounce and deep radiance. Antipodes blends potent botanical science with trusted organic care, giving your skin the ultimate firming and nourishing pamper session.. Ideal for dry or maturing skin types, this rich ritual leaves your face feeling pillow-soft, plumped, and deeply replenished overnight.. Whether treating yourself or looking for the perfect gift for a skincare lover, this firming collection offers pure botanical luxury.. This Gift Set Contains . Antipodes Lime Caviar Collagen-Rich Firming Cream 60ml: A rich daily moisturiser that supports natural collagen for a firmer, smoother complexion.. Antipodes Avocado Pear Collagen-Boosting Night Cream 15ml: An intensive overnight treatment that deeply hydrates while you sleep.. Antipodes Divine Face Oil Rosehip & Avocado Oil 10ml: A nutrient-dense facial oil that locks in moisture and revives dull skin. . Why We Love It We love how ultra-nourishing this trio feels! It gives dry skin an instant boost of glow and leaves your face feeling insanely soft by morning!. Values . Organic. Cruelty-Free . Vegetarian . Paraben-Free . Sulphate-Free . Phthalate-Free.",
       "productType": "Gift",
@@ -59791,7 +59791,7 @@
       "priceGbp": 76,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Elevate your daily fragrance routine with the iconic JEAN PAUL GAULTIER Le Male Gift Set. This expertly curated set brings together a timeless scent with an invigorating shower gel, offering an effortless way to enjoy a confident, sophisticated scent all day long.. Designed for the modern man who loves a classic fougere-amber signature, this set layers fresh mint, soothing lavender, and warm vanilla for a captivating finish.. Whether treating yourself or someone special, this complete set makes a truly memorable gift that brings a touch of everyday luxury.. This Gift Set Contains . JEAN PAUL GAULTIER Le Male Eau de Toilette Spray (75ml) : A classic fougere-amber fragrance blending fresh mint, comforting lavender, and warm vanilla.. JEAN PAUL GAULTIER Le Male Shower Gel (75ml) : An invigorating, scented shower gel that gently cleanses while layering the signature Le Male fragrance.. Why We Love It . We love how this set makes scent layering effortless! The combination of the shower gel and spray ensures your favorite fragrance stays fresh from morning to night.. Values . Dermatologist-Tested. Cruelty-Free. Paraben-Free. Phthalate-Free.",
       "productType": "Gift",
@@ -156227,8 +156227,8 @@
       "rawBrand": "Lancome",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/LancomeHypnoseEaudeParfumSpray75ml.png?v=1764752024",
-      "priceGbp": 72,
-      "wasPriceGbp": 90,
+      "priceGbp": 90,
+      "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",

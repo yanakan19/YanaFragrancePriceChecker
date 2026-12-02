@@ -1,7 +1,7 @@
 {
   "retailerId": "al-haramain",
-  "updatedAt": "2026-12-01T19:21:51.211Z",
-  "seenAt": "2026-12-01T19:21:51.211Z",
+  "updatedAt": "2026-12-01T23:17:06.509Z",
+  "seenAt": "2026-12-01T23:17:06.509Z",
   "source": "live",
   "listings": [
     {
@@ -10985,7 +10985,7 @@
       "priceGbp": 20,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Oudh Hindi Ma'al Attar 50gms comes with a great scent kit and the perfection of a well balanced perfume set that will cater for all the needs of the user who wants more than what the ordinary user needs with life. Fragrance Notes: Agarwood, Indian Oudh, Musk, Sweet, Floral, Fresh..",
       "productType": "BUKHOOR",
