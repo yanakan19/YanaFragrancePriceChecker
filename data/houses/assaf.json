@@ -1,7 +1,7 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2026-12-02T15:13:14.734Z",
-  "seenAt": "2026-12-02T15:13:14.734Z",
+  "updatedAt": "2026-12-02T19:21:18.769Z",
+  "seenAt": "2026-12-02T19:21:18.769Z",
   "source": "live",
   "listings": [
     {
@@ -534,7 +534,7 @@
         "amount": 75,
         "currency": "AED"
       },
-      "nativeWasPrice": 499,
+      "nativeWasPrice": 199,
       "retailerId": "assaf",
       "firstSeenAt": "2026-12-01T15:11:07.420Z",
       "status": "active",
@@ -796,7 +796,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": null,
       "productType": null,

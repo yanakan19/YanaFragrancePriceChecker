@@ -1,9 +1,31 @@
 {
   "retailerId": "rasasi-uk-store",
-  "updatedAt": "2026-12-02T15:11:27.747Z",
-  "seenAt": "2026-12-02T15:11:27.747Z",
+  "updatedAt": "2026-12-02T19:22:18.078Z",
+  "seenAt": "2026-12-02T19:22:18.078Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "hawas-venom",
+      "url": "https://www.rasasistore.co.uk/product/hawas-venom",
+      "rawTitle": "Hawas Venom EDP 100ml",
+      "rawBrand": "Rasasi",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/1.1HawasVenom.jpg?v=1794422474",
+      "description": "Rasasi Hawas Venom For Him Eau de Parfum 100ml.",
+      "priceGbp": 34.99,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "sitemap",
+      "rating": null,
+      "retailerId": "rasasi-uk-store",
+      "firstSeenAt": "2026-12-02T19:22:18.078Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "hawas-boa",
       "url": "https://www.rasasistore.co.uk/product/hawas-boa",

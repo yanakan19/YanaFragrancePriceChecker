@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-02T15:18:23.990Z",
-  "seenAt": "2026-12-02T15:18:23.990Z",
+  "updatedAt": "2026-12-02T19:26:41.484Z",
+  "seenAt": "2026-12-02T19:26:41.484Z",
   "source": "live",
   "listings": [
     {
@@ -71,10 +71,9 @@
       "description": "Size: 90ml . . You said 67. We said…sure, why not—and made a fragrance that actually makes sense. The mango sensation sold out in hours and now it's back in super limited quantities. . . Mango-first, fun-always. Limited Edition Cheirosa 67 is the layered fruity amber perfume mist you asked for (literally). The hand-drawn sunray says it all. Bright and playful, we've captured the easy, unexpected energy of 67 in a bottle. Inside? A juicy burst of mango juice, pear nectar, black currant, and vanilla crème with a warm, intoxicating finish of amber woods. Senseless? Yes. Delicious? Absolutely. . . Fun fact: To reduce waste and bring this mist to life fast, we repurposed unused Cheirosa 71 bottles just for this drop. Each bottle comes with a custom label applied by hand, so every single one is a little quirky, a little imperfect, and entirely one of a kind. . . .",
       "productType": "Fragrance",
       "nativePrice": {
-        "amount": 20,
+        "amount": 26,
         "currency": "USD"
       },
-      "nativeWasPrice": 26,
       "retailerId": "sol-de-janeiro",
       "firstSeenAt": "2026-09-16T17:58:55.242Z",
       "status": "active",
@@ -18130,38 +18129,12 @@
       "variantId": null
     },
     {
-      "retailerSku": "SJ99200400",
-      "url": "https://soldejaneiro.com/products/sol-cheirosa-62",
-      "rawTitle": "SOL Cheirosa 62™ 50ml",
-      "rawBrand": "Sol de Janeiro",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/2826/2250/files/01_SDJ_PPage_DTC_SOL_C39_50ML_OVERHEAD_RGB_1452X1452_1e0fd97a-c82c-4efb-a6c4-8a14b160a90d.jpg?v=1788867879",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "house-direct",
-      "description": "The scent that started it all. Be immersed in the warmth of Rio sunshine all year round with this potent, concentrated version of our iconic warm gourmand Sol de Janeiro fragrance - now in a new formula that’s even longer-lasting . A cheerful and inviting summer crush of an Eau de Parfum with delicious, irresistible gourmand notes grounded with soft florals and creamy sandalwood. A scent that everyone falls in love with, and no one can resist..",
-      "productType": "Fragrance",
-      "nativePrice": {
-        "amount": 80,
-        "currency": "USD"
-      },
-      "retailerId": "sol-de-janeiro",
-      "firstSeenAt": "2026-08-05T18:12:07.600Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
       "retailerSku": "SJ99103400",
       "url": "https://soldejaneiro.com/products/sol-cheirosa-62",
       "rawTitle": "SOL Cheirosa 62™ 8ml",
       "rawBrand": "Sol de Janeiro",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/2826/2250/files/01_SDJ_PPage_DTC_SOL_C39_50ML_OVERHEAD_RGB_1452X1452_1e0fd97a-c82c-4efb-a6c4-8a14b160a90d.jpg?v=1788867879",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2826/2250/files/01_SDJ_PPage_DTC_SOL_C39_8ML_OVERHEAD_RGB_1452X1452_c541003b-4f84-434e-b46e-1af096b37445.jpg?v=1788867939",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
@@ -18179,6 +18152,32 @@
       "delistedAt": null,
       "relistedAt": null,
       "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "SJ99200400",
+      "url": "https://soldejaneiro.com/products/sol-cheirosa-62",
+      "rawTitle": "SOL Cheirosa 62™ 50ml",
+      "rawBrand": "Sol de Janeiro",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2826/2250/files/01_SDJ_PPage_DTC_SOL_C39_8ML_OVERHEAD_RGB_1452X1452_c541003b-4f84-434e-b46e-1af096b37445.jpg?v=1788867939",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "house-direct",
+      "description": "The scent that started it all. Be immersed in the warmth of Rio sunshine all year round with this potent, concentrated version of our iconic warm gourmand Sol de Janeiro fragrance - now in a new formula that’s even longer-lasting . A cheerful and inviting summer crush of an Eau de Parfum with delicious, irresistible gourmand notes grounded with soft florals and creamy sandalwood. A scent that everyone falls in love with, and no one can resist..",
+      "productType": "Fragrance",
+      "nativePrice": {
+        "amount": 80,
+        "currency": "USD"
+      },
+      "retailerId": "sol-de-janeiro",
+      "firstSeenAt": "2026-08-05T18:12:07.600Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": false,
       "variantId": null
     },
     {

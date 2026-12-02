@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-02T15:11:31.316Z",
-  "seenAt": "2026-12-02T15:11:31.316Z",
+  "updatedAt": "2026-12-02T19:20:00.328Z",
+  "seenAt": "2026-12-02T19:20:00.328Z",
   "source": "live",
   "listings": [
     {
@@ -1325,7 +1325,7 @@
       "priceGbp": 22.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Issey Miyake L'Eau d'Issey Pour Homme Deodorant Spray is a fresh fragrance created for customers who enjoy a clean and uplifting scent. It opens with fresh herb and citrus notes, develops into exotic spices and floral accents, and settles into warm, woody tones. Suitable for daytime and everyday wear, this fragrance is a strong choice for anyone looking for a scent that feels fresh and modern.. Why customers choose it . Well-suited for warmer seasons and work settings. A great option for daily wear. Designed for customers who prefer fresh and woody scents.",
       "productType": "Cologne",
