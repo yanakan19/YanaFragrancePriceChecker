@@ -1,24 +1,24 @@
 {
   "region": "US",
   "currency": "USD",
-  "builtAt": "2026-11-30T21:30:47.720Z",
+  "builtAt": "2026-12-02T06:01:03.589Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /us/ pages are built from these files at deploy time.",
   "shopsWired": 29,
   "shopsEnabled": 26,
   "shopsPriced": 25,
-  "crawlMinutes": 57.02,
-  "harvestRanAt": "2026-11-30T20:33:45.630Z",
-  "listingsPriced": 108521,
-  "listingsKept": 61428,
+  "crawlMinutes": 57.13,
+  "harvestRanAt": "2026-12-02T05:03:54.912Z",
+  "listingsPriced": 108525,
+  "listingsKept": 61496,
   "staleAfterDays": 7,
-  "products": 40035,
-  "productsWithTwoOrMoreShops": 10687,
+  "products": 40004,
+  "productsWithTwoOrMoreShops": 10691,
   "shareWithTwoOrMoreShops": 0.267,
-  "productsWithTwoOrMoreIndependentShops": 7693,
+  "productsWithTwoOrMoreIndependentShops": 7694,
   "shareWithTwoOrMoreIndependentShops": 0.192,
-  "productsWithThreeOrMoreShops": 6168,
-  "medianPriceGap": 0.408,
+  "productsWithThreeOrMoreShops": 6154,
+  "medianPriceGap": 0.419,
   "listingBarcodeShare": 0.129,
   "productsMatchingUkByBarcode": 2674,
   "shops": [
@@ -29,18 +29,18 @@
     },
     {
       "id": "beauty-encounter",
-      "products": 5113,
-      "shared": 2132
+      "products": 5114,
+      "shared": 2133
     },
     {
       "id": "beautyhabit",
       "products": 853,
-      "shared": 260
+      "shared": 259
     },
     {
       "id": "bluemercury",
-      "products": 644,
-      "shared": 335
+      "products": 649,
+      "shared": 337
     },
     {
       "id": "ds-and-durga",
@@ -54,13 +54,13 @@
     },
     {
       "id": "fragrance-market",
-      "products": 4671,
-      "shared": 4326
+      "products": 4657,
+      "shared": 4315
     },
     {
       "id": "fragrance-outlet",
-      "products": 4545,
-      "shared": 4304
+      "products": 4548,
+      "shared": 4307
     },
     {
       "id": "indigo-perfumery",
@@ -69,28 +69,28 @@
     },
     {
       "id": "la-belle-perfumes",
-      "products": 4890,
+      "products": 4889,
       "shared": 2496
     },
     {
       "id": "luckyscent",
-      "products": 3777,
-      "shared": 764
+      "products": 3767,
+      "shared": 762
     },
     {
       "id": "maison-louis-marie",
-      "products": 40,
+      "products": 41,
       "shared": 19
     },
     {
       "id": "microperfumes",
-      "products": 512,
+      "products": 511,
       "shared": 400
     },
     {
       "id": "ministry-of-scent",
-      "products": 1630,
-      "shared": 626
+      "products": 1633,
+      "shared": 627
     },
     {
       "id": "parfums-raffy",
@@ -99,17 +99,17 @@
     },
     {
       "id": "perfumania",
-      "products": 4308,
-      "shared": 4153
+      "products": 4311,
+      "shared": 4156
     },
     {
       "id": "perfumes-america",
-      "products": 5518,
+      "products": 5525,
       "shared": 3827
     },
     {
       "id": "perfumes4all",
-      "products": 15212,
+      "products": 15175,
       "shared": 4637
     },
     {
@@ -119,18 +119,18 @@
     },
     {
       "id": "the-perfume-spot",
-      "products": 844,
+      "products": 842,
       "shared": 728
     },
     {
       "id": "triple-traders",
-      "products": 4659,
-      "shared": 1290
+      "products": 4666,
+      "shared": 1293
     },
     {
       "id": "twisted-lily",
-      "products": 145,
-      "shared": 80
+      "products": 138,
+      "shared": 74
     },
     {
       "id": "ulta",
@@ -138,13 +138,13 @@
       "shared": 576
     }
   ],
-  "productsShown": 39925,
-  "productsWithUkPhoto": 6850,
-  "productsWithUkPhotoByBarcode": 2024,
-  "productsWithUkPhotoByName": 4826,
-  "listingsWithReference": 36185,
-  "offersWithCorroboratedReference": 15230,
-  "deals": 2446,
+  "productsShown": 39894,
+  "productsWithUkPhoto": 6863,
+  "productsWithUkPhotoByBarcode": 2020,
+  "productsWithUkPhotoByName": 4843,
+  "listingsWithReference": 36138,
+  "offersWithCorroboratedReference": 15276,
+  "deals": 2778,
   "shareWithUkPhoto": 0.172,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
