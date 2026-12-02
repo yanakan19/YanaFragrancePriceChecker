@@ -1,7 +1,7 @@
 {
   "retailerId": "maison-asrar",
-  "updatedAt": "2026-12-02T11:20:05.888Z",
-  "seenAt": "2026-12-02T11:20:05.888Z",
+  "updatedAt": "2026-12-02T15:13:16.753Z",
+  "seenAt": "2026-12-02T15:13:16.753Z",
   "source": "live",
   "listings": [
     {
@@ -397,10 +397,10 @@
       "description": "There are neighbourhoods in London that carry a different weight. Belgravia is one of them — white facades, quiet grandeur, the kind of elegance that has never needed to prove itself.. Bergamot opens with effortless brightness, blackcurrant adding a whisper of depth. Freesia and lily of the valley move through the heart — delicate but never fragile, refined without effort. Vetiver and musk close with quiet authority, the signature of someone who was never trying to impress you.. . Belgravia — Royalty doesn't announce itself. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 42.49,
+        "amount": 49.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 49.99,
+      "nativeWasPrice": 55,
       "retailerId": "maison-asrar",
       "firstSeenAt": "2026-08-05T11:07:51.683Z",
       "status": "active",
@@ -424,10 +424,10 @@
       "description": "Inspired by the quiet power of royalty, REGENT reflects leadership without excess — presence built on balance and refinement.. A vibrant opening of bergamot, mandarin, and grapefruit is sharpened by a touch of ginger, bringing clarity and energy. The heart reveals jasmine and orange blossom softened by the smooth elegance of orris, while ambergris, sandalwood, cedarwood, and musk create a warm, structured trail that feels timeless and composed.. Not loud. Just regal. This is REGENT. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 42.49,
+        "amount": 49.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 49.99,
+      "nativeWasPrice": 55,
       "retailerId": "maison-asrar",
       "firstSeenAt": "2026-08-05T11:07:51.683Z",
       "status": "active",
@@ -721,10 +721,10 @@
       "description": "Strength, command, and presence. Vanguard opens with a crisp, confident freshness where apple, bergamot, and pineapple meet the sharp sparkle of grapefruit and pink pepper. A refined heart unfolds with carnation, ginger, and cardamom, adding warmth, spice, and controlled intensity. It settles into a commanding base of leather, ambergris, and woods, leaving a bold, authoritative signature that defines modern royalty. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 42.49,
+        "amount": 49.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 49.99,
+      "nativeWasPrice": 55,
       "retailerId": "maison-asrar",
       "firstSeenAt": "2026-08-05T11:07:51.683Z",
       "status": "active",
@@ -1200,7 +1200,7 @@
       "description": "Soft chaos, sweet aftermath. It starts with a swirl of lychee, peach, and saffron — bright, flirtatious, untamed. Then comes the calm: incense, osmanthus, and cashmere pull the storm into something intimate. A creamy base of vanilla, cedar, and musk lingers like heat in the air. Seduction, redefined. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 36.1,
+        "amount": 36.11,
         "currency": "AED"
       },
       "retailerId": "maison-asrar",
@@ -1412,10 +1412,10 @@
       "description": "Majesty moves with quiet power and effortless light. A vibrant burst of grapefruit lifts the opening, bright and full of presence, while vetiver brings a grounded, noble strength beneath it. Fresh yet commanding, luminous yet enduring — a fragrance that wears its crown without needing to announce it. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 42.49,
+        "amount": 49.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 49.99,
+      "nativeWasPrice": 55,
       "retailerId": "maison-asrar",
       "firstSeenAt": "2026-08-05T11:07:51.683Z",
       "status": "active",
@@ -1439,10 +1439,10 @@
       "description": "Greatness isn’t claimed, it’s earned. Legacy is the scent of quiet power, a composition built on bold contrasts. Spicy ginger and crisp pear open with an electric energy, softened by the fresh zest of bergamot. In the heart, the delicate yet unwavering presence of orange blossom and jasmine speaks to timeless refinement. As it settles, musk, vanilla, and amber merge into a warm, distinguished aura, ensuring that every impression lasts far beyond the first. . Not just a scent. A statement. This is Legacy. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 42.49,
+        "amount": 49.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 49.99,
+      "nativeWasPrice": 55,
       "retailerId": "maison-asrar",
       "firstSeenAt": "2026-08-05T11:07:51.683Z",
       "status": "active",
@@ -1493,10 +1493,10 @@
       "description": "A fragrance of distinction. Monarch blends the rich warmth of cardamom, peach, and cinnamon, unfolding into a creamy heart of jasmine and milk. The dry-down? A noble fusion of heliotrope, patchouli, and musk—smooth, sophisticated, and utterly majestic. Fit for those born to lead. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 42.49,
+        "amount": 49.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 49.99,
+      "nativeWasPrice": 55,
       "retailerId": "maison-asrar",
       "firstSeenAt": "2026-08-05T11:07:51.683Z",
       "status": "active",
@@ -1520,10 +1520,10 @@
       "description": "A fragrance that wears the crown. Imperial reigns with a bold citrus opening of lemon and mandarin, leading to a heart of spiced cumin and nutmeg—regal, untamed, unforgettable. Anchored by cedarwood and moss, it leaves a trail as commanding as its name. This is power, bottled. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 42.49,
+        "amount": 49.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 49.99,
+      "nativeWasPrice": 55,
       "retailerId": "maison-asrar",
       "firstSeenAt": "2026-08-05T11:07:51.683Z",
       "status": "active",
@@ -2312,7 +2312,7 @@
       "description": "\"Trophy\" is a perfume with a Hesperidic Ambery fragrance family, which typically combines bright, citrusy notes with warm, ambery undertones. This fragrance begins with a burst of zesty citrus, invigorating your senses with the tangy freshness of citrus fruits. Caramel adds a touch of sweetness, creating a delightful contrast. The green notes bring a sense of nature, like a walk through a lush, sun-drenched garden.. In the heart of the fragrance blossoms with a harmonious bouquet of delicate white florals. Enchanting jasmine, graceful lily of the valley, and romantic rose interlace to form a captivating and elegant core. At the end scent's foundation is built upon a warm and inviting base. The Ambery notes provide depth and richness, while Musk adds a sensual and alluring quality. Vanilla, with its creamy sweetness, rounds out the composition, leaving a lasting and comforting impression.. Trophy is a fragrance for those who appreciate the balance of freshness and warmth, making it a perfect choice for any occasion. Whether you're wearing it to a special event or making it a part of your daily routine, Trophy will make you feel like a true champion..",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 36.1,
+        "amount": 36.11,
         "currency": "AED"
       },
       "retailerId": "maison-asrar",
@@ -2417,7 +2417,7 @@
       "description": "“Oscar” is a captivating perfume that falls under the Woody Oriental fragrance family, known for its warm, rich, and sensual characteristics. This fragrance is designed to evoke a sense of sophistication and mystery. It opens with a vibrant burst of red berries, cardamom, and pepper, creating an energetic and inviting atmosphere.. The heart of the perfume reveals the depth and complexity of the fragrance. Here, you'll experience the sweet and alluring aroma of Jasmine, which adds a floral and slightly exotic dimension to the scent. The base notes of vanilla, oakmoss, and dry woods provide a warm and grounding foundation.. This scent is perfect for those who appreciate a blend of fruity, spicy, and floral elements, all wrapped in a warm, woody embrace. Oscar is a fragrance for the modern individual who embraces their sensuality and embraces life's mysteries with style and grace. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 36.1,
+        "amount": 36.11,
         "currency": "AED"
       },
       "retailerId": "maison-asrar",
@@ -3230,7 +3230,7 @@
         "amount": 25,
         "currency": "AED"
       },
-      "nativeWasPrice": 36.1,
+      "nativeWasPrice": 36.11,
       "retailerId": "maison-asrar",
       "firstSeenAt": "2026-08-05T11:07:51.683Z",
       "status": "active",
@@ -3254,10 +3254,10 @@
       "description": "Treasure is a mysterious and dark fragrance that conveys a strong character with an Oriental identity. It has a hypnotic opening of Metallic-Salty notes wrapped in Aquatic notes which then develop into heart notes of Rose and Sugary notes, all setting a Woody base accompanied by the warmth of Vanilla. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 42.49,
+        "amount": 49.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 49.99,
+      "nativeWasPrice": 55,
       "retailerId": "maison-asrar",
       "firstSeenAt": "2026-08-05T11:07:51.683Z",
       "status": "active",
@@ -3386,7 +3386,7 @@
       "description": "Italian Leather is a fascinating urban fragrance that projects confidence and belief. A perfect balance of Leather and Laffron notes make this fragrance daring yet sophisticated. The opening combines a distinctive trio of Thyme, Saffron and Raspberry, followed by a layer of Jasmine and Olibanum that softens the heart of the fragrance while oriental accords of Leather, Ambergris and Oud give warmth and richness. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 36.1,
+        "amount": 36.11,
         "currency": "AED"
       },
       "retailerId": "maison-asrar",
@@ -3412,10 +3412,10 @@
       "description": "Heritage is an exquisite fragrance that takes you on a sensory journey with its unique notes. The opening of Fresh Citrusy notes and delicate Floral notes blends perfectly with heart notes of Coconut and exotic Fruits, leading to a base of Musky and Sweet notes. Elevate your senses and immerse yourself in opulence with this remarkable fragrance. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 42.49,
+        "amount": 49.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 49.99,
+      "nativeWasPrice": 55,
       "retailerId": "maison-asrar",
       "firstSeenAt": "2026-08-05T11:07:51.683Z",
       "status": "active",
@@ -3543,7 +3543,7 @@
       "description": "Gentle Oud, the name says it all, this fragrance has soft and clean Oud blended perfectly with Spicy and Floral notes. A bold opening of Lavender and Spicy accords merge smoothly with Floral and Woody heart notes, while the drydown combines Leather and Amber adding depth and texture. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 36.1,
+        "amount": 36.11,
         "currency": "AED"
       },
       "retailerId": "maison-asrar",

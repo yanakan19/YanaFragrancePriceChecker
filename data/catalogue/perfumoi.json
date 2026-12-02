@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-02T11:17:18.033Z",
-  "seenAt": "2026-12-02T11:17:18.033Z",
+  "updatedAt": "2026-12-02T15:11:31.316Z",
+  "seenAt": "2026-12-02T15:11:31.316Z",
   "source": "live",
   "listings": [
     {
@@ -6707,7 +6707,7 @@
       "priceGbp": 32.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Ralph Lauren Polo Black Eau de Toilette is a woody fragrance created for customers who enjoy a confident scent. It opens with a distinctive citrus first impression, develops into a balanced earthy heart, and settles into a smooth lasting woody base. Suitable for both day and evening wear, this fragrance is a strong choice for anyone looking for a refined and modern scent.. Why customers choose it . Well-suited for multiple seasons and various occasions. A great option for daily wear or evening wear. Designed for customers who prefer woody and fresh scents.",
       "productType": "Eau de Toilette",

@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-12-02T11:17:18.033Z",
-  "seenAt": "2026-12-02T11:17:18.033Z",
+  "updatedAt": "2026-12-02T15:11:31.316Z",
+  "seenAt": "2026-12-02T15:11:31.316Z",
   "source": "live",
   "listings": [
     {
@@ -2728,7 +2728,7 @@
       "priceGbp": 119,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Step into an era of amber-hued lights, printed magazines, the aroma of freshly ground coffee, tobacco, white florals, and the rise of prêt-à-porter. The fragrance opens with a dark, sensual accord of Negroni, unfolding into black coffee and orange blossom. At its heart, tuberose—the signature ingredient of Brutal—is enriched by ylang-ylang and May rose, blending seamlessly into a base of tobacco, amber, and sandalwood.. . TOP NOTES: orange blossom, negroni accord, black coffee accord. MIDDLE NOTES: tuberose, ylang-ylang, rose de may. BASE NOTES: tobacco bourbon DeLaire, amber, sandalwood.",
       "productType": "Perfume",
@@ -6385,7 +6385,7 @@
       "priceGbp": 195,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Ambery – Woody – Leathery, Vanilla ‘mauvais’ infusion Comoros ‘Grand Cru’ 9,1% Cocoa extract ultrasounds Colombia ‘Grand Cru’ 3,1% Jasmine Egypt concrete distillat ‘Grand Cru’ 0,2%.",
       "productType": "Perfume",
