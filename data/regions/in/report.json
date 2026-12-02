@@ -1,18 +1,18 @@
 {
   "region": "IN",
   "currency": "INR",
-  "builtAt": "2026-12-01T10:21:51.271Z",
+  "builtAt": "2026-12-02T17:10:12.061Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /in/ pages are built from these files at deploy time.",
   "shopsWired": 21,
   "shopsEnabled": 18,
-  "shopsPriced": 18,
-  "crawlMinutes": 55.33,
-  "harvestRanAt": "2026-12-01T09:26:30.832Z",
-  "listingsPriced": 35021,
-  "listingsKept": 23649,
+  "shopsPriced": 16,
+  "crawlMinutes": 55.03,
+  "harvestRanAt": "2026-12-02T16:15:09.463Z",
+  "listingsPriced": 26236,
+  "listingsKept": 16143,
   "staleAfterDays": 7,
-  "products": 19994,
+  "products": 19978,
   "productsWithTwoOrMoreShops": 3758,
   "shareWithTwoOrMoreShops": 0.188,
   "productsWithTwoOrMoreIndependentShops": 3758,
@@ -20,7 +20,7 @@
   "productsWithThreeOrMoreShops": 1322,
   "medianPriceGap": 0.22,
   "listingBarcodeShare": 0.012,
-  "productsMatchingUkByBarcode": 143,
+  "productsMatchingUkByBarcode": 141,
   "shops": [
     {
       "id": "aar-fragrances",
@@ -54,7 +54,7 @@
     },
     {
       "id": "nykaa",
-      "products": 2292,
+      "products": 2276,
       "shared": 384
     },
     {
@@ -98,13 +98,13 @@
       "shared": 5
     }
   ],
-  "productsShown": 19378,
-  "productsWithUkPhoto": 2965,
-  "productsWithUkPhotoByBarcode": 124,
-  "productsWithUkPhotoByName": 2841,
+  "productsShown": 19362,
+  "productsWithUkPhoto": 2966,
+  "productsWithUkPhotoByBarcode": 123,
+  "productsWithUkPhotoByName": 2843,
   "listingsWithReference": 15439,
   "offersWithCorroboratedReference": 3065,
-  "deals": 1090,
+  "deals": 1093,
   "shareWithUkPhoto": 0.153,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
