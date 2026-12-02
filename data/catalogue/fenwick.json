@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-02T07:19:31.285Z",
-  "seenAt": "2026-12-02T07:19:31.285Z",
+  "updatedAt": "2026-12-02T11:17:18.033Z",
+  "seenAt": "2026-12-02T11:17:18.033Z",
   "source": "live",
   "listings": [
     {
@@ -474,7 +474,7 @@
       "priceGbp": 180,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Speed Legends Eau de Parfum from Maison Ex Nihilo celebrates dynamism and contemporary sophistication. This distinctive unisex fragrance offers an expressive approach to luxury perfumery..",
       "productType": "Unisex Fragrance",
@@ -1279,7 +1279,7 @@
       "priceGbp": 140,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "WHAT MAKES IT DIFFERENT The iconic smile of La Vie Est Belle is reinvented by the renowned artist Catherine Krunas, making way for a sculpted rose at the heart of the bottle. Each petal pays tribute to all the facets of women. In the hands of three French master perfumers in pursuit of the perfect rose, La Vie Est Belle Rose Extraordinaire emerges as a modern interpretation of the iconic flower of perfumery..",
       "productType": "Women's Fragrances",

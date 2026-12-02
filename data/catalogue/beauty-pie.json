@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-02T07:19:31.285Z",
-  "seenAt": "2026-12-02T07:19:31.285Z",
+  "updatedAt": "2026-12-02T11:17:18.033Z",
+  "seenAt": "2026-12-02T11:17:18.033Z",
   "source": "live",
   "listings": [
     {
@@ -10157,7 +10157,7 @@
       "priceGbp": 120,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Thinning hair? Our Healthy Hair Capsules contain ANAGAIN™, clinically-proven to enhance a protein involved in hair growth, while the Renewed Density Anti-Hair Loss Treatment contains Redensyl™ - which conditions the scalp to help reduce hair loss - and Yerba Santa Bioflavonoids to protect from oxidative stress..",
       "productType": null,

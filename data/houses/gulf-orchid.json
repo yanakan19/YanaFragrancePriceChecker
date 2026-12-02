@@ -1,7 +1,7 @@
 {
   "retailerId": "gulf-orchid",
-  "updatedAt": "2026-12-02T07:20:56.734Z",
-  "seenAt": "2026-12-02T07:20:56.734Z",
+  "updatedAt": "2026-12-02T11:20:05.270Z",
+  "seenAt": "2026-12-02T11:20:05.270Z",
   "source": "live",
   "listings": [
     {
@@ -646,7 +646,7 @@
         "amount": 32.08,
         "currency": "AED"
       },
-      "nativeWasPrice": 45.82,
+      "nativeWasPrice": 45.83,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -937,7 +937,7 @@
       "description": "Belle - Beautiful, and aware of it. . Cherry and red fruits open glossy and ripe, with pear softening the edge. Rose and jasmine sambac absolute come up underneath, full and slightly heady, the part that makes people turn. Then it darkens: tonka, ambroxan and a trace of oakmoss give it the weight that stops it ever reading sweet.. Beauty with something underneath it. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 27.49,
+        "amount": 27.5,
         "currency": "AED"
       },
       "nativeWasPrice": 30.55,
@@ -964,7 +964,7 @@
       "description": "Amour - Warm, close, hard to leave. . Coconut, mango and passionfruit open it soft and tropical, sweet without the sugar. Jasmine and orange blossom bring the flowers through the middle, and sandalwood keeps them grounded. Cashmere, Peru balsam and vanilla finish it creamy and warm.. Worn close, and remembered by someone else. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 27.49,
+        "amount": 27.5,
         "currency": "AED"
       },
       "nativeWasPrice": 30.55,
@@ -991,7 +991,7 @@
       "description": "Chic - Effortless, and it shows. . Linden and broom open green and golden, with jasmine cutting clean through the middle of them. Orange blossom and heliotrope bring the powder, soft without turning sweet, while vetiver keeps it dry underneath. Ambergris, musk and cedar close it quietly, sitting right against the skin.. Nothing overdone. That is the whole point. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 27.49,
+        "amount": 27.5,
         "currency": "AED"
       },
       "nativeWasPrice": 30.55,
@@ -1047,7 +1047,7 @@
         "amount": 91.09,
         "currency": "AED"
       },
-      "nativeWasPrice": 116.64,
+      "nativeWasPrice": 116.65,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-09-28T01:53:32.452Z",
       "status": "active",
@@ -1101,7 +1101,7 @@
         "amount": 10.69,
         "currency": "AED"
       },
-      "nativeWasPrice": 15.27,
+      "nativeWasPrice": 15.28,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-09-02T10:36:03.129Z",
       "status": "active",
@@ -1128,7 +1128,7 @@
         "amount": 10.69,
         "currency": "AED"
       },
-      "nativeWasPrice": 15.27,
+      "nativeWasPrice": 15.28,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-09-02T10:36:03.129Z",
       "status": "active",
@@ -1155,7 +1155,7 @@
         "amount": 10.69,
         "currency": "AED"
       },
-      "nativeWasPrice": 15.27,
+      "nativeWasPrice": 15.28,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-09-02T10:36:03.129Z",
       "status": "active",
@@ -1182,7 +1182,7 @@
         "amount": 10.69,
         "currency": "AED"
       },
-      "nativeWasPrice": 15.27,
+      "nativeWasPrice": 15.28,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-09-02T10:36:03.129Z",
       "status": "active",
@@ -1209,7 +1209,7 @@
         "amount": 10.69,
         "currency": "AED"
       },
-      "nativeWasPrice": 15.27,
+      "nativeWasPrice": 15.28,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-09-02T10:36:03.129Z",
       "status": "active",
@@ -1317,7 +1317,7 @@
         "amount": 10.69,
         "currency": "AED"
       },
-      "nativeWasPrice": 15.27,
+      "nativeWasPrice": 15.28,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-09-02T10:36:03.129Z",
       "status": "active",
@@ -2324,7 +2324,7 @@
         "amount": 48.74,
         "currency": "AED"
       },
-      "nativeWasPrice": 54.15,
+      "nativeWasPrice": 54.16,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-10-01T20:04:48.939Z",
       "status": "active",
@@ -2455,7 +2455,7 @@
         "amount": 35.55,
         "currency": "AED"
       },
-      "nativeWasPrice": 44.43,
+      "nativeWasPrice": 44.44,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -2482,7 +2482,7 @@
         "amount": 35.55,
         "currency": "AED"
       },
-      "nativeWasPrice": 44.43,
+      "nativeWasPrice": 44.44,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -2509,7 +2509,7 @@
         "amount": 69.64,
         "currency": "AED"
       },
-      "nativeWasPrice": 106.92,
+      "nativeWasPrice": 106.93,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -2640,7 +2640,7 @@
       "description": "Say hello to the Vanilla Dream bundle — three best-selling vanilla fragrances in one dreamy deal . Featuring Vanilla Voyage, Vanilla Aura, and Vanilla Addiction , this set is all about creamy, sweet, and long-lasting vanilla vibes that never fail. here is your addiction in this . Vanilla Voyage eau de parfum . Tahara Vanilla eau de parfum . Vanilla Addiction eau de parfum . Perfect for layering, everyday wear, or gifting to someone who loves sweet, comforting scents. Three fragrances, one bundle, endless vanilla dreams. . 3 scents. 1 bundle. Maximum vanilla vibes. Best value. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 76.3,
+        "amount": 76.31,
         "currency": "AED"
       },
       "nativeWasPrice": 112.48,
@@ -2851,10 +2851,10 @@
       "description": "Al Qasr Gold — the golden crown of richness and allure. Spiced citrus and kumquat unfold into apricot, lavender, and juniper, settling in a deep base of amber, caramel, and vanilla. A luxurious, radiant fragrance that glows with sweet strength. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 24.74,
+        "amount": 24.75,
         "currency": "AED"
       },
-      "nativeWasPrice": 27.49,
+      "nativeWasPrice": 27.5,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -2878,10 +2878,10 @@
       "description": "Al Qasr Silver — a palace of clarity and modern power. Apple and bergamot sharpen into ginger, spearmint, and vetiver, resting on cedarwood and musk. A cool, confident fragrance that wears like liquid strength. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 24.74,
+        "amount": 24.75,
         "currency": "AED"
       },
-      "nativeWasPrice": 27.49,
+      "nativeWasPrice": 27.5,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -2908,7 +2908,7 @@
         "amount": 22,
         "currency": "AED"
       },
-      "nativeWasPrice": 27.49,
+      "nativeWasPrice": 27.5,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -3014,7 +3014,7 @@
         "amount": 22,
         "currency": "AED"
       },
-      "nativeWasPrice": 27.49,
+      "nativeWasPrice": 27.5,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -3068,7 +3068,7 @@
         "amount": 20,
         "currency": "AED"
       },
-      "nativeWasPrice": 24.99,
+      "nativeWasPrice": 25,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -3119,7 +3119,7 @@
       "description": "Mawj — a wave of freshness that carries timeless class. Citrus and tea leaves sparkle with mandarin and bergamot, layered with grapefruit and ginger over a soft musky base. A crisp, uplifting fragrance that moves with elegance and serenity. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 18.88,
+        "amount": 18.89,
         "currency": "AED"
       },
       "nativeWasPrice": 22.22,
@@ -3385,7 +3385,7 @@
       "description": "The golden city, bottled. . El Dorado is where elegance meets mystery — red fruits glazed in smoky incense, brightened with a hint of fennel. At its heart, jasmine and peach bloom over a soft layer of musk and sandalwood. This is not just a scent — it’s the aura of a woman who wears gold not for shine, but for strength. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 60.4,
+        "amount": 60.41,
         "currency": "AED"
       },
       "nativeWasPrice": 80.54,
@@ -3412,7 +3412,7 @@
       "description": "Power, bottled. . Named after thunder, Raa’d strikes with an unforgettable blend of coffee blossoms, saffron, and nutmeg. The storm builds with iris and lily of the valley before grounding itself in amber, musk, and creamy vanilla. Bold, addictive, and unlike anything else — this is the scent of presence, not noise. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 60.4,
+        "amount": 60.41,
         "currency": "AED"
       },
       "nativeWasPrice": 80.54,
@@ -3439,7 +3439,7 @@
       "description": "Fresh meets finesse. . A whisper of bergamot, a bite of ginger, and the crisp sweetness of pear — Illusion opens like a breeze through a sunlit morning. Orange blossom and jasmine glide through soft woods, grounded by amber and skin-warmed vanilla. Weightless, radiant, and perfectly unisex — this is the scent of quiet power and effortless presence. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 60.4,
+        "amount": 60.41,
         "currency": "AED"
       },
       "nativeWasPrice": 80.54,
@@ -3627,10 +3627,10 @@
       "description": "Baked. Bitten. Bottle d. Cookie, Candy, Baklava, We flip the sweet script — now it’s yours to bite. The Bite Collection is now yours. . Include - . 1. Baklava Bite . Family: Gourmand . Top Notes: Pistachio, Honey . Heart Notes: Cake, Peach, Milk . Base Notes: Tonka, Vanilla, Sandalwood, Cedarwood, Caramel . 2. Candy Bite . Family: Gourmand . Top Notes: Vanilla, Pear, Marshmallow . Heart Notes: Caramel, Jasmine, Apricot, Candy . Base Notes: Sugar Accord, Tonka Beans, Sandalwood . 3.Cookie Bite . Family: Gourmand . Top Notes: Butter Cookie . Heart Notes: Musk, Vanilla . Base Notes: Vanilla, Caramel, Amber .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 88.52,
+        "amount": 88.53,
         "currency": "AED"
       },
-      "nativeWasPrice": 104.14,
+      "nativeWasPrice": 104.15,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -3711,7 +3711,7 @@
         "amount": 26.04,
         "currency": "AED"
       },
-      "nativeWasPrice": 34.71,
+      "nativeWasPrice": 34.72,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -3738,7 +3738,7 @@
         "amount": 26.04,
         "currency": "AED"
       },
-      "nativeWasPrice": 34.71,
+      "nativeWasPrice": 34.72,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -3765,7 +3765,7 @@
         "amount": 26.04,
         "currency": "AED"
       },
-      "nativeWasPrice": 34.71,
+      "nativeWasPrice": 34.72,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -4218,10 +4218,10 @@
       "description": "Soft. Sweet. Addictive. . This Eid, discover musk like never before—elevated with creamy vanilla, spun sugar, and sun-soaked tropical notes. Musk Moments is a feel-good trio designed to uplift, enchant, and linger. Perfect for gifting or layering through the season. . ✔ Buy 2, Get 1 Free — no code needed . ✔ Exclusive for Eid . ✔ Limited quantities available . Olfactive Family: Musky · Fruity · Sweet.",
       "productType": null,
       "nativePrice": {
-        "amount": 90.95,
+        "amount": 90.96,
         "currency": "AED"
       },
-      "nativeWasPrice": 124.97,
+      "nativeWasPrice": 124.98,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -4245,7 +4245,7 @@
       "description": "Sun-drenched. Soul-refreshing. Made for summer. . This radiant trio captures the magic of long days and golden evenings. Whether you’re drawn to tropical sweetness, citrusy freshness, or warm sophistication, the Summer Glow Set brings together three signature scents to wear, layer, or gift all season long.. 🥭 Mango Ice – A chill that bites, a heat that lingers. . Olfactive Family: Fruity Fresh . Top: Ginger, Mango, Lemon, Rhubarb. . Heart: White Flower, Ambery, Liquorice. . Base: Musk, Caramel, Nut, Vanilla . . 🍍 Pina Colada – A tropical escape in every spritz. . Olfactive Family: Musky Fruity . Top: Mandarin, Coconut, Pineapple. . Heart: Lily of the Valley, Rose, Violet. . Base: Ambergris Musk, Vanilla . . . 🕶 Legacy – Not just a scent. A statement. . Olfactive Family: Hesperidic Ambery. Top: Ginger, Pear, Bergamot. . Heart: Orange Blossom, Jasmine, Woody. . Base: Musk, Vanilla, Ambery . . ✔ 25% OFF for a limited time . ✔ Summer exclusive trio . ✔ 3 Bestselling Summer Fragrances .",
       "productType": null,
       "nativePrice": {
-        "amount": 150.38,
+        "amount": 150.39,
         "currency": "AED"
       },
       "nativeWasPrice": 158.3,
@@ -4379,7 +4379,7 @@
       "description": "\"Lara\" is a captivating perfume that embodies the essence of floral, fruity, and gourmand notes. Crafted for those who appreciate a blend of elegance and sensuality, Lara is the perfect fragrance to elevate any occasion. Perfect for those who seek an elegant and irresistible fragrance. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 27.49,
+        "amount": 27.5,
         "currency": "AED"
       },
       "nativeWasPrice": 30.55,
@@ -4433,7 +4433,7 @@
       "description": "The pursuit of excellence, bottled. Perfection is the embodiment of refined masculinity—sharp citrus notes of bergamot and lemon cut through the air, met by the sophisticated calm of rosemary and lavender. Grounded in moss, sandalwood, and cedarwood, this fragrance is an ode to timeless appeal and effortless charisma..",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 21.38,
+        "amount": 21.39,
         "currency": "AED"
       },
       "nativeWasPrice": 30.55,
@@ -4675,7 +4675,7 @@
       "description": "A fragrance as irresistible as the final touch on a decadent dessert. Cherry On Top bursts open with the lush sweetness of cherry and almond liqueur, tempting the senses with a playful blend of tart and creamy. As it deepens, jasmine and plum swirl into the mix, adding a rich, velvety indulgence. Finally, patchouli and tonka settle like the last bite of a perfectly layered treat—lingering, addictive, unforgettable.. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 18.88,
+        "amount": 18.89,
         "currency": "AED"
       },
       "nativeWasPrice": 22.22,
@@ -4705,7 +4705,7 @@
         "amount": 19.16,
         "currency": "AED"
       },
-      "nativeWasPrice": 34.71,
+      "nativeWasPrice": 34.72,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -4732,7 +4732,7 @@
         "amount": 19.16,
         "currency": "AED"
       },
-      "nativeWasPrice": 34.71,
+      "nativeWasPrice": 34.72,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -4759,7 +4759,7 @@
         "amount": 15,
         "currency": "AED"
       },
-      "nativeWasPrice": 24.99,
+      "nativeWasPrice": 25,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -5214,7 +5214,7 @@
       "description": "Awham is a modern take on freshness— bergamot and lemon shine like morning light, while a splash of tea and neroli adds a refined, almost hypnotic cleanliness. At its core, rose and ginger swirl together, delicate yet sharp, while ambergris and incense leave a lingering, airy warmth. Fresh, soapy, and effortlessly captivating.. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 18.88,
+        "amount": 18.89,
         "currency": "AED"
       },
       "nativeWasPrice": 22.22,
@@ -5268,7 +5268,7 @@
       "description": "A scent that moves like silk and speaks in whispers of confidence. Omsia is where sophistication meets mystery—sharp ginger and lemon cut through the air, softened by the delicate brightness of pineapple . As it unfolds, a heart of lavandin and marine accords brings a refined coolness, while white wood and leathers wrap it in understated luxury. Timeless, polished, and unforgettable..",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 18.88,
+        "amount": 18.89,
         "currency": "AED"
       },
       "nativeWasPrice": 22.22,
@@ -5295,7 +5295,7 @@
       "description": "Playful, radiant, and full of life. Naseem is a dance of crisp green pear and grapefruit , a bite of basil and rhubarb , and a burst of soft florals that melt into an airy sweetness. Freesia and rose bloom at the heart, while the base of modern amber, musk, and caramel gives it a warm, sunlit glow. Fresh, fruity, and irresistible.. . . . . . . .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 18.88,
+        "amount": 18.89,
         "currency": "AED"
       },
       "nativeWasPrice": 22.22,
@@ -5379,7 +5379,7 @@
         "amount": 108.87,
         "currency": "AED"
       },
-      "nativeWasPrice": 155.52,
+      "nativeWasPrice": 155.53,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -5646,7 +5646,7 @@
         "amount": 16.25,
         "currency": "AED"
       },
-      "nativeWasPrice": 24.99,
+      "nativeWasPrice": 25,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -5673,7 +5673,7 @@
         "amount": 16.25,
         "currency": "AED"
       },
-      "nativeWasPrice": 24.99,
+      "nativeWasPrice": 25,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -5700,7 +5700,7 @@
         "amount": 16.25,
         "currency": "AED"
       },
-      "nativeWasPrice": 24.99,
+      "nativeWasPrice": 25,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -5727,7 +5727,7 @@
         "amount": 16.25,
         "currency": "AED"
       },
-      "nativeWasPrice": 24.99,
+      "nativeWasPrice": 25,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -6102,7 +6102,7 @@
       "description": "Evening Dance moves with grace, capturing the magic of twilight hours. Bright mandarin and grapefruit set an energetic tone, while lavender and vanilla create a smooth and elegant rhythm at the heart. The base of amber, patchouli, and labdanum lingers like the final steps of a perfect waltz, leaving behind an aura of warmth and sophistication..",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 18.88,
+        "amount": 18.89,
         "currency": "AED"
       },
       "nativeWasPrice": 22.22,
@@ -6159,7 +6159,7 @@
         "amount": 15,
         "currency": "AED"
       },
-      "nativeWasPrice": 24.99,
+      "nativeWasPrice": 25,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -6186,7 +6186,7 @@
         "amount": 21.25,
         "currency": "AED"
       },
-      "nativeWasPrice": 24.99,
+      "nativeWasPrice": 25,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -6240,7 +6240,7 @@
         "amount": 15,
         "currency": "AED"
       },
-      "nativeWasPrice": 24.99,
+      "nativeWasPrice": 25,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -6642,7 +6642,7 @@
       "description": "Crown is an opulent masterpiece fragrance befitting royalty. Step into a world of grandeur and nobility to crown you with an unparalleled aura of majesty. Crown opens with a unique blend Pink Pepper and Bergamot, an aristocratic dance of spices and citrus that exudes power and authority. As the heart unfolds, a blooming bouquet of exquisite Rose, Freesia, and Heliotrope cascades like a regal tapestry of floral enchantment, while the base notes of Vanilla, intoxicating Tonka, and rich Musk form a majestic coronation, leaving an everlasting impression of your imperial presence. The harmonious interplay of these sumptuous accords envelops you in a luxurious embrace, bestowing upon you an air of regal indulgence. “Crown” belongs to the Aromatic Green olfactory family, embracing your rightful place as a true monarch of style and elegance.",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 60.4,
+        "amount": 60.41,
         "currency": "AED"
       },
       "nativeWasPrice": 80.54,
@@ -6696,7 +6696,7 @@
       "description": "Indulge in luxury with up to 30% OFF and a FREE Tahara Vanilla Mukhammaria – because every special moment deserves a touch of elegance. 💜. ✨ What’s Inside:. • Our signature Musk Tahara Vanilla Gift Set 🌸 • Musk Tahara Vanilla Eau de parfum • Musk Tahara Vanilla Body Mist • Musk Tahara Vanilla 100% Concentrated Oil • A free Musk Tahara Vanilla Mukhammaria addition 🎁 Musk Tahara Vanilla . A fragrance that screams with its strong and harmonious ingredients that catches the eye from the first spray, as it combines two different sensations. Excessive strength, and tyrannical softness. It opens with a velvety touch of rose and the freshness of jasmine blossoms, and the notes of iris and amber scramble to reveal a strong independent personality of vanilla infused with musk to refresh your flamboyant summer and immerse you in a sense of cleanliness.. . Top Notes: Fruity, Green . Heart Notes: Vanilla, Jasmine, Lily of the Valley . Base Notes: Ambery, Musk, Tonka . . . . . . . . Packaging: From warm and welcoming to fresh and invigorating, each fragrance offers a unique olfactory journey. Presented in elegant bottles adorned with intricate detailing and housed in an elegant gift box, this set is a perfect indulgence or thoughtful present The MUSK GIFT SET by Gulf Orchid Perfumes immerse yourself in the captivating world of Musk and leave an unforgettable impression wherever you go. . Contains: . Body Mist 250 mL 1 Nos . Concentrated Oil 12 mL 1 Nos . Eau De Parfum 60 mL 1 Nos .",
       "productType": null,
       "nativePrice": {
-        "amount": 56.58,
+        "amount": 56.59,
         "currency": "AED"
       },
       "nativeWasPrice": 90.26,
@@ -6723,7 +6723,7 @@
       "description": "Indulge in luxury with up to 30% OFF and a FREE Musk Tahara Blueberry Mukhammaria – because every special moment deserves a touch of elegance. 💜. ✨ What’s Inside:. • Our signature Musk Tahara Blueberry Gift Set 🌸 • Musk Tahara Blueberry Eau de parfum • Musk Tahara Blueberry Body Mist • Musk Tahara Blueberry 100% Concentrated Oil • A free Tropical Fruit Mukhammaria addition 🎁 Musk Tahara Blueberry Luxurious sensual drops of fresh blueberry in a blend of refreshing musk for a scent that calms you and lingers with you, detailed sugary notes of roses and vanilla pulse clean and light drops of cinnamon mixed to adore as if you are under the influence of a storm of magic and excitement that lasts for hours.. . Oriental Family: Musky Floral . Top Notes: Aldehydic . Heart Notes: Blueberry, Floral, Musk . Heart Notes: Ambery, Musk. . Packaging: From warm and welcoming to fresh and invigorating, each fragrance offers a unique olfactory journey. Presented in elegant bottles adorned with intricate detailing and housed in an elegant gift box, this set is a perfect indulgence or thoughtful present The MUSK GIFT SET by Gulf Orchid Perfumes immerse yourself in the captivating world of Musk and leave an unforgettable impression wherever you go. . Contains: . Body Mist 250 mL 1 Nos . Concentrated Oil 12 mL 1 Nos . Eau De Parfum 60 mL 1 Nos .",
       "productType": null,
       "nativePrice": {
-        "amount": 56.58,
+        "amount": 56.59,
         "currency": "AED"
       },
       "nativeWasPrice": 90.26,
@@ -6750,7 +6750,7 @@
       "description": "Indulge in luxury with up to 30% OFF and a FREE Musk Tahara Pomegranate Mukhammaria – because every special moment deserves a touch of elegance. 💜. ✨ What’s Inside:. • Our signature Musk Tahara Gift Set Pomegranate 🌸 • Musk Tahara Pomegranate Eau de parfum • Musk Tahara Pomegranate Body Mist • Musk Tahara Pomegranate 100% Concentrated Oil • A free Musk Tahara Pomegranate Mukhammaria addition 🎁 Pomegranate Musk Tahara Pomegranate . A soft, elegant scent full of lightness and freshness that combines pure Musk and the pure flavor of pomegranate, echoing with the delicious notes of fruit, flowers, and currant aromas. The scent will take you into a world of endless beauty and elegance and refresh your senses as soon as it first appears. Use it immediately after taking a shower and mix it with your favorite perfume for a stronger fragrance and longer stability.. . Top Notes: Bergamot, Caramel, Clary Sage. Middle Notes: Pomegranate, Jasmine, Lily of the Valley. Base Notes: Musk, Ambergris, Patchouli. . . . . . . Packaging: From warm and welcoming to fresh and invigorating, each fragrance offers a unique olfactory journey. Presented in elegant bottles adorned with intricate detailing and housed in an elegant gift box, this set is a perfect indulgence or thoughtful present The MUSK GIFT SET by Gulf Orchid Perfumes immerse yourself in the captivating world of Musk and leave an unforgettable impression wherever you go. . Contains: . Body Mist 250 mL 1 Nos . Concentrated Oil 12 mL 1 Nos . Eau De Parfum 60 mL 1 Nos .",
       "productType": null,
       "nativePrice": {
-        "amount": 56.58,
+        "amount": 56.59,
         "currency": "AED"
       },
       "nativeWasPrice": 90.26,
@@ -6777,7 +6777,7 @@
       "description": "Indulge in luxury with up to 30% OFF and a FREE Tropical Fruit Mukhammaria – because every special moment deserves a touch of elegance. 💜. ✨ What’s Inside:. • Our signature Tropical Fruit Gift Set 🌸 • Tropcial fruit Eau de parfum • Tropical Fruit Body Mist • Tropical Fruit 100% Concentrated Oil • A free Tropical Fruit Mukhammaria addition 🎁 Tropical fruit The luxury of the scent, the uniqueness of the presence, the fragrant beauty and freshness of tropical fruits that swims in the fragrant musk liquid for a long-lasting, fruity refreshment with an exciting mixture of Ylang-rose and a lively heart of Iris and cedar wood for a sense of cleanliness that spreads throughout the place. . Top Notes: Aldehydic, Pear. Heart Notes: Musk, Floral, Tropical Fruit . Base Notes: Ambery, Musk . . Packaging: From warm and welcoming to fresh and invigorating, each fragrance offers a unique olfactory journey. Presented in elegant bottles adorned with intricate detailing and housed in an elegant gift box, this set is a perfect indulgence or thoughtful present The MUSK GIFT SET by Gulf Orchid Perfumes immerse yourself in the captivating world of Musk and leave an unforgettable impression wherever you go. . Contains: . Body Mist 250 mL 1 Nos . Concentrated Oil 12 mL 1 Nos . Eau De Parfum 60 mL 1 Nos .",
       "productType": null,
       "nativePrice": {
-        "amount": 56.58,
+        "amount": 56.59,
         "currency": "AED"
       },
       "nativeWasPrice": 90.26,

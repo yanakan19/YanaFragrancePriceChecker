@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-02T07:19:31.285Z",
-  "seenAt": "2026-12-02T07:19:31.285Z",
+  "updatedAt": "2026-12-02T11:17:18.033Z",
+  "seenAt": "2026-12-02T11:17:18.033Z",
   "source": "live",
   "listings": [
     {
@@ -8455,7 +8455,7 @@
       "priceGbp": 59.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Carolina Herrera 212 Sexy Eau de Parfum is a warm fragrance created for customers who enjoy a confident scent. It opens with a rich first impression, develops into a balanced heart, and settles into a smooth, lasting base. Suitable for evening wear and special occasions, this fragrance is a strong choice for anyone looking for a scent that feels elegant and bold.. Why customers choose it . Well-suited for cooler weather and dressier occasions. A great option for evening wear. Designed for customers who prefer warm and expressive scents.",
       "productType": "Eau de Parfum",
@@ -10985,7 +10985,7 @@
       "priceGbp": 27.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Calvin Klein Truth Eau De Parfum is a warm floral fragrance created for customers who enjoy an elegant, feminine scent. It opens with fresh notes of lemon, bamboo, and bergamot, develops into a balanced heart of lily, white peony, and blackberry, and settles into a smooth base of vanilla, white amber, and musk. Suitable for everyday and special occasions, this fragrance feels rich and confident.. Why customers choose it . Well-suited for cooler weather and evening wear. A great option for both daily wear and special gifts. Designed for customers who prefer fresh, floral, and warm scents.",
       "productType": "Eau de Parfum",

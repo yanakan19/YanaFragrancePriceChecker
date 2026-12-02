@@ -1,7 +1,7 @@
 {
   "retailerId": "les-senteurs",
-  "updatedAt": "2026-12-02T07:19:30.055Z",
-  "seenAt": "2026-12-02T07:19:30.055Z",
+  "updatedAt": "2026-12-02T11:17:08.878Z",
+  "seenAt": "2026-12-02T11:17:08.878Z",
   "source": "live",
   "listings": [
     {
@@ -16252,7 +16252,7 @@
       "priceGbp": 6,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A return to the hallmarks of classic perfumery and a tribute to one of its rarest and costly natural ingredients: the noble iris whose roots take a minimum of three years to prepare for perfume use. Orris Tattoo is a permanent scented souvenir, an invisible tattoo on skin to stand the test of time and to remind you of your most cherished moments.. Notes: Orris (Iris).",
       "productType": "Fragrance",
@@ -30581,7 +30581,7 @@
       "priceGbp": 6,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "IRIS PALLADIUM represents a rare combination of flower and precious metal. Opening notes of iris and cardamom reveal all the mystery and power of this blend. Like a silk scarf, this smooth fragrance diffuses warmth and sensuality over every inch of skin. A base of woody, vanilla-like sandalwood brings delicacy and emotion to this unique olfactory mechanism. . Top Notes: Cardamom, Lavender, Cilantro Heart Notes: Mugwort, Violet, Iris Base Notes: Sandalwood, Vanilla, Guaiac wood, Amber, Benzoin, Cedar wood .",
       "productType": "Fragrance",
