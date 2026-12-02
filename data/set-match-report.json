@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 400,
+ "folded": 398,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -2014,38 +2014,6 @@
      "shops": [
       "beaute-boulevard",
       "mybeauty-boutique",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-0887167697232",
-   "absorbed": [
-    "set-estee-lauder-beautiful-gift-set-75ml-eau-de-parfum-10ml-eau-de-parfum-75ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0887167697232",
-     "brand": "Estée Lauder",
-     "name": "Beautiful Gift Set 75ml Eau de Parfum + 10ml Eau de Parfum + 75ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "0887167697232",
-     "scent": "beautiful",
-     "signature": "1x10fragrance|1x75body|1x75fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-estee-lauder-beautiful-gift-set-75ml-eau-de-parfum-10ml-eau-de-parfum-75ml-body-lotion",
-     "brand": "Estée Lauder",
-     "name": "Beautiful Gift Set 75ml Eau de Parfum + 10ml Eau de Parfum + 75ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "beautiful",
-     "signature": "1x10fragrance|1x75body|1x75fragrance",
-     "shops": [
       "p-eleven"
      ]
     }
@@ -9076,38 +9044,6 @@
    ]
   },
   {
-   "canonical": "set-ean-8011003860791",
-   "absorbed": [
-    "set-dsquared-red-wood-gift-set-30ml-edt-50ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8011003860791",
-     "brand": "Dsquared2",
-     "name": "DSquared² Red Wood Gift Set 30ml EDT + 50ml Body Lotion",
-     "concentration": "Eau de Toilette",
-     "ean": "8011003860791",
-     "scent": "dsquared red wood",
-     "signature": "1x30fragrance|1x50body",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-dsquared-red-wood-gift-set-30ml-edt-50ml-body-lotion",
-     "brand": "Dsquared2",
-     "name": "DSquared² Red Wood Gift Set 30ml EDT + 50ml Body Lotion",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "dsquared red wood",
-     "signature": "1x30fragrance|1x50body",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-8011003862740",
    "absorbed": [
     "set-dsquared-red-wood-gift-set-100ml-edt-150ml-body-lotion"
@@ -10800,38 +10736,6 @@
    ]
   },
   {
-   "canonical": "set-ean-8411114097350",
-   "absorbed": [
-    "set-air-val-eau-my-unicorn-gift-set-100ml-edt-lip-gloss-bag"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8411114097350",
-     "brand": "Air-Val",
-     "name": "Eau My Unicorn Gift Set 100ml EDT + Lip Gloss + Bag",
-     "concentration": "Eau de Toilette",
-     "ean": "8411114097350",
-     "scent": "eau gloss lip my unicorn",
-     "signature": "1x100fragrance|1x?other",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-air-val-eau-my-unicorn-gift-set-100ml-edt-lip-gloss-bag",
-     "brand": "Air-Val",
-     "name": "Eau My Unicorn Gift Set 100ml EDT + Lip Gloss + Bag",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "eau gloss lip my unicorn",
-     "signature": "1x100fragrance|1x?other",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-8412428025619",
    "absorbed": [
     "set-lorenay-avengers-gift-set-90ml-edt-200ml-bubble-bath-toiletry-bag"
@@ -11311,6 +11215,38 @@
      "concentration": "Eau de Parfum",
      "ean": null,
      "scent": "essential",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-8436611100259",
+   "absorbed": [
+    "set-hackett-london-bespoke-gift-set-100ml-edp-100ml-shower-gel-10ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8436611100259",
+     "brand": "Hackett London",
+     "name": "Bespoke Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "8436611100259",
+     "scent": "bespoke",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-hackett-london-bespoke-gift-set-100ml-edp-100ml-shower-gel-10ml-edp",
+     "brand": "Hackett London",
+     "name": "Bespoke Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "bespoke",
      "signature": "1x100fragrance|1x100wash|1x10fragrance",
      "shops": [
       "p-eleven"
@@ -16094,65 +16030,6 @@
   },
   {
    "reasons": [
-    "strengths differ: Eau de Parfum, Eau de Toilette",
-    "two different barcodes: 3616305443588, 3616306127869",
-    "a shop lists more than one: mybeauty-boutique, perfume-click"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3616305443588",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Eau de Parfum Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "3616305443588",
-     "scent": "boss bottled",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-ean-3616306127869",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Gift Set 100ml EDT + 100ml Shower Gel + 10ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "3616306127869",
-     "scent": "boss bottled",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-hugo-boss-boss-bottled-eau-de-parfum-gift-set-100ml-edp-100ml-shower-gel-10ml-edp",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Eau de Parfum Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "boss bottled",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    },
-    {
-     "id": "set-hugo-boss-boss-bottled-gift-set-100ml-edt-100ml-shower-gel-10ml-edt",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Gift Set 100ml EDT - 100ml Shower Gel - 10ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "boss bottled",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "beaute-boulevard",
-      "mybeauty-boutique",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "price spread 1.62 is over 1.5"
    ],
    "members": [
@@ -16243,6 +16120,52 @@
      "signature": "1x30fragrance|1x50body",
      "shops": [
       "parfumdreams-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "strengths differ: Eau de Parfum, Eau de Toilette",
+    "a shop lists more than one: mybeauty-boutique"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3616306127869",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Gift Set 100ml EDT + 100ml Shower Gel + 10ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "3616306127869",
+     "scent": "boss bottled",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-hugo-boss-boss-bottled-eau-de-parfum-gift-set-100ml-edp-100ml-shower-gel-10ml-edp",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Eau de Parfum Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "boss bottled",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    },
+    {
+     "id": "set-hugo-boss-boss-bottled-gift-set-100ml-edt-100ml-shower-gel-10ml-edt",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Gift Set 100ml EDT - 100ml Shower Gel - 10ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "boss bottled",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "beaute-boulevard",
+      "mybeauty-boutique",
+      "p-eleven"
      ]
     }
    ]
