@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 399,
+ "folded": 400,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -1234,6 +1234,38 @@
    ]
   },
   {
+   "canonical": "set-ean-0719346296861",
+   "absorbed": [
+    "set-halston-z-14-gift-set-125ml-edc-100ml-aftershave-balm-100ml-body-wash"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0719346296861",
+     "brand": "Halston",
+     "name": "Z-14 Gift Set 125ml EDC + 100ml Aftershave Balm + 100ml Body Wash",
+     "concentration": "Eau de Cologne",
+     "ean": "0719346296861",
+     "scent": "14 z",
+     "signature": "1x100body|1x100wash|1x125fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-halston-z-14-gift-set-125ml-edc-100ml-aftershave-balm-100ml-body-wash",
+     "brand": "Halston",
+     "name": "Z-14 Gift Set 125ml Edc + 100ml Aftershave Balm + 100ml Body Wash",
+     "concentration": "Eau de Cologne",
+     "ean": null,
+     "scent": "14 z",
+     "signature": "1x100body|1x100wash|1x125fragrance",
+     "shops": [
+      "beaute-boulevard"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-0783320422447",
    "absorbed": [
     "set-bvlgari-miniatures-gift-set-5ml-rose-goldea-blossom-delight-edp-5ml-rose-goldea-blossom-delight-edt-5ml-omnia-crystalline-edt-5ml-omnia-amethyste-edt"
@@ -2377,7 +2409,6 @@
      "scent": "absolue by flower kenzo l",
      "signature": "1x100fragrance|1x10fragrance|1x75body",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -4193,6 +4224,7 @@
      "scent": "d eau issey l",
      "signature": "1x50body|1x50fragrance|1x50wash",
      "shops": [
+      "beaute-boulevard",
       "p-eleven"
      ]
     },
