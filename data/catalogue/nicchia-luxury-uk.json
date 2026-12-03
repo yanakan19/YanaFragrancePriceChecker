@@ -1,7 +1,7 @@
 {
   "retailerId": "nicchia-luxury-uk",
-  "updatedAt": "2026-12-02T19:20:00.328Z",
-  "seenAt": "2026-12-02T19:20:00.328Z",
+  "updatedAt": "2026-12-02T23:10:20.570Z",
+  "seenAt": "2026-12-02T23:10:20.570Z",
   "source": "live",
   "listings": [
     {
@@ -35158,7 +35158,7 @@
       "priceGbp": 9,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Una reinterpretazione affascinante e sorprendente della triade Amouage — rosa, incenso e ambra grigia. Guidance è come una poesia da leggere, un abbraccio da sentire sulla pelle, una parola di saggezza sussurrata al momento giusto.. Con una concentrazione del 25% e un invecchiamento di 4 settimane — 1 di macerazione e 3 di maturazione — la fragranza acquisisce profondità, equilibrio e quella morbidezza avvolgente che la rende indimenticabile..",
       "productType": "Eau de Parfum",
@@ -151490,7 +151490,7 @@
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0940/3491/9808/files/000293110043-01.jpg?v=1758196900",
       "priceGbp": 127,
-      "wasPriceGbp": 159,
+      "wasPriceGbp": 158,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",
@@ -171729,7 +171729,7 @@
       "rawBrand": "Bond No. 9",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0940/3491/9808/files/000387350043-01.jpg?v=1758188222",
-      "priceGbp": 334,
+      "priceGbp": 333,
       "wasPriceGbp": 417,
       "promoEndsAt": null,
       "inStock": true,
