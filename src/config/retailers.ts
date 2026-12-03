@@ -11850,13 +11850,13 @@ export const RETAILERS: readonly Retailer[] = [
       standardGbp: null,
       freeOverGbp: 50,
       estimatedDays: [3, 5],
-      verifiedAt: '2026-11-29',
+      verifiedAt: '2026-12-03',
       confidence: 'confirmed',
       standardRateNotPublished: true,
       source: {
         url: 'https://aromique.co.uk/policies/refund-policy',
         quote: 'FREE UK DELIVERY ON ORDERS OVER £50',
-        readAt: '2026-11-29',
+        readAt: '2026-12-03',
       },
       notes:
         'Read off the shop\'s home page banner on 2026-11-11. The shipping policy is under /policies/, which its ' +
