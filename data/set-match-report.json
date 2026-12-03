@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 398,
+ "folded": 400,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -553,38 +553,6 @@
      "ean": null,
      "scent": "wave",
      "signature": "1x15fragrance|1x50fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-0085715676641",
-   "absorbed": [
-    "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0085715676641",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": "0085715676641",
-     "scent": "s",
-     "signature": "4x18travel",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "s",
-     "signature": "4x18travel",
      "shops": [
       "p-eleven"
      ]
@@ -3642,38 +3610,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3386460156967",
-   "absorbed": [
-    "set-rochas-man-giftset-100ml-edt-50ml-edt"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3386460156967",
-     "brand": "Rochas",
-     "name": "Man Giftset 100ml EDT + 50ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "3386460156967",
-     "scent": "man",
-     "signature": "1x100fragrance|1x50fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-rochas-man-giftset-100ml-edt-50ml-edt",
-     "brand": "Rochas",
-     "name": "Man Giftset 100ml EDT + 50ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "man",
-     "signature": "1x100fragrance|1x50fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3386460167420",
    "absorbed": [
     "set-jimmy-choo-man-gift-set-100ml-edt-100ml-shower-gel-7-5ml-edt"
@@ -4132,20 +4068,21 @@
    ]
   },
   {
-   "canonical": "set-ean-3423222138318",
+   "canonical": "set-ean-3423222138332",
    "absorbed": [
     "set-zadig-voltaire-zadig-gift-set-50ml-edp-50ml-body-lotion"
    ],
    "members": [
     {
-     "id": "set-ean-3423222138318",
+     "id": "set-ean-3423222138332",
      "brand": "Zadig & Voltaire",
-     "name": "Zadig Gift Set 50ml EDP + 50ml Body Lotion",
+     "name": "Zadig 50ml Eau de Parfum Gift Set",
      "concentration": "Eau de Parfum",
-     "ean": "3423222138318",
+     "ean": "3423222138332",
      "scent": "zadig",
      "signature": "1x50body|1x50fragrance",
      "shops": [
+      "fragrance-click",
       "perfume-click"
      ]
     },
@@ -6298,6 +6235,38 @@
    ]
   },
   {
+   "canonical": "set-ean-3700550233961",
+   "absorbed": [
+    "set-by-kilian-holiday-discovery-gift-set-7-5ml-moonlight-in-heaven-edp-7-5ml-vodka-on-the-rocks-edp-7-5ml-kologne-7-5ml-bamboo-harmony-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3700550233961",
+     "brand": "Kilian",
+     "name": "By Kilian Holiday Discovery Gift Set 7.5ml Moonlight in Heaven EDP + 7.5ml Vodka on the Rocks EDP + 7.5ml Kologne + 7.5ml Bamboo Harmony EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "3700550233961",
+     "scent": "bamboo by discovery harmony heaven holiday in kilian kologne moonlight on rocks vodka",
+     "signature": "4x7.5fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-by-kilian-holiday-discovery-gift-set-7-5ml-moonlight-in-heaven-edp-7-5ml-vodka-on-the-rocks-edp-7-5ml-kologne-7-5ml-bamboo-harmony-edp",
+     "brand": "Kilian",
+     "name": "By Kilian Holiday Discovery Gift Set 7.5ml Moonlight in Heaven EDP + 7.5ml Vodka on the Rocks EDP + 7.5ml Kologne + 7.5ml Bamboo Harmony EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "bamboo by discovery harmony heaven holiday in kilian kologne moonlight on rocks vodka",
+     "signature": "4x7.5fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3701392053250",
    "absorbed": [
     "set-sophie-la-giraffe-2-piece-gift-set-eau-de-toilette-50ml-giraffe-plush-toy"
@@ -7325,38 +7294,6 @@
    ]
   },
   {
-   "canonical": "set-ean-5060412679114",
-   "absorbed": [
-    "set-ted-baker-floralicious-discovery-gift-set-10ml-polly-edt-10ml-isla-edt-10ml-kasia-edt"
-   ],
-   "members": [
-    {
-     "id": "set-ean-5060412679114",
-     "brand": "Ted Baker",
-     "name": "Floralicious Discovery Gift Set 10ml Polly EDT + 10ml Isla EDT + 10ml Kasia EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "5060412679114",
-     "scent": "discovery floralicious isla kasia polly",
-     "signature": "3x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-ted-baker-floralicious-discovery-gift-set-10ml-polly-edt-10ml-isla-edt-10ml-kasia-edt",
-     "brand": "Ted Baker",
-     "name": "Floralicious Discovery Gift Set 10ml Polly EDT + 10ml Isla EDT + 10ml Kasia EDT",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "discovery floralicious isla kasia polly",
-     "signature": "3x10fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-5060412679220",
    "absorbed": [
     "set-ted-baker-icons-gift-set-15ml-edt-skinware-original-15ml-edt-skinware-limited-edition-15ml-edt-m-for-him-15ml-edt-x20-for-him"
@@ -8184,6 +8121,38 @@
    ]
   },
   {
+   "canonical": "set-ean-6290171073246",
+   "absorbed": [
+    "set-afnan-supremacy-not-only-intense-gift-set-edp-100ml-spray-150ml-shower-gel"
+   ],
+   "members": [
+    {
+     "id": "set-ean-6290171073246",
+     "brand": "Afnan",
+     "name": "Supremacy Not Only Intense Gift Set - EDP 100ml Spray + 150ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": "6290171073246",
+     "scent": "intense not only supremacy",
+     "signature": "1x100fragrance|1x150wash",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-afnan-supremacy-not-only-intense-gift-set-edp-100ml-spray-150ml-shower-gel",
+     "brand": "Afnan",
+     "name": "Supremacy Not Only Intense Gift Set - EDP 100ml Spray + 150ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "intense not only supremacy",
+     "signature": "1x100fragrance|1x150wash",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-6291107166537",
    "absorbed": [
     "set-beverly-hills-polo-club-sport-1-gift-set-100ml-edt-175ml-deodorant-spray"
@@ -8353,6 +8322,38 @@
      "ean": null,
      "scent": "club de discovery nuit",
      "signature": "10x5fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-6295199792339",
+   "absorbed": [
+    "set-ard-al-zaafaran-oud-24-hours-gift-set-100ml-edp-50ml-deodorant-spray"
+   ],
+   "members": [
+    {
+     "id": "set-ean-6295199792339",
+     "brand": "Ard Al Zaafaran",
+     "name": "Oud 24 Hours Gift Set 100ml EDP + 50ml Deodorant Spray",
+     "concentration": "Eau de Parfum",
+     "ean": "6295199792339",
+     "scent": "24 hours oud",
+     "signature": "1x100fragrance|1x50deo",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-ard-al-zaafaran-oud-24-hours-gift-set-100ml-edp-50ml-deodorant-spray",
+     "brand": "Ard Al Zaafaran",
+     "name": "Oud 24 Hours Gift Set 100ml EDP + 50ml Deodorant Spray",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "24 hours oud",
+     "signature": "1x100fragrance|1x50deo",
      "shops": [
       "p-eleven"
      ]
@@ -8992,6 +8993,38 @@
      "shops": [
       "beaute-boulevard",
       "mybeauty-boutique",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-8011003875221",
+   "absorbed": [
+    "set-atkinsons-mini-gift-set-5ml-24-old-bond-street-edc-5ml-44-gerrard-street-edc-5ml-mint-tonic-edp-5ml-41-burlington-arcade-edp-5ml-james-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8011003875221",
+     "brand": "Atkinsons",
+     "name": "Mini Gift Set 5ml 24 Old Bond Street EDC + 5ml 44 Gerrard Street EDC + 5ml Mint & Tonic EDP + 5ml 41 Burlington Arcade EDP + 5ml James EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "8011003875221",
+     "scent": "24 41 44 arcade bond burlington gerrard james mint old street tonic",
+     "signature": "1x5travel|2x5fragrance|2x5fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-atkinsons-mini-gift-set-5ml-24-old-bond-street-edc-5ml-44-gerrard-street-edc-5ml-mint-tonic-edp-5ml-41-burlington-arcade-edp-5ml-james-edp",
+     "brand": "Atkinsons",
+     "name": "Mini Gift Set 5ml 24 Old Bond Street EDC + 5ml 44 Gerrard Street EDC + 5ml Mint & Tonic EDP + 5ml 41 Burlington Arcade EDP + 5ml James EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "24 41 44 arcade bond burlington gerrard james mint old street tonic",
+     "signature": "1x5travel|2x5fragrance|2x5fragrance",
+     "shops": [
       "p-eleven"
      ]
     }
@@ -10086,6 +10119,39 @@
      "scent": "christmas classique edition",
      "signature": "1x50fragrance|1x75body",
      "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-8411061044988",
+   "absorbed": [
+    "set-antonio-banderas-diavolo-for-men-gift-set-100ml-edt-150ml-deodorant-spray"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8411061044988",
+     "brand": "Antonio Banderas",
+     "name": "Diavolo For Men Gift Set 100ml EDT + 150ml Deodorant Spray",
+     "concentration": "Eau de Toilette",
+     "ean": "8411061044988",
+     "scent": "diavolo",
+     "signature": "1x100fragrance|1x150deo",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-antonio-banderas-diavolo-for-men-gift-set-100ml-edt-150ml-deodorant-spray",
+     "brand": "Antonio Banderas",
+     "name": "Diavolo For Men Gift Set 100ml EDT + 150ml Deodorant Spray",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "diavolo",
+     "signature": "1x100fragrance|1x150deo",
+     "shops": [
+      "mybeauty-boutique",
       "p-eleven"
      ]
     }
@@ -13521,6 +13587,37 @@
   },
   {
    "reasons": [
+    "price spread 1.63 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0085715676641",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": "0085715676641",
+     "scent": "s",
+     "signature": "4x18travel",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "s",
+     "signature": "4x18travel",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "two different barcodes: 85715676726, 85715676733",
     "a shop lists more than one: p-eleven, perfume-click"
    ],
@@ -15040,7 +15137,7 @@
   },
   {
    "reasons": [
-    "price spread 2.39 is over 1.5"
+    "price spread 2.30 is over 1.5"
    ],
    "members": [
     {
