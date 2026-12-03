@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-closet",
-  "updatedAt": "2026-12-03T10:45:58.497Z",
-  "seenAt": "2026-12-03T10:45:58.497Z",
+  "updatedAt": "2026-12-03T14:40:23.944Z",
+  "seenAt": "2026-12-03T14:40:23.944Z",
   "source": "live",
   "listings": [
     {
@@ -6631,12 +6631,12 @@
     {
       "retailerSku": "11958296936788-Default Title",
       "url": "https://theperfumecloset.co.uk/products/duniya-by-modest-street-concentrated-parfum-elixir",
-      "rawTitle": "Luminous Rouge, Formally known as Dunya - BLACK FRIDAY DEAL",
+      "rawTitle": "Luminous Rouge, Formally known as Dunya",
       "rawBrand": "The Perfume Closet",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0954/9119/5220/files/Dunyah-Red-2.png?v=1774350942",
-      "priceGbp": 34.99,
-      "wasPriceGbp": 79,
+      "priceGbp": 79,
+      "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",

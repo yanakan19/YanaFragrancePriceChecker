@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-03T10:53:39.806Z",
-  "seenAt": "2026-12-03T10:53:39.806Z",
+  "updatedAt": "2026-12-03T14:47:01.712Z",
+  "seenAt": "2026-12-03T14:47:01.712Z",
   "source": "live",
   "listings": [
     {
@@ -16707,7 +16707,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "An aluminum-free, baking soda-free deodorant that actually works. Rio Deo eliminates odor, soothes skin, and helps fight ingrown hairs. Our 98% naturally derived formula is now available in the fruity floral scent of Cheirosa 68 with notes of Brazilian jasmine & pink dragonfruit.",
       "productType": "Deodorant",
