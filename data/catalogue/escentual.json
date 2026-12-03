@@ -1,7 +1,7 @@
 {
   "retailerId": "escentual",
-  "updatedAt": "2026-12-03T18:50:14.631Z",
-  "seenAt": "2026-12-03T18:50:14.631Z",
+  "updatedAt": "2026-12-03T22:39:57.669Z",
+  "seenAt": "2026-12-03T22:39:57.669Z",
   "source": "live",
   "listings": [
     {
@@ -145282,7 +145282,7 @@
       "priceGbp": 10.5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Ensure a comfortable shave every day with the Vichy Homme Anti-Irritation Shaving Gel, a soothing formula for men.. Especially created for men who experience discomfort whilst shaving, this caring formula will soothe irritation and redness while protecting your skin. Ingrown hairs, breakouts and reactivity are alleviated thanks to a combination of glycosylated vitamin c for brightness, calcium for fortification and salicylic acid which gently refines the skin's texture. The skin's hydrolipid film is reinforced and protected, and the complexion is deeply hydrated.. Your skin feels fresh and clear without tightness, and shaving becomes a pleasure once more. Apply the creamy gel to clean, dampened skin and feel the blade glide over the face without tugging or irritation..",
       "productType": "Men",
