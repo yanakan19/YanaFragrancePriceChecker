@@ -856,38 +856,6 @@
    ]
   },
   {
-   "canonical": "set-ean-0608940575802",
-   "absorbed": [
-    "set-vince-camuto-homme-gift-set-200ml-edt-15ml-edt"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0608940575802",
-     "brand": "Vince Camuto",
-     "name": "Homme Gift Set 200ml EDT + 15ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "0608940575802",
-     "scent": "homme",
-     "signature": "1x15fragrance|1x200fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-vince-camuto-homme-gift-set-200ml-edt-15ml-edt",
-     "brand": "Vince Camuto",
-     "name": "Homme Gift Set 200ml EDT + 15ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "homme",
-     "signature": "1x15fragrance|1x200fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-0608940581186",
    "absorbed": [
     "set-vince-camuto-terra-extreme-gift-set-100ml-edp-150ml-shower-gel-75ml-deodorant-stick"
@@ -8532,6 +8500,38 @@
      "signature": "3x12fragrance",
      "shops": [
       "beaute-boulevard",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-7340032861983",
+   "absorbed": [
+    "set-byredo-la-selection-nomade-gift-set-12ml-bal-d-afrique-edp-12ml-blanche-edp-12ml-gypsy-water"
+   ],
+   "members": [
+    {
+     "id": "set-ean-7340032861983",
+     "brand": "Byredo",
+     "name": "La Sélection Nomade Gift Set 12ml Bal d'Afrique EDP + 12ml Blanche EDP + 12ml Gypsy Water",
+     "concentration": "Eau de Parfum",
+     "ean": "7340032861983",
+     "scent": "afrique bal blanche d gypsy la nomade selection water",
+     "signature": "3x12fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-byredo-la-selection-nomade-gift-set-12ml-bal-d-afrique-edp-12ml-blanche-edp-12ml-gypsy-water",
+     "brand": "Byredo",
+     "name": "La Sélection Nomade Gift Set 12ml Bal d'Afrique EDP + 12ml Blanche EDP + 12ml Gypsy Water",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "afrique bal blanche d gypsy la nomade selection water",
+     "signature": "3x12fragrance",
+     "shops": [
       "p-eleven"
      ]
     }
