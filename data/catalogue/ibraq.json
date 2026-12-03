@@ -1,7 +1,7 @@
 {
   "retailerId": "ibraq",
-  "updatedAt": "2026-12-03T02:46:17.317Z",
-  "seenAt": "2026-12-03T02:46:17.317Z",
+  "updatedAt": "2026-12-03T06:45:41.049Z",
+  "seenAt": "2026-12-03T06:45:41.049Z",
   "source": "live",
   "listings": [
     {
@@ -1026,7 +1026,7 @@
       "priceGbp": 59.99,
       "wasPriceGbp": 69.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Exclusive Cullinan Diamond Iris Perfume . A revelation of beauty... We present it to you in our aromatic collection inspired by the depth of oriental civilization... where the past and present blend with an aromatic masterpiece that embodies an unprecedented rush of the elegant iris flower. A delicious fruity aromatic accord harmonious with cedar wood wrapped in a refreshing pineapple scent that balances with sparkling bergamot to immerse you in a fresh and vibrant aromatic effect that makes you feel confident and highlights your unique elegance. . Cullinan Diamond perfume by IBRAQ (Ibrahim Al Qurashi), its details permeate the soul, to be reflected in the sky of feeling and emotional impact . Notes: . Top Notes: Grapefruit, Pineapple . Heart Notes: Bergamot, Jasmine, Patchouli . Base Notes: Cedarwood, Oakmoss, Pine, Iris . . .",
       "productType": "Arabic Perfumes",

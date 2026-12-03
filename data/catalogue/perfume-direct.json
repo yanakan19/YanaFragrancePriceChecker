@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-03T02:46:17.317Z",
-  "seenAt": "2026-12-03T02:46:17.317Z",
+  "updatedAt": "2026-12-03T06:45:41.049Z",
+  "seenAt": "2026-12-03T06:45:41.049Z",
   "source": "live",
   "listings": [
     {
@@ -82304,7 +82304,7 @@
       "priceGbp": 31.99,
       "wasPriceGbp": 85,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Femme Rochas by Rochas is a chypre fruity fragrance for women. A classic and timeless scent that is somewhat of a masterpiece. It was created in Paris during the War in 1943 and was re-constructed in 1989, offering a more lighter and gourmand feel. The composition is based on the harmony of aldehides, fruit, wood, and musk notes. The dryness of chypre notes is softened by the purple plum. The richness of tropical fruits is followed by the rich scent of sandal. The notes are: bergamot, peach, pear, rose, an immortal, jasmine, ylang-ylang, grey amber, musk, oakmoss and sandal. Fragrance Type: Chypre, Fruity Fragrance Notes: - Top notes: Plum, Peach, Cinnamon, Apricot, Brazilian Rosewood, Bergamot, Lemon - Middle notes: Cloves, Carnation, Ylang-Ylang, Rosemary, Rose, Iris, Jasmine - Base notes: Oakmoss, Leather, Benzoin, Amber, Patchouli, Musk, Vanilla Launched: 1944.",
       "productType": "Women's Perfume",
