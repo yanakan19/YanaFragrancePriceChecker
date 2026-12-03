@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-03T14:47:05.173Z",
-  "seenAt": "2026-12-03T14:47:05.173Z",
+  "updatedAt": "2026-12-03T18:57:10.231Z",
+  "seenAt": "2026-12-03T18:57:10.231Z",
   "source": "live",
   "listings": [
     {
@@ -3349,7 +3349,7 @@
       "priceGbp": 7,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Intensely moisturise and help protect dry lips with our vegan lip protector. Guaranteed to provide 24 hours of heavy-duty hydration.",
       "productType": "Lip Care",

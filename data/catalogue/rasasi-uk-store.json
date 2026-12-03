@@ -1,7 +1,7 @@
 {
   "retailerId": "rasasi-uk-store",
-  "updatedAt": "2026-12-03T14:40:23.944Z",
-  "seenAt": "2026-12-03T14:40:23.944Z",
+  "updatedAt": "2026-12-03T18:50:14.631Z",
+  "seenAt": "2026-12-03T18:50:14.631Z",
   "source": "live",
   "listings": [
     {
@@ -41,7 +41,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.5,
-        "count": 34
+        "count": 35
       },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
@@ -91,7 +91,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.9,
-        "count": 283
+        "count": 285
       },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
@@ -141,7 +141,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.3,
-        "count": 104
+        "count": 105
       },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
@@ -165,8 +165,8 @@
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {
-        "value": 4.7,
-        "count": 219
+        "value": 4.8,
+        "count": 220
       },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",

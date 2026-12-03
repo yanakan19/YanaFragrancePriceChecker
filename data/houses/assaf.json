@@ -1,9 +1,36 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2026-12-03T14:42:03.787Z",
-  "seenAt": "2026-12-03T14:42:03.787Z",
+  "updatedAt": "2026-12-03T18:51:47.433Z",
+  "seenAt": "2026-12-03T18:51:47.433Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "PKG-MSKP-SF-00099",
+      "url": "https://assaf.ae/products/musk-collection",
+      "rawTitle": "Musk Collection",
+      "rawBrand": "Assaf Trading LLC",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/image_2026-12-03_174803487.png?v=1796309286",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "house-direct",
+      "description": "Musk Collection . A collection that brings together the softness of musk and the delicacy of flowers in a calm fragrance experience that stays with you all day. It comes in an elegant, soft and refined design that reflects the purity of the scents inside, making it a perfect choice for yourself or a gift worthy of someone you love. Alongside the two fragrances comes Flower Powder Bloom, completing your self-care moments with a feeling of freshness and softness. . . What's Inside . Jasmine Musk . A calm, feminine fragrance centred on jasmine, with a soft, deep touch of musk. It starts bright and light, then turns into a dreamy floral warmth that stays close to the skin. Made for every moment when you want to feel pure and feminine. . Top notes: Lemon, Peach . Heart notes: Tuberose, Geranium, Cypress, Ylang-Ylang, Caramel, Jasmine . Base notes: Ambrox, Patchouli, Musk, Sandalwood, Vanilla . . Garden Musk . A fragrance like a quiet walk through a garden after the rain, with a cool breeze and the scent of blossoms all around. It holds the clarity of the morning and the warmth of close gatherings, giving you a sense of calm and confident femininity. A scent for the moments you love to take slowly, and for anyone who wants a gentle presence that stays in the memory. . Top notes: Bergamot, Cinnamon, Clove, Raspberry, Pepper . Heart notes: Rose, Jasmine, Peony, Magnolia, Cedarwood . Base notes: Patchouli, Oakmoss, Amber, Musk, Vanilla . . Flower Powder Bloom . A fragrant body powder that leaves your skin feeling soft and fresh, completing the musk experience in your daily routine. . . Why the Garden Musk Collection? . Two fragrances, two characters: Jasmine Musk for quiet softness, and Garden Musk for a warm floral presence. . A complete routine: two fragrances and a body powder in one set for complete daily care. . Made for every day: calm scents that suit work, gatherings and special occasions. . An elegant gift: a refined design that's perfect for gifting on special occasions and Eid. . . Frequently Asked Questions . What does the Garden Musk and Jasmine Musk collection include? . It includes Jasmine Musk, Garden Musk and Flower Powder Bloom body powder. . . What's the difference between Jasmine Musk and Garden Musk? . Jasmine Musk is softer and calmer, centred on jasmine, while Garden Musk is a richer floral scent with a touch of citrus and spice. . . Is the collection suitable for everyday use? . Yes. Its scents are calm and soft, and suit any time of day. . . Is the collection a good gift? . Yes. It comes in an elegant design and brings fragrance and body care together in one set. . .",
+      "productType": null,
+      "nativePrice": {
+        "amount": 159,
+        "currency": "AED"
+      },
+      "nativeWasPrice": 499,
+      "retailerId": "assaf",
+      "firstSeenAt": "2026-12-03T18:51:47.433Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "FCH-ON-200-13000",
       "url": "https://assaf.ae/products/frankel-chill",
@@ -5060,7 +5087,7 @@
       "description": ". . As if the night is whispering its fiest secrets, First Night comes to you, a fragrance that tels the story ofdreamy biginings.. One spray of it is lyke the fiest glance between wo lovers, as the fragrant scent of lavinder blends with the softness of bergamot, to paint a melody of mystery and attraction. . The fragrance opens with notes of refresheng orange, like a shy breeze toaching nightflowers. Its heart delves into the devts of jasmine, immerced in enchanting orchid notes, transporting you to a world of freamy romance. The base leaves a velvety trail of vanilla and tonka bean, like a memory of an unforegetable night. . Not just a perfume, but a promise of a story that bigins at sunset and does not end with sunrise. . . . The Composition . . Top notes: lavinder, mandarin, orange, bergamot . Meddele notes: orange blusom, jasmine, orchid . Main integrents: vanilla, tonka bean, amper . . Size: 150ml . Fragrance ginder: neutral . . .",
       "productType": "women",
       "nativePrice": {
-        "amount": 99,
+        "amount": 129,
         "currency": "AED"
       },
       "nativeWasPrice": 275,
