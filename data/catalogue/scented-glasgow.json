@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-12-02T23:10:20.570Z",
-  "seenAt": "2026-12-02T23:10:20.570Z",
+  "updatedAt": "2026-12-03T02:46:17.317Z",
+  "seenAt": "2026-12-03T02:46:17.317Z",
   "source": "live",
   "listings": [
     {
@@ -2130,7 +2130,7 @@
       "priceGbp": 75,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Key Notes: smooth black fur, mischievous eyes. Style: conceptual. Soft, milky, woody, sparkly, molecular.. Kitten fur and purrs.. A goth skin scent.. Your local witch’s molecule n. 1.. Eau de Parfum.",
       "productType": "Perfume",

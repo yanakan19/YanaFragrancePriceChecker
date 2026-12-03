@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-02T23:10:20.570Z",
-  "seenAt": "2026-12-02T23:10:20.570Z",
+  "updatedAt": "2026-12-03T02:46:17.317Z",
+  "seenAt": "2026-12-03T02:46:17.317Z",
   "source": "live",
   "listings": [
     {
@@ -3579,7 +3579,7 @@
       "priceGbp": 250,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "All formulated with three weights of Hyaluronic Acid for deeper moisture delivery, our Elastic Lifting Eye Serum visibly brightens dark circles and reduces fine lines; our Face Serum delivers rich hydration and instant plumping (even Vogue is obsessed); and our Deep Moisture Miracle Cream is an intensive, fast-absorbing, five-star moisture formula. (Apply SPF every morning as your final skincare step.).",
       "productType": null,

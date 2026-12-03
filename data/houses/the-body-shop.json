@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-02T23:16:37.121Z",
-  "seenAt": "2026-12-02T23:16:37.121Z",
+  "updatedAt": "2026-12-03T02:53:40.432Z",
+  "seenAt": "2026-12-03T02:53:40.432Z",
   "source": "live",
   "listings": [
     {
@@ -2705,7 +2705,7 @@
       "priceGbp": 29,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Give the gift of zing with our Frosted Cranberry & Mint Leaves Essentials Gift Set. .",
       "productType": "Bath and Body gifts",
