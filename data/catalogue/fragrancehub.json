@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-03T06:45:41.049Z",
-  "seenAt": "2026-12-03T06:45:41.049Z",
+  "updatedAt": "2026-12-03T10:45:59.110Z",
+  "seenAt": "2026-12-03T10:45:59.110Z",
   "source": "live",
   "listings": [
     {
@@ -3303,7 +3303,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": 49.99,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Rasasi Hawas Sapphire . An aquatic plunge into deep, crystalline waters. Hawas Sapphire opens with a burst of bergamot, its citrus brightness sharpened by the lush tartness of blackcurrant and the exotic sweetness of guava — a trio that feels like sunlight breaking across open sea. As the freshness settles, the fragrance deepens into the heart: orange blossom unfurls with its heady, honeyed warmth, balanced by the creamy, earthy quiet of sandalwood. The two notes move together like tidal warmth — floral yet grounded, luminous yet composed. . The dry-down is where Hawas Sapphire truly reveals its depth. Musk lends a clean, skin-close sensuality, while tonka bean wraps the composition in its soft, vanilla-kissed warmth. Ambergris anchors the whole with its oceanic, almost mineral resonance — timeless and impossible to place. Hawas Sapphire is a fragrance for those who carry stillness like strength. Fresh where it needs to be, warm where it matters most.. Top Notes: Bergamot, Blackcurrant, Guava Heart Notes: Orange Blossom, Sandalwood Base Notes: Musk, Tonka Bean, Ambergris.",
       "productType": null,
@@ -9349,7 +9349,7 @@
       "rawBrand": "swiss arabian",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/sacasablanca1.jpg?v=1753350626",
-      "priceGbp": 59.99,
+      "priceGbp": 49.99,
       "wasPriceGbp": 74.99,
       "promoEndsAt": null,
       "inStock": true,
@@ -11281,7 +11281,7 @@
       "rawBrand": "Rasasi",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/8b4308ec-b468-44c0-963f-e6aa6484d919.jpg?v=1743863093",
-      "priceGbp": 25.99,
+      "priceGbp": 23.5,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
       "inStock": true,

@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-03T06:45:41.049Z",
-  "seenAt": "2026-12-03T06:45:41.049Z",
+  "updatedAt": "2026-12-03T10:45:59.110Z",
+  "seenAt": "2026-12-03T10:45:59.110Z",
   "source": "live",
   "listings": [
     {
@@ -4729,7 +4729,7 @@
       "priceGbp": 75.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Valentino Donna Eau de Parfum Spray is a floral fragrance created for customers who enjoy a soft and elegant scent. It opens with a fresh burst of grapefruit, bergamot, and blackcurrant accord, develops into a romantic heart of luminous rose essence and sweet peach, and settles into a smooth, warm base of iris and vanilla. Suitable for everyday wear, this fragrance feels timeless and refined.. Why customers choose it . Well-suited for everyday wear and special occasions. A great option for gifting or daily wear. Designed for customers who prefer floral and fresh scents.",
       "productType": "Eau de Parfum",
@@ -10985,7 +10985,7 @@
       "priceGbp": 27.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Calvin Klein Truth Eau De Parfum is a warm floral fragrance created for customers who enjoy an elegant, feminine scent. It opens with fresh notes of lemon, bamboo, and bergamot, develops into a balanced heart of lily, white peony, and blackberry, and settles into a smooth base of vanilla, white amber, and musk. Suitable for everyday and special occasions, this fragrance feels rich and confident.. Why customers choose it . Well-suited for cooler weather and evening wear. A great option for both daily wear and special gifts. Designed for customers who prefer fresh, floral, and warm scents.",
       "productType": "Eau de Parfum",

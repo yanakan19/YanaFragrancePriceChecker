@@ -1,7 +1,7 @@
 {
   "retailerId": "beautybase",
-  "updatedAt": "2026-12-03T06:46:23.286Z",
-  "seenAt": "2026-12-03T06:46:23.286Z",
+  "updatedAt": "2026-12-03T10:45:58.497Z",
+  "seenAt": "2026-12-03T10:45:58.497Z",
   "source": "live",
   "listings": [
     {
@@ -15173,7 +15173,7 @@
       "priceGbp": 25,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "beautybase",
@@ -26830,7 +26830,7 @@
       "ean": "3442151001425",
       "imageUrl": "https://www.beautybase.com/cdn/shop/files/1653656100-60067200.jpg?v=1763392460&width=1920",
       "description": null,
-      "priceGbp": 20,
+      "priceGbp": 22,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,
@@ -35762,7 +35762,7 @@
       "ean": "3614220322575",
       "imageUrl": "https://www.beautybase.com/cdn/shop/files/1755706407-49168000.jpg?v=1763398742&width=1920",
       "description": null,
-      "priceGbp": 99,
+      "priceGbp": 72.5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,

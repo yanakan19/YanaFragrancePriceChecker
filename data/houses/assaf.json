@@ -1,9 +1,63 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2026-12-03T06:47:22.115Z",
-  "seenAt": "2026-12-03T06:47:22.115Z",
+  "updatedAt": "2026-12-03T10:48:49.903Z",
+  "seenAt": "2026-12-03T10:48:49.903Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "WLD-200-00200",
+      "url": "https://assaf.ae/products/wild-colt-200-ml",
+      "rawTitle": "WILD COLT 200 ML - Best Seller",
+      "rawBrand": "Assaf",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/image_2026-05-07_155413197.png?v=1778158456",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "house-direct",
+      "description": "Welcome back again . Order your Wild Colt perfume and you can try it for Seven days with Asaf's special guarantee , which allows you to return the bottle if you do not like it, regardless of the quantity used if necessary , and get the amount refunded to you. . . A perfume made to steal the spotlight from those around you , it comes in a very large 200ml bottle. . . Sources of inspiration and naming . Wild Colt is a fragrance for the confident. Its composition reveals a unique and radiant personality, a spirit that chooses to prove itself. The name of the fragrance is inspired by wildness, as it makes others feel your presence even if you never speak.. . The composition . Its components are expertly woven and have a pure and intense character. Wilde denotes boldness and self-confidence. . Ingredients mixed to create a unique, distinctive scent, most notably:. \"Veterindian , Oud, Frankincense, Davana, Leather.\". . Size: 200ml. Fragrance type: Unisex. the art of applying perfume: . For a more lasting and intense fragrance and to fully enjoy the rich notes of the fragrance, it is best to spray the fragrance directly onto the warmer areas of the skin (neck and wrists). .",
+      "productType": "unisex",
+      "nativePrice": {
+        "amount": 115,
+        "currency": "AED"
+      },
+      "nativeWasPrice": 275,
+      "retailerId": "assaf",
+      "firstSeenAt": "2026-08-05T11:07:47.821Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": "2026-12-03T10:48:49.903Z",
+      "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
+      "retailerSku": "WLDTPL-200-05900",
+      "url": "https://assaf.ae/products/wild-colt-tobacco-200",
+      "rawTitle": "WILD COLT TOBACCO - 200 ML 200 ML",
+      "rawBrand": "Assaf",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/wildcolttobacco.webp?v=1758317537",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "house-direct",
+      "description": ". Wild Colt Tobacco: Feel Like a Leader . Wild Colt Tobacco is more than a tobacco perfume . Put it on and every occasion starts to feel like a battlefield, with you as the one in command, the guy who isn’t afraid of anything. It’s a strange mix, in a good way. You’re refined and you carry authority, a leader without an army, and a few seconds after the first spray you’ve got the whole room looking at you.. . A Trip to a Different World . It opens quietly, with jasmine and neroli. Then the heart comes in with rose and peach, a pretty and slightly surprising middle. The base is rich and a little unexpected: sandalwood, amber and leather. If you’re used to the usual tobacco vanilla sweetness, this isn’t that. It goes drier and more serious, and it doesn’t smell like the tobacco scents you’ve tried before.. . Fragrance Notes . Top: Jasmine and neroli. Heart: Rose and peach. Base: Sandalwood, amber and leather. The way these notes unfold says a lot about the man wearing it. He’s confident, he leads, he doesn’t second-guess himself, and people around him tend to lean in.. How Long Does It Last on Clothes? . A long time. It holds its performance for hours, and it feels like a proper Arabic perfume in both the blend and the mood.. . How to Apply . Spray right after a shower, while your pores are open. It lasts longer that way.. Wrists and behind the ears. Don’t rub, because it breaks the scent down.. Moisturize first. The scent holds on better.. Conclusion . Wild Colt Tobacco is an oriental scent for a confident man with a bit of a leader in him, and the blend feels like a commander taking over the battlefield. If you want the depth of an oud perfume without the usual weight, this is a good alternative. It also works as a unisex perfume for anyone who likes something bold and warm.. Frequently Asked Questions . Who designed Wild Colt Tobacco? Perfumer Christophe Raynaud designed Wild Colt Tobacco, with a blend that’s one of a kind.. Is Wild Colt Tobacco a good gift? Yes. The bottle looks impressive, so Wild Colt Tobacco makes a gift people remember, and it’s a different choice from the usual.. How long does Wild Colt Tobacco last? A long time. Wild Colt Tobacco has the spirit of an Arabic perfume with a rich presence, and it doesn’t lean on the heaviness of a typical oud perfume .. What is Assaf’s Golden Guarantee? At Assaf, we trust that our perfume will stay in your memory, and we put your taste first, so we offer our strongest promise:. “Enjoy the fragrance however you like. If it doesn’t live up to what you hoped for, send it back and get back what you paid within 7 days of receiving it.”. No questions. No hassle. Because our confidence in our quality knows no limits.. .",
+      "productType": "unisex",
+      "nativePrice": {
+        "amount": 119.6,
+        "currency": "AED"
+      },
+      "nativeWasPrice": 399,
+      "retailerId": "assaf",
+      "firstSeenAt": "2026-08-05T11:07:47.821Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": "2026-12-03T10:48:49.903Z",
+      "eligibleForNewBadge": false,
+      "variantId": null
+    },
     {
       "retailerSku": "PKG-FSBS-SF-00098",
       "url": "https://assaf.ae/products/frankel-collection-1",
@@ -73,7 +127,7 @@
       "description": "Irresistible Attraction . LURE RISK was born from an idea centered on the balance between allure and mystery. A fragrance that doesn't seek to be loud or overly complex, but instead relies on a soft, captivating presence that gradually draws closer until it becomes part of its surroundings. From the very beginning of its development, the vision was to create a scent that feels effortlessly appealing and easy to connect with, yet carries a distinctive character that leaves a lasting impression without the need for exaggeration. . Fragrance Composition: . Top Notes: Ginger, Pear . Heart Note: Orange Blossom . Base Notes: Amber, Musk .",
       "productType": null,
       "nativePrice": {
-        "amount": 125,
+        "amount": 135,
         "currency": "AED"
       },
       "nativeWasPrice": 275,
@@ -337,7 +391,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Order your FRANKEL AVENTUS perfume and you can try it for Seven days with Asaf's special guarantee , which allows you to return the bottle if you do not like it, regardless of the quantity used, if necessary , and get the money back. . . Available in larger size due to customer demand.. . The fragrance of the confident man. The bold. A summery fragrance with a magical effect. It does not lose its effect with the passage of time. . FRANKEL AVENTUS is a sophisticated composition with a pure and intense character. It is a masculine fragrance that expresses boldness and self-confidence. . . Sources of inspiration and naming . Frankel is the fragrance of a man who sets the rules and does not break them. Its composition reveals a personality that imposes itself with independence, and the spirit of a man who chooses his own destiny. The name of the fragrance was inspired by the horse Frankel, who participated in 14 races since his birth and, ironically, won them all. . . The composition . Frankel is characterized by its coolness. Its top notes highlight the alluring scent of iris and refreshing lemon, while the heart of the fragrance contains the scent of violet and basil with hints of vetiver to provide you with refreshing scents, then the scent extends to reveal a wonderful harmony enhanced by amber, vanilla, cedarwood and musk . The scent of these rich and powerful scents spreads to leave an intense effect everywhere. . . Warranty and the art of applying perfume: . For a more lasting and intense fragrance and to fully enjoy the rich notes of the fragrance, it is best to spray the perfume directly onto the warmer areas of the skin (neck and wrists). .",
       "productType": "man",
@@ -1552,7 +1606,7 @@
       "description": ". Frankel Aventus Strike . A Presence That Hits Its Mark . In some encounters, it does not take long for an impression to form. A brief entrance, a quick handshake, a passing conversation, and only a few details remain in memory. . Frankel Aventus Strike was created to be one of those details; a clear, refined fragrance that accompanies your presence with confidence and leaves behind an impression that is difficult to overlook. . . Commanding Presence . Frankel Aventus Strike is a fragrance with a clear character and confident presence, created for the man who prefers his presence to be noticed without the need for excess. It carries an elegant, balanced character that works naturally throughout the day and becomes even more distinctive during meetings and special occasions. . Aventus Strike combines confidence and elegance in a way that makes its presence easy to notice and remember, making it a dependable choice for different moments and a fragrance that enhances your presence without overpowering it. . . Why Frankel Aventus Strike? . • Clear and elegant presence without excess. . • Suitable for daily wear, meetings, and special occasions. . • A distinctive fragrance character that is easy to recognize and remember. . • A versatile choice you can rely on at different times. .",
       "productType": null,
       "nativePrice": {
-        "amount": 109,
+        "amount": 129,
         "currency": "AED"
       },
       "nativeWasPrice": 299,
@@ -6088,34 +6142,6 @@
       "variantId": null
     },
     {
-      "retailerSku": "WLD-200-00200",
-      "url": "https://assaf.ae/products/wild-colt-200-ml",
-      "rawTitle": "WILD COLT 200 ML - Best Seller",
-      "rawBrand": "Assaf",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/image_2026-05-07_155413197.png?v=1778158456",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "house-direct",
-      "description": "Welcome back again . Order your Wild Colt perfume and you can try it for Seven days with Asaf's special guarantee , which allows you to return the bottle if you do not like it, regardless of the quantity used if necessary , and get the amount refunded to you. . . A perfume made to steal the spotlight from those around you , it comes in a very large 200ml bottle. . . Sources of inspiration and naming . Wild Colt is a fragrance for the confident. Its composition reveals a unique and radiant personality, a spirit that chooses to prove itself. The name of the fragrance is inspired by wildness, as it makes others feel your presence even if you never speak.. . The composition . Its components are expertly woven and have a pure and intense character. Wilde denotes boldness and self-confidence. . Ingredients mixed to create a unique, distinctive scent, most notably:. \"Veterindian , Oud, Frankincense, Davana, Leather.\". . Size: 200ml. Fragrance type: Unisex. the art of applying perfume: . For a more lasting and intense fragrance and to fully enjoy the rich notes of the fragrance, it is best to spray the fragrance directly onto the warmer areas of the skin (neck and wrists). .",
-      "productType": "unisex",
-      "nativePrice": {
-        "amount": 109,
-        "currency": "AED"
-      },
-      "nativeWasPrice": 275,
-      "retailerId": "assaf",
-      "firstSeenAt": "2026-08-05T11:07:47.821Z",
-      "lastSeenAt": "2026-11-17T12:16:17.685Z",
-      "status": "delisted",
-      "delistedAt": "2026-11-17T16:15:52.577Z",
-      "relistedAt": "2026-11-17T12:16:17.685Z",
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
       "retailerSku": "PKG-ASFP16-ON-10067",
       "url": "https://assaf.ae/products/strike-black-collection",
       "rawTitle": "Strike Black Collection",
@@ -8675,34 +8701,6 @@
         "currency": "AED"
       },
       "nativeWasPrice": 255,
-      "retailerId": "assaf",
-      "firstSeenAt": "2026-08-05T11:07:47.821Z",
-      "lastSeenAt": "2026-10-24T10:39:50.607Z",
-      "status": "delisted",
-      "delistedAt": "2026-10-24T14:21:19.119Z",
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
-      "retailerSku": "WLDTPL-200-05900",
-      "url": "https://assaf.ae/products/wild-colt-tobacco-200",
-      "rawTitle": "WILD COLT TOBACCO - 200 ML 200 ML",
-      "rawBrand": "Assaf",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/wildcolttobacco.webp?v=1758317537",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "house-direct",
-      "description": ". .",
-      "productType": "unisex",
-      "nativePrice": {
-        "amount": 119.6,
-        "currency": "AED"
-      },
-      "nativeWasPrice": 399,
       "retailerId": "assaf",
       "firstSeenAt": "2026-08-05T11:07:47.821Z",
       "lastSeenAt": "2026-10-24T10:39:50.607Z",

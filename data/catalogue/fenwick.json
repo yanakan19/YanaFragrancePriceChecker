@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-03T06:45:41.049Z",
-  "seenAt": "2026-12-03T06:45:41.049Z",
+  "updatedAt": "2026-12-03T10:45:59.110Z",
+  "seenAt": "2026-12-03T10:45:59.110Z",
   "source": "live",
   "listings": [
     {
@@ -8455,7 +8455,7 @@
       "priceGbp": 64,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "The Pure Platinum Parfum 60ml by Coach blends fresh aromatic notes with warm woods to create a clean yet confident fragrance profile. The balanced composition delivers a modern scent that transitions seamlessly from day to evening. A polished fragrance designed to enhance everyday style with understated sophistication..",
       "productType": "Men's Fragrances",
@@ -8478,7 +8478,7 @@
       "priceGbp": 42,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "The Pure Platinum Parfum 40ml by Coach is a modern fragrance that balances aromatic freshness with warm woody depth. Crisp top notes evolve into a smooth, confident composition designed for everyday wear. A contemporary scent designed to bring effortless refinement to a well-curated fragrance collection..",
       "productType": "Men's Fragrances",
@@ -15079,7 +15079,7 @@
       "priceGbp": 310,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "The Meant to Be Seen Extrait de Parfum 100 ml by Nishane unveils rich oud and warm amber layered with saffron and leather. Deeply textured, it embodies confident sophistication..",
       "productType": "Unisex Fragrance",

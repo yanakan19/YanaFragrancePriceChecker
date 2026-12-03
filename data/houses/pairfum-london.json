@@ -1,7 +1,7 @@
 {
   "retailerId": "pairfum-london",
-  "updatedAt": "2026-12-03T06:47:20.485Z",
-  "seenAt": "2026-12-03T06:47:20.485Z",
+  "updatedAt": "2026-12-03T10:48:48.358Z",
+  "seenAt": "2026-12-03T10:48:48.358Z",
   "source": "live",
   "listings": [
     {
@@ -10938,6 +10938,7 @@
       "rating": null,
       "retailerId": "pairfum-london",
       "firstSeenAt": "2026-12-01T19:22:16.699Z",
+      "lastSeenAt": "2026-12-03T06:47:20.485Z",
       "status": "active",
       "delistedAt": null,
       "relistedAt": null,
