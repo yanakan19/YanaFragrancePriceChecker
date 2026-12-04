@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-04T11:15:04.877Z",
-  "seenAt": "2026-12-04T11:15:04.877Z",
+  "updatedAt": "2026-12-04T15:10:43.013Z",
+  "seenAt": "2026-12-04T15:10:43.013Z",
   "source": "live",
   "listings": [
     {
@@ -681,7 +681,7 @@
       "priceGbp": 59.99,
       "wasPriceGbp": 69.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": null,
       "productType": null,

@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-04T11:21:28.420Z",
-  "seenAt": "2026-12-04T11:21:28.420Z",
+  "updatedAt": "2026-12-04T15:17:18.648Z",
+  "seenAt": "2026-12-04T15:17:18.648Z",
   "source": "live",
   "listings": [
     {
@@ -1392,7 +1392,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Our latest scent drops, all in one bundle. The N ew Intense Perfume Mists feature three bold, rich fragrances that last 10 hours.* Cheiroso Cologne Mists are our first-ever scents for guys. Some for him, more for you. Or spritz them all for yourself. .",
       "productType": "bundle-dg",
@@ -2978,7 +2978,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Sand flying around you. An adrenaline rush. Unscripted rhythm. . . Cheiroso 10 Cologne Mist is inspired by the 10 jersey, the visionary playmaker who defines the game. This aromatic gourmand scent taps in with notes of crushed cardamom, Brazilian pineapple, smooth cedarwood. Plus, it's boosted with freshness tech to keep odor in check. Play freely with a fresh and energized scent that lasts for 10 hours.* *Based on the evaluation of a trained panel in a blinded quantitative sensory study. . .",
       "productType": "Fragrance",
