@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-04T07:14:17.462Z",
-  "seenAt": "2026-12-04T07:14:17.462Z",
+  "updatedAt": "2026-12-04T11:15:04.877Z",
+  "seenAt": "2026-12-04T11:15:04.877Z",
   "source": "live",
   "listings": [
     {
@@ -474,7 +474,7 @@
       "priceGbp": 180,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Speed Legends Eau de Parfum from Maison Ex Nihilo celebrates dynamism and contemporary sophistication. This distinctive unisex fragrance offers an expressive approach to luxury perfumery..",
       "productType": "Unisex Fragrance",
@@ -11284,7 +11284,7 @@
       "priceGbp": 70,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Fresh and uplifting, L'Occitane Verveine Eau de Toilette 75ml blends vibrant citrus notes with the invigorating scent of verbena. A light, refreshing fragrance that's perfect for everyday wear..",
       "productType": "Unisex Fragrance",

@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-04T07:14:17.462Z",
-  "seenAt": "2026-12-04T07:14:17.462Z",
+  "updatedAt": "2026-12-04T11:15:04.877Z",
+  "seenAt": "2026-12-04T11:15:04.877Z",
   "source": "live",
   "listings": [
     {
@@ -10985,7 +10985,7 @@
       "priceGbp": 27.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Calvin Klein Truth Eau De Parfum is a warm floral fragrance created for customers who enjoy an elegant, feminine scent. It opens with fresh notes of lemon, bamboo, and bergamot, develops into a balanced heart of lily, white peony, and blackberry, and settles into a smooth base of vanilla, white amber, and musk. Suitable for everyday and special occasions, this fragrance feels rich and confident.. Why customers choose it . Well-suited for cooler weather and evening wear. A great option for both daily wear and special gifts. Designed for customers who prefer fresh, floral, and warm scents.",
       "productType": "Eau de Parfum",

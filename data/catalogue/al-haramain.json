@@ -1,7 +1,7 @@
 {
   "retailerId": "al-haramain",
-  "updatedAt": "2026-12-04T07:14:52.495Z",
-  "seenAt": "2026-12-04T07:14:52.495Z",
+  "updatedAt": "2026-12-04T11:14:59.450Z",
+  "seenAt": "2026-12-04T11:14:59.450Z",
   "source": "live",
   "listings": [
     {
@@ -11560,7 +11560,7 @@
       "priceGbp": 16,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Haramain Oudh Barakah 40gms, comes with a great scent and the perfection of a well balanced bukhoor that will cater for all the needs of the user who wants more than what the ordinary user needs with life.. . Fragrance Notes: Dehnal Oudh, Sandalwood, Saffron & Amber..",
       "productType": "BUKHOOR",
