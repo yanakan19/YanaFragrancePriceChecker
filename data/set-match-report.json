@@ -1222,12 +1222,13 @@
     {
      "id": "set-police-to-be-camouflage-gift-set-75ml-edt-100ml-shower-gel",
      "brand": "Police",
-     "name": "To Be Camouflage Gift Set 75ml EDT + 100ml Shower Gel",
+     "name": "To Be Camouflage Gift Set 75ml Edt + 100ml Shower Gel",
      "concentration": "Eau de Toilette",
      "ean": null,
      "scent": "be camouflage to",
      "signature": "1x100wash|1x75fragrance",
      "shops": [
+      "beaute-boulevard",
       "mybeauty-boutique"
      ]
     }
@@ -1599,38 +1600,6 @@
      "concentration": "Eau de Parfum",
      "ean": null,
      "scent": "courageous",
-     "signature": "1x100body|1x100fragrance",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-0849017015429",
-   "absorbed": [
-    "set-ellen-tracy-dream-florals-pink-daisy-gift-set-100ml-edp-100ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0849017015429",
-     "brand": "Ellen Tracy",
-     "name": "Dream Florals Pink Daisy Gift Set 100ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "0849017015429",
-     "scent": "daisy dream florals pink",
-     "signature": "1x100body|1x100fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-ellen-tracy-dream-florals-pink-daisy-gift-set-100ml-edp-100ml-body-lotion",
-     "brand": "Ellen Tracy",
-     "name": "Dream Florals Pink Daisy Gift Set 100ml Edp + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "daisy dream florals pink",
      "signature": "1x100body|1x100fragrance",
      "shops": [
       "beaute-boulevard"
@@ -3535,6 +3504,38 @@
      "signature": "1x50fragrance|1x7.5fragrance",
      "shops": [
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3386460148054",
+   "absorbed": [
+    "set-mont-blanc-explorer-platinum-gift-set-100ml-edp-100ml-shower-gel-7-5ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3386460148054",
+     "brand": "Montblanc",
+     "name": "Mont Blanc Explorer Platinum Gift Set 100ml EDP + 100ml Shower Gel + 7.5ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "3386460148054",
+     "scent": "blanc explorer mont platinum",
+     "signature": "1x100fragrance|1x100wash|1x7.5fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-mont-blanc-explorer-platinum-gift-set-100ml-edp-100ml-shower-gel-7-5ml-edp",
+     "brand": "Montblanc",
+     "name": "Mont Blanc Explorer Platinum Gift Set 100ml EDP + 100ml Shower Gel + 7.5ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "blanc explorer mont platinum",
+     "signature": "1x100fragrance|1x100wash|1x7.5fragrance",
+     "shops": [
+      "beaute-boulevard"
      ]
     }
    ]
@@ -7819,6 +7820,7 @@
      "scent": "fleur",
      "signature": "1x100body|1x100fragrance",
      "shops": [
+      "beaute-boulevard",
       "mybeauty-boutique"
      ]
     }
