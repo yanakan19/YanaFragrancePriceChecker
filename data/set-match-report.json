@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 402,
+ "folded": 401,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -7548,39 +7548,6 @@
      "signature": "1x200fragrance|1x?other",
      "shops": [
       "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-5060523017904",
-   "absorbed": [
-    "set-ted-baker-tailored-collection-gift-set-2x-15ml-edp-2x-50ml-body-wash"
-   ],
-   "members": [
-    {
-     "id": "set-ean-5060523017904",
-     "brand": "Ted Baker",
-     "name": "Tailored Collection Gift Set 2x 15ml EDP + 2x 50ml Body Wash",
-     "concentration": "Eau de Parfum",
-     "ean": "5060523017904",
-     "scent": "collection tailored",
-     "signature": "2x15fragrance|2x50wash",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-ted-baker-tailored-collection-gift-set-2x-15ml-edp-2x-50ml-body-wash",
-     "brand": "Ted Baker",
-     "name": "Tailored Collection Gift Set 2x 15ml Edp + 2x 50ml Body Wash",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "collection tailored",
-     "signature": "2x15fragrance|2x50wash",
-     "shops": [
-      "beaute-boulevard",
-      "mybeauty-boutique"
      ]
     }
    ]
@@ -16906,6 +16873,38 @@
      "signature": "1x100fragrance|1x50deo",
      "shops": [
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
      ]
     }
    ]
