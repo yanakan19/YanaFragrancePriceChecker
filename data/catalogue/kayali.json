@@ -1,7 +1,7 @@
 {
   "retailerId": "kayali",
-  "updatedAt": "2026-12-04T02:57:14.742Z",
-  "seenAt": "2026-12-04T02:57:14.742Z",
+  "updatedAt": "2026-12-04T07:14:17.462Z",
+  "seenAt": "2026-12-04T07:14:17.462Z",
   "source": "live",
   "listings": [
     {
@@ -3625,7 +3625,7 @@
       "priceGbp": 119,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Oudgasm Rose Oud | 16 Eau de Parfum Intense is a timeless tribute to the most romantic bloom of all, the rose. Drenched in opulence, this sensual fragrance opens with a flirtatious sparkle of pear before revealing a heart of radiant, rebellious Rose Damascena. At the base, oud smolders in mystery, leaving an unforgettable scent trail..",
       "productType": "Fragrances",

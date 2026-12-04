@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-04T03:03:43.966Z",
-  "seenAt": "2026-12-04T03:03:43.966Z",
+  "updatedAt": "2026-12-04T07:21:01.105Z",
+  "seenAt": "2026-12-04T07:21:01.105Z",
   "source": "live",
   "listings": [
     {
@@ -68,7 +68,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Introducing Anwan, a captivating perfume that ignites the senses. Its top notes of lavandin and apple create a fresh and invigorating opening. The middle notes of caramel and tuberose add a hint of sweetness and floral allure. Finally, the base notes of vanilla and musky provide a warm and sensual embrace. Anwan is a fragrance that embodies elegance and leaves a lasting impression..",
       "productType": null,
@@ -2309,7 +2309,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Timeless elegance meets quiet power. Royal Oak I opens with bergamot, cardamom, and pink peppercorn, transitions through amber and violet, and settles into a sophisticated base of sandalwood and tonka. .",
       "productType": null,
@@ -3281,7 +3281,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Built around its floral woody leather character, Kayaan Classic reveals a fresh, elegant and refined signature designed to leave a lasting impression..",
       "productType": null,
