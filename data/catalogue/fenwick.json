@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-04T15:10:43.013Z",
-  "seenAt": "2026-12-04T15:10:43.013Z",
+  "updatedAt": "2026-12-04T19:21:52.071Z",
+  "seenAt": "2026-12-04T19:21:52.071Z",
   "source": "live",
   "listings": [
     {
@@ -26809,7 +26809,7 @@
       "priceGbp": 58,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The Miss Dior Eau de Parfum Roller-Pearl 20ml by Dior offers a convenient way to enjoy the house's iconic floral fragrance wherever you go. The portable rollerball format allows for precise application, revealing elegant notes inspired by blooming flowers and refined femininity. A luxurious addition to any fragrance collection..",
       "productType": "Women's Fragrances",
@@ -28787,7 +28787,7 @@
       "priceGbp": 244,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "LYS 41 is an overwhelming white floral – a blend of jasmine, tuberose absolute, and lily, bewitching in its noble, warm, and sunny approach – yet treacherous once caught in its web of noble woods, vanilla Madagascar, and musks..",
       "productType": "Women's Fragrances",

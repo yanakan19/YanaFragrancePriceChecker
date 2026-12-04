@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-04T15:10:46.579Z",
-  "seenAt": "2026-12-04T15:10:46.579Z",
+  "updatedAt": "2026-12-04T19:21:17.821Z",
+  "seenAt": "2026-12-04T19:21:17.821Z",
   "source": "live",
   "listings": [
     {
@@ -7393,9 +7393,9 @@
       "rawTitle": "Anew Power Protinol™ Gift Set",
       "rawBrand": "Anew",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0327/1498/1421/files/prod_1241764_1.jpg?v=1793182957",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0327/1498/1421/files/07.12Anew-Translated-ENG-R28-Tile-620x620-1241764.jpg?v=1796399795",
       "priceGbp": 35,
-      "wasPriceGbp": 55,
+      "wasPriceGbp": 70,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",
@@ -30673,7 +30673,7 @@
       "priceGbp": 5.5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": null,
       "productType": "FRAGRANCE",

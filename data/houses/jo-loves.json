@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-04T15:17:21.419Z",
-  "seenAt": "2026-12-04T15:17:21.419Z",
+  "updatedAt": "2026-12-04T19:28:01.758Z",
+  "seenAt": "2026-12-04T19:28:01.758Z",
   "source": "live",
   "listings": [
     {
@@ -3188,7 +3188,7 @@
       "priceGbp": 35,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Refill your Fragrance Paintbrush™ with the No.42 The Flower Shop Refill Set, featuring 3x7ml fragrance cartridges that capture the enchanting scent of a flower shop, with notes of green stems, peonies, muguet, iris, and white musk, evoking memories of early mornings spent surrounded by the fresh, vibrant blooms.",
       "productType": null,

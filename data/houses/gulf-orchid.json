@@ -1,9 +1,35 @@
 {
   "retailerId": "gulf-orchid",
-  "updatedAt": "2026-12-04T15:12:16.852Z",
-  "seenAt": "2026-12-04T15:12:16.852Z",
+  "updatedAt": "2026-12-04T19:22:54.483Z",
+  "seenAt": "2026-12-04T19:22:54.483Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "15874581364896-Default Title",
+      "url": "https://shop-gulforchid.com/products/kensington",
+      "rawTitle": "KENSINGTON",
+      "rawBrand": "Gulf Orchid",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0491/3591/1072/files/Kensington_Gulf_Orchid_Perfume_White_Background_Bottle.webp?v=1795089807",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "Kensington – Winter in the royal borough. . Black pepper and cardamom open it dry and spiced. Tobacco and orris settle through the middle, soft and a little smoky, before amber, balsam and sandalwood warm everything underneath. Patchouli keeps it dark.. Warm enough that people lean in. They'll ask what it is. .",
+      "productType": "Perfumes",
+      "nativePrice": {
+        "amount": 41.66,
+        "currency": "AED"
+      },
+      "retailerId": "gulf-orchid",
+      "firstSeenAt": "2026-12-04T19:22:54.483Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "203101",
       "url": "https://shop-gulforchid.com/products/royal-rose-perfume-mist",
@@ -1044,7 +1070,7 @@
       "description": "The Signature Duo — the two everyone asks about. . . Two sides of the same house. Vanilla Voyage is warmth you can wear every day: sweet, buttery, creamy, the one that makes people stop and ask. Belgravia is the other half, cool and composed, white facades and quiet grandeur, elegance that never needed to prove itself.. One for closeness, one for presence. Together, a signature for any room you walk into.. Comes with our Musk Tahara Vanilla oil, free with every duo.. . Includes . Vanilla Voyage 100ml Eau de Parfum . Belgravia 100ml Eau de Parfum . Musk Tahara Vanilla oil — free gift. . Vanilla Voyage 100ml Eau de Parfum . Sweet, buttery vanilla with milk, honey and caramel warmth. . Belgravia 100ml Eau de Parfum . Family: Citrusy Woody Musk. Top Notes: Bergamot, Blackcurrant, Lemon. Heart Notes: Lily of the Valley, Freesia, Sandalwood, Caramel. Base Notes: Vetiver, Cedarwood, Moss, Musk.",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 91.1,
+        "amount": 91.09,
         "currency": "AED"
       },
       "nativeWasPrice": 116.65,
@@ -1233,7 +1259,7 @@
       "description": "Clean, comforting, and quietly addictive, Mysterious Tahara is all about the beauty of soft musk. Gentle yet memorable, it leaves behind a fresh, silky scent that feels pure, elegant, and effortlessly luxurious from morning until night.. Pure softness, made unforgettable.. Gift Set Includes:. 60ml Eau de Parfum. 12ml Perfume Oil. 250ml Body Mist.",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 40.72,
+        "amount": 40.71,
         "currency": "AED"
       },
       "nativeWasPrice": 51.1,
@@ -1260,7 +1286,7 @@
       "description": "As light as a cloud and as sweet as your favorite fairground treat, Cotton Candy is playful, comforting, and impossible to forget. Fluffy cotton candy melts into delicate florals before soft musk, creamy milk, and rich caramel leave behind a dreamy, powdery trail that feels irresistibly soft.. A little sweetness, carried in every breeze.. Gift Set Includes:. 60ml Eau de Parfum. 12ml Perfume Oil. 250ml Body Mist .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 40.72,
+        "amount": 40.71,
         "currency": "AED"
       },
       "nativeWasPrice": 51.1,
@@ -1287,7 +1313,7 @@
       "description": "Like golden vanilla wrapped in soft musk and delicate rose, Angel Musk is a fragrance that feels warm, luxurious, and effortlessly elegant. Sweet dry fruits and aromatic davana open with a gentle sparkle before unfolding into creamy sandalwood and velvety rose. The comforting blend of tonka bean, vanilla, and musk lingers beautifully on the skin, creating a scent that's both cozy and captivating.. A fragrance that surrounds you in pure elegance.. Gift Set Includes:. 60ml Eau de Parfum. 12ml Perfume Oil. 250ml Body Mist.",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 40.72,
+        "amount": 40.71,
         "currency": "AED"
       },
       "nativeWasPrice": 51.1,
@@ -1341,7 +1367,7 @@
       "description": "Like a drizzle of warm caramel over melting chocolate, Toffee is pure indulgence—rich, creamy, and irresistibly comforting. Fruity chocolate melts into smooth milk and caramel before soft musk, vanilla, and warm amber create a deliciously cozy finish you'll want to wear every day.. A fragrance so soft, it feels like a warm hug.. Gift Set Includes:. 60ml Eau de Parfum. 12ml Perfume Oil. 250ml Body Mist.",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 40.72,
+        "amount": 40.71,
         "currency": "AED"
       },
       "nativeWasPrice": 51.1,
@@ -1368,7 +1394,7 @@
       "description": "Rich, creamy, and delightfully comforting, Pistachio wraps the irresistible aroma of roasted pistachios and warm milk in soft musk and smooth vanilla. Creamy sandalwood and delicate rose add elegance, creating a fragrance that's both indulgent and sophisticated.. A creamy delight you'll never want to leave behind.. Gift Set Includes:. 60ml Eau de Parfum. 12ml Perfume Oil. 250ml Body Mist.",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 40.72,
+        "amount": 40.71,
         "currency": "AED"
       },
       "nativeWasPrice": 51.1,
@@ -1395,7 +1421,7 @@
       "description": "Like a tropical escape captured in a bottle, Piña Colada blends juicy pineapple, creamy coconut, and sparkling mandarin into a refreshing burst of sunshine. Soft florals bloom at the heart before smooth vanilla and sensual musk create a warm, lingering finish that feels like endless summer.. A tropical paradise with every spray.. Gift Set Includes:. 60ml Eau de Parfum. 12ml Perfume Oil. 250ml Body Mist.",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 40.72,
+        "amount": 40.71,
         "currency": "AED"
       },
       "nativeWasPrice": 51.1,
@@ -2589,7 +2615,7 @@
         "amount": 94.98,
         "currency": "AED"
       },
-      "nativeWasPrice": 127.76,
+      "nativeWasPrice": 127.75,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -2613,7 +2639,7 @@
       "description": "Step into full winter mode with the Masculine Winter bundle — three powerhouse scents in one epic deal . Featuring Faris Al Arab , Exotic Oud , and Throne Eclipse , this set delivers bold, long-lasting, and luxurious fragrances that hit different in the cold. . What is here with in this winter? . Faris Al Arab eau de parfum . Exotic Oud eau de parfum . Throne Eclipse eau de parfum . Why pick one when you can have all three? Perfect for cold days, cozy nights, nights out, or anytime you want to leave a lasting impression.. Three scents. One bundle. Maximum winter energy. Big vibes. Best value. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 98.46,
+        "amount": 98.45,
         "currency": "AED"
       },
       "nativeWasPrice": 141.64,
@@ -3092,7 +3118,7 @@
       "description": "🍬 Tutti Fruity Collection – A candy shop of scents in one set. Four playful perfumes — creamy, fruity, and oh-so addictive. From strawberry marshmallow clouds to tropical banana splits, silky coconut caramel, and rich vanilla indulgence, each fragrance is a sweet escape in a spritz.. Collect them, gift them, or switch them up to match your mood — because life’s better with a little extra sweetness. 💕 . 1. MARSHMALLOW . Family: Gourmand . Top Notes: Strawberry, Raspberry, Lemon . Heart Notes: Ambroxan, Orange Blossom, Whipped Cream . Base Notes: Musk, Marshmallow, Vanilla . 2. NAUGHTY VANILLA . Family: Gourmand . Top Notes: Almond, Honey, Bergamot . Heart Notes: Orange Blossom, Pistachio, Ice Cream . Base Notes: Vanilla, Amber, Tonka Bean . 3. COCO BLANCO . Family: Gourmand . Top Notes: Buttery, Coconut, Caramel . Heart Notes: Tonka, Honey, Jasmine . Base Notes: Musk, Vanilla, Ambery . 4. BANANA SPLIT . Family: Fruity Gourmand . Top Notes: Banana, Peach, Orange, Pineapple . Heart Notes: Lily of the Valley, Jasmine, Milk . Base Notes: Musk, Vanilla, Sandalwood, Caramel .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 118.04,
+        "amount": 118.03,
         "currency": "AED"
       },
       "nativeWasPrice": 138.86,
@@ -4248,7 +4274,7 @@
         "amount": 150.39,
         "currency": "AED"
       },
-      "nativeWasPrice": 158.31,
+      "nativeWasPrice": 158.3,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
       "status": "active",
@@ -6945,8 +6971,9 @@
       "nativeWasPrice": 40.27,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-08-05T11:07:50.051Z",
-      "status": "active",
-      "delistedAt": null,
+      "lastSeenAt": "2026-12-04T15:12:16.852Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-04T19:22:54.483Z",
       "relistedAt": null,
       "eligibleForNewBadge": false,
       "variantId": null

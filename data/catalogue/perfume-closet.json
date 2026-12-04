@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-closet",
-  "updatedAt": "2026-12-04T15:10:46.579Z",
-  "seenAt": "2026-12-04T15:10:46.579Z",
+  "updatedAt": "2026-12-04T19:21:17.821Z",
+  "seenAt": "2026-12-04T19:21:17.821Z",
   "source": "live",
   "listings": [
     {
@@ -911,7 +911,7 @@
       "priceGbp": 14.99,
       "wasPriceGbp": 24.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "In Reef 33, high craftsman ship meets the spirit of imagination. The fragrance opens it's horizon with the glow of saffron, gently caressing the senses, whilst rosemary soon harmonises to create a stunning balance of sophistication. As the scent settles, Oud reveals itself with prestige and warmth, granting the blend unmatched depth and long lasting longevity. It is your personal signature, expressing your refined taste and majestic presence.. Reef 33 is not just a fragrance, It is a feeling, a presence. A story told without words..",
       "productType": null,

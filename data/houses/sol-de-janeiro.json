@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-04T15:17:18.648Z",
-  "seenAt": "2026-12-04T15:17:18.648Z",
+  "updatedAt": "2026-12-04T19:27:58.808Z",
+  "seenAt": "2026-12-04T19:27:58.808Z",
   "source": "live",
   "listings": [
     {
@@ -742,7 +742,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": null,
       "productType": "Passport Reward-dg",
