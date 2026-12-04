@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-03T22:46:12.383Z",
-  "seenAt": "2026-12-03T22:46:12.383Z",
+  "updatedAt": "2026-12-04T02:57:14.742Z",
+  "seenAt": "2026-12-04T02:57:14.742Z",
   "source": "live",
   "listings": [
     {
@@ -566,7 +566,7 @@
       "priceGbp": 29.99,
       "wasPriceGbp": 39.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Kaaf noir Ahmed al Maghribi 100ml extrait de Parfum offers a sophisticated olfactory experience with top notes of Blood Orange and Sicilian Lemon, providing a vibrant introduction. The heart reveals a blend of Lavender and Geranium, fostering a calming effect. With a base of Vetiver and Cedarwood, it delivers lasting depth and warmth, suitable for discerning users seeking elegance in fragrance. .",
       "productType": null,

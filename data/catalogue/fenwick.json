@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-03T22:46:12.383Z",
-  "seenAt": "2026-12-03T22:46:12.383Z",
+  "updatedAt": "2026-12-04T02:57:14.742Z",
+  "seenAt": "2026-12-04T02:57:14.742Z",
   "source": "live",
   "listings": [
     {
@@ -24207,8 +24207,8 @@
       "rawBrand": "Tom Ford",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A865957_000_001.jpg?v=1776173225",
-      "priceGbp": 320,
-      "wasPriceGbp": null,
+      "priceGbp": 256,
+      "wasPriceGbp": 320,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",
