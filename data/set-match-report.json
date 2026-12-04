@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 402,
+ "folded": 401,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -6130,38 +6130,6 @@
      "concentration": "Eau de Toilette",
      "ean": null,
      "scent": "blue polo",
-     "signature": "1x125fragrance|1x15fragrance",
-     "shops": [
-      "the-beauty-store-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3660732601424",
-   "absorbed": [
-    "set-ralph-lauren-polo-red-gift-set-edt-125ml-edt-15ml"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3660732601424",
-     "brand": "Ralph Lauren",
-     "name": "Polo Red Gift Set 125ml EDT + 15ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "3660732601424",
-     "scent": "polo red",
-     "signature": "1x125fragrance|1x15fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-ralph-lauren-polo-red-gift-set-edt-125ml-edt-15ml",
-     "brand": "Ralph Lauren",
-     "name": "Polo Red Gift Set EDT 125ml + EDT 15ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "polo red",
      "signature": "1x125fragrance|1x15fragrance",
      "shops": [
       "the-beauty-store-uk"
@@ -14245,7 +14213,7 @@
   },
   {
    "reasons": [
-    "price spread 1.80 is over 1.5"
+    "price spread 1.62 is over 1.5"
    ],
    "members": [
     {
