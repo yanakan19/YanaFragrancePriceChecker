@@ -560,38 +560,6 @@
    ]
   },
   {
-   "canonical": "set-ean-0085715676641",
-   "absorbed": [
-    "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0085715676641",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": "0085715676641",
-     "scent": "s",
-     "signature": "4x18travel",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "s",
-     "signature": "4x18travel",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-0085715809964",
    "absorbed": [
     "set-dunhill-driven-blue-gift-set-100ml-edt-15ml-edt-90ml-shower-gel"
@@ -1666,6 +1634,38 @@
      "ean": null,
      "scent": "courageous",
      "signature": "1x100body|1x100fragrance",
+     "shops": [
+      "beaute-boulevard"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0849017015566",
+   "absorbed": [
+    "set-ford-legacy-gift-set-20ml-cougar-edt-20ml-gran-torino-edt-20ml-falcon-edt-20ml-thunderbird-edt"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0849017015566",
+     "brand": "Mustang",
+     "name": "Ford Legacy Gift Set 20ml Cougar EDT + 20ml Gran Torino EDT + 20ml Falcon EDT + 20ml Thunderbird EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "0849017015566",
+     "scent": "cougar falcon ford gran legacy thunderbird torino",
+     "signature": "4x20fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-ford-legacy-gift-set-20ml-cougar-edt-20ml-gran-torino-edt-20ml-falcon-edt-20ml-thunderbird-edt",
+     "brand": "Mustang",
+     "name": "Ford Legacy Gift Set 20ml Cougar Edt + 20ml Gran Torino Edt + 20ml Falcon Edt + 20ml Thunderbird Edt",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "cougar falcon ford gran legacy thunderbird torino",
+     "signature": "4x20fragrance",
      "shops": [
       "beaute-boulevard"
      ]
@@ -12180,37 +12180,6 @@
   },
   {
    "reasons": [
-    "price spread 2.00 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-abercrombie-fitch-first-instinct-blue-for-her-gift-set-100ml-edp-15ml-edp-200ml-body-lotion",
-     "brand": "Abercrombie & Fitch",
-     "name": "First Instinct Blue for Her Gift Set 100ml EDP + 15ml EDP + 200ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "blue first instinct",
-     "signature": "1x100fragrance|1x15fragrance|1x200body",
-     "shops": [
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-ean-0085715167323",
-     "brand": "Abercrombie & Fitch",
-     "name": "First Instinct Blue for Her Gift Set 100ml EDP + 15ml EDP + 200ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "0085715167323",
-     "scent": "blue first instinct",
-     "signature": "1x100fragrance|1x15fragrance|1x200body",
-     "shops": [
-      "perfume-click"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "price spread 2.01 is over 1.5"
    ],
    "members": [
@@ -13575,6 +13544,37 @@
   },
   {
    "reasons": [
+    "price spread 1.63 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0085715676641",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": "0085715676641",
+     "scent": "s",
+     "signature": "4x18travel",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "s",
+     "signature": "4x18travel",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "two different barcodes: 85715676726, 85715676733",
     "a shop lists more than one: p-eleven, perfume-click"
    ],
@@ -14041,37 +14041,6 @@
      "ean": null,
      "scent": "blue red white",
      "signature": "3x30fragrance",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.97 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0849017015566",
-     "brand": "Mustang",
-     "name": "Ford Legacy Gift Set 20ml Cougar EDT + 20ml Gran Torino EDT + 20ml Falcon EDT + 20ml Thunderbird EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "0849017015566",
-     "scent": "cougar falcon ford gran legacy thunderbird torino",
-     "signature": "4x20fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-ford-legacy-gift-set-20ml-cougar-edt-20ml-gran-torino-edt-20ml-falcon-edt-20ml-thunderbird-edt",
-     "brand": "Mustang",
-     "name": "Ford Legacy Gift Set 20ml Cougar Edt + 20ml Gran Torino Edt + 20ml Falcon Edt + 20ml Thunderbird Edt",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "cougar falcon ford gran legacy thunderbird torino",
-     "signature": "4x20fragrance",
      "shops": [
       "beaute-boulevard"
      ]
@@ -15687,7 +15656,7 @@
   },
   {
    "reasons": [
-    "price spread 1.70 is over 1.5"
+    "price spread 1.57 is over 1.5"
    ],
    "members": [
     {
