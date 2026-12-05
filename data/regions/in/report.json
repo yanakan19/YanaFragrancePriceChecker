@@ -1,31 +1,31 @@
 {
   "region": "IN",
   "currency": "INR",
-  "builtAt": "2026-12-03T21:31:25.867Z",
+  "builtAt": "2026-12-05T03:26:02.198Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /in/ pages are built from these files at deploy time.",
   "shopsWired": 21,
   "shopsEnabled": 18,
-  "shopsPriced": 18,
-  "crawlMinutes": 55.31,
-  "harvestRanAt": "2026-12-03T20:36:06.392Z",
-  "listingsPriced": 34434,
-  "listingsKept": 23099,
+  "shopsPriced": 17,
+  "crawlMinutes": 55.03,
+  "harvestRanAt": "2026-12-05T02:31:00.130Z",
+  "listingsPriced": 33275,
+  "listingsKept": 21998,
   "staleAfterDays": 7,
-  "products": 19443,
-  "productsWithTwoOrMoreShops": 3745,
+  "products": 19339,
+  "productsWithTwoOrMoreShops": 3734,
   "shareWithTwoOrMoreShops": 0.193,
-  "productsWithTwoOrMoreIndependentShops": 3745,
+  "productsWithTwoOrMoreIndependentShops": 3734,
   "shareWithTwoOrMoreIndependentShops": 0.193,
   "productsWithThreeOrMoreShops": 1313,
   "medianPriceGap": 0.222,
   "listingBarcodeShare": 0.012,
-  "productsMatchingUkByBarcode": 137,
+  "productsMatchingUkByBarcode": 135,
   "shops": [
     {
       "id": "aar-fragrances",
       "products": 2325,
-      "shared": 1540
+      "shared": 1538
     },
     {
       "id": "all-arabic",
@@ -39,13 +39,13 @@
     },
     {
       "id": "fridaycharm",
-      "products": 5824,
-      "shared": 2131
+      "products": 5759,
+      "shared": 2125
     },
     {
       "id": "maison-des-parfums-in",
       "products": 1453,
-      "shared": 528
+      "shared": 527
     },
     {
       "id": "naso-profumi",
@@ -54,18 +54,18 @@
     },
     {
       "id": "nykaa",
-      "products": 2282,
-      "shared": 390
+      "products": 2229,
+      "shared": 383
     },
     {
       "id": "perfume-network",
       "products": 1898,
-      "shared": 856
+      "shared": 855
     },
     {
       "id": "perfume-palace",
-      "products": 6734,
-      "shared": 2379
+      "products": 6736,
+      "shared": 2377
     },
     {
       "id": "scentido",
@@ -75,7 +75,7 @@
     {
       "id": "scentira",
       "products": 2473,
-      "shared": 817
+      "shared": 813
     },
     {
       "id": "scentopia",
@@ -98,11 +98,11 @@
       "shared": 5
     }
   ],
-  "productsShown": 18827,
-  "productsWithUkPhoto": 2949,
-  "productsWithUkPhotoByBarcode": 121,
-  "productsWithUkPhotoByName": 2828,
-  "listingsWithReference": 14908,
+  "productsShown": 18721,
+  "productsWithUkPhoto": 2930,
+  "productsWithUkPhotoByBarcode": 119,
+  "productsWithUkPhotoByName": 2811,
+  "listingsWithReference": 14849,
   "offersWithCorroboratedReference": 3039,
   "deals": 1086,
   "shareWithUkPhoto": 0.157,
