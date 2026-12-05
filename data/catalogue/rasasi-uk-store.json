@@ -1,7 +1,7 @@
 {
   "retailerId": "rasasi-uk-store",
-  "updatedAt": "2026-12-05T18:18:57.026Z",
-  "seenAt": "2026-12-05T18:18:57.026Z",
+  "updatedAt": "2026-12-05T22:11:13.868Z",
+  "seenAt": "2026-12-05T22:11:13.868Z",
   "source": "live",
   "listings": [
     {
@@ -300,7 +300,7 @@
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/Shuhrah_Avenoir.png?v=1783415097",
       "description": "A 2025 release in the Shuhrah collection for him, in a silver-foiled 90ml flacon. Darkly magnetic and addictively indulgent — a tropically vivid opening of guava, mango and neroli falling into smoky woods, warm spice and melted-chocolate richness, then a resinous woody drydown. A midnight signature for the night's leading man.",
-      "priceGbp": 29.99,
+      "priceGbp": 24.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,

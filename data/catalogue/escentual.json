@@ -1,7 +1,7 @@
 {
   "retailerId": "escentual",
-  "updatedAt": "2026-12-05T18:18:57.026Z",
-  "seenAt": "2026-12-05T18:18:57.026Z",
+  "updatedAt": "2026-12-05T22:11:13.868Z",
+  "seenAt": "2026-12-05T22:11:13.868Z",
   "source": "live",
   "listings": [
     {
@@ -97784,8 +97784,8 @@
       "rawBrand": "GUERLAIN",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/guerlain_ombres_g_eyeshadow_quad_6g_360_-_mystic_peacock.png?v=1729190301",
-      "priceGbp": 42.25,
-      "wasPriceGbp": 65,
+      "priceGbp": 65,
+      "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",
@@ -173592,8 +173592,8 @@
       "rawBrand": "GIVENCHY",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/GivenchyAngeouDemoneaudeParfumSpary30ml.png?v=1729190169",
-      "priceGbp": 100.85,
-      "wasPriceGbp": 139,
+      "priceGbp": 139,
+      "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",
