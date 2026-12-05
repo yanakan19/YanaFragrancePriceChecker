@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 402,
+ "folded": 400,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -6556,38 +6556,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3760022735379",
-   "absorbed": [
-    "set-juliette-has-a-gun-not-a-perfume-gift-set-100ml-edp-7-5ml-edp-30ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3760022735379",
-     "brand": "Juliette Has a Gun",
-     "name": "Not a Perfume Gift Set 100ml EDP + 7.5ml EDP + 30ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "3760022735379",
-     "scent": "not",
-     "signature": "1x100fragrance|1x30body|1x7.5fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-juliette-has-a-gun-not-a-perfume-gift-set-100ml-edp-7-5ml-edp-30ml-body-lotion",
-     "brand": "Juliette Has a Gun",
-     "name": "Not a Perfume Gift Set 100ml EDP + 7.5ml EDP + 30ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "not",
-     "signature": "1x100fragrance|1x30body|1x7.5fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3760269840102",
    "absorbed": [
     "set-lolita-lempicka-green-lover-gift-set-7-5ml-eau-de-parfum-spray-body-lotion-50ml"
@@ -11061,39 +11029,6 @@
      "shops": [
       "beaute-boulevard",
       "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-8435415112925",
-   "absorbed": [
-    "set-jean-paul-gaultier-le-male-gift-set-75ml-edt-75ml-all-over-shower-gel-christmas-edition"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8435415112925",
-     "brand": "Jean Paul Gaultier",
-     "name": "Le Male Gift Set 75ml EDT + 75ml All Over Shower Gel (Christmas Edition)",
-     "concentration": "Eau de Toilette",
-     "ean": "8435415112925",
-     "scent": "all christmas edition le male over",
-     "signature": "1x75fragrance|1x75wash",
-     "shops": [
-      "perfume-click",
-      "perfumeuk"
-     ]
-    },
-    {
-     "id": "set-jean-paul-gaultier-le-male-gift-set-75ml-edt-75ml-all-over-shower-gel-christmas-edition",
-     "brand": "Jean Paul Gaultier",
-     "name": "Le Male Gift Set 75ml EDT + 75ml All Over Shower Gel (Christmas Edition)",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "all christmas edition le male over",
-     "signature": "1x75fragrance|1x75wash",
-     "shops": [
-      "mybeauty-boutique"
      ]
     }
    ]

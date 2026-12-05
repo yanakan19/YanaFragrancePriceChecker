@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrance-click",
-  "updatedAt": "2026-12-05T02:38:53.034Z",
-  "seenAt": "2026-12-05T02:38:53.034Z",
+  "updatedAt": "2026-12-05T10:39:51.456Z",
+  "seenAt": "2026-12-05T10:39:51.456Z",
   "source": "live",
   "listings": [
     {
@@ -13601,28 +13601,6 @@
       "variantId": null
     },
     {
-      "retailerSku": "3614273790840",
-      "url": "https://www.awin1.com/pclick.php?p=44089042317&a=3026001&m=124166",
-      "merchantUrl": "https://www.fragranceclick.co.uk/valentino-donna-born-in-roma-intense-100ml-eau-de-parfum.html",
-      "rawTitle": "Valentino Donna Born in Roma Intense 100ml Eau de Parfum",
-      "rawBrand": "Valentino",
-      "ean": "3614273790840",
-      "imageUrl": "https://www.fragranceclick.co.uk/media/catalog/product/1/4/1400.jpg",
-      "priceGbp": 95.95,
-      "wasPriceGbp": 155,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "awin-feed",
-      "description": "There's a elegant quality to Valentino Donna Born in Roma Intense that makes it worth considering. An elegant fragrance that combines fresh floral notes with a warm, sophisticated base, wrapped up in a 100ml bottle.You'll catch Bergamot, Citrus straight away before Jasmine, Rose emerge in the heart. It finishes with Vanilla, Musk, which is where the fragrance really finds its character and sticks around.At 100ml, there's enough here to last through consistent wear without needing to restock every few weeks. The eau de parfum concentration means it projects well without being overwhelming in close quarters.Notes:Top: Bergamot, Citrus, Fresh floralsHeart: Jasmine, Rose, Floral bouquetBase: Vanilla, Musk, Woody notes",
-      "retailerId": "fragrance-click",
-      "firstSeenAt": "2026-08-04T07:59:20.292Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
       "retailerSku": "3614273672412",
       "url": "https://www.awin1.com/pclick.php?p=46474317994&a=3026001&m=124166",
       "merchantUrl": "https://www.fragranceclick.co.uk/valentino-uomo-born-in-roma-coral-fantasy-100ml-eau-de-toilette.html",
@@ -19076,6 +19054,29 @@
       "delistedAt": null,
       "relistedAt": null,
       "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "3614273790840",
+      "url": "https://www.awin1.com/pclick.php?p=44089042317&a=3026001&m=124166",
+      "merchantUrl": "https://www.fragranceclick.co.uk/valentino-donna-born-in-roma-intense-100ml-eau-de-parfum.html",
+      "rawTitle": "Valentino Donna Born in Roma Intense 100ml Eau de Parfum",
+      "rawBrand": "Valentino",
+      "ean": "3614273790840",
+      "imageUrl": "https://www.fragranceclick.co.uk/media/catalog/product/1/4/1400.jpg",
+      "priceGbp": 95.95,
+      "wasPriceGbp": 155,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "awin-feed",
+      "description": "There's a elegant quality to Valentino Donna Born in Roma Intense that makes it worth considering. An elegant fragrance that combines fresh floral notes with a warm, sophisticated base, wrapped up in a 100ml bottle.You'll catch Bergamot, Citrus straight away before Jasmine, Rose emerge in the heart. It finishes with Vanilla, Musk, which is where the fragrance really finds its character and sticks around.At 100ml, there's enough here to last through consistent wear without needing to restock every few weeks. The eau de parfum concentration means it projects well without being overwhelming in close quarters.Notes:Top: Bergamot, Citrus, Fresh floralsHeart: Jasmine, Rose, Floral bouquetBase: Vanilla, Musk, Woody notes",
+      "retailerId": "fragrance-click",
+      "firstSeenAt": "2026-08-04T07:59:20.292Z",
+      "lastSeenAt": "2026-12-05T02:38:53.034Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-05T10:39:51.456Z",
+      "relistedAt": null,
+      "eligibleForNewBadge": false,
       "variantId": null
     },
     {
