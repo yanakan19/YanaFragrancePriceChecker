@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-05T02:44:53.964Z",
-  "seenAt": "2026-12-05T02:44:53.964Z",
+  "updatedAt": "2026-12-05T06:44:25.132Z",
+  "seenAt": "2026-12-05T06:44:25.132Z",
   "source": "live",
   "listings": [
     {
@@ -6385,7 +6385,7 @@
       "priceGbp": 123.25,
       "wasPriceGbp": 145,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "An ambery-musky fragrance that captures the essence of St. Moritz. A luminous and enveloping winter-inspired scent that invites you to embark on a journey and soak in the beauty of a winter's day.",
       "productType": "Men's Fragrances",
@@ -16275,7 +16275,7 @@
       "priceGbp": 210,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": ". Tabac Rose Eau De Parfum features Turkish rose absolute combined with a honey praline accord, resulting in a fragrance that is both smooth and strong. Its base notes include tobacco from the Balkans, labdanum from Spain, and patchouli from Indonesia, which contribute to the perfume’s depth and richness.. .",
       "productType": "Unisex Fragrance",
@@ -28626,7 +28626,7 @@
       "priceGbp": 220,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Trench Eau de Parfum captures effortless elegance with a refined blend of fresh and sophisticated notes. A timeless fragrance inspired by one of Yves Saint Laurent's most iconic designs..",
       "productType": "Women's Fragrances",

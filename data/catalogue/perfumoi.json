@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-05T02:44:53.964Z",
-  "seenAt": "2026-12-05T02:44:53.964Z",
+  "updatedAt": "2026-12-05T06:44:25.132Z",
+  "seenAt": "2026-12-05T06:44:25.132Z",
   "source": "live",
   "listings": [
     {
@@ -5304,7 +5304,7 @@
       "priceGbp": 21.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Joop! Femme Eau De Toilette Spray is a warm fragrance created for customers who enjoy a confident scent. It opens with a distinctive first impression, develops into a balanced heart, and settles into a smooth lasting base. Suitable for evening wear and cooler weather, this fragrance is a strong choice for anyone looking for an elegant and rich aroma.. Why customers choose it . Well-suited for cooler weather and formal occasions. A great option for evening wear and special occasions. Designed for customers who prefer warm and expressive scents.",
       "productType": "Eau de Toilette",
