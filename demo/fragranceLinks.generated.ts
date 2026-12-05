@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-04T04:22:34.560Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-05T12:10:17.644Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -2445,7 +2445,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "calvinklein|escapeformen": ["Calvin-Klein/Escape-for-Men-272",""],
   "calvinklein|escapeformen|edt": ["Calvin-Klein/Escape-for-Men-272",""],
   "calvinklein|escape|edp": ["Calvin-Klein/Escape-271",""],
-  "calvinklein|escape|edt": ["-",""],
+  "calvinklein|escape|edt": ["Calvin-Klein/Escape-271",""],
   "calvinklein|eternity": ["Calvin-Klein/Eternity-257",""],
   "calvinklein|eternityaquaformen": ["Calvin-Klein/Eternity-Aqua-for-Men-8098",""],
   "calvinklein|eternityaquaformen|edt": ["Calvin-Klein/Eternity-Aqua-for-Men-8098",""],
@@ -4795,6 +4795,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "isseymiyake|leaudissey": ["Issey-Miyake/L-eau-d-Issey-720",""],
   "isseymiyake|leaudisseyeauandcedreintense|edt": ["","https://uk.isseymiyake.com/products/leau-dissey-eau-cedre-eau-de-toilette-intense-50ml"],
   "isseymiyake|leaudisseyeaucedreintense|edt": ["","https://uk.isseymiyake.com/products/leau-dissey-eau-cedre-eau-de-toilette-intense-50ml"],
+  "isseymiyake|leaudisseyeauessentielle|edp": ["","https://uk.isseymiyake.com/products/leau-dissey-eau-essentielle-50ml-eau-de-parfum-50ml"],
   "isseymiyake|leaudisseyeaumagnoliaintenseperfume|edt": ["","https://uk.isseymiyake.com/products/leau-dissey-eau-magnolia-eau-de-toilette-intense-50ml"],
   "isseymiyake|leaudisseyeaumagnoliaintense|edt": ["","https://uk.isseymiyake.com/products/leau-dissey-eau-magnolia-eau-de-toilette-intense-50ml"],
   "isseymiyake|leaudisseypourhomme": ["Issey-Miyake/L-Eau-d-Issey-Pour-Homme-721","https://us.isseymiyake.com/products/leau-dissey-pour-homme-40ml"],
@@ -6442,6 +6443,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "memoparis|redisland|edp": ["","https://www.memoparis.com/products/red-island-eau-de-parfum-75ml"],
   "memoparis|sicilianleather|edp": ["","https://www.memoparis.com/products/sicilian-leather-eau-de-parfum-75ml"],
   "memoparis|sintra|edp": ["","https://www.memoparis.com/products/sintra-eau-de-parfum-75ml"],
+  "memoparis|siwa|edp": ["","https://www.memoparis.com/products/siwa-eau-de-parfum"],
   "memoparis|tamarindo|edp": ["","https://www.memoparis.com/products/tamarindo-eau-de-parfum-75ml"],
   "memoparis|winterpalace|edp": ["","https://www.memoparis.com/products/winter-palace-eau-de-parfum-75ml"],
   "memoparis|zante|edp": ["","https://www.memoparis.com/products/zante-eau-de-parfum-75ml"],
@@ -8264,6 +8266,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "swissarabian|enigmaoftaif|extrait": ["","https://swissarabian.com/products/enigma-of-taif"],
   "swissarabian|essenceofcasablanca": ["","https://swissarabian.com/products/essence-of-casablanca"],
   "swissarabian|essenceofcasablanca|disputed": ["","https://swissarabian.com/products/essence-of-casablanca"],
+  "swissarabian|essenceofcasablanca|edp": ["","https://swissarabian.com/products/essence-of-casablanca"],
   "swissarabian|essenceofcasablanca|extrait": ["","https://swissarabian.com/products/essence-of-casablanca"],
   "swissarabian|incense01": ["","https://swissarabian.com/products/incense-01"],
   "swissarabian|incense01|extrait": ["","https://swissarabian.com/products/incense-01"],
