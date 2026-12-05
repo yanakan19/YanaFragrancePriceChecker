@@ -18,5 +18,19 @@
     "id": "ean-8028713830143",
     "dear": "john-lewis",
     "cheap": "fragrance-click"
+  },
+  {
+    "date": "2026-12-05",
+    "slot": 1,
+    "id": "ean-8028713830143",
+    "dear": "john-lewis",
+    "cheap": "fragrance-click"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": 2,
+    "id": "ean-8028713813221",
+    "dear": "john-lewis",
+    "cheap": "justmylook"
   }
 ]

@@ -1,0 +1,13 @@
+{
+  "about": "The pictures and videos of this post are not committed (docs/DECISIONS.md D28). Draw them with: npm run social:render -- social/posts/2026-12-10-explainer-video-perfume-notes . Each entry says what the file is drawn from; bytes, sha256 and the size or length are those of the file as first made.",
+  "pictures": [
+    {
+      "file": "perfume-notes-9x16.mp4",
+      "make": "explainer-video",
+      "video": "notes",
+      "seconds": 26.5,
+      "bytes": 2819765,
+      "sha256": "2ecdf7a45a5efb6e111bc6594301611a3140adf6def7f053c16e484f64fde001"
+    }
+  ]
+}

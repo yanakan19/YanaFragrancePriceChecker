@@ -1,0 +1,25 @@
+{
+  "id": "ean-8028713830143",
+  "url": "https://pricesniffs.space/acqua_di_parma_zafferano_180ml",
+  "saving": 201.05,
+  "percent": 61,
+  "dear": {
+    "shop": "John Lewis",
+    "item": 327,
+    "delivery": 0,
+    "total": 327,
+    "hoursOld": 2,
+    "link": "https://www.johnlewis.com/acqua-di-parma-zafferano-eau-de-parfum/p115755535",
+    "live": "unreadable"
+  },
+  "cheap": {
+    "shop": "Fragrance Click",
+    "item": 125.95,
+    "delivery": 0,
+    "total": 125.95,
+    "hoursOld": 2,
+    "link": "https://www.awin1.com/pclick.php?p=44794234838&a=3026001&m=124166",
+    "live": "unreadable"
+  },
+  "skipped": []
+}

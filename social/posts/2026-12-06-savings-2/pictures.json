@@ -1,0 +1,119 @@
+{
+  "about": "The pictures and videos of this post are not committed (docs/DECISIONS.md D28). Draw them with: npm run social:render -- social/posts/2026-12-06-savings-2 . Each entry says what the file is drawn from; bytes, sha256 and the size or length are those of the file as first made.",
+  "pictures": [
+    {
+      "file": "slide-1-3x4.png",
+      "make": "html",
+      "from": "slide-1-3x4.html",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 158891,
+      "sha256": "a6542ffd6a6fee45cb0268f8f35a5aa9b39105b3d3db7a284e9ac1583aed8cb7"
+    },
+    {
+      "file": "slide-1-9x16.png",
+      "make": "html",
+      "from": "slide-1-3x4.html",
+      "tiktok": true,
+      "width": 1080,
+      "height": 1920,
+      "bytes": 189812,
+      "sha256": "2820028fa23ccba1264dae856438ac7e46586674a02852400a0755ff6019edc2"
+    },
+    {
+      "file": "slide-2-3x4.png",
+      "make": "html",
+      "from": "slide-2-3x4.html",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 133451,
+      "sha256": "ea3c7be1f922ccc3d171ef992e0d9538d5e1978f28c98073e029d3e4c6ca2876"
+    },
+    {
+      "file": "slide-2-9x16.png",
+      "make": "html",
+      "from": "slide-2-3x4.html",
+      "tiktok": true,
+      "width": 1080,
+      "height": 1920,
+      "bytes": 153548,
+      "sha256": "71202d996fcecb2915fe240586030ed5e964c600557436b408f16569f342367c"
+    },
+    {
+      "file": "slide-3-3x4.png",
+      "make": "html",
+      "from": "slide-3-3x4.html",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 132488,
+      "sha256": "da22777e8716d8315939c44e6f9e006e802e2e7809db2d54f51f4f5444c39bd8"
+    },
+    {
+      "file": "slide-3-9x16.png",
+      "make": "html",
+      "from": "slide-3-3x4.html",
+      "tiktok": true,
+      "width": 1080,
+      "height": 1920,
+      "bytes": 155208,
+      "sha256": "1fb43c5e4aa6a6896244db13179a2eb2ec7da1ea564630ed64d46ebd655d4e9b"
+    },
+    {
+      "file": "slide-4-3x4.png",
+      "make": "html",
+      "from": "slide-4-3x4.html",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 108825,
+      "sha256": "870f00b9f03e9b50cdfe9e0f35b10daaced740782db70be6829b52656d6691f0"
+    },
+    {
+      "file": "slide-4-9x16.png",
+      "make": "html",
+      "from": "slide-4-3x4.html",
+      "tiktok": true,
+      "width": 1080,
+      "height": 1920,
+      "bytes": 129230,
+      "sha256": "b04cec7c4a0e45a752afae0e0f7f38ef8d584419d25a1bb61a7ffb77d1e2ca04"
+    },
+    {
+      "file": "slide-5-3x4.png",
+      "make": "html",
+      "from": "slide-5-3x4.html",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 126286,
+      "sha256": "e0831c96b42a8ecdd77bffcd07f1b5d44944585f3737064f3d825477aaaf9ae8"
+    },
+    {
+      "file": "slide-5-9x16.png",
+      "make": "html",
+      "from": "slide-5-3x4.html",
+      "tiktok": true,
+      "width": 1080,
+      "height": 1920,
+      "bytes": 147823,
+      "sha256": "1522bda49a3470600382b7afa078254c98377b0fe58af87675880c1a297581a3"
+    },
+    {
+      "file": "slide-6-3x4.png",
+      "make": "html",
+      "from": "slide-6-3x4.html",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 86165,
+      "sha256": "8db7a67af330cb2616b8b8be9d638ba01e09b9fafd6fe5df739a153f40301dca"
+    },
+    {
+      "file": "slide-6-9x16.png",
+      "make": "html",
+      "from": "slide-6-3x4.html",
+      "tiktok": true,
+      "width": 1080,
+      "height": 1920,
+      "bytes": 104247,
+      "sha256": "89f77e8280ae12f5755e303bbd22112e76d2e35dd57c49b1abd3e86831981404"
+    }
+  ]
+}

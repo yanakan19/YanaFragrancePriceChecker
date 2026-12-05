@@ -1,0 +1,13 @@
+{
+  "about": "The pictures and videos of this post are not committed (docs/DECISIONS.md D28). Draw them with: npm run social:render -- social/posts/2026-12-06-launch-us-video . Each entry says what the file is drawn from; bytes, sha256 and the size or length are those of the file as first made.",
+  "pictures": [
+    {
+      "file": "launch-us-9x16.mp4",
+      "make": "launch-video",
+      "video": "us",
+      "seconds": 11.8,
+      "bytes": 1303636,
+      "sha256": "e1534e6ad0059d00026dc72171926f1b6599870e88f9a0e11876be61ff3f9db4"
+    }
+  ]
+}
