@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-05T14:41:04.267Z",
-  "seenAt": "2026-12-05T14:41:04.267Z",
+  "updatedAt": "2026-12-05T18:19:00.734Z",
+  "seenAt": "2026-12-05T18:19:00.734Z",
   "source": "live",
   "listings": [
     {
@@ -19022,7 +19022,7 @@
       "priceGbp": 18.99,
       "wasPriceGbp": 31.5,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: . Jil Sander Softly Serene Eau de Parfum is a delicate and elegant fragrance that embodies calm sophistication. Soft floral notes blend with gentle musky and powdery accords, creating a light yet comforting scent that feels effortlessly feminine. Perfect for everyday wear, this graceful perfume leaves a subtle, long-lasting trail, capturing a sense of serenity, purity, and understated modern elegance. . . Fragrance Type: . Woody, White Floral . . Fragrance Notes: . Top Notes: Datura . Middle Notes: Jasmine, Nutmeg, Benzoin . Base Notes: Cashmeran, Cedar, Sandalwood . . Launched: . 2020 .",
       "productType": "Women's Perfume",
@@ -31200,7 +31200,7 @@
       "priceGbp": 11.99,
       "wasPriceGbp": 30,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: . Soothe and care for your skin with the Nivea Soothing Moments of Joy 3pc Gift Set. This gentle skincare trio includes a 200ml micellar water to cleanse and remove makeup, a 50ml day cream to hydrate and protect, and a 50ml night cream to nourish while you sleep. Enriched with Nivea’s caring formula, it’s perfect for sensitive skin, leaving your complexion soft, calm, and refreshed. Ideal for daily use or gifting, it turns skincare into a soothing self-care ritual. . . Gift Set Includes: . - 200ml Micellar Water . - 50ml Refreshing Day Cream SPF 30 . - 50ml Moisturising Night Cream .",
       "productType": "Skin Care",
@@ -76766,7 +76766,7 @@
       "priceGbp": 109.99,
       "wasPriceGbp": 159.5,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Goddess by Burberry is an Aromatic fragrance for women. A luxurious fragrance that emanates an aura of feminine grace and sensuality. Its top notes are an exotic blend of vanilla, lavender, cacao, and ginger, evoking a heady mixture of warm, spicy scents. This first impression is like the start of a romantic dance, slowly building up to the main act. The middle notes reveal a surprise of vanilla caviar, an elegant addition that adds a subtle twist to the mix. This unusual element creates a unique contrast to the spiciness of the top notes, a kind of harmony between fire and ice, power and grace. Finally, the base notes unveil the enchanting Vanilla Absolute, providing a sweet, powdery finish to this elegant symphony of fragrances. This last impression lingers on the skin for hours, evoking a subtle, sophisticated elegance that exudes a feeling of opulence. Goddess by Burberry is perfect for women who love to make a statement. It is the perfect complement to a bold and sophisticated personality, a fragrance that makes a lasting impression wherever you go. With a few sprays, you can experience the sensation of being the Goddess that you are. Fragrance Type: Aromatic Fragrance Notes: - Top notes: Vanilla, Lavender, Cacao, Ginger - Middle notes: Vanilla Caviar - Base notes: Vanilla Absolute Launched: 2009 .",
       "productType": "Women's Perfume",

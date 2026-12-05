@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-12-05T14:41:04.267Z",
-  "seenAt": "2026-12-05T14:41:04.267Z",
+  "updatedAt": "2026-12-05T18:19:00.734Z",
+  "seenAt": "2026-12-05T18:19:00.734Z",
   "source": "live",
   "listings": [
     {
@@ -2774,7 +2774,7 @@
       "priceGbp": 139,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Erotikon is a delicate gourmand perfume inspired by Gustav Machatý's once scandalous film of the same name. It tells a story of love and, may you wish, lust. The first notes of chocolate, ginger, and pink pepper are a prelude to the sensual warmth of vanilla and powdery tonka bean at the heart. The erotic charge of the composition is enhanced by magical amber together with musk, patchouli, and sandalwood in the base. Elegant or seductive, you decide.. . TOP NOTES: chocolate, ginger, pink pepper. MIDDLE NOTES: vanilla, tonka beans. BASE NOTES: amber, musk, patchouli, sandalwood.",
       "productType": "Perfume",
