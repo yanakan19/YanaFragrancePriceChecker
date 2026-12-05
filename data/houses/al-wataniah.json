@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-05T10:51:58.293Z",
-  "seenAt": "2026-12-05T10:51:58.293Z",
+  "updatedAt": "2026-12-05T14:47:41.280Z",
+  "seenAt": "2026-12-05T14:47:41.280Z",
   "source": "live",
   "listings": [
     {
@@ -2930,7 +2930,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Built around its spicy woody oriental. character, Muheeb reveals a fresh, refined and bold signature designed to leave a lasting impression..",
       "productType": null,
@@ -3200,7 +3200,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Built around its floriental gourmand. character, Watani Intense Gold Perfume reveals a fresh, vibrant and elegant signature designed to leave a lasting impression..",
       "productType": null,
