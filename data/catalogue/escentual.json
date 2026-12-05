@@ -1,7 +1,7 @@
 {
   "retailerId": "escentual",
-  "updatedAt": "2026-12-05T06:44:17.674Z",
-  "seenAt": "2026-12-05T06:44:17.674Z",
+  "updatedAt": "2026-12-05T10:46:05.288Z",
+  "seenAt": "2026-12-05T10:46:05.288Z",
   "source": "live",
   "listings": [
     {
@@ -107306,8 +107306,8 @@
       "rawBrand": "GUERLAIN",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/GUERLAIN_Aqua_Allegoria_Bergamote_Calabria_Eau_de_Toilette_Spray_75ml_e1eaeba6-b874-4943-b008-48cc07e1a99d.png?v=1779868535",
-      "priceGbp": 59.8,
-      "wasPriceGbp": 92,
+      "priceGbp": 92,
+      "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",

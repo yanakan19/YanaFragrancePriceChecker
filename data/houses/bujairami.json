@@ -1,9 +1,35 @@
 {
   "retailerId": "bujairami",
-  "updatedAt": "2026-12-05T06:47:39.937Z",
-  "seenAt": "2026-12-05T06:47:39.937Z",
+  "updatedAt": "2026-12-05T10:49:03.423Z",
+  "seenAt": "2026-12-05T10:49:03.423Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "11130782810423-Default Title",
+      "url": "https://bujairami.ae/products/papi-inspired-by-erba-gold-xerjoff-extrait",
+      "rawTitle": "Papi Inspired By Erba Gold Xerjoff - Extrait",
+      "rawBrand": "Bujairami UAE",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1005/1957/5863/files/Perfumebottlewithacleanblanklabel.avif?v=1796466038",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "A refreshing yet vibrant fragrance that opens with sparkling citrus notes of Amalfi lemon, Brazilian orange, Calabrian bergamot, and a touch of ginger. The heart blends juicy fruits with the warm spice of cloves, cardamom, and cinnamon, creating a lively and aromatic character. Amber, Madagascar vanilla, white musk, and woody notes leave a smooth, warm, and inviting finish. . Fragrance Notes . Top: Amalfi Lemon, Brazilian Orange, Calabrian Bergamot, Ginger . . Heart: Melon, Green Apple, Pear, Cloves, Guatemalan Cardamom, Cinnamon . . Base: Amber, Madagascar Vanilla, White Musk, Woody Notes . . Profile: Citrus • Fruity • Fresh • Spicy • Sweet • Woody .",
+      "productType": null,
+      "nativePrice": {
+        "amount": 170,
+        "currency": "AED"
+      },
+      "retailerId": "bujairami",
+      "firstSeenAt": "2026-12-05T10:49:03.423Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "11118588952887-Default Title",
       "url": "https://bujairami.ae/products/bonfire-inspired-by-hypnotizing-fire-the-harmonist",

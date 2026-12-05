@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-05T06:44:25.132Z",
-  "seenAt": "2026-12-05T06:44:25.132Z",
+  "updatedAt": "2026-12-05T10:46:22.336Z",
+  "seenAt": "2026-12-05T10:46:22.336Z",
   "source": "live",
   "listings": [
     {
@@ -5350,7 +5350,7 @@
       "priceGbp": 22.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Jimmy Choo Illicit Eau De Parfum Spray is a warm fragrance created for customers who enjoy a confident scent. It opens with distinctive ginger and orange blossom, develops into a balanced heart with honey and caramel, and settles into a smooth lasting amber base. Suitable for evening and special occasions, this fragrance is a strong choice for anyone looking for an elegant and captivating scent.. Why customers choose it . Well-suited for cooler seasons and elegant occasions. A great option for evening wear and special events. Designed for customers who prefer warm, floral, and amber scents.",
       "productType": "Eau de Parfum",

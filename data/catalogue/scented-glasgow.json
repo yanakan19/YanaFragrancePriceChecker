@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-12-05T06:44:25.132Z",
-  "seenAt": "2026-12-05T06:44:25.132Z",
+  "updatedAt": "2026-12-05T10:46:22.336Z",
+  "seenAt": "2026-12-05T10:46:22.336Z",
   "source": "live",
   "listings": [
     {
@@ -290,7 +290,7 @@
       "priceGbp": 85,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "NOTES: White Pine, Lilac, Cashmere, Juniper, Forget Me Not, Blue Bugle, Virgin Snowfall. . Memories this Fragrance May Conjure: The snow-covered slopes of your youth, traipsing through fresh powder, your first mountain high . . Memories this Fragrance May Create: Train rides through the snowy Alps, solo-hikes out of your comfort zone, winters full of magic and awe. .",
       "productType": "Perfume",

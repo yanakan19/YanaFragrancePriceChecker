@@ -1,11 +1,11 @@
 {
   "retailerId": "gulf-orchid",
-  "updatedAt": "2026-12-05T06:45:44.626Z",
-  "seenAt": "2026-12-05T06:45:44.626Z",
+  "updatedAt": "2026-12-05T10:47:11.970Z",
+  "seenAt": "2026-12-05T10:47:11.970Z",
   "source": "live",
   "listings": [
     {
-      "retailerSku": "15874581364896-Default Title",
+      "retailerSku": "2041411",
       "url": "https://shop-gulforchid.com/products/kensington",
       "rawTitle": "KENSINGTON",
       "rawBrand": "Gulf Orchid",
@@ -23,7 +23,7 @@
         "currency": "AED"
       },
       "retailerId": "gulf-orchid",
-      "firstSeenAt": "2026-12-04T19:22:54.483Z",
+      "firstSeenAt": "2026-12-05T10:47:11.970Z",
       "status": "active",
       "delistedAt": null,
       "relistedAt": null,
@@ -6948,6 +6948,33 @@
       "delistedAt": null,
       "relistedAt": null,
       "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
+      "retailerSku": "15874581364896-Default Title",
+      "url": "https://shop-gulforchid.com/products/kensington",
+      "rawTitle": "KENSINGTON",
+      "rawBrand": "Gulf Orchid",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0491/3591/1072/files/Kensington_Gulf_Orchid_Perfume_White_Background_Bottle.webp?v=1795089807",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "Kensington – Winter in the royal borough. . Black pepper and cardamom open it dry and spiced. Tobacco and orris settle through the middle, soft and a little smoky, before amber, balsam and sandalwood warm everything underneath. Patchouli keeps it dark.. Warm enough that people lean in. They'll ask what it is. .",
+      "productType": "Perfumes",
+      "nativePrice": {
+        "amount": 41.66,
+        "currency": "AED"
+      },
+      "retailerId": "gulf-orchid",
+      "firstSeenAt": "2026-12-04T19:22:54.483Z",
+      "lastSeenAt": "2026-12-05T06:45:44.626Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-05T10:47:11.970Z",
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
       "variantId": null
     },
     {
