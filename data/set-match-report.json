@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 399,
+ "folded": 401,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -2222,6 +2222,38 @@
      "signature": "1x100fragrance|1x75body",
      "shops": [
       "beaute-boulevard"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3274872354807",
+   "absorbed": [
+    "set-kenzo-flower-gift-set-100ml-edp-spray-50ml-body-milk-15ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3274872354807",
+     "brand": "Kenzo",
+     "name": "Flower Gift Set 100ml EDP Spray + 50ml Body Milk + 15ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "3274872354807",
+     "scent": "flower",
+     "signature": "1x100fragrance|1x15fragrance|1x50body",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-kenzo-flower-gift-set-100ml-edp-spray-50ml-body-milk-15ml-edp",
+     "brand": "Kenzo",
+     "name": "Flower Gift Set 100ml EDP Spray + 50ml Body Milk + 15ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "flower",
+     "signature": "1x100fragrance|1x15fragrance|1x50body",
+     "shops": [
+      "p-eleven"
      ]
     }
    ]
@@ -5728,6 +5760,38 @@
      "signature": "1x75body|1x75fragrance",
      "shops": [
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3616306699274",
+   "absorbed": [
+    "set-hugo-boss-boss-bottled-infinite-gift-set-100ml-edp-50ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3616306699274",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Infinite Gift Set 100ml EDP + 50ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "3616306699274",
+     "scent": "boss bottled infinite",
+     "signature": "1x100fragrance|1x50fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-hugo-boss-boss-bottled-infinite-gift-set-100ml-edp-50ml-edp",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Infinite Gift Set 100ml EDP + 50ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "boss bottled infinite",
+     "signature": "1x100fragrance|1x50fragrance",
+     "shops": [
+      "p-eleven"
      ]
     }
    ]
@@ -16885,6 +16949,38 @@
      "signature": "1x100fragrance|1x50deo",
      "shops": [
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
      ]
     }
    ]
