@@ -1,7 +1,7 @@
 {
   "retailerId": "lloyds-pharmacy",
-  "updatedAt": "2026-12-04T19:21:52.071Z",
-  "seenAt": "2026-12-04T19:21:52.071Z",
+  "updatedAt": "2026-12-04T23:10:22.104Z",
+  "seenAt": "2026-12-04T23:10:22.104Z",
   "source": "live",
   "listings": [
     {
@@ -3257,7 +3257,7 @@
       "priceGbp": 69.3,
       "wasPriceGbp": 105,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Product features. ##features##. Luxurious scent. High-quality Eau De Parfum. Long-lasting wear. ##end-features##. Product description. Immerse yourself in the captivating and luxurious scent of Rabanne Lady Million EDP Spray 80ml. This high-quality Eau De Parfum ensures long-lasting wear, making you feel like a million dollars all day. . Presented in an elegant golden bottle, this perfume exudes sophistication and class. The vibrant blend of floral and fruity notes makes it the perfect choice for women who want to stand out.. Rabanne Lady Million EDP Spray 80ml is designed for those special occasions or everyday wear, making it a versatile addition to your fragrance collection.. Features of Rabanne Lady Million EDP Spray 80ml. Bold blend of floral and fruity notes. Presented in an elegant golden bottle. Suitable for special occasions or everyday wear. High-quality ingredients ensure long-lasting fragrance. ##accordion-start##. Specifications. Size: 80ml. ##accordion-item-end##. Suitable for. Adult women of all ages. ##accordion-item-end##. Warnings and cautions. Avoid direct contact with eyes. If rash or irritation occurs, discontinue use. Flammable: keep away from open flames and heat sources. For external use only. ##accordion-item-end##. How to use. Spray on pulse points like the inside of the wrists, behind the ears, and the base of the throat. For a lasting fragrance, apply directly on the skin rather than clothes. ##accordion-item-end##. Ingredients. Includes top notes of raspberry and bitter orange, heart notes of orange blossom and jasmine, and base notes of honey and patchouli.. ##accordion-item-end##. ##delivery-accordion##. ##accordion-end##.",
       "productType": "Fragrance",

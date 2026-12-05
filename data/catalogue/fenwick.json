@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-04T19:21:52.071Z",
-  "seenAt": "2026-12-04T19:21:52.071Z",
+  "updatedAt": "2026-12-04T23:10:22.104Z",
+  "seenAt": "2026-12-04T23:10:22.104Z",
   "source": "live",
   "listings": [
     {
@@ -9513,7 +9513,7 @@
       "priceGbp": 69.6,
       "wasPriceGbp": 87,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Paradigme Eau de Parfum 50ml by PRADA is a refined fragrance blending warm amber and fresh geranium notes. This elegant scent offers a balanced and sophisticated aroma, perfect for everyday wear or special occasions. The 50ml bottle provides a convenient size that fits seamlessly into any collection. Experience the harmonious fusion of vibrant floral and amber tones with Paradigme..",
       "productType": "Men's Fragrances",
