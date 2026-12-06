@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-06T17:49:46.660Z",
-  "seenAt": "2026-12-06T17:49:46.660Z",
+  "updatedAt": "2026-12-06T21:40:56.513Z",
+  "seenAt": "2026-12-06T21:40:56.513Z",
   "source": "live",
   "listings": [
     {
@@ -8892,7 +8892,7 @@
       "priceGbp": 26.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Issey Miyake L'Eau d'Issey Pour Homme EDT Spray is a woody fragrance created for customers who enjoy a confident scent. It opens with an intense woody aroma, develops into an intriguing heart, and settles into a warm, spicy base. Suitable for both day and evening use, this fragrance feels modern and smooth.. Why customers choose it . Well-suited for year-round wear and various occasions. A great option for daily and evening wear. Designed for customers who prefer woody and spicy scents.",
       "productType": "Eau de Toilette",
@@ -9145,7 +9145,7 @@
       "priceGbp": 28.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Hugo Boss Bottled Aftershave Lotion Splash is a fresh fragrance created for customers who enjoy a clean and uplifting scent. It opens with fruity and zesty citrus notes, develops into a balanced heart with subtle cinnamon, and settles into a smooth lasting base of sandalwood and vetiver. Suitable for daytime and warmer seasons, this fragrance is a strong choice for anyone looking for a scent that feels confident and modern.. Why customers choose it . Well-suited for warmer seasons and professional environments. A great option for daily wear or as a thoughtful gift. Designed for customers who prefer fresh and woody scents.",
       "productType": "Aftershave Lotion",
