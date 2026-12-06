@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrance-click",
-  "updatedAt": "2026-12-06T01:45:59.241Z",
-  "seenAt": "2026-12-06T01:45:59.241Z",
+  "updatedAt": "2026-12-06T09:32:26.586Z",
+  "seenAt": "2026-12-06T09:32:26.586Z",
   "source": "live",
   "listings": [
     {
@@ -11511,28 +11511,6 @@
       "variantId": null
     },
     {
-      "retailerSku": "3349668588718",
-      "url": "https://www.awin1.com/pclick.php?p=44089042226&a=3026001&m=124166",
-      "merchantUrl": "https://www.fragranceclick.co.uk/paco-rabanne-olympea-blossom-80ml-eau-de-parfum.html",
-      "rawTitle": "Paco Rabanne Olympea Blossom 80ml Eau de Parfum",
-      "rawBrand": "Paco Rabanne",
-      "ean": "3349668588718",
-      "imageUrl": "https://www.fragranceclick.co.uk/media/catalog/product/1/2/1205.jpg",
-      "priceGbp": 57.95,
-      "wasPriceGbp": 95,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "awin-feed",
-      "description": "Since its release, Paco Rabanne Olympea Blossom has become known for its elegant character. The 80ml bottle offers an elegant fragrance that combines fresh floral notes with a warm, sophisticated base.Expect Bergamot, Citrus leading off, with Jasmine, Rose following as the heart notes take over. The foundation of Vanilla, Musk provides that lasting element that carries through the wear.At 80ml, there's enough here to last through consistent wear without needing to restock every few weeks. The eau de parfum concentration means it projects well without being overwhelming in close quarters.Scent Profile:Opening - Bergamot, Citrus, Fresh floralsHeart - Jasmine, Rose, Floral bouquetDry Down - Vanilla, Musk, Woody notes",
-      "retailerId": "fragrance-click",
-      "firstSeenAt": "2026-08-04T07:59:20.292Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": "2026-11-23T13:40:11.727Z",
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
       "retailerSku": "3349668528677",
       "url": "https://www.awin1.com/pclick.php?p=44089042227&a=3026001&m=124166",
       "merchantUrl": "https://www.fragranceclick.co.uk/paco-rabanne-olympea-80ml-eau-de-parfum.html",
@@ -18790,6 +18768,29 @@
       "delistedAt": null,
       "relistedAt": null,
       "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "3349668588718",
+      "url": "https://www.awin1.com/pclick.php?p=44089042226&a=3026001&m=124166",
+      "merchantUrl": "https://www.fragranceclick.co.uk/paco-rabanne-olympea-blossom-80ml-eau-de-parfum.html",
+      "rawTitle": "Paco Rabanne Olympea Blossom 80ml Eau de Parfum",
+      "rawBrand": "Paco Rabanne",
+      "ean": "3349668588718",
+      "imageUrl": "https://www.fragranceclick.co.uk/media/catalog/product/1/2/1205.jpg",
+      "priceGbp": 57.95,
+      "wasPriceGbp": 95,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "awin-feed",
+      "description": "Since its release, Paco Rabanne Olympea Blossom has become known for its elegant character. The 80ml bottle offers an elegant fragrance that combines fresh floral notes with a warm, sophisticated base.Expect Bergamot, Citrus leading off, with Jasmine, Rose following as the heart notes take over. The foundation of Vanilla, Musk provides that lasting element that carries through the wear.At 80ml, there's enough here to last through consistent wear without needing to restock every few weeks. The eau de parfum concentration means it projects well without being overwhelming in close quarters.Scent Profile:Opening - Bergamot, Citrus, Fresh floralsHeart - Jasmine, Rose, Floral bouquetDry Down - Vanilla, Musk, Woody notes",
+      "retailerId": "fragrance-click",
+      "firstSeenAt": "2026-08-04T07:59:20.292Z",
+      "lastSeenAt": "2026-12-06T01:45:59.241Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-06T09:32:26.586Z",
+      "relistedAt": "2026-11-23T13:40:11.727Z",
+      "eligibleForNewBadge": false,
       "variantId": null
     },
     {
