@@ -1,37 +1,42 @@
 {
   "region": "IN",
   "currency": "INR",
-  "ranAt": "2026-12-05T02:31:00.130Z",
-  "minutes": 55.03,
+  "ranAt": "2026-12-06T01:46:46.477Z",
+  "minutes": 55.32,
   "dryRun": false,
   "shopsWired": 21,
   "shopsEnabled": 18,
-  "shopsPriced": 17,
-  "listingsKept": 21998,
+  "shopsPriced": 18,
+  "listingsKept": 23091,
   "shops": [
     {
       "id": "nykaa",
       "name": "Nykaa",
       "route": "sitemap",
       "singleBrand": false,
-      "status": "no-prices",
-      "listingsRead": 0,
-      "priced": 0,
-      "kept": 0,
-      "withBarcode": 0,
-      "pagesFetched": 0,
-      "seconds": 0,
-      "currency": "JSON-LD offers named: nothing read",
+      "status": "priced",
+      "listingsRead": 1224,
+      "priced": 1224,
+      "kept": 1180,
+      "withBarcode": 181,
+      "pagesFetched": 1305,
+      "seconds": 3300,
+      "currency": "JSON-LD offers named: INR",
       "errors": [
-        "https://www.nykaa.com/sitemap-v2/sitemap-products-index.xml: HTTP 403",
-        "stopped early: the shop began refusing requests",
-        "not re-reading 2291 stored page(s): the shop refused its sitemap"
+        "https://www.nykaa.com/calvin-klein-eternity-for-men-eau-de-parfum/p/697987: HTTP 404",
+        "https://www.nykaa.com/fw-faun-walk-passion-bomb-by-faunwalk-similar-to-bombshell-long-lasting-women-perfume/p/17109806: HTTP 404",
+        "https://www.nykaa.com/giorgio-armani-si-eau-de-parfum-gift-set/p/17695472: HTTP 404",
+        "https://www.nykaa.com/ulric-de-varens-flash-eau-de-toilette-natural-spray-for-men/p/9329009: HTTP 404",
+        "https://www.nykaa.com/giorgio-armani-si-passione-eau-de-parfum-100ml/p/363622: HTTP 404"
       ],
       "diagnostics": [
-        "https://www.nykaa.com/robots.txt: HTTP 403",
-        "https://www.www.nykaa.com/robots.txt: HTTP 0 (TypeError: fetch failed (Error: getaddrinfo ENOTFOUND www.www.nykaa.com))",
-        "https://www.nykaa.com/sitemap-v2/sitemap-products-index.xml: HTTP 403",
-        "sitemap: 0 product address(es) found"
+        "https://www.nykaa.com/calvin-klein-eternity-for-men-eau-de-parfum/p/697987: HTTP 404",
+        "https://www.nykaa.com/fw-faun-walk-passion-bomb-by-faunwalk-similar-to-bombshell-long-lasting-women-perfume/p/17109806: HTTP 404",
+        "https://www.nykaa.com/giorgio-armani-si-eau-de-parfum-gift-set/p/17695472: HTTP 404",
+        "https://www.nykaa.com/ulric-de-varens-flash-eau-de-toilette-natural-spray-for-men/p/9329009: HTTP 404",
+        "https://www.nykaa.com/giorgio-armani-si-passione-eau-de-parfum-100ml/p/363622: HTTP 404",
+        "https://www.nykaa.com/ajmal-india-amir-two-eau-de-perfume-gift/p/21243141: HTTP 404",
+        "sitemap: 3191 product address(es) found, first read https://www.nykaa.com/yves-saint-laurent-libre-eau-de-parfum/p/709516"
       ]
     },
     {
@@ -56,12 +61,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 8111,
-      "priced": 8111,
-      "kept": 6794,
+      "listingsRead": 8112,
+      "priced": 8112,
+      "kept": 6795,
       "withBarcode": 0,
       "pagesFetched": 36,
-      "seconds": 78,
+      "seconds": 65,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -71,12 +76,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6983,
-      "priced": 6983,
-      "kept": 5803,
+      "listingsRead": 6911,
+      "priced": 6911,
+      "kept": 5732,
       "withBarcode": 0,
-      "pagesFetched": 29,
-      "seconds": 52,
+      "pagesFetched": 28,
+      "seconds": 49,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -91,7 +96,7 @@
       "kept": 1905,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 19,
+      "seconds": 17,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -101,12 +106,12 @@
       "route": "og-price",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1087,
-      "priced": 1087,
-      "kept": 1034,
+      "listingsRead": 1070,
+      "priced": 1070,
+      "kept": 1017,
       "withBarcode": 0,
-      "pagesFetched": 1089,
-      "seconds": 3301,
+      "pagesFetched": 1072,
+      "seconds": 3302,
       "currency": "og:price tags named: INR",
       "errors": [
         "https://www.aarfragrances.com/product/naseem-aura-3: HTTP 404",
@@ -114,7 +119,7 @@
       ],
       "diagnostics": [
         "https://www.aarfragrances.com/product/naseem-aura-3: HTTP 404",
-        "sitemap: 2380 product address(es)"
+        "sitemap: 2381 product address(es)"
       ]
     },
     {
@@ -158,7 +163,7 @@
       "kept": 102,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 6,
+      "seconds": 5,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -173,7 +178,7 @@
       "kept": 26,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 6,
+      "seconds": 5,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -203,7 +208,7 @@
       "kept": 86,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 10,
+      "seconds": 9,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -218,7 +223,7 @@
       "kept": 2,
       "withBarcode": 0,
       "pagesFetched": 12,
-      "seconds": 34,
+      "seconds": 36,
       "currency": "JSON-LD offers named: INR",
       "errors": [],
       "diagnostics": [
@@ -252,7 +257,7 @@
       "kept": 0,
       "withBarcode": 0,
       "pagesFetched": 7,
-      "seconds": 11,
+      "seconds": 10,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -297,7 +302,7 @@
       "kept": 2474,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 22,
+      "seconds": 19,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -343,7 +348,7 @@
       "kept": 504,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 11,
+      "seconds": 10,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     }
