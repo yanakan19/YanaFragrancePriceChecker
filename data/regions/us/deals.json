@@ -2,10 +2,10 @@
  "region": "US",
  "currency": "USD",
  "referencePriceName": "MSRP",
- "builtAt": "2026-12-05T17:36:30.391Z",
+ "builtAt": "2026-12-06T17:36:15.411Z",
  "rule": "The UK's deal rules (src/services/dealCandidates.ts) on each shop's own stated reference price (compare at, list price or MRP, as published, never converted), kept only where the other shops corroborate it (src/catalogue/wasPriceCredibility.ts), and not against the shop's own recorded prices (src/catalogue/regionDeals.ts).",
- "listingsWithReference": 36204,
- "offersWithCorroboratedReference": 15246,
+ "listingsWithReference": 37194,
+ "offersWithCorroboratedReference": 15337,
  "deals": [
   {
    "fragranceId": "fragrance-market-1000011493",
@@ -438,6 +438,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "beauty-encounter-m10211",
+   "price": 28.9,
+   "delivered": false,
+   "wasPrice": 116,
+   "percentOff": 75,
+   "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "beauty-encounter-w11144",
    "price": 26.9,
    "delivered": false,
@@ -678,6 +688,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fragrance-market-212186353",
+   "price": 6,
+   "delivered": false,
+   "wasPrice": 24,
+   "percentOff": 75,
+   "retailerId": "fragrance-outlet",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fragrance-market-212238267",
    "price": 20.86,
    "delivered": false,
@@ -718,30 +738,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3386460081931",
-   "price": 29,
-   "delivered": false,
-   "wasPrice": 112,
-   "percentOff": 74,
-   "retailerId": "la-belle-perfumes",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-3386460102926",
    "price": 31.9,
    "delivered": false,
    "wasPrice": 125,
-   "percentOff": 74,
-   "retailerId": "beauty-encounter",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3607342378353",
-   "price": 36.9,
-   "delivered": false,
-   "wasPrice": 146,
    "percentOff": 74,
    "retailerId": "beauty-encounter",
    "kind": "retailer",
@@ -1258,6 +1258,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3607347565321",
+   "price": 33.9,
+   "delivered": false,
+   "wasPrice": 124,
+   "percentOff": 72,
+   "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3614224686833",
    "price": 18.9,
    "delivered": false,
@@ -1454,6 +1464,26 @@
    "wasPrice": 89,
    "percentOff": 71,
    "retailerId": "fragrance-market",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0020714052959",
+   "price": 23.9,
+   "delivered": false,
+   "wasPrice": 85,
+   "percentOff": 71,
+   "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0085715320513",
+   "price": 22.9,
+   "delivered": false,
+   "wasPrice": 80,
+   "percentOff": 71,
+   "retailerId": "beauty-encounter",
    "kind": "retailer",
    "houseName": null
   },
@@ -1824,16 +1854,6 @@
    "wasPrice": 103,
    "percentOff": 71,
    "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "la-belle-perfumes-hap17spw",
-   "price": 23.9,
-   "delivered": false,
-   "wasPrice": 85,
-   "percentOff": 71,
-   "retailerId": "beauty-encounter",
    "kind": "retailer",
    "houseName": null
   },
@@ -2638,26 +2658,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-market-212072153",
-   "price": 28,
-   "delivered": false,
-   "wasPrice": 93,
-   "percentOff": 69,
-   "retailerId": "microperfumes",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fragrance-market-212090154",
-   "price": 19.95,
-   "delivered": false,
-   "wasPrice": 65,
-   "percentOff": 69,
-   "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-market-212183257",
    "price": 16.9,
    "delivered": false,
@@ -2718,6 +2718,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "la-belle-perfumes-bhak67sm",
+   "price": 80.95,
+   "delivered": true,
+   "wasPrice": 262.5,
+   "percentOff": 69,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "la-belle-perfumes-gue198134sm",
    "price": 22,
    "delivered": false,
@@ -2732,6 +2742,16 @@
    "price": 20,
    "delivered": false,
    "wasPrice": 65,
+   "percentOff": 69,
+   "retailerId": "la-belle-perfumes",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-odym34sm",
+   "price": 26,
+   "delivered": false,
+   "wasPrice": 85,
    "percentOff": 69,
    "retailerId": "la-belle-perfumes",
    "kind": "retailer",
@@ -2834,6 +2854,16 @@
    "wasPrice": 69,
    "percentOff": 68,
    "retailerId": "fragrance-market",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3607342378353",
+   "price": 42.95,
+   "delivered": true,
+   "wasPrice": 135,
+   "percentOff": 68,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -3018,6 +3048,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fragrance-market-212178155",
+   "price": 24.95,
+   "delivered": false,
+   "wasPrice": 80,
+   "percentOff": 68,
+   "retailerId": "fragrance-market",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fragrance-market-212734260",
    "price": 24.9,
    "delivered": false,
@@ -3034,6 +3074,16 @@
    "wasPrice": 47,
    "percentOff": 68,
    "retailerId": "fragrance-market",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-goof30sw",
+   "price": 58,
+   "delivered": false,
+   "wasPrice": 182,
+   "percentOff": 68,
+   "retailerId": "la-belle-perfumes",
    "kind": "retailer",
    "houseName": null
   },
@@ -3124,6 +3174,16 @@
    "wasPrice": 90,
    "percentOff": 67,
    "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3386461515619",
+   "price": 35.95,
+   "delivered": true,
+   "wasPrice": 110,
+   "percentOff": 67,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -4018,6 +4078,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3386460081931",
+   "price": 32.9,
+   "delivered": false,
+   "wasPrice": 94,
+   "percentOff": 65,
+   "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3386460103688",
    "price": 44,
    "delivered": false,
@@ -4174,16 +4244,6 @@
    "wasPrice": 98,
    "percentOff": 65,
    "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fragrance-market-101208153",
-   "price": 40,
-   "delivered": false,
-   "wasPrice": 116,
-   "percentOff": 65,
-   "retailerId": "microperfumes",
    "kind": "retailer",
    "houseName": null
   },
@@ -4384,6 +4444,16 @@
    "wasPrice": 92,
    "percentOff": 65,
    "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-cubro34sm",
+   "price": 10,
+   "delivered": false,
+   "wasPrice": 29,
+   "percentOff": 65,
+   "retailerId": "la-belle-perfumes",
    "kind": "retailer",
    "houseName": null
   },
@@ -4868,6 +4938,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fragrance-outlet-111072053",
+   "price": 36.94,
+   "delivered": true,
+   "wasPrice": 105,
+   "percentOff": 64,
+   "retailerId": "perfumania",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "la-belle-perfumes-beni34sm",
    "price": 35.3,
    "delivered": true,
@@ -4994,16 +5074,6 @@
    "wasPrice": 89,
    "percentOff": 63,
    "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-0098691036491",
-   "price": 44.95,
-   "delivered": true,
-   "wasPrice": 122,
-   "percentOff": 63,
-   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -5318,6 +5388,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fragrance-market-111197153",
+   "price": 39,
+   "delivered": false,
+   "wasPrice": 108,
+   "percentOff": 63,
+   "retailerId": "microperfumes",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fragrance-market-111197353",
    "price": 29.95,
    "delivered": false,
@@ -5398,6 +5478,26 @@
    "houseName": null
   },
   {
+   "fragranceId": "la-belle-perfumes-luxr34sw",
+   "price": 24,
+   "delivered": false,
+   "wasPrice": 65,
+   "percentOff": 63,
+   "retailerId": "la-belle-perfumes",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-vinci34sw",
+   "price": 35.95,
+   "delivered": true,
+   "wasPrice": 98,
+   "percentOff": 63,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "beauty-encounter-m10130",
    "price": 35.95,
    "delivered": true,
@@ -5422,6 +5522,16 @@
    "price": 21.9,
    "delivered": false,
    "wasPrice": 58,
+   "percentOff": 62,
+   "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0098691036491",
+   "price": 45.9,
+   "delivered": false,
+   "wasPrice": 122,
    "percentOff": 62,
    "retailerId": "beauty-encounter",
    "kind": "retailer",
@@ -5798,6 +5908,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "la-belle-perfumes-beln34sw",
+   "price": 37.95,
+   "delivered": true,
+   "wasPrice": 102,
+   "percentOff": 62,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "beauty-encounter-mont34m",
    "price": 31,
    "delivered": false,
@@ -5814,16 +5934,6 @@
    "wasPrice": 54,
    "percentOff": 61,
    "retailerId": "la-belle-perfumes",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "beauty-encounter-w10025",
-   "price": 27.95,
-   "delivered": true,
-   "wasPrice": 73,
-   "percentOff": 61,
-   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -6278,12 +6388,22 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-outlet-111072053",
-   "price": 33,
-   "delivered": false,
-   "wasPrice": 85,
+   "fragranceId": "la-belle-perfumes-ligb34swedp",
+   "price": 69.95,
+   "delivered": true,
+   "wasPrice": 180,
    "percentOff": 61,
-   "retailerId": "microperfumes",
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-merbu40smedp",
+   "price": 43.95,
+   "delivered": true,
+   "wasPrice": 115,
+   "percentOff": 61,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -6378,12 +6498,12 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-0737052352060",
-   "price": 45,
+   "fragranceId": "ean-0778628116082",
+   "price": 48.9,
    "delivered": false,
-   "wasPrice": 115,
+   "wasPrice": 125,
    "percentOff": 60,
-   "retailerId": "la-belle-perfumes",
+   "retailerId": "beauty-encounter",
    "kind": "retailer",
    "houseName": null
   },
@@ -6658,16 +6778,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-market-111153053",
-   "price": 59.45,
-   "delivered": false,
-   "wasPrice": 150,
-   "percentOff": 60,
-   "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-market-111401257",
    "price": 23,
    "delivered": false,
@@ -6718,16 +6828,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-market-212178155",
-   "price": 22,
-   "delivered": false,
-   "wasPrice": 55,
-   "percentOff": 60,
-   "retailerId": "microperfumes",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-market-212238157",
    "price": 29.99,
    "delivered": false,
@@ -6754,6 +6854,26 @@
    "wasPrice": 70,
    "percentOff": 60,
    "retailerId": "parfums-raffy",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-merbmi34s",
+   "price": 43.95,
+   "delivered": true,
+   "wasPrice": 110,
+   "percentOff": 60,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-odyce34sw",
+   "price": 33.95,
+   "delivered": true,
+   "wasPrice": 85,
+   "percentOff": 60,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -6818,22 +6938,22 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-0608940561737",
+   "price": 33.95,
+   "delivered": true,
+   "wasPrice": 84.5,
+   "percentOff": 59,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-0737052041353",
    "price": 33.45,
    "delivered": false,
    "wasPrice": 83,
    "percentOff": 59,
    "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-0737052339207",
-   "price": 45.9,
-   "delivered": false,
-   "wasPrice": 112,
-   "percentOff": 59,
-   "retailerId": "beauty-encounter",
    "kind": "retailer",
    "houseName": null
   },
@@ -7238,16 +7358,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-laco34sw",
-   "price": 45,
-   "delivered": false,
-   "wasPrice": 110,
-   "percentOff": 59,
-   "retailerId": "la-belle-perfumes",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "la-belle-perfumes-oni34sw",
    "price": 24,
    "delivered": false,
@@ -7350,16 +7460,6 @@
   {
    "fragranceId": "ean-0094922912176",
    "price": 31.3,
-   "delivered": true,
-   "wasPrice": 75,
-   "percentOff": 58,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-0185798000958",
-   "price": 30.89,
    "delivered": true,
    "wasPrice": 75,
    "percentOff": 58,
@@ -7758,6 +7858,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fragrance-market-101208153",
+   "price": 47.95,
+   "delivered": false,
+   "wasPrice": 116,
+   "percentOff": 58,
+   "retailerId": "fragrance-market",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fragrance-market-111153055",
    "price": 68,
    "delivered": false,
@@ -7939,7 +8049,7 @@
   },
   {
    "fragranceId": "la-belle-perfumes-kencbb34sm",
-   "price": 37.78,
+   "price": 36.95,
    "delivered": true,
    "wasPrice": 90,
    "percentOff": 58,
@@ -7962,6 +8072,16 @@
    "price": 32.95,
    "delivered": true,
    "wasPrice": 79,
+   "percentOff": 58,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-vincd34sw",
+   "price": 36.95,
+   "delivered": true,
+   "wasPrice": 90,
    "percentOff": 58,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -8078,6 +8198,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3386460136549",
+   "price": 53.95,
+   "delivered": true,
+   "wasPrice": 128,
+   "percentOff": 57,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3423473049456",
    "price": 48.95,
    "delivered": true,
@@ -8174,16 +8304,6 @@
    "wasPrice": 107,
    "percentOff": 57,
    "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fragrance-market-1000004239",
-   "price": 48.95,
-   "delivered": true,
-   "wasPrice": 116,
-   "percentOff": 57,
-   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -8504,16 +8624,6 @@
    "wasPrice": 66,
    "percentOff": 56,
    "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "beauty-encounter-shi34w",
-   "price": 33.68,
-   "delivered": true,
-   "wasPrice": 78,
-   "percentOff": 56,
-   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -8978,6 +9088,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "la-belle-perfumes-perers34sm",
+   "price": 36.95,
+   "delivered": true,
+   "wasPrice": 85,
+   "percentOff": 56,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "beauty-encounter-w10831",
    "price": 19.9,
    "delivered": false,
@@ -9004,6 +9124,16 @@
    "wasPrice": 110,
    "percentOff": 55,
    "retailerId": "fragrance-market",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0098691121258",
+   "price": 22.9,
+   "delivered": false,
+   "wasPrice": 52,
+   "percentOff": 55,
+   "retailerId": "beauty-encounter",
    "kind": "retailer",
    "houseName": null
   },
@@ -9054,16 +9184,6 @@
    "wasPrice": 60,
    "percentOff": 55,
    "retailerId": "beauty-encounter",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-0873824001108",
-   "price": 51.13,
-   "delivered": true,
-   "wasPrice": 115,
-   "percentOff": 55,
-   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -9818,6 +9938,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-7640496670177",
+   "price": 44.95,
+   "delivered": true,
+   "wasPrice": 99,
+   "percentOff": 54,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-8011003993819",
    "price": 49.9,
    "delivered": false,
@@ -10158,6 +10288,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "la-belle-perfumes-kencbl34sm",
+   "price": 39.95,
+   "delivered": true,
+   "wasPrice": 87.5,
+   "percentOff": 54,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "la-belle-perfumes-manbv40su",
    "price": 92,
    "delivered": false,
@@ -10192,6 +10332,16 @@
    "price": 36.12,
    "delivered": true,
    "wasPrice": 79,
+   "percentOff": 54,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "parfums-raffy-wf10559",
+   "price": 80.95,
+   "delivered": true,
+   "wasPrice": 178,
    "percentOff": 54,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -10268,6 +10418,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3386460103008",
+   "price": 39.95,
+   "delivered": true,
+   "wasPrice": 85,
+   "percentOff": 53,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3423470480986",
    "price": 25.9,
    "delivered": false,
@@ -10324,6 +10484,16 @@
    "wasPrice": 68,
    "percentOff": 53,
    "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3614223162963",
+   "price": 36.12,
+   "delivered": true,
+   "wasPrice": 77,
+   "percentOff": 53,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -10668,22 +10838,22 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-kencbl34sm",
-   "price": 40.45,
-   "delivered": true,
-   "wasPrice": 87.5,
-   "percentOff": 53,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "la-belle-perfumes-manhk40su",
    "price": 83,
    "delivered": false,
    "wasPrice": 180,
    "percentOff": 53,
    "retailerId": "la-belle-perfumes",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-pacr34sm",
+   "price": 42.95,
+   "delivered": true,
+   "wasPrice": 92,
+   "percentOff": 53,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -10918,6 +11088,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fragrance-market-1000006536",
+   "price": 32.95,
+   "delivered": true,
+   "wasPrice": 70,
+   "percentOff": 52,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fragrance-market-1000009603",
    "price": 59.99,
    "delivered": false,
@@ -11024,16 +11204,6 @@
    "wasPrice": 42,
    "percentOff": 52,
    "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "la-belle-perfumes-azzmwi34sw",
-   "price": 55,
-   "delivered": false,
-   "wasPrice": 115,
-   "percentOff": 52,
-   "retailerId": "la-belle-perfumes",
    "kind": "retailer",
    "houseName": null
   },
@@ -11182,6 +11352,16 @@
    "price": 82.9,
    "delivered": true,
    "wasPrice": 170,
+   "percentOff": 51,
+   "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3605971512612",
+   "price": 48.9,
+   "delivered": false,
+   "wasPrice": 100,
    "percentOff": 51,
    "retailerId": "beauty-encounter",
    "kind": "retailer",
@@ -11372,6 +11552,16 @@
    "price": 25.99,
    "delivered": false,
    "wasPrice": 54,
+   "percentOff": 51,
+   "retailerId": "fragrance-market",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fragrance-market-1000015209",
+   "price": 16,
+   "delivered": false,
+   "wasPrice": 33,
    "percentOff": 51,
    "retailerId": "fragrance-market",
    "kind": "retailer",
@@ -11578,6 +11768,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3605972331663",
+   "price": 69.9,
+   "delivered": true,
+   "wasPrice": 140,
+   "percentOff": 50,
+   "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3607341795724",
    "price": 34.95,
    "delivered": false,
@@ -11594,6 +11794,16 @@
    "wasPrice": 190,
    "percentOff": 50,
    "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3614229833812",
+   "price": 80.95,
+   "delivered": true,
+   "wasPrice": 163.5,
+   "percentOff": 50,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -11644,16 +11854,6 @@
    "wasPrice": 112,
    "percentOff": 50,
    "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3760064740072",
-   "price": 45,
-   "delivered": true,
-   "wasPrice": 90,
-   "percentOff": 50,
-   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -11942,16 +12142,6 @@
    "price": 99,
    "delivered": true,
    "wasPrice": 199,
-   "percentOff": 50,
-   "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fragrance-market-1000014195",
-   "price": 77,
-   "delivered": true,
-   "wasPrice": 155,
    "percentOff": 50,
    "retailerId": "fragrance-market",
    "kind": "retailer",
@@ -12668,6 +12858,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3386460123501",
+   "price": 63.95,
+   "delivered": true,
+   "wasPrice": 124,
+   "percentOff": 48,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3386460142175",
    "price": 60.95,
    "delivered": true,
@@ -12692,16 +12892,6 @@
    "price": 80,
    "delivered": false,
    "wasPrice": 155,
-   "percentOff": 48,
-   "retailerId": "la-belle-perfumes",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3760260457019",
-   "price": 88,
-   "delivered": false,
-   "wasPrice": 170,
    "percentOff": 48,
    "retailerId": "la-belle-perfumes",
    "kind": "retailer",
@@ -12784,6 +12974,16 @@
    "wasPrice": 65,
    "percentOff": 48,
    "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fragrance-market-1000008546",
+   "price": 64.6,
+   "delivered": false,
+   "wasPrice": 125,
+   "percentOff": 48,
+   "retailerId": "fragrance-market",
    "kind": "retailer",
    "houseName": null
   },
@@ -12874,6 +13074,16 @@
    "wasPrice": 155,
    "percentOff": 48,
    "retailerId": "fragrance-market",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fragrance-market-1000014195",
+   "price": 74.95,
+   "delivered": true,
+   "wasPrice": 145,
+   "percentOff": 48,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -13028,12 +13238,12 @@
    "houseName": null
   },
   {
-   "fragranceId": "microperfumes-mp-9341-080",
-   "price": 36,
-   "delivered": false,
-   "wasPrice": 70,
+   "fragranceId": "la-belle-perfumes-pi34sm",
+   "price": 46.95,
+   "delivered": true,
+   "wasPrice": 91,
    "percentOff": 48,
-   "retailerId": "microperfumes",
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -13134,6 +13344,16 @@
    "wasPrice": 85,
    "percentOff": 47,
    "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3360373063697",
+   "price": 19.9,
+   "delivered": false,
+   "wasPrice": 38,
+   "percentOff": 47,
+   "retailerId": "beauty-encounter",
    "kind": "retailer",
    "houseName": null
   },
@@ -13488,10 +13708,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-ligb34swedp",
-   "price": 69.95,
+   "fragranceId": "la-belle-perfumes-fbf34sm",
+   "price": 44.95,
    "delivered": true,
-   "wasPrice": 132,
+   "wasPrice": 86,
    "percentOff": 47,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -13538,22 +13758,22 @@
    "houseName": null
   },
   {
-   "fragranceId": "beauty-encounter-poloblue40m",
-   "price": 51.95,
-   "delivered": true,
-   "wasPrice": 98,
-   "percentOff": 46,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "beauty-encounter-springflw25w",
    "price": 245,
    "delivered": false,
    "wasPrice": 460,
    "percentOff": 46,
    "retailerId": "la-belle-perfumes",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "beauty-encounter-w10140",
+   "price": 59.95,
+   "delivered": true,
+   "wasPrice": 112.5,
+   "percentOff": 46,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -13648,6 +13868,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3614227728547",
+   "price": 89.95,
+   "delivered": true,
+   "wasPrice": 168,
+   "percentOff": 46,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3614227748682",
    "price": 39.95,
    "delivered": true,
@@ -13718,6 +13948,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3616304175916",
+   "price": 96.95,
+   "delivered": true,
+   "wasPrice": 181,
+   "percentOff": 46,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3760269842304",
    "price": 26.9,
    "delivered": false,
@@ -13738,16 +13978,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-8011003845354",
-   "price": 73.95,
-   "delivered": true,
-   "wasPrice": 139,
-   "percentOff": 46,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-8011003890798",
    "price": 57.9,
    "delivered": true,
@@ -13764,6 +13994,16 @@
    "wasPrice": 82,
    "percentOff": 46,
    "retailerId": "parfums-raffy",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-8411061545904",
+   "price": 67.95,
+   "delivered": true,
+   "wasPrice": 127,
+   "percentOff": 46,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -13988,16 +14228,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-bilee34sw",
-   "price": 59.95,
-   "delivered": true,
-   "wasPrice": 112,
-   "percentOff": 46,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "la-belle-perfumes-col34sm",
    "price": 20.32,
    "delivered": true,
@@ -14022,16 +14252,6 @@
    "price": 43.95,
    "delivered": true,
    "wasPrice": 80,
-   "percentOff": 45,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "beauty-encounter-mambo34w",
-   "price": 25.7,
-   "delivered": true,
-   "wasPrice": 47.5,
    "percentOff": 45,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -14138,10 +14358,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3386460136549",
-   "price": 70.2,
+   "fragranceId": "ean-3386460141703",
+   "price": 87.95,
    "delivered": true,
-   "wasPrice": 128,
+   "wasPrice": 162,
    "percentOff": 45,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -14188,20 +14408,20 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-8011003825745",
-   "price": 64.9,
-   "delivered": true,
-   "wasPrice": 120,
-   "percentOff": 45,
-   "retailerId": "beauty-encounter",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-8011003826841",
    "price": 60.95,
    "delivered": true,
    "wasPrice": 112.5,
+   "percentOff": 45,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-8011003861224",
+   "price": 72.95,
+   "delivered": true,
+   "wasPrice": 133.5,
    "percentOff": 45,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -14468,6 +14688,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "beauty-encounter-shi34w",
+   "price": 37.94,
+   "delivered": true,
+   "wasPrice": 68,
+   "percentOff": 44,
+   "retailerId": "parfums-raffy",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "bluemercury-0844000124",
    "price": 310,
    "delivered": true,
@@ -14534,16 +14764,6 @@
    "wasPrice": 134,
    "percentOff": 44,
    "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3274872448780",
-   "price": 77.9,
-   "delivered": true,
-   "wasPrice": 140,
-   "percentOff": 44,
-   "retailerId": "beauty-encounter",
    "kind": "retailer",
    "houseName": null
   },
@@ -14664,16 +14884,6 @@
    "wasPrice": 54,
    "percentOff": 44,
    "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-8011003809202",
-   "price": 52,
-   "delivered": false,
-   "wasPrice": 94,
-   "percentOff": 44,
-   "retailerId": "microperfumes",
    "kind": "retailer",
    "houseName": null
   },
@@ -14908,6 +15118,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fragrance-market-1000015107",
+   "price": 24.99,
+   "delivered": false,
+   "wasPrice": 45,
+   "percentOff": 44,
+   "retailerId": "fragrance-market",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fragrance-market-1000015232",
    "price": 75,
    "delivered": true,
@@ -14982,16 +15202,6 @@
    "price": 24.95,
    "delivered": true,
    "wasPrice": 45,
-   "percentOff": 44,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "la-belle-perfumes-goof30sw",
-   "price": 100,
-   "delivered": true,
-   "wasPrice": 180,
    "percentOff": 44,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -15078,16 +15288,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-0888874005815",
-   "price": 190,
-   "delivered": true,
-   "wasPrice": 335,
-   "percentOff": 43,
-   "retailerId": "microperfumes",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-3274872505797",
    "price": 89.8,
    "delivered": true,
@@ -15104,6 +15304,16 @@
    "wasPrice": 137,
    "percentOff": 43,
    "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3349668600304",
+   "price": 94.95,
+   "delivered": true,
+   "wasPrice": 168,
+   "percentOff": 43,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -15194,16 +15404,6 @@
    "wasPrice": 128.75,
    "percentOff": 43,
    "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-8411061869376",
-   "price": 79.9,
-   "delivered": true,
-   "wasPrice": 142,
-   "percentOff": 43,
-   "retailerId": "beauty-encounter",
    "kind": "retailer",
    "houseName": null
   },
@@ -15458,6 +15658,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3147758034905",
+   "price": 51.95,
+   "delivered": true,
+   "wasPrice": 90,
+   "percentOff": 42,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3274870012136",
    "price": 54.9,
    "delivered": true,
@@ -15574,16 +15784,6 @@
    "wasPrice": 64,
    "percentOff": 42,
    "retailerId": "microperfumes",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-8411061545904",
-   "price": 72.75,
-   "delivered": true,
-   "wasPrice": 127,
-   "percentOff": 42,
-   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -15878,16 +16078,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "beauty-encounter-w10072",
-   "price": 37.95,
-   "delivered": true,
-   "wasPrice": 65,
-   "percentOff": 41,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-0719346165631",
    "price": 34.8,
    "delivered": true,
@@ -15962,6 +16152,16 @@
    "price": 71.95,
    "delivered": true,
    "wasPrice": 123,
+   "percentOff": 41,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3605521820891",
+   "price": 103.95,
+   "delivered": true,
+   "wasPrice": 178,
    "percentOff": 41,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -16188,16 +16388,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-devdg17sw",
-   "price": 56.95,
-   "delivered": true,
-   "wasPrice": 97,
-   "percentOff": 41,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-0085715806017",
    "price": 59,
    "delivered": true,
@@ -16228,12 +16418,42 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-0737052352060",
+   "price": 49.95,
+   "delivered": true,
+   "wasPrice": 84,
+   "percentOff": 40,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-0812256028475",
    "price": 42,
    "delivered": false,
    "wasPrice": 70,
    "percentOff": 40,
    "retailerId": "la-belle-perfumes",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0844061012417",
+   "price": 38.95,
+   "delivered": true,
+   "wasPrice": 65,
+   "percentOff": 40,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3346133500022",
+   "price": 64.15,
+   "delivered": true,
+   "wasPrice": 107,
+   "percentOff": 40,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -16284,6 +16504,26 @@
    "wasPrice": 150,
    "percentOff": 40,
    "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3349668644049",
+   "price": 100.95,
+   "delivered": true,
+   "wasPrice": 170,
+   "percentOff": 40,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3386460126571",
+   "price": 69.95,
+   "delivered": true,
+   "wasPrice": 118,
+   "percentOff": 40,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -16698,6 +16938,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "beauty-encounter-verwoman34w",
+   "price": 54.95,
+   "delivered": true,
+   "wasPrice": 91,
+   "percentOff": 39,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-0719346180726",
    "price": 32.7,
    "delivered": true,
@@ -16758,6 +17008,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3616302779994",
+   "price": 89.95,
+   "delivered": true,
+   "wasPrice": 148,
+   "percentOff": 39,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3770000002775",
    "price": 91.39,
    "delivered": true,
@@ -16784,6 +17044,16 @@
    "wasPrice": 89,
    "percentOff": 39,
    "retailerId": "perfumania",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-8011003995967",
+   "price": 72.95,
+   "delivered": true,
+   "wasPrice": 120,
+   "percentOff": 39,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -16898,20 +17168,30 @@
    "houseName": null
   },
   {
-   "fragranceId": "beauty-encounter-360red34w",
-   "price": 39.95,
+   "fragranceId": "la-belle-perfumes-odyms34sm",
+   "price": 39.08,
    "delivered": true,
    "wasPrice": 65,
-   "percentOff": 38,
+   "percentOff": 39,
    "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
   {
-   "fragranceId": "ean-0031655502069",
-   "price": 25.95,
+   "fragranceId": "la-belle-perfumes-trur34sw",
+   "price": 48,
+   "delivered": false,
+   "wasPrice": 79,
+   "percentOff": 39,
+   "retailerId": "la-belle-perfumes",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "beauty-encounter-360red34w",
+   "price": 39.95,
    "delivered": true,
-   "wasPrice": 42,
+   "wasPrice": 65,
    "percentOff": 38,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -16944,6 +17224,16 @@
    "wasPrice": 162,
    "percentOff": 38,
    "retailerId": "fragrance-market",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3274872448780",
+   "price": 85.95,
+   "delivered": true,
+   "wasPrice": 139,
+   "percentOff": 38,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -17004,6 +17294,16 @@
    "wasPrice": 70,
    "percentOff": 38,
    "retailerId": "fragrance-market",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-8011003825745",
+   "price": 53.95,
+   "delivered": true,
+   "wasPrice": 88,
+   "percentOff": 38,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -17258,16 +17558,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-lagc34sm",
-   "price": 32,
-   "delivered": true,
-   "wasPrice": 52,
-   "percentOff": 38,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "la-belle-perfumes-toubs30sw",
    "price": 48.95,
    "delivered": true,
@@ -17282,6 +17572,16 @@
    "price": 36.95,
    "delivered": true,
    "wasPrice": 60,
+   "percentOff": 38,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "perfumes4all-p4a-417126",
+   "price": 51.92,
+   "delivered": true,
+   "wasPrice": 85,
    "percentOff": 38,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -17304,6 +17604,16 @@
    "wasPrice": 24,
    "percentOff": 37,
    "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0719346035613",
+   "price": 28.19,
+   "delivered": true,
+   "wasPrice": 45,
+   "percentOff": 37,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -17368,6 +17678,26 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3442151006093",
+   "price": 27.95,
+   "delivered": true,
+   "wasPrice": 45,
+   "percentOff": 37,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3614227748606",
+   "price": 41.95,
+   "delivered": true,
+   "wasPrice": 67,
+   "percentOff": 37,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3614273636384",
    "price": 112,
    "delivered": true,
@@ -17394,16 +17724,6 @@
    "wasPrice": 64,
    "percentOff": 37,
    "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-8011003995967",
-   "price": 74.68,
-   "delivered": true,
-   "wasPrice": 120,
-   "percentOff": 37,
-   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -17738,6 +18058,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-0783320421297",
+   "price": 104.95,
+   "delivered": true,
+   "wasPrice": 165,
+   "percentOff": 36,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-0827669019361",
    "price": 37.9,
    "delivered": true,
@@ -17754,6 +18084,36 @@
    "wasPrice": 50,
    "percentOff": 36,
    "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3346131796854",
+   "price": 64.95,
+   "delivered": true,
+   "wasPrice": 103,
+   "percentOff": 36,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3386460142021",
+   "price": 59.95,
+   "delivered": true,
+   "wasPrice": 94,
+   "percentOff": 36,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3614227728783",
+   "price": 81.95,
+   "delivered": true,
+   "wasPrice": 129,
+   "percentOff": 36,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -18018,11 +18378,21 @@
    "houseName": null
   },
   {
-   "fragranceId": "beauty-encounter-w10140",
-   "price": 61.1,
+   "fragranceId": "la-belle-perfumes-burw34edpsw",
+   "price": 47.95,
    "delivered": true,
-   "wasPrice": 95,
-   "percentOff": 35,
+   "wasPrice": 76,
+   "percentOff": 36,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-tomg67sw",
+   "price": 49.75,
+   "delivered": true,
+   "wasPrice": 78,
+   "percentOff": 36,
    "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
@@ -18134,26 +18504,6 @@
    "wasPrice": 160,
    "percentOff": 35,
    "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-8435137727087",
-   "price": 103.95,
-   "delivered": true,
-   "wasPrice": 160,
-   "percentOff": 35,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-8435415091275",
-   "price": 115.95,
-   "delivered": true,
-   "wasPrice": 180,
-   "percentOff": 35,
-   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -18598,6 +18948,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "la-belle-perfumes-miag34sw",
+   "price": 37.94,
+   "delivered": true,
+   "wasPrice": 58,
+   "percentOff": 34,
+   "retailerId": "parfums-raffy",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "la-belle-perfumes-per1834sw",
    "price": 39.4,
    "delivered": true,
@@ -18612,26 +18972,6 @@
    "price": 29.95,
    "delivered": true,
    "wasPrice": 45,
-   "percentOff": 33,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-0783320421297",
-   "price": 105,
-   "delivered": true,
-   "wasPrice": 157,
-   "percentOff": 33,
-   "retailerId": "beauty-encounter",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-0783320971563",
-   "price": 87.95,
-   "delivered": true,
-   "wasPrice": 132,
    "percentOff": 33,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -18662,16 +19002,6 @@
    "price": 59.9,
    "delivered": true,
    "wasPrice": 90,
-   "percentOff": 33,
-   "retailerId": "beauty-encounter",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-0888066144575",
-   "price": 109.9,
-   "delivered": true,
-   "wasPrice": 165,
    "percentOff": 33,
    "retailerId": "beauty-encounter",
    "kind": "retailer",
@@ -18742,6 +19072,16 @@
    "price": 111.95,
    "delivered": true,
    "wasPrice": 168,
+   "percentOff": 33,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-8011003804542",
+   "price": 51.95,
+   "delivered": true,
+   "wasPrice": 78,
    "percentOff": 33,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -19088,6 +19428,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "la-belle-perfumes-res34sw",
+   "price": 38.95,
+   "delivered": true,
+   "wasPrice": 59,
+   "percentOff": 33,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "perfumes-america-amspdum34s",
    "price": 23.2,
    "delivered": true,
@@ -19148,30 +19498,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-0737052972305",
-   "price": 68.79,
+   "fragranceId": "ean-3349668641833",
+   "price": 118.95,
    "delivered": true,
-   "wasPrice": 102.3,
-   "percentOff": 32,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-0844061012417",
-   "price": 43.6,
-   "delivered": true,
-   "wasPrice": 65,
-   "percentOff": 32,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3349668644049",
-   "price": 101.88,
-   "delivered": true,
-   "wasPrice": 151,
+   "wasPrice": 177.5,
    "percentOff": 32,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -19218,12 +19548,32 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3605520946592",
+   "price": 65.95,
+   "delivered": true,
+   "wasPrice": 98,
+   "percentOff": 32,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3605532242248",
    "price": 49.9,
    "delivered": false,
    "wasPrice": 74,
    "percentOff": 32,
    "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3605972793317",
+   "price": 73.95,
+   "delivered": true,
+   "wasPrice": 110,
+   "percentOff": 32,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -19274,16 +19624,6 @@
    "wasPrice": 260,
    "percentOff": 32,
    "retailerId": "microperfumes",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3760327810016",
-   "price": 65.95,
-   "delivered": true,
-   "wasPrice": 97,
-   "percentOff": 32,
-   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -19528,30 +19868,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-merbu40smedp",
-   "price": 43.95,
+   "fragranceId": "la-belle-perfumes-pralrs34spm",
+   "price": 83.95,
    "delivered": true,
-   "wasPrice": 65,
-   "percentOff": 32,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "la-belle-perfumes-miag34sw",
-   "price": 28.95,
-   "delivered": true,
-   "wasPrice": 43,
-   "percentOff": 32,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "la-belle-perfumes-odyms34sm",
-   "price": 35.95,
-   "delivered": true,
-   "wasPrice": 53,
+   "wasPrice": 125,
    "percentOff": 32,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -19618,16 +19938,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-0888874001152",
-   "price": 254,
-   "delivered": false,
-   "wasPrice": 370,
-   "percentOff": 31,
-   "retailerId": "la-belle-perfumes",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-3360377029699",
    "price": 74.9,
    "delivered": true,
@@ -19674,6 +19984,16 @@
    "wasPrice": 110,
    "percentOff": 31,
    "retailerId": "beauty-encounter",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-8011003997022",
+   "price": 60.95,
+   "delivered": true,
+   "wasPrice": 89,
+   "percentOff": 31,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -19944,6 +20264,16 @@
    "wasPrice": 115,
    "percentOff": 30,
    "retailerId": "bluemercury",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3355992000260",
+   "price": 32.95,
+   "delivered": true,
+   "wasPrice": 47.5,
+   "percentOff": 30,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -20248,36 +20578,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-hawv34sw",
-   "price": 52.71,
-   "delivered": true,
-   "wasPrice": 76,
-   "percentOff": 30,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "la-belle-perfumes-merbmi34s",
-   "price": 50.6,
-   "delivered": true,
-   "wasPrice": 73,
-   "percentOff": 30,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "beauty-encounter-m10401",
-   "price": 70.2,
-   "delivered": true,
-   "wasPrice": 99,
-   "percentOff": 29,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "bluemercury-8806602394",
    "price": 113,
    "delivered": true,
@@ -20388,16 +20688,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-market-1000006536",
-   "price": 32.95,
-   "delivered": true,
-   "wasPrice": 47,
-   "percentOff": 29,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-market-1000008890",
    "price": 59.95,
    "delivered": true,
@@ -20462,26 +20752,6 @@
    "price": 30.95,
    "delivered": false,
    "wasPrice": 44,
-   "percentOff": 29,
-   "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fragrance-market-1000013019",
-   "price": 89,
-   "delivered": true,
-   "wasPrice": 126,
-   "percentOff": 29,
-   "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fragrance-market-1000013373",
-   "price": 77.95,
-   "delivered": true,
-   "wasPrice": 110,
    "percentOff": 29,
    "retailerId": "fragrance-market",
    "kind": "retailer",
@@ -20588,6 +20858,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "la-belle-perfumes-adigr34sm",
+   "price": 19.43,
+   "delivered": true,
+   "wasPrice": 27.5,
+   "percentOff": 29,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "la-belle-perfumes-azzc34smedp",
    "price": 84.6,
    "delivered": true,
@@ -20612,6 +20892,16 @@
    "price": 38.95,
    "delivered": true,
    "wasPrice": 55,
+   "percentOff": 29,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-goog17sw",
+   "price": 96.26,
+   "delivered": true,
+   "wasPrice": 137,
    "percentOff": 29,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -20832,16 +21122,6 @@
    "price": 62.95,
    "delivered": true,
    "wasPrice": 88,
-   "percentOff": 28,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-8011003861224",
-   "price": 72.95,
-   "delivered": true,
-   "wasPrice": 102,
    "percentOff": 28,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -21128,16 +21408,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "parfums-raffy-wf10559",
-   "price": 99,
-   "delivered": true,
-   "wasPrice": 138,
-   "percentOff": 28,
-   "retailerId": "parfums-raffy",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "perfumes-america-amdgdev34ps",
    "price": 48.96,
    "delivered": true,
@@ -21153,16 +21423,6 @@
    "delivered": true,
    "wasPrice": 43,
    "percentOff": 28,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "beauty-encounter-w10031",
-   "price": 100.38,
-   "delivered": true,
-   "wasPrice": 138,
-   "percentOff": 27,
    "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
@@ -21328,6 +21588,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-8011003809202",
+   "price": 67.95,
+   "delivered": true,
+   "wasPrice": 94,
+   "percentOff": 27,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-8033488156329",
    "price": 210,
    "delivered": true,
@@ -21344,6 +21614,16 @@
    "wasPrice": 190,
    "percentOff": 27,
    "retailerId": "microperfumes",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-8435415059060",
+   "price": 116.1,
+   "delivered": true,
+   "wasPrice": 160,
+   "percentOff": 27,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -21518,6 +21798,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fragrance-market-1000014433",
+   "price": 28.99,
+   "delivered": false,
+   "wasPrice": 39.99,
+   "percentOff": 27,
+   "retailerId": "fragrance-market",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fragrance-market-1000014552",
    "price": 64.95,
    "delivered": false,
@@ -21562,16 +21852,6 @@
    "price": 88.95,
    "delivered": true,
    "wasPrice": 123,
-   "percentOff": 27,
-   "retailerId": "perfumania",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fragrance-outlet-1000014000",
-   "price": 139.95,
-   "delivered": true,
-   "wasPrice": 192,
    "percentOff": 27,
    "retailerId": "perfumania",
    "kind": "retailer",
@@ -22008,16 +22288,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-market-212224153",
-   "price": 55,
-   "delivered": false,
-   "wasPrice": 75,
-   "percentOff": 26,
-   "retailerId": "microperfumes",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "la-belle-perfumes-1mil67sm",
    "price": 108.95,
    "delivered": true,
@@ -22118,16 +22388,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3386460123501",
-   "price": 91.95,
-   "delivered": true,
-   "wasPrice": 124,
-   "percentOff": 25,
-   "retailerId": "perfumania",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-3423478515956",
    "price": 122.68,
    "delivered": true,
@@ -22142,6 +22402,16 @@
    "price": 89.95,
    "delivered": true,
    "wasPrice": 121,
+   "percentOff": 25,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3605532612768",
+   "price": 97.95,
+   "delivered": true,
+   "wasPrice": 132,
    "percentOff": 25,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -22178,6 +22448,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-8011003825738",
+   "price": 70.28,
+   "delivered": true,
+   "wasPrice": 94,
+   "percentOff": 25,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-8011003993802",
    "price": 65.99,
    "delivered": true,
@@ -22194,16 +22474,6 @@
    "wasPrice": 107,
    "percentOff": 25,
    "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-8435415032278",
-   "price": 91.95,
-   "delivered": true,
-   "wasPrice": 123,
-   "percentOff": 25,
-   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -22234,16 +22504,6 @@
    "wasPrice": 75,
    "percentOff": 25,
    "retailerId": "fragrance-market",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fragrance-market-1000008647",
-   "price": 109.99,
-   "delivered": true,
-   "wasPrice": 148,
-   "percentOff": 25,
-   "retailerId": "perfumania",
    "kind": "retailer",
    "houseName": null
   },
@@ -22398,6 +22658,26 @@
    "houseName": null
   },
   {
+   "fragranceId": "fragrance-market-212072153",
+   "price": 68.95,
+   "delivered": true,
+   "wasPrice": 93,
+   "percentOff": 25,
+   "retailerId": "perfumania",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-acqdg67smedp",
+   "price": 147.95,
+   "delivered": true,
+   "wasPrice": 199,
+   "percentOff": 25,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "la-belle-perfumes-allom30sw",
    "price": 65.69,
    "delivered": true,
@@ -22474,16 +22754,6 @@
    "wasPrice": 110,
    "percentOff": 24,
    "retailerId": "beauty-encounter",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-0067724271123",
-   "price": 24.95,
-   "delivered": true,
-   "wasPrice": 33,
-   "percentOff": 24,
-   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -22698,6 +22968,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "la-belle-perfumes-bilee34sw",
+   "price": 59.95,
+   "delivered": true,
+   "wasPrice": 79,
+   "percentOff": 24,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "la-belle-perfumes-merbi40sm",
    "price": 63.95,
    "delivered": true,
@@ -22712,16 +22992,6 @@
    "price": 46.95,
    "delivered": true,
    "wasPrice": 62,
-   "percentOff": 24,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "la-belle-perfumes-minnm34edpw",
-   "price": 33.95,
-   "delivered": true,
-   "wasPrice": 45,
    "percentOff": 24,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -22798,20 +23068,20 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-0888066117470",
-   "price": 184,
-   "delivered": false,
-   "wasPrice": 240,
+   "fragranceId": "ean-0888066144575",
+   "price": 323.95,
+   "delivered": true,
+   "wasPrice": 422,
    "percentOff": 23,
-   "retailerId": "la-belle-perfumes",
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
   {
-   "fragranceId": "ean-3147758034905",
-   "price": 68.55,
+   "fragranceId": "ean-0888066144599",
+   "price": 181.95,
    "delivered": true,
-   "wasPrice": 90,
+   "wasPrice": 237.5,
    "percentOff": 23,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -22852,6 +23122,16 @@
    "price": 86.95,
    "delivered": true,
    "wasPrice": 113,
+   "percentOff": 23,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3614272284340",
+   "price": 91.6,
+   "delivered": true,
+   "wasPrice": 119,
    "percentOff": 23,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -22942,16 +23222,6 @@
    "price": 73,
    "delivered": true,
    "wasPrice": 95,
-   "percentOff": 23,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-8435415059060",
-   "price": 157.4,
-   "delivered": true,
-   "wasPrice": 205,
    "percentOff": 23,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -23188,16 +23458,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-bhak67sm",
-   "price": 104.2,
-   "delivered": true,
-   "wasPrice": 137,
-   "percentOff": 23,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "la-belle-perfumes-crec25sw",
    "price": 422,
    "delivered": true,
@@ -23318,16 +23578,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "perfumes-america-awafmd34ps",
-   "price": 28.49,
-   "delivered": true,
-   "wasPrice": 37,
-   "percentOff": 23,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "perfumes-america-awbeyt34ps",
    "price": 58.95,
    "delivered": true,
@@ -23373,6 +23623,16 @@
    "delivered": true,
    "wasPrice": 47,
    "percentOff": 23,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "beauty-encounter-w10025",
+   "price": 28.61,
+   "delivered": true,
+   "wasPrice": 37,
+   "percentOff": 22,
    "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
@@ -23472,16 +23732,6 @@
    "price": 119.85,
    "delivered": true,
    "wasPrice": 155,
-   "percentOff": 22,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3432240506597",
-   "price": 175.6,
-   "delivered": true,
-   "wasPrice": 228,
    "percentOff": 22,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -23598,12 +23848,32 @@
    "houseName": null
   },
   {
+   "fragranceId": "fragrance-market-101454157",
+   "price": 96.95,
+   "delivered": true,
+   "wasPrice": 125,
+   "percentOff": 22,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fragrance-market-212110157",
    "price": 49,
    "delivered": false,
    "wasPrice": 63,
    "percentOff": 22,
    "retailerId": "fragrance-market",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-angn17sw",
+   "price": 105.6,
+   "delivered": true,
+   "wasPrice": 137,
+   "percentOff": 22,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -23622,6 +23892,16 @@
    "price": 33.29,
    "delivered": true,
    "wasPrice": 43,
+   "percentOff": 22,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-minnm34edpw",
+   "price": 34.8,
+   "delivered": true,
+   "wasPrice": 45,
    "percentOff": 22,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -23658,10 +23938,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "beauty-encounter-w10402",
-   "price": 28.95,
+   "fragranceId": "beauty-encounter-w10058",
+   "price": 48.95,
    "delivered": true,
-   "wasPrice": 37,
+   "wasPrice": 62,
    "percentOff": 21,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -23674,6 +23954,16 @@
    "wasPrice": 510,
    "percentOff": 21,
    "retailerId": "la-belle-perfumes",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0031655502069",
+   "price": 25.95,
+   "delivered": true,
+   "wasPrice": 33,
+   "percentOff": 21,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -23712,26 +24002,6 @@
    "price": 40.7,
    "delivered": true,
    "wasPrice": 52,
-   "percentOff": 21,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-0888066075084",
-   "price": 107.95,
-   "delivered": true,
-   "wasPrice": 137,
-   "percentOff": 21,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3414200064064",
-   "price": 33.95,
-   "delivered": true,
-   "wasPrice": 43,
    "percentOff": 21,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -23778,16 +24048,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-6290362348054",
-   "price": 44.95,
-   "delivered": true,
-   "wasPrice": 57,
-   "percentOff": 21,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-6291107450193",
    "price": 25.95,
    "delivered": true,
@@ -23808,20 +24068,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-8011003845125",
-   "price": 44.95,
+   "fragranceId": "fragrance-market-1000002263",
+   "price": 40.95,
    "delivered": true,
-   "wasPrice": 57,
-   "percentOff": 21,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-8411061071601",
-   "price": 56.2,
-   "delivered": true,
-   "wasPrice": 72,
+   "wasPrice": 52,
    "percentOff": 21,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -23834,16 +24084,6 @@
    "wasPrice": 125,
    "percentOff": 21,
    "retailerId": "microperfumes",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fragrance-market-1000006585",
-   "price": 29.95,
-   "delivered": true,
-   "wasPrice": 38,
-   "percentOff": 21,
-   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -23958,10 +24198,30 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-fanl34sw",
-   "price": 36.95,
+   "fragranceId": "fragrance-outlet-202925152",
+   "price": 44.95,
    "delivered": true,
-   "wasPrice": 47,
+   "wasPrice": 57,
+   "percentOff": 21,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-adipg34m",
+   "price": 25.95,
+   "delivered": true,
+   "wasPrice": 33,
+   "percentOff": 21,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-googb27sw",
+   "price": 129.4,
+   "delivered": true,
+   "wasPrice": 165,
    "percentOff": 21,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -23978,20 +24238,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-orna34m",
-   "price": 28.95,
+   "fragranceId": "la-belle-perfumes-hot34sw",
+   "price": 18.95,
    "delivered": true,
-   "wasPrice": 37,
-   "percentOff": 21,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "la-belle-perfumes-ornpf34sw",
-   "price": 28.95,
-   "delivered": true,
-   "wasPrice": 37,
+   "wasPrice": 24,
    "percentOff": 21,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24008,40 +24258,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-trur34sw",
-   "price": 29.95,
-   "delivered": true,
-   "wasPrice": 38,
-   "percentOff": 21,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "la-belle-perfumes-uomm42sm",
-   "price": 36.95,
-   "delivered": true,
-   "wasPrice": 47,
-   "percentOff": 21,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "la-belle-perfumes-xerr34sm",
    "price": 60.95,
    "delivered": true,
    "wasPrice": 78,
-   "percentOff": 21,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "microperfumes-mp-9668-100",
-   "price": 139.95,
-   "delivered": true,
-   "wasPrice": 179,
    "percentOff": 21,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24058,26 +24278,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "perfumes-america-auharaop2ps",
-   "price": 48.95,
-   "delivered": true,
-   "wasPrice": 62,
-   "percentOff": 21,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "perfumes-america-aulatsak34s",
-   "price": 33.95,
-   "delivered": true,
-   "wasPrice": 43,
-   "percentOff": 21,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "perfumes-america-awunpinp34ps",
    "price": 26.69,
    "delivered": true,
@@ -24088,10 +24288,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "beauty-encounter-w10058",
-   "price": 53.95,
+   "fragranceId": "beauty-encounter-w10031",
+   "price": 94.95,
    "delivered": true,
-   "wasPrice": 68,
+   "wasPrice": 119,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24158,10 +24358,40 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-0737052972305",
+   "price": 67.95,
+   "delivered": true,
+   "wasPrice": 85,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-0783320420672",
    "price": 78.95,
    "delivered": true,
    "wasPrice": 99,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0783320971563",
+   "price": 87.95,
+   "delivered": true,
+   "wasPrice": 110,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0783381025281",
+   "price": 35.95,
+   "delivered": true,
+   "wasPrice": 45,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24188,10 +24418,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3274872399020",
-   "price": 84.95,
+   "fragranceId": "ean-3348901520065",
+   "price": 244.95,
    "delivered": true,
-   "wasPrice": 107,
+   "wasPrice": 307,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24218,20 +24448,20 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3349668600304",
-   "price": 112.95,
+   "fragranceId": "ean-3349668614660",
+   "price": 103.95,
    "delivered": true,
-   "wasPrice": 142,
+   "wasPrice": 130,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
   {
-   "fragranceId": "ean-3349668614660",
-   "price": 103.95,
+   "fragranceId": "ean-3349668617043",
+   "price": 77.95,
    "delivered": true,
-   "wasPrice": 130,
+   "wasPrice": 98,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24248,20 +24478,20 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3386460102995",
-   "price": 43.95,
+   "fragranceId": "ean-3386460123518",
+   "price": 52.95,
    "delivered": true,
-   "wasPrice": 55,
+   "wasPrice": 67,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
   {
-   "fragranceId": "ean-3386460123518",
-   "price": 52.95,
+   "fragranceId": "ean-3423473021377",
+   "price": 83.95,
    "delivered": true,
-   "wasPrice": 67,
+   "wasPrice": 105,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24278,10 +24508,30 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3605532612768",
-   "price": 101.95,
+   "fragranceId": "ean-3432240501875",
+   "price": 111.95,
    "delivered": true,
-   "wasPrice": 128,
+   "wasPrice": 140,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3432240505903",
+   "price": 86.95,
+   "delivered": true,
+   "wasPrice": 109,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3432240506597",
+   "price": 120.95,
+   "delivered": true,
+   "wasPrice": 152,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24308,10 +24558,20 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3614229833812",
-   "price": 119.6,
+   "fragranceId": "ean-3614229820782",
+   "price": 70.95,
    "delivered": true,
-   "wasPrice": 150,
+   "wasPrice": 89,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3614270561634",
+   "price": 113.95,
+   "delivered": true,
+   "wasPrice": 143,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24322,6 +24582,26 @@
    "price": 66.95,
    "delivered": true,
    "wasPrice": 84,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3614272648418",
+   "price": 118.95,
+   "delivered": true,
+   "wasPrice": 149,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3614273069533",
+   "price": 103.95,
+   "delivered": true,
+   "wasPrice": 130,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24382,6 +24662,16 @@
    "price": 98.95,
    "delivered": true,
    "wasPrice": 124,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3616301623311",
+   "price": 35.95,
+   "delivered": true,
+   "wasPrice": 45,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24458,16 +24748,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3700578505279",
-   "price": 234.95,
-   "delivered": true,
-   "wasPrice": 294,
-   "percentOff": 20,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-3700578508126",
    "price": 199.9,
    "delivered": true,
@@ -24478,10 +24758,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3760060769541",
-   "price": 53.95,
+   "fragranceId": "ean-3760035450689",
+   "price": 194.95,
    "delivered": true,
-   "wasPrice": 68,
+   "wasPrice": 244,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24498,7 +24778,17 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-6085010044712",
+   "fragranceId": "ean-6290171071945",
+   "price": 63.95,
+   "delivered": true,
+   "wasPrice": 80,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-6294015151596",
    "price": 37.95,
    "delivered": true,
    "wasPrice": 48,
@@ -24528,30 +24818,20 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-6297001571354",
-   "price": 42.95,
+   "fragranceId": "ean-7611160127570",
+   "price": 31.95,
    "delivered": true,
-   "wasPrice": 54,
+   "wasPrice": 40,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
   {
-   "fragranceId": "ean-8011003832286",
-   "price": 87.95,
+   "fragranceId": "ean-8011003891092",
+   "price": 96.95,
    "delivered": true,
-   "wasPrice": 110,
-   "percentOff": 20,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-8018365071261",
-   "price": 55.95,
-   "delivered": true,
-   "wasPrice": 70,
+   "wasPrice": 122,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24559,9 +24839,9 @@
   },
   {
    "fragranceId": "ean-8054754405057",
-   "price": 76.95,
+   "price": 74.95,
    "delivered": true,
-   "wasPrice": 97,
+   "wasPrice": 94,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24588,10 +24868,20 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-8435137727100",
-   "price": 69.95,
+   "fragranceId": "ean-8411061869376",
+   "price": 70.95,
    "delivered": true,
-   "wasPrice": 88,
+   "wasPrice": 89,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-8435137727087",
+   "price": 101.95,
+   "delivered": true,
+   "wasPrice": 128,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24634,6 +24924,16 @@
    "wasPrice": 69,
    "percentOff": 20,
    "retailerId": "fragrance-market",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fragrance-market-1000006585",
+   "price": 27.95,
+   "delivered": true,
+   "wasPrice": 35,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -24838,16 +25138,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-market-1000015196",
-   "price": 27.95,
-   "delivered": true,
-   "wasPrice": 35,
-   "percentOff": 20,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-market-1000015459",
    "price": 119.95,
    "delivered": true,
@@ -24879,9 +25169,9 @@
   },
   {
    "fragranceId": "fragrance-market-1000015537",
-   "price": 59.95,
+   "price": 42.95,
    "delivered": true,
-   "wasPrice": 75,
+   "wasPrice": 54,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24928,6 +25218,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fragrance-market-212907057",
+   "price": 104.95,
+   "delivered": true,
+   "wasPrice": 132,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fragrance-outlet-1000014493",
    "price": 19.99,
    "delivered": false,
@@ -24938,20 +25238,20 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-acqdg67smedp",
-   "price": 129.95,
+   "fragranceId": "la-belle-perfumes-alig20sw",
+   "price": 65.95,
    "delivered": true,
-   "wasPrice": 163,
+   "wasPrice": 83,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-bhag34sw",
-   "price": 60.95,
+   "fragranceId": "la-belle-perfumes-badbc34sm",
+   "price": 101.95,
    "delivered": true,
-   "wasPrice": 77,
+   "wasPrice": 128,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -24988,7 +25288,7 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-crirf34sm",
+   "fragranceId": "la-belle-perfumes-coowsr34s",
    "price": 37.95,
    "delivered": true,
    "wasPrice": 48,
@@ -25008,30 +25308,40 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-goog17sw",
-   "price": 96.95,
+   "fragranceId": "la-belle-perfumes-hawv34sw",
+   "price": 49.95,
    "delivered": true,
-   "wasPrice": 122,
+   "wasPrice": 63,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-jeapglmib42sm",
-   "price": 132.95,
+   "fragranceId": "la-belle-perfumes-jad34sw",
+   "price": 181.95,
    "delivered": true,
-   "wasPrice": 167,
+   "wasPrice": 228,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-ladmr27sw",
-   "price": 85.95,
+   "fragranceId": "la-belle-perfumes-lab27sw",
+   "price": 133.95,
    "delivered": true,
-   "wasPrice": 108,
+   "wasPrice": 168,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "la-belle-perfumes-laco34sw",
+   "price": 46.95,
+   "delivered": true,
+   "wasPrice": 59,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -25062,16 +25372,6 @@
    "price": 37.95,
    "delivered": true,
    "wasPrice": 48,
-   "percentOff": 20,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "la-belle-perfumes-nombc25sw",
-   "price": 76.95,
-   "delivered": true,
-   "wasPrice": 97,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -25109,29 +25409,9 @@
   },
   {
    "fragranceId": "la-belle-perfumes-siba34edpw",
-   "price": 111.95,
+   "price": 106.95,
    "delivered": true,
-   "wasPrice": 140,
-   "percentOff": 20,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "la-belle-perfumes-soufb34sw",
-   "price": 39.95,
-   "delivered": true,
-   "wasPrice": 50,
-   "percentOff": 20,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "la-belle-perfumes-suptr30sw",
-   "price": 41.95,
-   "delivered": true,
-   "wasPrice": 53,
+   "wasPrice": 134,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -25158,6 +25438,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "la-belle-perfumes-veri27sw",
+   "price": 70.95,
+   "delivered": true,
+   "wasPrice": 89,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "microperfumes-mp-9580-080",
    "price": 112.95,
    "delivered": true,
@@ -25178,10 +25468,50 @@
    "houseName": null
   },
   {
-   "fragranceId": "perfumes-america-bwcaro1s",
-   "price": 84.95,
+   "fragranceId": "perfumes-america-amdumnblu34ps",
+   "price": 41.95,
    "delivered": true,
-   "wasPrice": 107,
+   "wasPrice": 53,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "perfumes-america-amsauv2pp",
+   "price": 142.95,
+   "delivered": true,
+   "wasPrice": 179,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "perfumes-america-bwcaro1s",
+   "price": 80.95,
+   "delivered": true,
+   "wasPrice": 102,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "perfumes-america-bxcoac50",
+   "price": 81.95,
+   "delivered": true,
+   "wasPrice": 103,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "perfumes-america-bxrasa33s2",
+   "price": 39.95,
+   "delivered": true,
+   "wasPrice": 50,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -25192,6 +25522,16 @@
    "price": 51.95,
    "delivered": true,
    "wasPrice": 65,
+   "percentOff": 20,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "perfumes4all-c-9356353001159",
+   "price": 230.95,
+   "delivered": true,
+   "wasPrice": 289,
    "percentOff": 20,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -25262,6 +25602,16 @@
    "price": 58.16,
    "delivered": true,
    "wasPrice": 72,
+   "percentOff": 19,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3439600049862",
+   "price": 104.95,
+   "delivered": true,
+   "wasPrice": 130,
    "percentOff": 19,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -25438,6 +25788,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "la-belle-perfumes-fami27sw",
+   "price": 94.4,
+   "delivered": true,
+   "wasPrice": 117,
+   "percentOff": 19,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "la-belle-perfumes-odybe34sm",
    "price": 34.49,
    "delivered": true,
@@ -25554,6 +25914,16 @@
    "wasPrice": 160,
    "percentOff": 18,
    "retailerId": "microperfumes",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-8411061071601",
+   "price": 58.83,
+   "delivered": true,
+   "wasPrice": 72,
+   "percentOff": 18,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
@@ -25718,26 +26088,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3386460141703",
-   "price": 89.95,
-   "delivered": true,
-   "wasPrice": 109,
-   "percentOff": 17,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3614272648418",
-   "price": 125.95,
-   "delivered": true,
-   "wasPrice": 152,
-   "percentOff": 17,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-3700135003194",
    "price": 369,
    "delivered": true,
@@ -25752,16 +26102,6 @@
    "price": 243,
    "delivered": true,
    "wasPrice": 295,
-   "percentOff": 17,
-   "retailerId": "microperfumes",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3700578502452",
-   "price": 195,
-   "delivered": true,
-   "wasPrice": 235,
    "percentOff": 17,
    "retailerId": "microperfumes",
    "kind": "retailer",
@@ -26698,16 +27038,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "perfumes-america-amdbb3s",
-   "price": 24.95,
-   "delivered": true,
-   "wasPrice": 30,
-   "percentOff": 16,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "perfumes-america-bxgior17s1",
    "price": 97.95,
    "delivered": true,
@@ -26982,16 +27312,6 @@
    "price": 148.95,
    "delivered": true,
    "wasPrice": 175,
-   "percentOff": 14,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "la-belle-perfumes-pralrs34spm",
-   "price": 85.95,
-   "delivered": true,
-   "wasPrice": 100,
    "percentOff": 14,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -27418,6 +27738,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3348901419130",
+   "price": 94,
+   "delivered": true,
+   "wasPrice": 105,
+   "percentOff": 10,
+   "retailerId": "microperfumes",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3386460149358",
    "price": 44.95,
    "delivered": true,
@@ -27548,30 +27878,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-melre25sw",
-   "price": 367.95,
-   "delivered": true,
-   "wasPrice": 410,
-   "percentOff": 10,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "la-belle-perfumes-polb42smedp",
    "price": 113.95,
    "delivered": true,
    "wasPrice": 128,
-   "percentOff": 10,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "perfumes-america-bxrasa33s2",
-   "price": 52.95,
-   "delivered": true,
-   "wasPrice": 59,
    "percentOff": 10,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -28098,6 +28408,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3605521172525",
+   "price": 121.95,
+   "delivered": true,
+   "wasPrice": 130,
+   "percentOff": 6,
+   "retailerId": "perfumes4all",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fragrance-market-1000002714",
    "price": 115.95,
    "delivered": true,
@@ -28198,16 +28518,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "la-belle-perfumes-laye25sm",
-   "price": 344.95,
-   "delivered": true,
-   "wasPrice": 370,
-   "percentOff": 6,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "perfumes-america-awcarlp233s",
    "price": 101.95,
    "delivered": true,
@@ -28268,10 +28578,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-8011003997022",
-   "price": 74.95,
+   "fragranceId": "ean-8011003845354",
+   "price": 67.95,
    "delivered": true,
-   "wasPrice": 79,
+   "wasPrice": 72,
    "percentOff": 5,
    "retailerId": "perfumes4all",
    "kind": "retailer",
@@ -28568,16 +28878,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3700578507006",
-   "price": 384.95,
-   "delivered": true,
-   "wasPrice": 400,
-   "percentOff": 3,
-   "retailerId": "perfumes4all",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-market-1000002712",
    "price": 110.95,
    "delivered": true,
@@ -28684,6 +28984,16 @@
    "wasPrice": 140,
    "percentOff": 3,
    "retailerId": "fragrance-market",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "perfumes-america-awld1s",
+   "price": 25.95,
+   "delivered": true,
+   "wasPrice": 26.99,
+   "percentOff": 3,
+   "retailerId": "perfumes4all",
    "kind": "retailer",
    "houseName": null
   },
