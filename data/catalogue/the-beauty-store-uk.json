@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-05T22:11:13.868Z",
-  "seenAt": "2026-12-05T22:11:13.868Z",
+  "updatedAt": "2026-12-06T01:52:15.568Z",
+  "seenAt": "2026-12-06T01:52:15.568Z",
   "source": "live",
   "listings": [
     {
@@ -37,7 +37,7 @@
       "priceGbp": 27.76,
       "wasPriceGbp": 72,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Issey Miyake Le Sel d'Issey Gift Set 50ml EDT Spray + 50ml Shower Gel.",
       "productType": "Gift Set",
@@ -8616,7 +8616,7 @@
       "priceGbp": 8.99,
       "wasPriceGbp": 23,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Rituals The Ritual of Ayurveda Balancing Body Cream 220ml",
       "productType": "Body Cream",

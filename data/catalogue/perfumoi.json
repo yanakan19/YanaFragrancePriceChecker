@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-05T22:11:16.986Z",
-  "seenAt": "2026-12-05T22:11:16.986Z",
+  "updatedAt": "2026-12-06T01:52:09.117Z",
+  "seenAt": "2026-12-06T01:52:09.117Z",
   "source": "live",
   "listings": [
     {
@@ -2613,7 +2613,7 @@
       "priceGbp": 42.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Afnan Supremacy Not Only Intense Eau de Parfum Spray is an eau de parfum created for customers who enjoy a fruity, smoky woody scent. It opens with a bright fruity impression, develops into an aromatic heart, and settles into a smooth, smoky base. Suitable for everyday wear or evening occasions, this fragrance is a strong choice for anyone looking for a scent that feels confident and versatile. . Why customers choose it ● Well-suited for spring and autumn ● A great option for daily wear or evening wear ● Designed for customers who prefer fruity woody scents.",
       "productType": "Eau de Parfum",
@@ -6730,7 +6730,7 @@
       "priceGbp": 79.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Tom Ford Black Orchid Eau de Parfum is a warm fragrance created for customers who enjoy a rich and long-lasting scent. It opens with an enticing first impression, develops into a balanced heart of black orchids and spice, and settles into a smooth, captivating base. Suitable for evenings and special occasions, this fragrance feels elegant and confident.. Why customers choose it . Well-suited for cooler seasons and dressier occasions. A great option for evening wear or gifting. Designed for customers who prefer oriental and floral scents.",
       "productType": "Eau de Parfum",
@@ -10778,7 +10778,7 @@
       "priceGbp": 25.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Calvin Klein Contradiction for men is an eau de toilette created for customers who enjoy a fresh scent. It opens with a distinctive first impression of vibrant lime, mandarin, lemon, clary sage, and lavender, develops into a balanced heart of warm spices like coriander, nutmeg, cardamom, and pepper, and settles into a smooth lasting base of musk, vetiver, sandalwood, and rich woods. Suitable for everyday wear, this fragrance is a strong choice for anyone looking for a scent that feels modern and clean.. Why customers choose it . Well-suited for spring and summer seasons. A great option for daily wear and office settings. Designed for customers who prefer fresh and herbal scents.",
       "productType": "Eau de Toilette",

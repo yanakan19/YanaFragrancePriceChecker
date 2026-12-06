@@ -1,7 +1,7 @@
 {
   "retailerId": "lloyds-pharmacy",
-  "updatedAt": "2026-12-05T22:11:16.986Z",
-  "seenAt": "2026-12-05T22:11:16.986Z",
+  "updatedAt": "2026-12-06T01:52:09.117Z",
+  "seenAt": "2026-12-06T01:52:09.117Z",
   "source": "live",
   "listings": [
     {
@@ -5672,7 +5672,7 @@
       "priceGbp": 18.2,
       "wasPriceGbp": 70,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Product features. ##features##. Distinct, unique and captivating fragrance. Perfect for every day wear. Suitable for women of all ages. ##end-features##. Product description. Experience the fresh and vibrant scent of Davidoff Cool Water Woman EDT Spray 100ml. This iconic fragrance encapsulates the essence of feminine elegance, sophistication and sensuality. . The fragrance opens with a refreshing top note of watermelon and pineapple, seamlessly blending into a floral heart of lily of the valley and jasmine. Vetiver and musk close this fragrance, providing a deeply invigorating base.. Relish in the revolution of perfume with Davidoff's Cool Water Woman EDT Spray. . Features of Davidoff Cool Water Woman EDT Spray 100ml. Top notes of watermelon & pineapple. Heart notes of lily of the valley & jasmine. Base notes of vetiver & musk. 100ml size. ##accordion-start##. Specifications. Product: Davidoff Cool Water Woman Spray. Volume: 100ml. Type: Eau De Toilette (EDT). ##accordion-item-end##. Suitable for. Women. Daytime wear. All age groups. ##accordion-item-end##. Warnings and cautions. Keep away from high heat or flame. Avoid spraying in eyes. Keep out of reach of children. Do not apply to sensitive or broken skin. ##accordion-item-end##. How to use. Spray on pulse points: behind the ears and on your wrists.. For a lasting fragrance, spray from a distance and let it settle on the skin.. ##accordion-item-end##. Ingredients. Aqua, Alcohol Denat, Parfum. ##accordion-item-end##. ##delivery-accordion##. ##accordion-end##.",
       "productType": "Fragrance",

@@ -1,7 +1,7 @@
 {
   "retailerId": "escentual",
-  "updatedAt": "2026-12-05T22:11:13.868Z",
-  "seenAt": "2026-12-05T22:11:13.868Z",
+  "updatedAt": "2026-12-06T01:52:15.568Z",
+  "seenAt": "2026-12-06T01:52:15.568Z",
   "source": "live",
   "listings": [
     {
@@ -816,8 +816,8 @@
       "rawBrand": "Narciso Rodriguez",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Narciso_Rodriguez_For_Her_Pure_Musc_Blanc_Eau_de_Parfum_Intense_50ml_Gift_Set_with_Products.png?v=1795784029",
-      "priceGbp": 74.75,
-      "wasPriceGbp": 115,
+      "priceGbp": 115,
+      "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",
@@ -11491,7 +11491,7 @@
       "priceGbp": 12.3,
       "wasPriceGbp": 15,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "\"The perfect stocking filler for any beauty lover! The Clarins Eyes & Lips Gift Set pairs two cult-favourite makeup minis to get your lashes and lips instantly Christmas-ready.\" - Chelsey, Escentual Beauty Team.. . Why You'll Love The Clarins Eyes & Lips Stocking Filler Gift Set: . Features travel-friendly minis of Wonder Volume XXL Mascara and Lip Comfort Oil.. Doubles lash volume instantly while nourishing bare lashes over time.. Delivers high-shine, non-sticky lip nourishment with a subtle pop of color.. Ideal portable size for touch-ups in your holiday clutch or handbag.. Presented in a festive design, making it an ideal stocking filler or Secret Santa gif . . The Gift Set Includes: . Clarins Wonder Volume XXL Mascara in 01 Extreme Black 3ml. Clarins Lip Comfort Oil in 03 Cherry 1.4ml. . . What You Need To Know: . This cute mini duo brings together two of Clarins' most-loved makeup heroes for effortless, holiday-ready glam on the go. The Wonder Volume XXL Mascara (3ml) delivers dramatic, jet-black volume and length using a Volumising Wax Complex, while its 86% skincare formula works over time to strengthen and protect your natural lashes.. Pairing perfectly with bold lashes, the iconic Lip Comfort Oil in 03 Cherry (1.4ml) wraps lips in a cushiony layer of plant oils. It hydrates, plumps, and seals in moisture, leaving behind a subtle red tint and a glass-like shine without any stickiness.. . Why It's Escentual: . Small in size but big on results, this pocket-sized set takes the guesswork out of festive gifting. Both products are universal bestsellers that suit every age, skin tone, and style—making it a foolproof stocking filler, table gift, or Secret Santa surprise.. We love that this set pairs full-impact makeup results with genuine skincare benefits in two perfect purse-friendly sizes. Whether you're getting glammed up for a Christmas party or topping up your lip oil on the go, these two essentials belong in every evening bag.. . The Best Way To Use It: . Wiggle the Wonder Volume XXL Mascara wand from the base of your lashes up to the tips to build your desired volume and length. Glide the Lip Comfort Oil directly onto bare lips for a sheer, nourishing wash of glossy color, or layer it over your favorite lipstick for an extra boost of shine.. .",
       "productType": "Gift",

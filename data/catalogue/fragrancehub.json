@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-05T22:11:16.986Z",
-  "seenAt": "2026-12-05T22:11:16.986Z",
+  "updatedAt": "2026-12-06T01:52:09.117Z",
+  "seenAt": "2026-12-06T01:52:09.117Z",
   "source": "live",
   "listings": [
     {
@@ -3119,7 +3119,7 @@
       "priceGbp": 24.99,
       "wasPriceGbp": 39.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A scent that captures the timeless allure of golden dunes and ancient journeys. Historic Sahara unfolds like a warm desert breeze - mysterious, inviting, and endlessly captivating. With a smooth fusion of rich spices, velvety sweetness, and a creamy, sensual trail, this fragrance embodies elegance with a modern twist. It’s a bold statement for those who walk with quiet confidence and leave a lasting impression wherever they go.. Top Notes: Bergamot, Cinnamon, Cardamom Middle Notes : Elemi, Vanilla, Sugar Base Notes: Musk, Almond, Tonka, Wood, Praline, Ambroxan.",
       "productType": null,
