@@ -1,7 +1,7 @@
 {
   "retailerId": "opulensi",
-  "updatedAt": "2026-12-06T05:44:37.697Z",
-  "seenAt": "2026-12-06T05:44:37.697Z",
+  "updatedAt": "2026-12-06T09:39:58.056Z",
+  "seenAt": "2026-12-06T09:39:58.056Z",
   "source": "live",
   "listings": [
     {
@@ -13906,7 +13906,7 @@
       "priceGbp": 6.83,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The 50ml Portable, Travel version of the famous Oud Mood. . Take it with you in your bag wherever you go.! . Oud Mood Eau de Parfum by Lattafa Perfumes is a warm, oriental fragrance with floral, woody and spicy notes and features a pleasant sweetness. . The top note is sweet-spicy with floral notes and saffron. Amber and resins follow in the heart note and are replaced by vanilla, light smoky notes and sandalwood in the base. . An excellent oriental perfume that is pleasant and flattering full of warmth. . Top Note. Rose, Saffron and Pimento . Middle Note. Agarwood (Oud), Caramel, Floral Notes and Patchouli. Base Note. Resins, Woody Notes, Amber, Incense and Musk.",
       "productType": "Perfume",
