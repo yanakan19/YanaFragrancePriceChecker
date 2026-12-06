@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-06T13:40:59.149Z",
-  "seenAt": "2026-12-06T13:40:59.149Z",
+  "updatedAt": "2026-12-06T17:49:46.660Z",
+  "seenAt": "2026-12-06T17:49:46.660Z",
   "source": "live",
   "listings": [
     {
@@ -122,7 +122,7 @@
     {
       "retailerSku": "ONYXGALAXY",
       "url": "https://fragrancehub.co.uk/products/khaldaj-onyx-galaxy-eau-de-parfum-100ml",
-      "rawTitle": "Khaldaj Onyx Galaxy Eau de Parfum 100ml",
+      "rawTitle": "Khadlaj Onyx Galaxy Eau de Parfum 100ml",
       "rawBrand": "Khadlaj",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/Onyx-Galaxy-Perfume-100ml-EDP-Khadlaj-284223258.jpg?v=1795097234",
@@ -6753,7 +6753,7 @@
       "priceGbp": 49.95,
       "wasPriceGbp": 54.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Bujairami Mafia Boss is a bold, commanding fragrance built for presence and power. It opens with a dark, intoxicating rush of rum and olibanum, sharpened by bitter orange, bergamot and grapefruit, while cardamom, pink pepper and ginger add a spicy, magnetic edge.. The heart is deep and opulent, where dried fruits and white tobacco create a rich, smoky sweetness, wrapped in creamy tuberose, jasmine and sandalwood. Saffron, osmanthus and orris add a refined, luxurious texture that feels both dangerous and elegant.. As it settles, Mafia Boss leaves a heavy, long-lasting trail of tonka bean and vanilla, fused with resinous myrrh and labdanum. Patchouli, musk, cedar and vetiver anchor the scent with dark woods and earthy depth — unapologetically powerful, confident, and dominant.. Fragrance Notes . Top: Rum, Olibanum, Bitter Orange, Cardamom, Pink Pepper, Ginger, Bergamot, Grapefruit. Middle: Dried Fruits, White Tobacco, Tuberose, Sandalwood, Saffron, Osmanthus, Orris, Jasmine. Base: Tonka Bean, Myrrh, Vanilla, Labdanum, Patchouli, Musk, Cedar, Vetiver.",
       "productType": null,
@@ -12592,10 +12592,10 @@
       "rawBrand": "afnan",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/Supremacy-Not-Only-Intense-Gift-Set-100ml-EDP-by-Afnan-1-1.jpg?v=1745671208",
-      "priceGbp": 49.99,
+      "priceGbp": 60,
       "wasPriceGbp": 77.99,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Supremacy Not Only Intense Gift Set 100ml EDP by Afnan is a luxurious collection that encapsulates the essence of sophistication and allure. This carefully curated set includes a shower gel, aftershave balm, and a 100ml bottle of the iconic Supremacy Not Only Intense perfume, making it an exquisite gift choice.. NOTES . TOP NOTES: BERGAMOT, APPLE, BLACKCURRANT . MIDDLE NOTES: OAKMOSS, PATCHOULI, LAVENDER . BASE NOTES: AMBERGRIS, SAFFRON, MUSK.",
       "productType": null,

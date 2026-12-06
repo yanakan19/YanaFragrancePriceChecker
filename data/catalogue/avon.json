@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-06T13:40:49.677Z",
-  "seenAt": "2026-12-06T13:40:49.677Z",
+  "updatedAt": "2026-12-06T17:50:04.834Z",
+  "seenAt": "2026-12-06T17:50:04.834Z",
   "source": "live",
   "listings": [
     {
@@ -30696,7 +30696,7 @@
       "priceGbp": 4.5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About me: Envelop your skin in a blanket of nourishment from head to toe, powered by cocoa butter, nature’s wonder moisturiser. This deliciously nourishing and conditioning formula instantly softens, moisturises and nourishes your skin, leaving it with a natural, healthy glow. Product specification: • Face, hand and body cream formulated with cocoa butter and vitamin E. • Recyclable packaging. • Hypoallergenic and suitable for dry to extra-dry skin. • Part of the Avon Care Cocoa Butter collection. • Size: 400ml. How to use me: Apply to your hands, face and body when needed and reapply as often as necessary.",
       "productType": "BODY",

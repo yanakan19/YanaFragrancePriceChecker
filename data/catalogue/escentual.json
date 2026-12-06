@@ -1,7 +1,7 @@
 {
   "retailerId": "escentual",
-  "updatedAt": "2026-12-06T13:40:49.677Z",
-  "seenAt": "2026-12-06T13:40:49.677Z",
+  "updatedAt": "2026-12-06T17:50:04.834Z",
+  "seenAt": "2026-12-06T17:50:04.834Z",
   "source": "live",
   "listings": [
     {
@@ -119384,7 +119384,7 @@
       "priceGbp": 25,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Soothe and hydrate your skin after every shave with Kiehl's Ultimate Razor Burn & Bump Relief, a post-shave treatment for all skin types.. Inspired by Kiehl's iconic Razor Bump Relief, this formula instantly hydrates the skin to minimise the appearance of razor burn and bumps.. Helping to soothe irritated skin, Kiehl's formula is infused with 90% naturally-calming aloe vera to nourish the complexion, which is paired with willow bark extract, a natural, anti-inflammatory ingredient that has been used to relieve and cleanse skin for centuries.. Suitable for the most sensitive skin, the formula also gently exfoliates the skin to reduce the look of ingrown hairs through LHA, a derivative of salicylic acid which keeps pores clear.. After use, skin feels comfortable and hydrated.. Why We Love It . For fans of Kiehl's original Razor Bump Relief, this is a must-have. This formula works in a similar way by soothing and exfoliating the skin - but this relief cream is held in a handy travel-sized tube so you can apply just the right amount, or even pop it into an overnight bag.. The perfect addition to your grooming regime, the cream is also pleasurable to use, as it leaves skin feeling cool and prevents stinging - no matter your skin type.. How To Use It . Use after shaving to soothe the affected area.. Works Well With . Complete your grooming regime with a shaving cream from Kiehl's..",
       "productType": "Men",
@@ -156480,8 +156480,8 @@
       "rawBrand": "Lancome",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/LancomeTresorMidnightRoseEaudeParfumSpray50ml_cbaa5c04-c126-46c0-a465-a6435b2e64da.png?v=1729260620",
-      "priceGbp": 47.52,
-      "wasPriceGbp": 99,
+      "priceGbp": 99,
+      "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",
@@ -174354,7 +174354,7 @@
       "priceGbp": 50,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "More than a fragrance, it's an attitude. Juicy and irresistible, DKNY Be Delicious Eau de Parfum is a fresh floral scent bursting with playful charm and spontaneity.. Mouth-watering fresh apple blends with crisp cucumber and sparkling grapefruit to charge the senses. Sweet magnolia and a core of violet and rose dance into a smooth finish of creamy sandalwood and white amber creating a fragrance that celebrates everything it means to Be Delicious. Featuring a higher concentration of essences, the eau de parfum is perfect for year-round wear. . Top Notes: Violet Leaf, Apple, Grapefruit, Magnolia.. Heart Notes: Tuberose, Lily, Rose, Violet.. Base Notes: Sandalwood, Amber, Musk..",
       "productType": "Fragrance",
