@@ -3271,6 +3271,39 @@
    ]
   },
   {
+   "canonical": "set-ean-3349668666515",
+   "absorbed": [
+    "set-paco-rabanne-miniature-gift-set-5ml-million-gold-edp-4ml-fame-edp-6ml-olympea-edp-5ml-lady-million-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668666515",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Miniature Gift Set 5ml Million Gold EDP + 4ml Fame EDP + 6ml Olympea EDP + 5ml Lady Million EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "3349668666515",
+     "scent": "fame gold lady million olympea paco rabanne",
+     "signature": "1x4fragrance|1x5fragrance|1x5fragrance|1x6fragrance",
+     "shops": [
+      "perfume-click",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-miniature-gift-set-5ml-million-gold-edp-4ml-fame-edp-6ml-olympea-edp-5ml-lady-million-edp",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Miniature Gift Set 5ml Million Gold EDP + 4ml Fame EDP + 6ml Olympea EDP + 5ml Lady Million EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "fame gold lady million olympea paco rabanne",
+     "signature": "1x4fragrance|1x5fragrance|1x5fragrance|1x6fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3349668666911",
    "absorbed": [
     "set-paco-rabanne-phantom-parfum-gift-set-100ml-edp-150ml-deodorant-spray-10ml-edp"
@@ -9291,39 +9324,6 @@
    ]
   },
   {
-   "canonical": "set-ean-8011003900152",
-   "absorbed": [
-    "set-moschino-toy-boy-gift-set-100ml-edp-100ml-bath-shower-gel-10ml-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8011003900152",
-     "brand": "Moschino",
-     "name": "Toy Boy Gift Set 100ml EDP + 100ml Bath & Shower Gel + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "8011003900152",
-     "scent": "boy toy",
-     "signature": "1x10fragrance|1x?wash|2x100fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-moschino-toy-boy-gift-set-100ml-edp-100ml-bath-shower-gel-10ml-edp",
-     "brand": "Moschino",
-     "name": "Toy Boy Gift Set 100ml EDP + 100ml Bath & Shower Gel + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "boy toy",
-     "signature": "1x10fragrance|1x?wash|2x100fragrance",
-     "shops": [
-      "beaute-boulevard",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-8011003900213",
    "absorbed": [
     "set-dsquared2-icon-pour-femme-gift-set-100ml-edp-50ml-shower-gel-50ml-body-lotion"
@@ -14988,38 +14988,6 @@
   },
   {
    "reasons": [
-    "price spread 1.62 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668666515",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Miniature Gift Set 5ml Million Gold EDP + 4ml Fame EDP + 6ml Olympea EDP + 5ml Lady Million EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "3349668666515",
-     "scent": "fame gold lady million olympea paco rabanne",
-     "signature": "1x4fragrance|1x5fragrance|1x5fragrance|1x6fragrance",
-     "shops": [
-      "perfume-click",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-miniature-gift-set-5ml-million-gold-edp-4ml-fame-edp-6ml-olympea-edp-5ml-lady-million-edp",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Miniature Gift Set 5ml Million Gold EDP + 4ml Fame EDP + 6ml Olympea EDP + 5ml Lady Million EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "fame gold lady million olympea paco rabanne",
-     "signature": "1x4fragrance|1x5fragrance|1x5fragrance|1x6fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "price spread 1.83 is over 1.5"
    ],
    "members": [
@@ -16146,7 +16114,7 @@
    "reasons": [
     "strengths differ: Eau de Toilette, Parfum",
     "two different barcodes: 3616304957628, 3616305265180, 3616305439444, 8005610460598",
-    "a shop lists more than one: fragrance-click, paco-perfumerias-uk"
+    "a shop lists more than one: paco-perfumerias-uk"
    ],
    "members": [
     {
@@ -16189,13 +16157,12 @@
     {
      "id": "set-ean-8005610460598",
      "brand": "Hugo Boss",
-     "name": "Boss Bottled 100ml Eau de Toilette Set",
+     "name": "Boss Bottled Eau de Toilette 100ml Spray 3 Pcs Gift Set",
      "concentration": "Eau de Toilette",
      "ean": "8005610460598",
      "scent": "boss bottled",
      "signature": "1x100fragrance|3p",
      "shops": [
-      "fragrance-click",
       "paco-perfumerias-uk"
      ]
     }
