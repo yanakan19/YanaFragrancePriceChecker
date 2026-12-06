@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-06T02:55:59.240Z";
+export const DEALS_GENERATED_AT = "2026-12-06T06:39:12.320Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -123,11 +123,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3423470300161",
-    "price": 42.94,
+    "price": 44.45,
     "delivered": true,
-    "wasPrice": 98,
-    "percentOff": 56,
-    "retailerId": "the-beauty-store-uk",
+    "wasPrice": 110,
+    "percentOff": 59,
+    "retailerId": "perfume-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -5012,7 +5012,7 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "beauty-flash-mgl1601053",
+    "fragranceId": "beauty-flash-htg1601108",
     "price": 79.28,
     "delivered": true,
     "wasPrice": 97,
@@ -19643,11 +19643,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-7640164030012",
-    "price": 46.4,
+    "price": 46.27,
     "delivered": true,
-    "wasPrice": 78,
-    "percentOff": 40,
-    "retailerId": "scent-warehouse",
+    "wasPrice": 73,
+    "percentOff": 36,
+    "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
   },
@@ -35663,11 +35663,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "al-haramain-ahp1016",
-    "price": 37.99,
-    "delivered": true,
+    "price": 44.99,
+    "delivered": false,
     "wasPrice": 55,
-    "percentOff": 30,
-    "retailerId": "justmylook",
+    "percentOff": 18,
+    "retailerId": "beevora",
     "kind": "house",
     "houseName": "Al Haramain"
   },
@@ -52098,6 +52098,26 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 215,
     "percentOff": 26,
     "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3700458608878",
+    "price": 151.39,
+    "delivered": true,
+    "wasPrice": 235,
+    "percentOff": 35,
+    "retailerId": "debenhams",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3700458602005",
+    "price": 151.39,
+    "delivered": true,
+    "wasPrice": 235,
+    "percentOff": 35,
+    "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
   },
