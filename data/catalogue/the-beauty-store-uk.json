@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-07T01:45:21.758Z",
-  "seenAt": "2026-12-07T01:45:21.758Z",
+  "updatedAt": "2026-12-07T05:43:40.635Z",
+  "seenAt": "2026-12-07T05:43:40.635Z",
   "source": "live",
   "listings": [
     {
@@ -79847,7 +79847,7 @@
       "priceGbp": 16.19,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Lattafa Raed Gold Eau de Parfum 100ml.",
       "productType": "Eau de Parfum",

@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-07T01:45:40.373Z",
-  "seenAt": "2026-12-07T01:45:40.373Z",
+  "updatedAt": "2026-12-07T05:43:19.954Z",
+  "seenAt": "2026-12-07T05:43:19.954Z",
   "source": "live",
   "listings": [
     {
@@ -14734,7 +14734,7 @@
       "priceGbp": 187,
       "wasPriceGbp": 220,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover the refined character of Creed Iris Debonair Eau De Parfum, an elegant unisex fragrance with a sophisticated and distinctive presence. Designed for those drawn to polished, expressive scents, it offers a luxurious addition to a fragrance collection..",
       "productType": "Unisex Fragrance",
