@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-07T09:19:47.753Z",
-  "seenAt": "2026-12-07T09:19:47.753Z",
+  "updatedAt": "2026-12-07T13:17:05.162Z",
+  "seenAt": "2026-12-07T13:17:05.162Z",
   "source": "live",
   "listings": [
     {
@@ -819,7 +819,7 @@
       "priceGbp": 45,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Discover Snowflakes, a wonderfully festive fragrance where fresh Eucalyptus weaves beautifully together with the warming spice of Cinnamon to create a unique yet comforting scent that captures the magic of the season. Contents: Snowflakes Diffuser Oil (100ml), 3 Reeds. Please note the sphere is not included.",
       "productType": null,

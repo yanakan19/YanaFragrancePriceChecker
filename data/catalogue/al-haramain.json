@@ -1,7 +1,7 @@
 {
   "retailerId": "al-haramain",
-  "updatedAt": "2026-12-07T09:13:03.706Z",
-  "seenAt": "2026-12-07T09:13:03.706Z",
+  "updatedAt": "2026-12-07T13:10:58.543Z",
+  "seenAt": "2026-12-07T13:10:58.543Z",
   "source": "live",
   "listings": [
     {
@@ -5120,7 +5120,7 @@
       "priceGbp": 25,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Bring a taste of the middle east and surround yourself with the relaxing aromas of Bukhoor with this perforated gold metal burner with Lilac enamel detailing. Adorned in gold, this burner sits on a pedestal legs, with a hinged lid and perforated tray for burning coal.. Simply place hot coal and your favourite Bukhoor or Agarwood onto the tray, and fragrance your home in style..",
       "productType": "HOME & BEAUTY",

@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-12-07T09:13:40.797Z",
-  "seenAt": "2026-12-07T09:13:40.797Z",
+  "updatedAt": "2026-12-07T13:10:48.972Z",
+  "seenAt": "2026-12-07T13:10:48.972Z",
   "source": "live",
   "listings": [
     {
@@ -681,7 +681,7 @@
       "priceGbp": 90,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Series 3 INCENSE Eau de Toilette Incense, to make one dream of a spiritual journey across the world’s historical centres. An evolution of time and space,. AVIGNON:. Roman Camomile . Cistus Oil. Elemi Incense. Vanilla. Patchouli. Palisander.",
       "productType": "Perfume",
