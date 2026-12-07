@@ -1,31 +1,31 @@
 {
   "region": "IN",
   "currency": "INR",
-  "builtAt": "2026-12-06T02:42:05.940Z",
+  "builtAt": "2026-12-07T02:52:00.019Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /in/ pages are built from these files at deploy time.",
   "shopsWired": 21,
   "shopsEnabled": 18,
-  "shopsPriced": 18,
-  "crawlMinutes": 55.32,
-  "harvestRanAt": "2026-12-06T01:46:46.477Z",
-  "listingsPriced": 34411,
-  "listingsKept": 23091,
+  "shopsPriced": 17,
+  "crawlMinutes": 55.04,
+  "harvestRanAt": "2026-12-07T01:56:57.018Z",
+  "listingsPriced": 33165,
+  "listingsKept": 21893,
   "staleAfterDays": 7,
-  "products": 19275,
-  "productsWithTwoOrMoreShops": 3720,
+  "products": 19251,
+  "productsWithTwoOrMoreShops": 3715,
   "shareWithTwoOrMoreShops": 0.193,
-  "productsWithTwoOrMoreIndependentShops": 3720,
+  "productsWithTwoOrMoreIndependentShops": 3715,
   "shareWithTwoOrMoreIndependentShops": 0.193,
-  "productsWithThreeOrMoreShops": 1309,
+  "productsWithThreeOrMoreShops": 1308,
   "medianPriceGap": 0.222,
   "listingBarcodeShare": 0.011,
   "productsMatchingUkByBarcode": 133,
   "shops": [
     {
       "id": "aar-fragrances",
-      "products": 2326,
-      "shared": 1537
+      "products": 2325,
+      "shared": 1536
     },
     {
       "id": "all-arabic",
@@ -39,8 +39,8 @@
     },
     {
       "id": "fridaycharm",
-      "products": 5688,
-      "shared": 2107
+      "products": 5659,
+      "shared": 2102
     },
     {
       "id": "maison-des-parfums-in",
@@ -60,12 +60,12 @@
     {
       "id": "perfume-network",
       "products": 1898,
-      "shared": 855
+      "shared": 852
     },
     {
       "id": "perfume-palace",
       "products": 6737,
-      "shared": 2374
+      "shared": 2373
     },
     {
       "id": "scentido",
@@ -75,7 +75,7 @@
     {
       "id": "scentira",
       "products": 2473,
-      "shared": 813
+      "shared": 812
     },
     {
       "id": "scentopia",
@@ -98,12 +98,12 @@
       "shared": 5
     }
   ],
-  "productsShown": 18657,
-  "productsWithUkPhoto": 2907,
+  "productsShown": 18633,
+  "productsWithUkPhoto": 2902,
   "productsWithUkPhotoByBarcode": 117,
-  "productsWithUkPhotoByName": 2790,
-  "listingsWithReference": 14786,
-  "offersWithCorroboratedReference": 3031,
+  "productsWithUkPhotoByName": 2785,
+  "listingsWithReference": 14759,
+  "offersWithCorroboratedReference": 3028,
   "deals": 1081,
   "shareWithUkPhoto": 0.156,
   "goNoGo": {

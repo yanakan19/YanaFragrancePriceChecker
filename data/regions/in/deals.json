@@ -2,10 +2,10 @@
  "region": "IN",
  "currency": "INR",
  "referencePriceName": "MRP",
- "builtAt": "2026-12-06T02:42:05.940Z",
+ "builtAt": "2026-12-07T02:52:00.019Z",
  "rule": "The UK's deal rules (src/services/dealCandidates.ts) on each shop's own stated reference price (compare at, list price or MRP, as published, never converted), kept only where the other shops corroborate it (src/catalogue/wasPriceCredibility.ts), and not against the shop's own recorded prices (src/catalogue/regionDeals.ts).",
- "listingsWithReference": 14786,
- "offersWithCorroboratedReference": 3031,
+ "listingsWithReference": 14759,
+ "offersWithCorroboratedReference": 3028,
  "deals": [
   {
    "fragranceId": "aar-fragrances-ibraheem-al-qurashi-blue-oud",
@@ -224,16 +224,6 @@
    "wasPrice": 16830,
    "percentOff": 51,
    "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-afnan-supremacy-not-only-intense-extrait-de-parfum-150ml",
-   "price": 4000,
-   "delivered": false,
-   "wasPrice": 8000,
-   "percentOff": 50,
-   "retailerId": "perfume-network",
    "kind": "retailer",
    "houseName": null
   },
@@ -1548,16 +1538,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fridaycharm-afnan-9pm--men-edp-100ml",
-   "price": 3100,
-   "delivered": false,
-   "wasPrice": 5500,
-   "percentOff": 43,
-   "retailerId": "perfume-network",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fridaycharm-mancera-aoud-exclusif-edp-unisex-120ml",
    "price": 8650,
    "delivered": true,
@@ -2298,16 +2278,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "aar-fragrances-mykonos-utopia",
-   "price": 3298.9,
-   "delivered": true,
-   "wasPrice": 5500,
-   "percentOff": 40,
-   "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "aar-fragrances-paris-corner-khair-pistachio",
    "price": 1775,
    "delivered": false,
@@ -2389,6 +2359,16 @@
   },
   {
    "fragranceId": "fridaycharm-afnan-9am-edp-for-w-100ml",
+   "price": 3250,
+   "delivered": true,
+   "wasPrice": 5500,
+   "percentOff": 40,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fridaycharm-afnan-9pm--men-edp-100ml",
    "price": 3250,
    "delivered": true,
    "wasPrice": 5500,
@@ -4208,6 +4188,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "aar-fragrances-mykonos-utopia",
+   "price": 3299,
+   "delivered": true,
+   "wasPrice": 5000,
+   "percentOff": 34,
+   "retailerId": "scentopia",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "aar-fragrances-rasasi-blue-for-men",
    "price": 1813.9,
    "delivered": true,
@@ -4659,11 +4649,11 @@
   },
   {
    "fragranceId": "fridaycharm-mykonos-aphrodite-extrait-de-parfum-u-50ml",
-   "price": 2000,
-   "delivered": false,
-   "wasPrice": 3000,
+   "price": 2198.9,
+   "delivered": true,
+   "wasPrice": 3300,
    "percentOff": 33,
-   "retailerId": "perfume-network",
+   "retailerId": "perfume-palace",
    "kind": "retailer",
    "houseName": null
   },
@@ -6658,16 +6648,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fridaycharm-gucci-guilty-pf-edt-90ml",
-   "price": 9900,
-   "delivered": true,
-   "wasPrice": 13255,
-   "percentOff": 25,
-   "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fridaycharm-jimmy-choo-illicit-flower-edt-100ml",
    "price": 5322.9,
    "delivered": true,
@@ -8132,16 +8112,6 @@
    "price": 8650,
    "delivered": true,
    "wasPrice": 10900,
-   "percentOff": 20,
-   "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fridaycharm-valentino-donna-born-in-roma-intense-edpi-w-100ml",
-   "price": 10490,
-   "delivered": true,
-   "wasPrice": 13200,
    "percentOff": 20,
    "retailerId": "fridaycharm",
    "kind": "retailer",
@@ -9778,6 +9748,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fridaycharm-valentino-donna-born-in-roma-intense-edpi-w-100ml",
+   "price": 12650,
+   "delivered": true,
+   "wasPrice": 14520,
+   "percentOff": 12,
+   "retailerId": "perfume-palace",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "nykaa-valac00000002",
    "price": 11550,
    "delivered": true,
@@ -9914,6 +9894,16 @@
    "wasPrice": 4449,
    "percentOff": 11,
    "retailerId": "scentopia",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-afnan-supremacy-not-only-intense-extrait-de-parfum-150ml",
+   "price": 5443.9,
+   "delivered": true,
+   "wasPrice": 6072,
+   "percentOff": 10,
+   "retailerId": "perfume-palace",
    "kind": "retailer",
    "houseName": null
   },
@@ -10602,6 +10592,16 @@
    "price": 1699,
    "delivered": true,
    "wasPrice": 1800,
+   "percentOff": 5,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fridaycharm-orto-parisi-megamare-edp-unisex-50ml",
+   "price": 17500,
+   "delivered": true,
+   "wasPrice": 18600,
    "percentOff": 5,
    "retailerId": "fridaycharm",
    "kind": "retailer",
