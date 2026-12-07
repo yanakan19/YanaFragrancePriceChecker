@@ -1,6 +1,6 @@
 {
  "note": "Written by npm run catalogue:demo. The catalogue modules are built from exactly these data inputs (git blob ids), with this clock, wherever they are read (scripts/catalogueBuild.ts); never edit by hand.",
- "builtAt": "2026-12-07T14:15:42.117Z",
+ "builtAt": "2026-12-07T17:15:29.989Z",
  "files": {
   "data/better-photos.json": "2b1d444a22c4a7ef5db164a8f1d146e2c5881c04",
   "data/catalogue/al-haramain.json": "de550b99d17cb54ac15049303fc28b31e4658be6",
@@ -24,7 +24,7 @@
   "data/catalogue/escentric-molecules.json": "5bbaa061953640e68190b6e0847165a62f7b0773",
   "data/catalogue/escentual.json": "99aae2693d746a2a176543935dad0ed17f2e0801",
   "data/catalogue/fenwick.json": "29f8ff462728209da061e826ff8d3f1fdab7d9a3",
-  "data/catalogue/fragrance-click.json": "02ed3be6817c105e1d99e07415ae92fec0de5c4b",
+  "data/catalogue/fragrance-click.json": "d0c877181dd9062d7c1c1a58ac5ca42a73c9b7b0",
   "data/catalogue/fragrancehub.json": "3305252b68111295ea91c9b3564ed78b14e614e0",
   "data/catalogue/french-avenue.json": "ff34ae213d74da5397c546c667cb29e8bbcd6d31",
   "data/catalogue/glorious-beauty.json": "b176a466f6db4ebdb5fbbd5b62c2b76b062a9081",
@@ -42,7 +42,7 @@
   "data/catalogue/lookfantastic.json": "53298fde92b408cd31ac56f35eae63a304144193",
   "data/catalogue/manchester-ouds.json": "647ac06752ec16106ecc7755cf3d46414b379ad4",
   "data/catalogue/marks-and-spencer.json": "61e63eb925fd9655bd68f151a5321a61ccbd4f77",
-  "data/catalogue/mybeauty-boutique.json": "18541d50dae246ac0b12148c9e95f6486e3ff261",
+  "data/catalogue/mybeauty-boutique.json": "f42e3b268f443400b418824a806b381e264ebb2b",
   "data/catalogue/nicchia-luxury-uk.json": "3f87618637cc64148bbe57f23e3c31f2847d9231",
   "data/catalogue/niche-beauty-uk.json": "550aad9c19539b1a496f1438a96d5d4c5010530a",
   "data/catalogue/notino-uk.json": "6351e2d0a69449b72e0e949ec539454c187ec519",
@@ -51,7 +51,7 @@
   "data/catalogue/p-eleven.json": "e732aca4e41205904c60a9cf6f42ccc6193386f3",
   "data/catalogue/paco-perfumerias-uk.json": "f054622f4c5b5620200e2a550f6d5ed46b8b1129",
   "data/catalogue/parfumdreams-uk.json": "7b64d352749cc27648a183f545247d71de3787f2",
-  "data/catalogue/perfume-click.json": "736607debe7fc9fb8394b2f51215b745815c4bc3",
+  "data/catalogue/perfume-click.json": "2c406c5741c2e3623be7fba8c97aa7653f001ec4",
   "data/catalogue/perfume-closet.json": "9438fff643d9e28daf09c52f87437e89d9787f94",
   "data/catalogue/perfume-direct.json": "cfe199e39966428fa96966fe00c1cfa3e84207c2",
   "data/catalogue/perfume-market-uk.json": "1f83a874d6679e0e3b7df9512ad9050d32449991",
@@ -102,10 +102,10 @@
   "data/houses/surrati.json": "ef6627cebd6f9fb59be3a8e6866924f05d4ea2dc",
   "data/houses/swiss-arabian.json": "a0546fa414fb0c9f6c0eb9ae9261264215ae2f26",
   "data/houses/the-body-shop.json": "877ad10b4ac3702f006ee19ece14c92b0589ee13",
-  "data/id-aliases.json": "db637faaeb4deedc90f828eac3ce5ff6efbe64c6",
-  "data/image-box-verdicts.json": "1d56fa55bd49a6c7c6483986d29aa0474f289a2d",
+  "data/id-aliases.json": "c8affa58420a4641e9bb400c3b8f384829935fc0",
+  "data/image-box-verdicts.json": "1f5faf0d89d1c82eb80762f3277b8b2f8537f097",
   "data/note-aliases.json": "7fc4b8f4ba71c29993580bd732815fe7a2d0b6b8",
   "data/note-not-a-note.json": "1aea87ea989e063c380cb00796ff5f3305a93294",
-  "data/product-slugs.json": "4cee1cf4e0fb1eb956a212af5b4d6b8264881e5b"
+  "data/product-slugs.json": "e1e227fff2b5008b0d9e7a7bf9576dc4ae25227e"
  }
 }

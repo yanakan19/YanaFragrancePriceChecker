@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 399,
+ "folded": 397,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -553,6 +553,38 @@
      "ean": null,
      "scent": "wave",
      "signature": "1x15fragrance|1x50fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0085715676641",
+   "absorbed": [
+    "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0085715676641",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": "0085715676641",
+     "scent": "s",
+     "signature": "4x18travel",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "s",
+     "signature": "4x18travel",
      "shops": [
       "p-eleven"
      ]
@@ -1799,6 +1831,38 @@
    ]
   },
   {
+   "canonical": "set-ean-0850050174356",
+   "absorbed": [
+    "set-michael-kors-pour-homme-gift-set-50ml-edp-50ml-shower-gel-50ml-aftershave-balm"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0850050174356",
+     "brand": "Michael Kors",
+     "name": "Pour Homme Gift Set 50ml EDP + 50ml Shower Gel + 50ml Aftershave Balm",
+     "concentration": "Eau de Parfum",
+     "ean": "0850050174356",
+     "scent": "homme pour",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-michael-kors-pour-homme-gift-set-50ml-edp-50ml-shower-gel-50ml-aftershave-balm",
+     "brand": "Michael Kors",
+     "name": "Pour Homme Gift Set 50ml EDP + 50ml Shower Gel + 50ml Aftershave Balm",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "homme pour",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-0850050174646",
    "absorbed": [
     "set-michael-kors-gorgeous-gift-set-100ml-edp-100ml-body-lotion-100ml-shower-gel-10ml-edp",
@@ -1885,70 +1949,6 @@
      "signature": "1x100body|1x100fragrance|1x100wash|1x10fragrance",
      "shops": [
       "the-beauty-store-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-0850050174691",
-   "absorbed": [
-    "set-michael-kors-pour-homme-gift-set-50ml-edp-50ml-shower-gel-50ml-aftershave-balm"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0850050174691",
-     "brand": "Michael Kors",
-     "name": "Pour Homme Gift Set 50ml EDP + 50ml Shower Gel + 50ml Aftershave Balm",
-     "concentration": "Eau de Parfum",
-     "ean": "0850050174691",
-     "scent": "homme pour",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-michael-kors-pour-homme-gift-set-50ml-edp-50ml-shower-gel-50ml-aftershave-balm",
-     "brand": "Michael Kors",
-     "name": "Pour Homme Gift Set 50ml EDP + 50ml Shower Gel + 50ml Aftershave Balm",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "homme pour",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-0850050174974",
-   "absorbed": [
-    "set-michael-kors-pour-homme-gift-set-100ml-edp-100ml-shower-gel-10ml-edp-wallet"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0850050174974",
-     "brand": "Michael Kors",
-     "name": "Pour Homme Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP + Wallet",
-     "concentration": "Eau de Parfum",
-     "ean": "0850050174974",
-     "scent": "homme pour wallet",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-michael-kors-pour-homme-gift-set-100ml-edp-100ml-shower-gel-10ml-edp-wallet",
-     "brand": "Michael Kors",
-     "name": "Pour Homme Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP + Wallet",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "homme pour wallet",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "p-eleven"
      ]
     }
    ]
@@ -3785,38 +3785,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3386460168397",
-   "absorbed": [
-    "set-jimmy-choo-i-want-choo-gift-set-10ml-i-want-choo-eau-de-parfum-10ml-i-want-choo-le-parfum-10-i-want-choo-with-love"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3386460168397",
-     "brand": "Jimmy Choo",
-     "name": "I Want Choo Gift Set 10ml I Want Choo Eau de Parfum + 10ml I Want Choo Le Parfum + 10 I Want Choo With Love",
-     "concentration": "Eau de Parfum",
-     "ean": "3386460168397",
-     "scent": "10 choo i le love want",
-     "signature": "1x10fragrance|1x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-jimmy-choo-i-want-choo-gift-set-10ml-i-want-choo-eau-de-parfum-10ml-i-want-choo-le-parfum-10-i-want-choo-with-love",
-     "brand": "Jimmy Choo",
-     "name": "I Want Choo Gift Set 10ml I Want Choo Eau de Parfum + 10ml I Want Choo Le Parfum + 10 I Want Choo With Love",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "10 choo i le love want",
-     "signature": "1x10fragrance|1x10fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3386460168571",
    "absorbed": [
     "set-karl-lagerfeld-karl-ikonik-absolu-pour-femme-gift-set-60ml-edp-7-5ml-edp"
@@ -4274,38 +4242,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3423222147082",
-   "absorbed": [
-    "set-narciso-rodriguez-narciso-poudree-gift-set-50ml-edp-10ml-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3423222147082",
-     "brand": "Narciso Rodriguez",
-     "name": "Narciso Poudree Gift Set 50ml EDP + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "3423222147082",
-     "scent": "narciso poudree",
-     "signature": "1x10fragrance|1x50fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-narciso-rodriguez-narciso-poudree-gift-set-50ml-edp-10ml-edp",
-     "brand": "Narciso Rodriguez",
-     "name": "Narciso Poudree Gift Set 50ml EDP + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "narciso poudree",
-     "signature": "1x10fragrance|1x50fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3423473131359",
    "absorbed": [
     "set-issey-miyake-l-eau-super-majeure-d-issey-gift-set-50ml-edt-100ml-shower-gel"
@@ -4397,38 +4333,6 @@
      "signature": "1x100fragrance|1x75body|1x75wash",
      "shops": [
       "mybeauty-boutique",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3430750166003",
-   "absorbed": [
-    "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3430750166003",
-     "brand": "Jeanne Arthes",
-     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
-     "concentration": "Eau de Toilette",
-     "ean": "3430750166003",
-     "scent": "man rocky",
-     "signature": "1x100fragrance|1x200deo",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray",
-     "brand": "Jeanne Arthes",
-     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "man rocky",
-     "signature": "1x100fragrance|1x200deo",
-     "shops": [
       "p-eleven"
      ]
     }
@@ -6061,38 +5965,6 @@
      "signature": "1x50body|1x50fragrance|1x?body",
      "shops": [
       "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3660732069484",
-   "absorbed": [
-    "set-yves-saint-laurent-black-opium-gift-set-edp-spray-50ml-b-lotion-50ml"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3660732069484",
-     "brand": "Yves Saint Laurent",
-     "name": "Black Opium Gift Set 50ml EDP + 50ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "3660732069484",
-     "scent": "black opium",
-     "signature": "1x50body|1x50fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-yves-saint-laurent-black-opium-gift-set-edp-spray-50ml-b-lotion-50ml",
-     "brand": "Yves Saint Laurent",
-     "name": "Black Opium Gift Set EDP Spray 50ml + B/Lotion 50ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "black opium",
-     "signature": "1x50body|1x50fragrance",
-     "shops": [
-      "the-beauty-store-uk"
      ]
     }
    ]
@@ -7796,6 +7668,39 @@
      "ean": null,
      "scent": "cr7",
      "signature": "1x100fragrance|1x150body|1x150wash",
+     "shops": [
+      "mybeauty-boutique",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-5060539182344",
+   "absorbed": [
+    "set-elle-fleur-gift-set-100ml-edp-100ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-5060539182344",
+     "brand": "Elle",
+     "name": "Fleur Gift Set 100ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "5060539182344",
+     "scent": "fleur",
+     "signature": "1x100body|1x100fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-elle-fleur-gift-set-100ml-edp-100ml-body-lotion",
+     "brand": "Elle",
+     "name": "Fleur Gift Set 100ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "fleur",
+     "signature": "1x100body|1x100fragrance",
      "shops": [
       "mybeauty-boutique",
       "p-eleven"
@@ -10297,38 +10202,6 @@
    ]
   },
   {
-   "canonical": "set-ean-8411061065143",
-   "absorbed": [
-    "set-carolina-herrera-212-vip-rose-gift-set-80ml-edp-100ml-body-lotion-10ml-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8411061065143",
-     "brand": "Carolina Herrera",
-     "name": "212 VIP Rosé Gift Set 80ml EDP + 100ml Body Lotion + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "8411061065143",
-     "scent": "212 rose vip",
-     "signature": "1x100body|1x10fragrance|1x80fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-carolina-herrera-212-vip-rose-gift-set-80ml-edp-100ml-body-lotion-10ml-edp",
-     "brand": "Carolina Herrera",
-     "name": "212 VIP Rosé Gift Set 80ml EDP + 100ml Body Lotion + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "212 rose vip",
-     "signature": "1x100body|1x10fragrance|1x80fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-8411061091647",
    "absorbed": [
     "set-antonio-banderas-diavolo-2-piece-gift-set-eau-de-toilette-50ml-aftershave-balm-75ml",
@@ -10573,6 +10446,38 @@
      "ean": null,
      "scent": "212 forever heroes young",
      "signature": "1x100body|1x80fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-8411061110041",
+   "absorbed": [
+    "set-carolina-herrera-212-vip-rose-gift-set-80ml-edp-100ml-body-lotion-10ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8411061110041",
+     "brand": "Carolina Herrera",
+     "name": "212 VIP Rosé Gift Set 80ml EDP + 100ml Body Lotion + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "8411061110041",
+     "scent": "212 rose vip",
+     "signature": "1x100body|1x10fragrance|1x80fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-carolina-herrera-212-vip-rose-gift-set-80ml-edp-100ml-body-lotion-10ml-edp",
+     "brand": "Carolina Herrera",
+     "name": "212 VIP Rosé Gift Set 80ml EDP + 100ml Body Lotion + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "212 rose vip",
+     "signature": "1x100body|1x10fragrance|1x80fragrance",
      "shops": [
       "p-eleven"
      ]
@@ -11103,6 +11008,39 @@
      "ean": null,
      "scent": "elixir le male",
      "signature": "1x10fragrance|1x200fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-8435415116541",
+   "absorbed": [
+    "set-jean-paul-gaultier-scandal-gift-set-80ml-edp-75ml-body-lotion-6ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8435415116541",
+     "brand": "Jean Paul Gaultier",
+     "name": "Scandal Gift Set 80ml EDP + 75ml Body Lotion + 6ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "8435415116541",
+     "scent": "scandal",
+     "signature": "1x6fragrance|1x75body|1x80fragrance",
+     "shops": [
+      "perfume-click",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-jean-paul-gaultier-scandal-gift-set-80ml-edp-75ml-body-lotion-6ml-edp",
+     "brand": "Jean Paul Gaultier",
+     "name": "Scandal Gift Set 80ml EDP + 75ml Body Lotion + 6ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "scandal",
+     "signature": "1x6fragrance|1x75body|1x80fragrance",
      "shops": [
       "p-eleven"
      ]
@@ -13248,7 +13186,8 @@
    "reasons": [
     "strengths differ: Eau de Parfum, Eau de Toilette",
     "two different barcodes: 3423222066185, 8057971185498",
-    "a shop lists more than one: beaute-boulevard"
+    "a shop lists more than one: beaute-boulevard",
+    "price spread 1.51 is over 1.5"
    ],
    "members": [
     {
@@ -13532,37 +13471,6 @@
      "ean": null,
      "scent": "alibi",
      "signature": "1x100wash|1x50fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.63 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0085715676641",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": "0085715676641",
-     "scent": "s",
-     "signature": "4x18travel",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "s",
-     "signature": "4x18travel",
      "shops": [
       "p-eleven"
      ]
@@ -15057,7 +14965,7 @@
   },
   {
    "reasons": [
-    "price spread 2.30 is over 1.5"
+    "price spread 2.27 is over 1.5"
    ],
    "members": [
     {
@@ -15399,6 +15307,39 @@
   },
   {
    "reasons": [
+    "two different barcodes: 3423222107994, 3423222147082",
+    "price spread 1.77 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3423222107994",
+     "brand": "Narciso Rodriguez",
+     "name": "Poudree Eau de Parfum Women's Gift Set (50ml + 10ml)",
+     "concentration": "Eau de Parfum",
+     "ean": "3423222107994",
+     "scent": "poudree",
+     "signature": "1x10fragrance|1x50fragrance",
+     "shops": [
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-ean-3423222147082",
+     "brand": "Narciso Rodriguez",
+     "name": "Poudree 50ml Eau de Parfum Gift Set",
+     "concentration": "Eau de Parfum",
+     "ean": "3423222147082",
+     "scent": "poudree",
+     "signature": "1x10fragrance|1x50fragrance",
+     "shops": [
+      "fragrance-click",
+      "perfume-click"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "two different barcodes: 3423222108373, 3423222121730"
    ],
    "members": [
@@ -15462,13 +15403,12 @@
     {
      "id": "set-ean-3423222119706",
      "brand": "Issey Miyake",
-     "name": "Le Sel D'Issey 50ml Eau de Toilette Gift Set",
+     "name": "Le Sel D'Issey Eau de Toilette 50ml Spray Gift Set",
      "concentration": "Eau de Toilette",
      "ean": "3423222119706",
      "scent": "d issey le sel",
      "signature": "1x50fragrance|1x50wash",
      "shops": [
-      "fragrance-click",
       "paco-perfumerias-uk",
       "perfume-click"
      ]
@@ -15537,7 +15477,6 @@
   },
   {
    "reasons": [
-    "strengths differ: Eau de Parfum, Eau de Toilette",
     "two different barcodes: 3423222119676, 3423222119690",
     "a shop lists more than one: perfume-click, the-beauty-store-uk"
    ],
@@ -15557,12 +15496,13 @@
     {
      "id": "set-ean-3423222119690",
      "brand": "Issey Miyake",
-     "name": "L'Eau d'Issey Pour Homme Gift Set 75ml EDP + 50ml Shower Gel",
-     "concentration": "Eau de Parfum",
+     "name": "L'Eau D'Issey Pour Homme 75ml Eau de Toilette Gift Set",
+     "concentration": "Eau de Toilette",
      "ean": "3423222119690",
      "scent": "d eau homme issey l pour",
      "signature": "1x50wash|1x75fragrance",
      "shops": [
+      "fragrance-click",
       "perfume-click"
      ]
     },
@@ -15601,6 +15541,37 @@
      "signature": "1x50wash|1x75fragrance",
      "shops": [
       "the-beauty-store-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.70 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3430750166003",
+     "brand": "Jeanne Arthes",
+     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
+     "concentration": "Eau de Toilette",
+     "ean": "3430750166003",
+     "scent": "man rocky",
+     "signature": "1x100fragrance|1x200deo",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray",
+     "brand": "Jeanne Arthes",
+     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "man rocky",
+     "signature": "1x100fragrance|1x200deo",
+     "shops": [
+      "p-eleven"
      ]
     }
    ]
