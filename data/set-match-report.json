@@ -5534,6 +5534,38 @@
    ]
   },
   {
+   "canonical": "set-ean-3616305439420",
+   "absorbed": [
+    "set-hugo-boss-boss-bottled-gift-set-50ml-edt-100ml-shower-gel"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3616305439420",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Gift Set 50ml EDT + 100ml Shower Gel",
+     "concentration": "Eau de Toilette",
+     "ean": "3616305439420",
+     "scent": "boss bottled",
+     "signature": "1x100wash|1x50fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-hugo-boss-boss-bottled-gift-set-50ml-edt-100ml-shower-gel",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Gift Set 50ml EDT + 100ml Shower Gel",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "boss bottled",
+     "signature": "1x100wash|1x50fragrance",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3616305629166",
    "absorbed": [
     "set-burberry-hero-gift-set-100ml-edt-75ml-deodorant-stick"
@@ -9759,38 +9791,6 @@
      "signature": "1x100fragrance|1x10fragrance|1x5fragrance",
      "shops": [
       "the-beauty-store-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-8054754403527",
-   "absorbed": [
-    "set-dolce-gabbana-devotion-pour-homme-gift-set-100ml-edp-10ml-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8054754403527",
-     "brand": "Dolce & Gabbana",
-     "name": "Devotion Pour Homme Gift Set 100ml EDP + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "8054754403527",
-     "scent": "devotion homme pour",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-dolce-gabbana-devotion-pour-homme-gift-set-100ml-edp-10ml-edp",
-     "brand": "Dolce & Gabbana",
-     "name": "Devotion Pour Homme Gift Set 100ml EDP + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "devotion homme pour",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "p-eleven"
      ]
     }
    ]
