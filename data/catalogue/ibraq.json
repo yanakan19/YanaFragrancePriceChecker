@@ -1,7 +1,7 @@
 {
   "retailerId": "ibraq",
-  "updatedAt": "2026-12-07T17:30:22.560Z",
-  "seenAt": "2026-12-07T17:30:22.560Z",
+  "updatedAt": "2026-12-07T21:10:32.819Z",
+  "seenAt": "2026-12-07T21:10:32.819Z",
   "source": "live",
   "listings": [
     {
@@ -474,7 +474,7 @@
       "priceGbp": 69.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The luxurious shades of Maroon come together in a blend of elegance and tranquility. . Maroon Box (75 mL):. · Pink Diamond Sakura. · Purple Heart Diamond. · Balas Rose.",
       "productType": "Arabic Perfumes",
