@@ -1,23 +1,23 @@
 {
   "region": "CA",
   "currency": "CAD",
-  "builtAt": "2026-12-06T14:49:58.432Z",
+  "builtAt": "2026-12-07T17:33:06.506Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /ca/ pages are built from these files at deploy time.",
   "shopsWired": 20,
   "shopsEnabled": 11,
   "shopsPriced": 11,
-  "crawlMinutes": 10.93,
-  "harvestRanAt": "2026-12-06T14:39:01.784Z",
-  "listingsPriced": 49373,
-  "listingsKept": 38834,
+  "crawlMinutes": 6.83,
+  "harvestRanAt": "2026-12-07T17:26:16.021Z",
+  "listingsPriced": 49380,
+  "listingsKept": 38841,
   "staleAfterDays": 7,
-  "products": 28087,
+  "products": 28092,
   "productsWithTwoOrMoreShops": 6569,
   "shareWithTwoOrMoreShops": 0.234,
   "productsWithTwoOrMoreIndependentShops": 6569,
   "shareWithTwoOrMoreIndependentShops": 0.234,
-  "productsWithThreeOrMoreShops": 2428,
+  "productsWithThreeOrMoreShops": 2430,
   "medianPriceGap": 0.237,
   "listingBarcodeShare": 0.246,
   "productsMatchingUkByBarcode": 2760,
@@ -29,12 +29,12 @@
     },
     {
       "id": "fragrance-canada",
-      "products": 5976,
-      "shared": 3573
+      "products": 5977,
+      "shared": 3574
     },
     {
       "id": "fragrance-online-co",
-      "products": 913,
+      "products": 915,
       "shared": 543
     },
     {
@@ -44,8 +44,8 @@
     },
     {
       "id": "maximum-fragrance",
-      "products": 9635,
-      "shared": 4524
+      "products": 9639,
+      "shared": 4525
     },
     {
       "id": "my-royal-musk",
@@ -78,13 +78,13 @@
       "shared": 5470
     }
   ],
-  "productsShown": 28087,
-  "productsWithUkPhoto": 6278,
-  "productsWithUkPhotoByBarcode": 1646,
-  "productsWithUkPhotoByName": 4632,
-  "listingsWithReference": 12632,
-  "offersWithCorroboratedReference": 3851,
-  "deals": 1152,
+  "productsShown": 28092,
+  "productsWithUkPhoto": 6282,
+  "productsWithUkPhotoByBarcode": 1642,
+  "productsWithUkPhotoByName": 4640,
+  "listingsWithReference": 12634,
+  "offersWithCorroboratedReference": 3854,
+  "deals": 1141,
   "shareWithUkPhoto": 0.224,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
