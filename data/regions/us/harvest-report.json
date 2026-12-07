@@ -1,13 +1,13 @@
 {
   "region": "US",
   "currency": "USD",
-  "ranAt": "2026-12-06T16:39:14.891Z",
-  "minutes": 57,
+  "ranAt": "2026-12-07T21:04:27.149Z",
+  "minutes": 57.13,
   "dryRun": false,
   "shopsWired": 29,
   "shopsEnabled": 26,
-  "shopsPriced": 24,
-  "listingsKept": 60786,
+  "shopsPriced": 25,
+  "listingsKept": 61324,
   "shops": [
     {
       "id": "perfumania",
@@ -15,12 +15,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6004,
-      "priced": 6004,
+      "listingsRead": 6003,
+      "priced": 6003,
       "kept": 4410,
       "withBarcode": 0,
       "pagesFetched": 21,
-      "seconds": 34,
+      "seconds": 35,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -46,11 +46,11 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 2489,
-      "priced": 2489,
-      "kept": 2468,
-      "withBarcode": 1005,
-      "pagesFetched": 1296,
+      "listingsRead": 2488,
+      "priced": 2488,
+      "kept": 2470,
+      "withBarcode": 1003,
+      "pagesFetched": 1309,
       "seconds": 2101,
       "currency": "JSON-LD offers named: USD",
       "errors": [
@@ -76,12 +76,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 2107,
-      "priced": 2107,
+      "listingsRead": 2104,
+      "priced": 2104,
       "kept": 718,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 16,
+      "seconds": 18,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -96,7 +96,7 @@
       "kept": 137,
       "withBarcode": 0,
       "pagesFetched": 8,
-      "seconds": 12,
+      "seconds": 13,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -105,21 +105,15 @@
       "name": "Indigo Perfumery",
       "route": "shopify",
       "singleBrand": false,
-      "status": "no-prices",
-      "listingsRead": 0,
-      "priced": 0,
-      "kept": 0,
+      "status": "priced",
+      "listingsRead": 1546,
+      "priced": 1546,
+      "kept": 543,
       "withBarcode": 0,
-      "pagesFetched": 3,
-      "seconds": 4,
+      "pagesFetched": 6,
+      "seconds": 11,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
-      "errors": [
-        "https://indigoperfumery.com/products.json?limit=250&page=1: HTTP 401",
-        "/products.json did not answer as a Shopify catalogue"
-      ],
-      "diagnostics": [
-        "https://indigoperfumery.com/products.json?limit=250&page=1: HTTP 401"
-      ]
+      "errors": []
     },
     {
       "id": "bluemercury",
@@ -127,12 +121,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 12150,
-      "priced": 12149,
+      "listingsRead": 12154,
+      "priced": 12153,
       "kept": 654,
       "withBarcode": 0,
       "pagesFetched": 26,
-      "seconds": 44,
+      "seconds": 45,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -142,12 +136,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6799,
-      "priced": 6799,
-      "kept": 846,
+      "listingsRead": 6804,
+      "priced": 6804,
+      "kept": 844,
       "withBarcode": 0,
       "pagesFetched": 28,
-      "seconds": 47,
+      "seconds": 54,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -162,7 +156,7 @@
       "kept": 12,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 5,
+      "seconds": 6,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -207,7 +201,7 @@
       "kept": 43,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 5,
+      "seconds": 6,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -247,12 +241,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 9577,
-      "priced": 9577,
-      "kept": 5145,
-      "withBarcode": 4531,
+      "listingsRead": 9580,
+      "priced": 9580,
+      "kept": 5147,
+      "withBarcode": 4533,
       "pagesFetched": 26,
-      "seconds": 42,
+      "seconds": 45,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -267,7 +261,7 @@
       "kept": 4647,
       "withBarcode": 0,
       "pagesFetched": 23,
-      "seconds": 38,
+      "seconds": 42,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -282,7 +276,7 @@
       "kept": 4792,
       "withBarcode": 0,
       "pagesFetched": 22,
-      "seconds": 36,
+      "seconds": 39,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -312,7 +306,7 @@
       "kept": 309,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 15,
+      "seconds": 16,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -322,12 +316,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 3195,
-      "priced": 3109,
-      "kept": 1646,
+      "listingsRead": 3191,
+      "priced": 3105,
+      "kept": 1645,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 15,
+      "seconds": 18,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -342,7 +336,7 @@
       "kept": 4936,
       "withBarcode": 0,
       "pagesFetched": 26,
-      "seconds": 42,
+      "seconds": 44,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -353,11 +347,11 @@
       "singleBrand": false,
       "status": "priced",
       "listingsRead": 2008,
-      "priced": 893,
+      "priced": 891,
       "kept": 864,
-      "withBarcode": 859,
-      "pagesFetched": 919,
-      "seconds": 3302,
+      "withBarcode": 835,
+      "pagesFetched": 917,
+      "seconds": 3301,
       "currency": "JSON-LD offers named: USD, none",
       "errors": [
         "https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093: HTTP 404",
@@ -373,7 +367,7 @@
         "https://www.ulta.com/p/kimono-yui-eau-de-toilette-mkt77002726?sku=77004845: HTTP 404",
         "https://www.ulta.com/p/kimono-kihin-eau-de-toilette-mkt77002727?sku=77004846: HTTP 404",
         "https://www.ulta.com/p/kimono-urara-eau-de-toilette-mkt77002728?sku=77004847: HTTP 404",
-        "sitemap: 3124 product address(es) found, first read https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093"
+        "sitemap: 3127 product address(es) found, first read https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093"
       ]
     },
     {
@@ -382,12 +376,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 582,
-      "priced": 582,
-      "kept": 582,
-      "withBarcode": 556,
-      "pagesFetched": 931,
-      "seconds": 1500,
+      "listingsRead": 571,
+      "priced": 571,
+      "kept": 571,
+      "withBarcode": 536,
+      "pagesFetched": 923,
+      "seconds": 1502,
       "currency": "JSON-LD offers named: USD",
       "errors": [
         "https://theperfumespot.com/good-girl-midnight-by-carolina-herrera-2-7-oz-eau-de-parfum-spray-for-women-outlet/: HTTP 404",
@@ -403,7 +397,7 @@
         "https://theperfumespot.com/sweet-like-candy-by-ariana-grande-3-4-oz-eau-de-parfum-spray-for-women-outlet2/: HTTP 404",
         "https://theperfumespot.com/versace-bright-crystal-absolu-by-versace-3-oz-eau-de-parfum-spray-for-women-unboxed-outlet/: HTTP 404",
         "https://theperfumespot.com/baccarat-rouge-540-by-maison-francis-kurkdjian-2-4-oz-extrait-de-parfum-spray-for-unisex-outlet/: HTTP 404",
-        "sitemap: 7762 product address(es) found, first read https://theperfumespot.com/good-girl-midnight-by-carolina-herrera-2-7-oz-eau-de-parfum-spray-for-women-outlet/"
+        "sitemap: 7727 product address(es) found, first read https://theperfumespot.com/good-girl-midnight-by-carolina-herrera-2-7-oz-eau-de-parfum-spray-for-women-outlet/"
       ]
     },
     {
@@ -416,14 +410,14 @@
       "priced": 0,
       "kept": 0,
       "withBarcode": 0,
-      "pagesFetched": 1161,
+      "pagesFetched": 1177,
       "seconds": 2401,
       "currency": "JSON-LD offers named: nothing read",
       "errors": [
         "stopped early: exceeded this shop's time budget"
       ],
       "diagnostics": [
-        "sitemap: 1699 product address(es) found, first read https://www.dillards.com/p/givenchy-eaudemoiselle-eau-florale-eau-de-toilette/518984263"
+        "sitemap: 1694 product address(es) found, first read https://www.dillards.com/p/givenchy-eaudemoiselle-eau-florale-eau-de-toilette/518984263"
       ]
     },
     {
@@ -464,12 +458,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 8594,
-      "priced": 8594,
+      "listingsRead": 8600,
+      "priced": 8600,
       "kept": 5591,
       "withBarcode": 0,
       "pagesFetched": 36,
-      "seconds": 77,
+      "seconds": 79,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -479,12 +473,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6752,
-      "priced": 6462,
-      "kept": 4692,
+      "listingsRead": 6762,
+      "priced": 6468,
+      "kept": 4697,
       "withBarcode": 0,
       "pagesFetched": 31,
-      "seconds": 76,
+      "seconds": 77,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -499,7 +493,7 @@
       "kept": 17382,
       "withBarcode": 0,
       "pagesFetched": 102,
-      "seconds": 225,
+      "seconds": 229,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     }
