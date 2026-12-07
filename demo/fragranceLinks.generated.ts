@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-06T11:59:15.633Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-07T13:28:23.288Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -8259,6 +8259,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "surrati|purplecandy|extrait": ["","https://surrati.ae/products/purple-candy"],
   "surrati|surratiadham": ["","https://surrati.ae/products/adham"],
   "surrati|surratiadham|edp": ["","https://surrati.ae/products/adham"],
+  "surrati|surratiameeraloud": ["","https://surrati.ae/products/spray-ameer-al-oud-100-ml"],
+  "surrati|surratiameeraloud|edp": ["","https://surrati.ae/products/spray-ameer-al-oud-100-ml"],
   "surrati|surratiarabianhorse": ["","https://surrati.ae/products/spray-arabian-horse-100-ml"],
   "surrati|surratiarabianhorse|edp": ["","https://surrati.ae/products/spray-arabian-horse-100-ml"],
   "surrati|surratiouddubai": ["","https://surrati.ae/products/oud-dubai"],
