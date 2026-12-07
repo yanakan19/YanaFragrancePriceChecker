@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 400,
+ "folded": 398,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -1254,13 +1254,12 @@
     {
      "id": "set-police-to-be-camouflage-gift-set-75ml-edt-100ml-shower-gel",
      "brand": "Police",
-     "name": "To Be Camouflage Gift Set 75ml Edt + 100ml Shower Gel",
+     "name": "To Be Camouflage Gift Set 75ml EDT + 100ml Shower Gel",
      "concentration": "Eau de Toilette",
      "ean": null,
      "scent": "be camouflage to",
      "signature": "1x100wash|1x75fragrance",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique"
      ]
     }
@@ -2579,39 +2578,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3346130022909",
-   "absorbed": [
-    "set-hermes-terre-d-hermes-pure-perfume-fragrance-gift-set"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3346130022909",
-     "brand": "Hermès",
-     "name": "Hermes Terre d’Hermès Pure Perfume 75ml Spray Gift Set",
-     "concentration": "Not stated",
-     "ean": "3346130022909",
-     "scent": "d hermes pure terre",
-     "signature": "1x15fragrance|1x40wash|1x75fragrance",
-     "shops": [
-      "paco-perfumerias-uk",
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-hermes-terre-d-hermes-pure-perfume-fragrance-gift-set",
-     "brand": "Hermès",
-     "name": "Terre d’Hermès Pure Perfume Fragrance Gift Set",
-     "concentration": "Not stated",
-     "ean": null,
-     "scent": "d hermes pure terre",
-     "signature": "1x15fragrance|1x40wash|1x75fragrance",
-     "shops": [
-      "john-lewis"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3346130025979",
    "absorbed": [
     "set-hermes-terre-d-hermes-gift-set-50ml-edt-40ml-shower-gel"
@@ -3606,38 +3572,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3386460148054",
-   "absorbed": [
-    "set-mont-blanc-explorer-platinum-gift-set-100ml-edp-100ml-shower-gel-7-5ml-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3386460148054",
-     "brand": "Montblanc",
-     "name": "Mont Blanc Explorer Platinum Gift Set 100ml EDP + 100ml Shower Gel + 7.5ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "3386460148054",
-     "scent": "blanc explorer mont platinum",
-     "signature": "1x100fragrance|1x100wash|1x7.5fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-mont-blanc-explorer-platinum-gift-set-100ml-edp-100ml-shower-gel-7-5ml-edp",
-     "brand": "Montblanc",
-     "name": "Mont Blanc Explorer Platinum Gift Set 100ml EDP + 100ml Shower Gel + 7.5ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "blanc explorer mont platinum",
-     "signature": "1x100fragrance|1x100wash|1x7.5fragrance",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3386460148061",
    "absorbed": [
     "set-mont-blanc-explorer-platinum-gift-set-100ml-edp-30ml-edp-spray"
@@ -4178,7 +4112,6 @@
      "scent": "d eau issey l",
      "signature": "1x50body|1x50fragrance|1x50wash",
      "shops": [
-      "beaute-boulevard",
       "p-eleven"
      ]
     },
@@ -7851,7 +7784,6 @@
      "scent": "fleur",
      "signature": "1x100body|1x100fragrance",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -12625,7 +12557,7 @@
    "reasons": [
     "two different barcodes: 783320423413, 783320424243",
     "a shop lists more than one: perfume-click",
-    "price spread 1.82 is over 1.5"
+    "price spread 1.59 is over 1.5"
    ],
    "members": [
     {
@@ -12638,18 +12570,6 @@
      "signature": "1x50fragrance|1x75body",
      "shops": [
       "p-eleven"
-     ]
-    },
-    {
-     "id": "set-bvlgari-rose-goldea-blossom-delight-gift-set-50ml-edp-75ml-body-milk-50ml-edp",
-     "brand": "Bvlgari",
-     "name": "Rose Goldea Blossom Delight Gift Set 50ml EDP + 75ml Body Milk 50ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "blossom delight goldea rose",
-     "signature": "1x50fragrance|1x75body",
-     "shops": [
-      "beaute-boulevard"
      ]
     },
     {
@@ -14275,6 +14195,38 @@
   },
   {
    "reasons": [
+    "price spread 1.65 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3346130022909",
+     "brand": "Hermès",
+     "name": "Hermes Terre d’Hermès Pure Perfume 75ml Spray Gift Set",
+     "concentration": "Not stated",
+     "ean": "3346130022909",
+     "scent": "d hermes pure terre",
+     "signature": "1x15fragrance|1x40wash|1x75fragrance",
+     "shops": [
+      "paco-perfumerias-uk",
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-hermes-terre-d-hermes-pure-perfume-fragrance-gift-set",
+     "brand": "Hermès",
+     "name": "Terre d’Hermès Pure Perfume Fragrance Gift Set",
+     "concentration": "Not stated",
+     "ean": null,
+     "scent": "d hermes pure terre",
+     "signature": "1x15fragrance|1x40wash|1x75fragrance",
+     "shops": [
+      "john-lewis"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "two different barcodes: 3349668553006, 3349668628537",
     "a shop lists more than one: perfume-direct"
    ],
@@ -14608,7 +14560,7 @@
    "reasons": [
     "strengths differ: Eau de Parfum, Eau de Toilette",
     "two different barcodes: 3349668613953, 3349668656288",
-    "a shop lists more than one: beaute-boulevard, perfume-click"
+    "a shop lists more than one: perfume-click"
    ],
    "members": [
     {
@@ -14644,7 +14596,6 @@
      "scent": "paco phantom rabanne",
      "signature": "1x100fragrance|1x150deo",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique"
      ]
     },
