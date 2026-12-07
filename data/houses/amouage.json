@@ -1,7 +1,7 @@
 {
   "retailerId": "amouage",
-  "updatedAt": "2026-12-07T13:16:58.189Z",
-  "seenAt": "2026-12-07T13:16:58.189Z",
+  "updatedAt": "2026-12-07T17:28:33.938Z",
+  "seenAt": "2026-12-07T17:28:33.938Z",
   "source": "live",
   "listings": [
     {
@@ -708,8 +708,8 @@
     },
     {
       "retailerSku": "41131",
-      "url": "https://amouage.com/products/boundless-edp-100ml-2025",
-      "rawTitle": "Boundless EDP 100ml 100ml",
+      "url": "https://amouage.com/products/boundless-100ml",
+      "rawTitle": "Boundless 100ml",
       "rawBrand": "The House of Amouage",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/BOUNDLESS_347e00b7-1800-471e-9fab-155b28770a34.jpg?v=1759908846",

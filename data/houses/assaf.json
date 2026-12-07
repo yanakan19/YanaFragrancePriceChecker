@@ -1,9 +1,36 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2026-12-07T13:12:04.879Z",
-  "seenAt": "2026-12-07T13:12:04.879Z",
+  "updatedAt": "2026-12-07T17:23:25.167Z",
+  "seenAt": "2026-12-07T17:23:25.167Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "11404456394919-Default Title",
+      "url": "https://assaf.ae/products/pink-strike-musk-collection-bundle",
+      "rawTitle": "Year-End Collection | مجموعة نهاية السنة",
+      "rawBrand": "ASSAF",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/pink-strike-musk-collection-bundle.jpg?v=1796659722",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "What’s included. Pink Strike Gift Collection: Pink Strike Perfume (125 ml), Arrogate Pink Rose Body Spray, and Pink Cream.. Musk Collection: Jasmine Musk (120 ml), Garden Musk (120 ml), and Flower Powder Bloom body powder.. Risk X: Eau de parfum (125 ml).. Pink Strike Gift Collection . . Elegance Meets Beauty . The Pink Strike Gift Collection brings together feminine elegance, delicate details, and beautiful scents. Thoughtfully designed to reflect refined taste and attention to detail, it offers a special experience, making it a lovely choice for yourself or someone you love. . Pink Strike Gift Collection contains : . Pink Strike Perfume - 125 ml . A feminine fragrance with a captivating scent and an elegant character. Perfect for everyday wear and special occasions, it adds a beautiful touch to your look, draws attention, and earns compliments. . Fragrance Notes : . Top Notes: Bergamot | Orange . Heart Notes: Rose | Geranium . Base Notes: Vanilla | Coumarin . Arrogate Pink Rose Body Spray . A body spray with a soft, feminine scent that makes a lovely addition to your daily routine. Wear it on its own or alongside your perfume for a more versatile fragrance experience. . Notes : . Top Notes: Bergamot . Heart Notes: Rose | Ylang-Ylang | Geranium . Base Notes: Vanilla | Patchouli | Peru Balsam . Pink Cream . A body cream that combines skincare with a beautiful fragrance. It helps moisturize and soften your skin while adding a delicate scent that complements the other products in the set. . Elegant Packaging, Made for Gifting . The Pink Strike Gift collection comes in an elegant case inspired by classic travel luggage. Its soft pink exterior and rich burgundy interior create a beautiful contrast, while dedicated compartments keep each product neatly arranged for a refined presentation. . The thoughtful design makes the set ready to gift without any additional wrapping, making it a wonderful choice for special occasions. . Why Choose the Pink Strike Gift collection ? . Because a beautiful gift is all about the details. Three products that complement each other, elegant packaging worth keeping and reusing, and a fragrance experience designed for women who appreciate beautiful scents and everyday self-care. . Pink Strike Gift collection by Assaf. Three beautiful choices in one special gift. . Musk Collection . . A collection that brings together the softness of musk and the delicacy of flowers in a calm fragrance experience that stays with you all day. It comes in an elegant, soft and refined design that reflects the purity of the scents inside, making it a perfect choice for yourself or a gift worthy of someone you love. Alongside the two fragrances comes Flower Powder Bloom, completing your self-care moments with a feeling of freshness and softness. . What's Inside . Jasmine Musk . A calm, feminine fragrance centred on jasmine, with a soft, deep touch of musk. It starts bright and light, then turns into a dreamy floral warmth that stays close to the skin. Made for every moment when you want to feel pure and feminine. . Top notes: Lemon, Peach . Heart notes: Tuberose, Geranium, Cypress, Ylang-Ylang, Caramel, Jasmine . Base notes: Ambrox, Patchouli, Musk, Sandalwood, Vanilla . Garden Musk . A fragrance like a quiet walk through a garden after the rain, with a cool breeze and the scent of blossoms all around. It holds the clarity of the morning and the warmth of close gatherings, giving you a sense of calm and confident femininity. A scent for the moments you love to take slowly, and for anyone who wants a gentle presence that stays in the memory. . Top notes: Bergamot, Cinnamon, Clove, Raspberry, Pepper . Heart notes: Rose, Jasmine, Peony, Magnolia, Cedarwood . Base notes: Patchouli, Oakmoss, Amber, Musk, Vanilla . Flower Powder Bloom . A fragrant body powder that leaves your skin feeling soft and fresh, completing the musk experience in your daily routine. . Why the Garden Musk Collection? . Two fragrances, two characters: Jasmine Musk for quiet softness, and Garden Musk for a warm floral presence. . A complete routine: two fragrances and a body powder in one set for complete daily care. . Made for every day: calm scents that suit work, gatherings and special occasions. . An elegant gift: a refined design that's perfect for gifting on special occasions and Eid. . Frequently Asked Questions . What does the Garden Musk and Jasmine Musk collection include? . It includes Jasmine Musk, Garden Musk and Flower Powder Bloom body powder. . What's the difference between Jasmine Musk and Garden Musk? . Jasmine Musk is softer and calmer, centred on jasmine, while Garden Musk is a richer floral scent with a touch of citrus and spice. . Is the collection suitable for everyday use? . Yes. Its scents are calm and soft, and suit any time of day. . Is the collection a good gift? . Yes. It comes in an elegant design and brings fragrance and body care together in one set. . Risk X (125 ml). A unisex fragrance with linden blossom and jasmine sambac, a heart of orange blossom and heliotrope, and a warm woody amber base..",
+      "productType": null,
+      "nativePrice": {
+        "amount": 275,
+        "currency": "AED"
+      },
+      "nativeWasPrice": 599,
+      "retailerId": "assaf",
+      "firstSeenAt": "2026-12-07T17:23:25.167Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "SNG-ASF-0006-C2",
       "url": "https://assaf.ae/products/pegasus-25-sunglasses-2",
@@ -16,7 +43,7 @@
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "house-direct",
-      "description": ". . . . .",
+      "description": "Pegasus 25 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 535,
@@ -746,7 +773,7 @@
       "description": "Risk X . Risk X is a bold fragrance that lives up to its name. It opens with a fresh floral blend of linden blossom and jasmine sambac, followed by a soft heart of orange blossom and heliotrope, before settling into a contemporary woody amber base. A unisex fragrance that brings together softness and strength, accompanying you throughout your day and on special occasions. . Risk X belongs to ASSAF's Risk collection, a fragrance line that has secured a lasting place among the brand's best-selling releases, thanks to its distinctive identity and remarkable presence, earning a loyal and growing following in the market. This latest release builds on that success, carrying the Risk name with a renewed spirit and an independent personality in a jasmine-forward fragrance worthy of the collection's legacy. . . . Fragrance Composition . Top Notes: Linden blossom, jasmine sambac, broom flower. . Heart Notes: Orange blossom, heliotrope, vetiver. . Base Notes: Ambrofix, Georgywood. . Bright florals meet a delicate touch of jasmine at the opening, blending seamlessly with the softness of orange blossom and heliotrope at the heart. Vetiver connects these notes to the woody base, creating a beautifully balanced scent that begins softly and finishes with the confident, lasting warmth of amber. . Fragrance Profile: Floral | Woody | Ambery . Category: Unisex Fragrance . Longevity: Long-lasting . Projection: Noticeable and balanced . Occasion: Everyday wear | Special occasions . . Risk X Longevity . Risk X offers long-lasting performance, supported by its base of Ambrofix and Georgywood. Its scent remains present on both skin and clothing, with noticeable projection that maintains its balance throughout wear. . . . . How to Apply . Apply directly after showering, when your skin is best prepared to embrace the fragrance. . . Target pulse points such as your wrists, neck, and behind your ears. Avoid rubbing the fragrance into your skin. . . Apply an unscented moisturizer before spraying to help extend the fragrance's longevity. . . . The Bottom Line . Risk X is a new addition to a successful fragrance collection. A unisex floral woody amber scent that combines the freshness of florals with the warmth of woods, accompanying you with long-lasting performance and balanced projection through everyday moments and special occasions. . . Frequently Asked Questions . Is Risk X a unisex fragrance? . Yes. Risk X is a unisex fragrance, designed for those who appreciate the balance of floral softness and woody depth. . Is Risk X suitable for everyday wear? . Yes. Its noticeable yet balanced projection makes it comfortable for work and everyday routines, while also making it an excellent choice for special occasions. . What is the fragrance profile of Risk X? . Risk X is a floral fragrance with woody and ambery nuances. It opens with linden blossom and jasmine, develops into orange blossom and heliotrope, and finishes with warm ambery woods. . . What Is ASSAF's Golden Guarantee? . At ASSAF, we trust that our fragrances will leave a lasting impression. Your satisfaction always comes first, which is why we offer you our strongest guarantee: . \"Enjoy your fragrance your way. If it doesn't meet your expectations, simply return it and get your money back within 7 days of receiving your order.\" . No questions asked. . No complications. . Because our confidence in our quality knows no limits. .",
       "productType": null,
       "nativePrice": {
-        "amount": 149,
+        "amount": 125,
         "currency": "AED"
       },
       "nativeWasPrice": 299,
@@ -1926,7 +1953,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ".",
+      "description": "ASSAF sunglasses with UV protection.. .",
       "productType": null,
       "nativePrice": {
         "amount": 129,
@@ -2199,7 +2226,7 @@
       "description": ". Addict Blue 125 ml: You Won’t Want to Stop . Some scents grab your attention for a minute and move on. Others turn into a habit you can’t drop. Addict Blue is the second kind. It was made to leave its mark from the first second, and to give you an experience you keep going back to without really noticing. It’s a perfume for men with modern pull: fresh, present and warm, with a balanced personality that knows how to hold a room without pushing.. You Won’t Want to Put It Down . It opens with bergamot and orange, bright and lively, clean and full of energy. Then it moves into a more elegant heart of geranium and orange blossom, and finally settles on a base of dry amber and tonka beans that gives it depth and warmth. Before long the smell becomes a nice habit you don’t want to skip, whatever the occasion.. . A Personality Hard to Forget . Addict Blue isn’t a typical summer scent that relies on freshness alone. It’s a blue perfume for men that balances energy with polish, so you get a clear presence and a character of your own. It was made for the man who leaves his mark quietly, and who knows the small details are what make the difference.. Fragrance Notes . Top: Bergamot, orange. Heart: Geranium, orange blossom. Base: Dry amber, tonka beans. The blend starts with fresh citrus, softens with a few elegant floral touches, then rests on the warmth of a balanced amber perfume . The tonka in the base adds a smooth, slightly sweet finish, the kind of tonka perfume warmth that makes people lean in. It’s a shift that shows a confident personality, fresh and rich at once. If you’ve been looking for a blue perfume that isn’t just a quick burst of freshness, this one has more to say.. The Details . Category: Men’s. Character: Luxurious, elegant, amber. Longevity: Long. Projection: Clear and balanced. Best for: Evenings and special occasions. . Signed by Jordi Fernández . With Addict Blue, Jordi Fernández brings a scent idea that mixes simplicity with elegance. It opens with a fresh citrus glow and turns into a warm, balanced base, so you get a modern, one-of-a-kind experience that’s hard to walk away from after the first spray.. Why Addict Blue? . It brings summer freshness and modern depth together in one blend.. It gives you an elegant presence that works at different times of day.. It balances citrus with warm amber touches.. It’s signed by Spanish perfumer Jordi Fernández, one of the brightest names in perfumery.. Addict Blue Longevity . Addict Blue lasts a long time and projects clearly without overdoing it. The warm base of dry amber and tonka beans keeps it with you for hours.. How to Apply . Spray after a shower, while your pores are still open. It lasts longer that way.. One spray on each wrist and one behind the ear. Don’t rub, because it breaks the scent down.. Moisturize first. It helps the scent hold on.. Conclusion . Addict Blue is a men’s fragrance signed by Jordi Fernández. It mixes the freshness of citrus with the warmth of amber in an elegant, balanced blend, with long wear and clear projection. Once you try it, you won’t want to stop.. Frequently Asked Questions . Is Addict Blue a men’s perfume? Yes. Addict Blue was made for the man who wants an elegant, balanced presence.. When should I wear Addict Blue? Evenings and special occasions, when you want a luxurious presence people remember. It’s the kind of scent that turns heads and gets noticed, women included.. How long does Addict Blue last, and how strong is it? It lasts a long time, and the projection is clear and balanced. You get noticed without overdoing it.. What is Assaf’s Golden Guarantee? At Assaf, we trust that our perfume will stay in your memory, and we put your taste first, so we offer our strongest promise:. “Enjoy the fragrance however you like. If it doesn’t live up to what you hoped for, send it back and get back what you paid within 7 days of receiving it.”. No questions. No hassle. Because our confidence in our quality knows no limits.. .",
       "productType": null,
       "nativePrice": {
-        "amount": 155,
+        "amount": 125,
         "currency": "AED"
       },
       "nativeWasPrice": 285,
@@ -3031,7 +3058,7 @@
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "house-direct",
-      "description": ".",
+      "description": "Miss Arrogate 5 Sunglasses are made in Italy and feature lenses with UV protection.. .",
       "productType": null,
       "nativePrice": {
         "amount": 550,
@@ -3111,7 +3138,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ".",
+      "description": "Pegasus 115 Sunglasses are made in Italy and feature lenses with UV protection.. .",
       "productType": null,
       "nativePrice": {
         "amount": 269,
@@ -3300,7 +3327,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ".",
+      "description": "Pegasus 101 Sunglasses are made in Italy and feature lenses with UV protection.. .",
       "productType": null,
       "nativePrice": {
         "amount": 269,
@@ -3327,7 +3354,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ".",
+      "description": "Arrogate 110 Sunglasses are made in Italy and feature lenses with UV protection.. .",
       "productType": null,
       "nativePrice": {
         "amount": 269,
@@ -3354,7 +3381,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ".",
+      "description": "Arrogate 101 Sunglasses are made in Italy and feature lenses with UV protection.. .",
       "productType": null,
       "nativePrice": {
         "amount": 269,
@@ -3408,7 +3435,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . .",
+      "description": "Miss Pegasus 5 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 229,
@@ -3435,7 +3462,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . .",
+      "description": "Arrogate 95 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 269,
@@ -3462,7 +3489,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . .",
+      "description": "Arrogate 95 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 269,
@@ -3489,7 +3516,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . .",
+      "description": "Arrogate 65 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 229,
@@ -3516,7 +3543,7 @@
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "house-direct",
-      "description": ". . . .",
+      "description": "Arrogate 25 Sunglasses are made in Italy and feature lenses with UV protection.. . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 525,
@@ -3542,7 +3569,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . .",
+      "description": "Arrogate 30 Sunglasses are made in Italy and feature lenses with UV protection.. . . .",
       "productType": null,
       "nativePrice": {
         "amount": 229,
@@ -3569,7 +3596,7 @@
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "house-direct",
-      "description": ". . . .",
+      "description": "Miss Arrogate 10 Sunglasses are made in Italy and feature lenses with UV protection.. . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 645,
@@ -3595,7 +3622,7 @@
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "house-direct",
-      "description": ". . . .",
+      "description": "Miss Arrogate 10 Sunglasses are made in Italy and feature lenses with UV protection.. . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 645,
@@ -3675,7 +3702,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Pegasus 80 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": "unisex",
       "nativePrice": {
         "amount": 249,
@@ -3702,7 +3729,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . .",
+      "description": "Arrogate 88 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 269,
@@ -3729,7 +3756,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . .",
+      "description": "Arrogate 65 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 229,
@@ -3756,7 +3783,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Miss Arrogate 10 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 269,
@@ -3783,7 +3810,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Pegasus 25 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 269,
@@ -3810,7 +3837,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . . .",
+      "description": "Arrogate 35 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 269,
@@ -3837,7 +3864,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Arrogate 50 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 229,
@@ -3864,7 +3891,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Pegasus 40 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 199,
@@ -3891,7 +3918,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Pegasus 20 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 229,
@@ -3918,7 +3945,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Arrogate 20 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 269,
@@ -3945,7 +3972,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Arrogate 95 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 269,
@@ -3972,7 +3999,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Arrogate 5 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 249,
@@ -3999,7 +4026,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Miss Pegasus 5 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": "women",
       "nativePrice": {
         "amount": 229,
@@ -4026,7 +4053,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Pegasus 30 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 249,
@@ -4053,7 +4080,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Arrogate 10 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 269,
@@ -4080,7 +4107,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Arrogate 25 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 229,
@@ -4107,7 +4134,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Pegasus 35 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 229,
@@ -4134,7 +4161,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Arrogate 30 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 229,
@@ -4161,7 +4188,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Pegasus 10 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 269,
@@ -4188,7 +4215,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . . .",
+      "description": "Arrogate 20 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 269,
@@ -4215,7 +4242,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . .",
+      "description": "Arrogate 5 Sunglasses are made in Italy and feature lenses with UV protection.. . . .",
       "productType": null,
       "nativePrice": {
         "amount": 249,
@@ -4242,7 +4269,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . .",
+      "description": "Arrogate 15 Sunglasses are made in Italy and feature lenses with UV protection.. . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 229,
@@ -4269,7 +4296,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . .",
+      "description": "Pegasus 5 Sunglasses are made in Italy and feature lenses with UV protection.. . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 249,
@@ -4296,7 +4323,7 @@
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Arrogate 40 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 450,
@@ -4322,7 +4349,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Miss Arrogate 5 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 229,
@@ -4349,7 +4376,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Pegasus 15 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 229,
@@ -4376,7 +4403,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . .",
+      "description": "Pegasus 35 Sunglasses are made in Italy and feature lenses with UV protection.. . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 229,
@@ -4403,7 +4430,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . .",
+      "description": "Arrogate 50 Sunglasses are made in Italy and feature lenses with UV protection.. . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 229,
@@ -4430,7 +4457,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . . .",
+      "description": "Arrogate 25 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": null,
       "nativePrice": {
         "amount": 229,
@@ -4457,7 +4484,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": ". . . . .",
+      "description": "Pegasus 20 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . .",
       "productType": "man",
       "nativePrice": {
         "amount": 229,

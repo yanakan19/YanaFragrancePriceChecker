@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-07T13:17:00.170Z",
-  "seenAt": "2026-12-07T13:17:00.170Z",
+  "updatedAt": "2026-12-07T17:28:36.176Z",
+  "seenAt": "2026-12-07T17:28:36.176Z",
   "source": "live",
   "listings": [
     {
@@ -17462,7 +17462,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "It's always a bom dia (good day) for smooth, clear-looking skin. This retexturizing body scrub clarifies, evens tone, and buffs away dryness and rough texture for your softest, most radiant skin. Plus, it's scented with our warm floral Cheirosa 40 fragrance. .",
       "productType": "Body Wash",
