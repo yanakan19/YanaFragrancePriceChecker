@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-07T05:43:19.954Z",
-  "seenAt": "2026-12-07T05:43:19.954Z",
+  "updatedAt": "2026-12-07T09:13:40.797Z",
+  "seenAt": "2026-12-07T09:13:40.797Z",
   "source": "live",
   "listings": [
     {
@@ -22968,7 +22968,7 @@
       "priceGbp": 38,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The Dark Rum Perfume Oil by Malin and Goetz captures sweet rum, leather and milk notes in a concentrated blend. Its roll-on format layers warmth and spice with modern minimalism..",
       "productType": "Unisex Fragrance",

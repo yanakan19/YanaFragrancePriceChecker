@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-07T05:43:19.954Z",
-  "seenAt": "2026-12-07T05:43:19.954Z",
+  "updatedAt": "2026-12-07T09:13:40.797Z",
+  "seenAt": "2026-12-07T09:13:40.797Z",
   "source": "live",
   "listings": [
     {
@@ -34,7 +34,7 @@
       "rawBrand": "French Avenue",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/Eau-De-Brun-Perfume-100ml-EDP-French-Avenue-194404939.jpg?v=1796593455",
-      "priceGbp": 49.99,
+      "priceGbp": 44.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
       "inStock": true,

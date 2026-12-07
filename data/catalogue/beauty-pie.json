@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-07T05:43:19.954Z",
-  "seenAt": "2026-12-07T05:43:19.954Z",
+  "updatedAt": "2026-12-07T09:13:40.797Z",
+  "seenAt": "2026-12-07T09:13:40.797Z",
   "source": "live",
   "listings": [
     {
@@ -3464,7 +3464,7 @@
       "priceGbp": 30,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "It’s deeply-hydrating. Fine-line-plumping. With light-diffusing Blur System-5 and low-molecular-weight hydrating Hyaluronic Acid. From Italy. Use under or mix with your concealer..",
       "productType": "Makeup",

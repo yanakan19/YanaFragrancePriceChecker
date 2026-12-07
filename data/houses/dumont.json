@@ -1,7 +1,7 @@
 {
   "retailerId": "dumont",
-  "updatedAt": "2026-12-07T05:48:21.358Z",
-  "seenAt": "2026-12-07T05:48:21.358Z",
+  "updatedAt": "2026-12-07T09:18:22.191Z",
+  "seenAt": "2026-12-07T09:18:22.191Z",
   "source": "live",
   "listings": [
     {
@@ -31,87 +31,6 @@
       "variantId": null
     },
     {
-      "retailerSku": "15543117054262-Default Title",
-      "url": "https://dumontparfums.com/products/white-friday-trio-clauda-elara-clauda-vivette-clauda-nirelle",
-      "rawTitle": "White Friday Trio: Clauda Elara + Clauda Vivette + Clauda Nirelle",
-      "rawBrand": "Dumont Perfumes UAE",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0742/3105/4646/files/Clauda_Products_Elara02.png?v=1762773619",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "house-direct",
-      "description": "🎁 عرض الجمعة البيضاء - لفترة محدودة . 3 عطور كلاودا النسائية مع بعض بـ 150 درهم بس بدل 480 درهم:. Clauda Elara. Clauda Vivette. Clauda Nirelle. 🎁 White Friday - Limited Time Offer . 3 Clauda women's perfumes together for only AED 150 instead of AED 480:. Clauda Elara. Clauda Vivette. Clauda Nirelle.",
-      "productType": null,
-      "nativePrice": {
-        "amount": 150,
-        "currency": "AED"
-      },
-      "nativeWasPrice": 480,
-      "retailerId": "dumont",
-      "firstSeenAt": "2026-11-29T07:18:56.565Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": true,
-      "variantId": null
-    },
-    {
-      "retailerSku": "15519282987318-Default Title",
-      "url": "https://dumontparfums.com/products/white-friday-trio-trista-elegance-jus-d-amour-violette-clauda-nirelle",
-      "rawTitle": "White Friday Trio: Trista Elegance + Jus D' Amour Violette + Clauda Nirelle",
-      "rawBrand": "Dumont Perfumes UAE",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0742/3105/4646/files/TristaElegance_1_794c71cf-298f-40e6-8675-483bc386bf00.jpg?v=1795692675",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "house-direct",
-      "description": "🎁 عرض الجمعة البيضاء - لفترة محدودة . 3 عطور مع بعض بـ 150 درهم بس بدل 385 درهم:. Trista Elegance. Jus D' Amour Violette. Clauda Nirelle. 🎁 White Friday - Limited Time Offer . 3 perfumes together for only AED 150 instead of AED 385:. Trista Elegance. Jus D' Amour Violette. Clauda Nirelle.",
-      "productType": null,
-      "nativePrice": {
-        "amount": 150,
-        "currency": "AED"
-      },
-      "nativeWasPrice": 385,
-      "retailerId": "dumont",
-      "firstSeenAt": "2026-11-27T00:18:10.384Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": true,
-      "variantId": null
-    },
-    {
-      "retailerSku": "15519267488054-Default Title",
-      "url": "https://dumontparfums.com/products/white-friday-trio-axon-ultimate-ironic-pour-homme-exciting-oud-touch",
-      "rawTitle": "White Friday Trio: Axon Ultimate + Ironic Pour Homme + Exciting Oud Touch",
-      "rawBrand": "Dumont Perfumes UAE",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0742/3105/4646/files/AxonUltimate02_e2bc7eab-4092-4b3d-9dd1-8b0322e23ba9.jpg?v=1795691051",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "house-direct",
-      "description": "🎁 عرض الجمعة البيضاء - لفترة محدودة . 3 عطور كاملة الحجم (100 مل) مع بعض بـ 150 درهم بس بدل 355 درهم:. Axon Ultimate 100ml. Ironic Pour Homme 100ml. Exciting Oud Touch 100ml. 🎁 White Friday - Limited Time Offer . 3 full-size 100ml perfumes together for only AED 150 instead of AED 355:. Axon Ultimate 100ml. Ironic Pour Homme 100ml. Exciting Oud Touch 100ml.",
-      "productType": null,
-      "nativePrice": {
-        "amount": 150,
-        "currency": "AED"
-      },
-      "nativeWasPrice": 355,
-      "retailerId": "dumont",
-      "firstSeenAt": "2026-11-27T00:18:10.384Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": true,
-      "variantId": null
-    },
-    {
       "retailerSku": "15494500647222-Default Title",
       "url": "https://dumontparfums.com/products/nitro-gold-qk",
       "rawTitle": "Nitro Gold - نايترو جولد",
@@ -126,10 +45,9 @@
       "description": "Dumont Nitro Gold is a unisex, woody-spicy extrait de parfum launched in 2025. . The vibe is fresh, fruity, and aquatic upfront that transitions into a warm, slightly boozy, and sweet gourmand dry-down. . . Fragrance Notes: . Opening: Pink pepper, grapefruit, tangerine, apple, black pepper, and pineapple. . Heart: Cedarwood, salt, marine notes, cognac, and vetiver. . Base: Amberwood, musk, sandalwood, vanilla, and toffee. . . . .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 115,
+        "amount": 230,
         "currency": "AED"
       },
-      "nativeWasPrice": 230,
       "retailerId": "dumont",
       "firstSeenAt": "2026-11-22T18:45:31.557Z",
       "status": "active",
@@ -153,10 +71,10 @@
       "description": "Introducing AMPRO L’AMOR by Dumont , a new launch debuting at Beauty World 2026.. L’AMOR is a warm, romantic fragrance that sets sweet gourmand notes against deep, smoky richness. It opens with the sweetness dark cherry, lifted by the spark of ginger. At its heart, amber and cypriol give it depth, with rose and violet adding a soft floral touch. The dry-down settles into cashmere, musk, patchouli, tonka and vanilla, finished with dry oud.. Fragrance notes . Top: Sweet Almond, Ginger, Rose, Dark Cherry. Heart: Ambery, Cypriol, Rose, Violet. Base: Cashmere, Musk, Patchouli, Tonka, Vanilla, Dry Oud. Angéline Leporini. Senior Perfumer. .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 175,
+        "amount": 350,
         "currency": "AED"
       },
-      "nativeWasPrice": 350,
+      "nativeWasPrice": 450,
       "retailerId": "dumont",
       "firstSeenAt": "2026-11-22T18:45:31.557Z",
       "status": "active",
@@ -284,10 +202,10 @@
       "description": "Introducing AMPRO L’AMOR by Dumont , a new launch debuting at Beauty World 2026.. L’AMOR is a warm, romantic fragrance that sets sweet gourmand notes against deep, smoky richness. It opens with the sweetness dark cherry, lifted by the spark of ginger. At its heart, amber and cypriol give it depth, with rose and violet adding a soft floral touch. The dry-down settles into cashmere, musk, patchouli, tonka and vanilla, finished with dry oud.. Fragrance notes . Top: Sweet Almond, Ginger, Rose, Dark Cherry. Heart: Ambery, Cypriol, Rose, Violet. Base: Cashmere, Musk, Patchouli, Tonka, Vanilla, Dry Oud. Angéline Leporini. Senior Perfumer. .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 175,
+        "amount": 350,
         "currency": "AED"
       },
-      "nativeWasPrice": 350,
+      "nativeWasPrice": 450,
       "retailerId": "dumont",
       "firstSeenAt": "2026-10-14T13:44:43.254Z",
       "status": "active",
@@ -311,10 +229,9 @@
       "description": "Dumont Nitro Gold is a unisex, woody-spicy extrait de parfum launched in 2025. . The vibe is fresh, fruity, and aquatic upfront that transitions into a warm, slightly boozy, and sweet gourmand dry-down. . . Fragrance Notes: . Opening: Pink pepper, grapefruit, tangerine, apple, black pepper, and pineapple. . Heart: Cedarwood, salt, marine notes, cognac, and vetiver. . Base: Amberwood, musk, sandalwood, vanilla, and toffee. . . . .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 115,
+        "amount": 230,
         "currency": "AED"
       },
-      "nativeWasPrice": 230,
       "retailerId": "dumont",
       "firstSeenAt": "2026-10-13T18:18:51.338Z",
       "status": "active",
@@ -364,10 +281,9 @@
       "description": "Nitro Elixir is a fragrance that embodies elegance, mystery, and bold sophistication. Its unique blend of freshness, sweetness, and warmth makes it ideal for those who seek to leave a lasting mark. Immerse yourself in the power of Nitro Elixir and captivate the world with your presence.. Fragrance Notes: . Top Notes: BERGAMOT, APPLE, ORANGE, CARDAMOM. Heart Notes: GERANIUM, MINT, ORANGE BLOSSOM, PRALINE. Base Notes: AMBERGRIS, TONKA BEANS, DRY AMBER, MOSS.",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 105,
+        "amount": 210,
         "currency": "AED"
       },
-      "nativeWasPrice": 210,
       "retailerId": "dumont",
       "firstSeenAt": "2026-09-07T17:04:18.696Z",
       "status": "active",
@@ -521,10 +437,9 @@
       "description": "Nitro Elixir is a fragrance that embodies elegance, mystery, and bold sophistication. Its unique blend of freshness, sweetness, and warmth makes it ideal for those who seek to leave a lasting mark. Immerse yourself in the power of Nitro Elixir and captivate the world with your presence.. Fragrance Notes: . Top Notes: BERGAMOT, APPLE, ORANGE, CARDAMOM. Heart Notes: GERANIUM, MINT, ORANGE BLOSSOM, PRALINE. Base Notes: AMBERGRIS, TONKA BEANS, DRY AMBER, MOSS.",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 105,
+        "amount": 210,
         "currency": "AED"
       },
-      "nativeWasPrice": 209,
       "retailerId": "dumont",
       "firstSeenAt": "2026-08-05T18:10:57.418Z",
       "status": "active",
@@ -2810,10 +2725,9 @@
       "description": "Chessini Neroli: A vibrant escape in a bottle. The bergamot, warm amber, and floral notes will create a sophisticated dream that awakens your senses and adds a touch of magic. Fragrance Notes: . Top Notes: BERGAMOT, APPLE, BLACKCURRANT ORANGE, PINK PEPPER, CARDAMOM. Heart Notes: AMBER, CANDY SUGAR, LILY OF THE VALLEY, SAFFRON, DRY WOOD, VANILLA. Base Notes: CEDARWOOD, VANILLA, MOSS, MUSK, AMBER, GUAIACWOOD .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 205,
+        "amount": 410,
         "currency": "AED"
       },
-      "nativeWasPrice": 410,
       "retailerId": "dumont",
       "firstSeenAt": "2026-08-05T18:10:57.418Z",
       "status": "active",
@@ -2837,10 +2751,9 @@
       "description": "Chessini Oros is a luxurious fragrance with a rich blend of notes featuring bergamot, patchouli, alluring musk and the warmth of ginger which make it the perfect choice to stand out from the crowd. Fragrance Notes: . Top Notes: CYPRESS, BERGAMOT, GREEN, CITRUS, LEMON SORBET. Heart Notes: JASMINE, PATCHOULLI, EARTHLY, GREEN, FLEUR DE SEL, GINGER. Base Notes: MUSK, MOSS, AMBERGRIS, PATCHOULLI, VETIVER.",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 205,
+        "amount": 410,
         "currency": "AED"
       },
-      "nativeWasPrice": 410,
       "retailerId": "dumont",
       "firstSeenAt": "2026-08-05T18:10:57.418Z",
       "status": "active",
@@ -3410,10 +3323,9 @@
       "description": "A fierce aroma of bergamot and lavender this distinctive scent blends with the odor of cedar and calamus, sandalwood scent intertwined with unique patchouli and fragrant amber, ending this amazing tour with pleasure and a sense of contentment. Fragrance Notes: . Top Notes: BERGAMOT, LAVENDER, APPLE. Heart Notes: WATER MELON, CEDER WOOD, CALAMUS. Base Notes: SANDAL WOOD, PATCHOULI, AMBER.",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 105,
+        "amount": 209,
         "currency": "AED"
       },
-      "nativeWasPrice": 209,
       "retailerId": "dumont",
       "firstSeenAt": "2026-08-05T18:10:57.418Z",
       "status": "active",
@@ -3862,6 +3774,90 @@
       "delistedAt": null,
       "relistedAt": null,
       "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
+      "retailerSku": "15543117054262-Default Title",
+      "url": "https://dumontparfums.com/products/white-friday-trio-clauda-elara-clauda-vivette-clauda-nirelle",
+      "rawTitle": "White Friday Trio: Clauda Elara + Clauda Vivette + Clauda Nirelle",
+      "rawBrand": "Dumont Perfumes UAE",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0742/3105/4646/files/Clauda_Products_Elara02.png?v=1762773619",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "🎁 عرض الجمعة البيضاء - لفترة محدودة . 3 عطور كلاودا النسائية مع بعض بـ 150 درهم بس بدل 480 درهم:. Clauda Elara. Clauda Vivette. Clauda Nirelle. 🎁 White Friday - Limited Time Offer . 3 Clauda women's perfumes together for only AED 150 instead of AED 480:. Clauda Elara. Clauda Vivette. Clauda Nirelle.",
+      "productType": null,
+      "nativePrice": {
+        "amount": 150,
+        "currency": "AED"
+      },
+      "nativeWasPrice": 480,
+      "retailerId": "dumont",
+      "firstSeenAt": "2026-11-29T07:18:56.565Z",
+      "lastSeenAt": "2026-12-07T05:48:21.358Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-07T09:18:22.191Z",
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "15519282987318-Default Title",
+      "url": "https://dumontparfums.com/products/white-friday-trio-trista-elegance-jus-d-amour-violette-clauda-nirelle",
+      "rawTitle": "White Friday Trio: Trista Elegance + Jus D' Amour Violette + Clauda Nirelle",
+      "rawBrand": "Dumont Perfumes UAE",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0742/3105/4646/files/TristaElegance_1_794c71cf-298f-40e6-8675-483bc386bf00.jpg?v=1795692675",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "🎁 عرض الجمعة البيضاء - لفترة محدودة . 3 عطور مع بعض بـ 150 درهم بس بدل 385 درهم:. Trista Elegance. Jus D' Amour Violette. Clauda Nirelle. 🎁 White Friday - Limited Time Offer . 3 perfumes together for only AED 150 instead of AED 385:. Trista Elegance. Jus D' Amour Violette. Clauda Nirelle.",
+      "productType": null,
+      "nativePrice": {
+        "amount": 150,
+        "currency": "AED"
+      },
+      "nativeWasPrice": 385,
+      "retailerId": "dumont",
+      "firstSeenAt": "2026-11-27T00:18:10.384Z",
+      "lastSeenAt": "2026-12-07T05:48:21.358Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-07T09:18:22.191Z",
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "15519267488054-Default Title",
+      "url": "https://dumontparfums.com/products/white-friday-trio-axon-ultimate-ironic-pour-homme-exciting-oud-touch",
+      "rawTitle": "White Friday Trio: Axon Ultimate + Ironic Pour Homme + Exciting Oud Touch",
+      "rawBrand": "Dumont Perfumes UAE",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0742/3105/4646/files/AxonUltimate02_e2bc7eab-4092-4b3d-9dd1-8b0322e23ba9.jpg?v=1795691051",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "🎁 عرض الجمعة البيضاء - لفترة محدودة . 3 عطور كاملة الحجم (100 مل) مع بعض بـ 150 درهم بس بدل 355 درهم:. Axon Ultimate 100ml. Ironic Pour Homme 100ml. Exciting Oud Touch 100ml. 🎁 White Friday - Limited Time Offer . 3 full-size 100ml perfumes together for only AED 150 instead of AED 355:. Axon Ultimate 100ml. Ironic Pour Homme 100ml. Exciting Oud Touch 100ml.",
+      "productType": null,
+      "nativePrice": {
+        "amount": 150,
+        "currency": "AED"
+      },
+      "nativeWasPrice": 355,
+      "retailerId": "dumont",
+      "firstSeenAt": "2026-11-27T00:18:10.384Z",
+      "lastSeenAt": "2026-12-07T05:48:21.358Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-07T09:18:22.191Z",
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
       "variantId": null
     },
     {
