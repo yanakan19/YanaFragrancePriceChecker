@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-08T12:46:30.334Z",
-  "seenAt": "2026-12-08T12:46:30.334Z",
+  "updatedAt": "2026-12-08T16:31:20.116Z",
+  "seenAt": "2026-12-08T16:31:20.116Z",
   "source": "live",
   "listings": [
     {
@@ -1002,7 +1002,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "In Portuguese, cheirosa means to smell incredibly delicious. . . Swipe. Stack. Go. Meet Cheirosa 48 Jelly Perfume Balm, your new pocket-size fragrance sidekick. This alcohol-free, twist-up stick glides on smoothly with a translucent, non-sticky feel and leaves behind a concentrated sparkling & juicy scent that lasts all day, up to 10 hours.* Twist it up just a little, then swipe on. Keep it in your bag to touch up after the gym or before dinner—anytime and anywhere. Stay cheirosa with notes of guava nectar, sunlit orchid, and pink musk. .",
       "productType": "Fragrance",

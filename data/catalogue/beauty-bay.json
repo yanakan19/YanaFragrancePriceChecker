@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-bay",
-  "updatedAt": "2026-12-08T12:40:50.091Z",
-  "seenAt": "2026-12-08T12:40:50.091Z",
+  "updatedAt": "2026-12-08T16:26:59.605Z",
+  "seenAt": "2026-12-08T16:26:59.605Z",
   "source": "live",
   "listings": [
     {
@@ -1405,8 +1405,9 @@
       "sectionId": "sitemap",
       "retailerId": "beauty-bay",
       "firstSeenAt": "2026-11-26T16:46:50.958Z",
-      "status": "active",
-      "delistedAt": null,
+      "lastSeenAt": "2026-12-08T12:40:50.091Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-08T16:26:59.605Z",
       "relistedAt": "2026-12-07T17:30:22.560Z",
       "eligibleForNewBadge": true,
       "variantId": null
@@ -1426,8 +1427,9 @@
       "sectionId": "sitemap",
       "retailerId": "beauty-bay",
       "firstSeenAt": "2026-11-26T16:46:50.958Z",
-      "status": "active",
-      "delistedAt": null,
+      "lastSeenAt": "2026-12-08T12:40:50.091Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-08T16:26:59.605Z",
       "relistedAt": "2026-12-07T17:30:22.560Z",
       "eligibleForNewBadge": true,
       "variantId": null

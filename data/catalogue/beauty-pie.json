@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-08T12:40:50.091Z",
-  "seenAt": "2026-12-08T12:40:50.091Z",
+  "updatedAt": "2026-12-08T16:26:59.605Z",
+  "seenAt": "2026-12-08T16:26:59.605Z",
   "source": "live",
   "listings": [
     {
@@ -12158,7 +12158,7 @@
       "priceGbp": 30,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "For natural and smudgy-sexy definition. This eyeliner is fabulously long-lasting, colour-rich, glides on easily, and has a built-in smudger. The finish looks as good at the end of the day as it did when you first applied it. In two must-have classic shades: black for drama and to visibly thicken your lash line, and brown for beautiful, dreamy doe-eyes. We’d suggest one of each..",
       "productType": "Makeup",

@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-08T12:46:27.978Z",
-  "seenAt": "2026-12-08T12:46:27.978Z",
+  "updatedAt": "2026-12-08T16:31:17.717Z",
+  "seenAt": "2026-12-08T16:31:17.717Z",
   "source": "live",
   "listings": [
     {
@@ -2498,7 +2498,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Built around its floral woody musk character, Abyat reveals a fresh, vibrant and elegant signature designed to leave a lasting impression..",
       "productType": null,
