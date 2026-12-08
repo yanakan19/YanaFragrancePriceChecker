@@ -1,7 +1,7 @@
 {
   "retailerId": "mykonos",
-  "updatedAt": "2026-12-08T08:49:21.399Z",
-  "seenAt": "2026-12-08T08:49:21.399Z",
+  "updatedAt": "2026-12-08T12:43:33.606Z",
+  "seenAt": "2026-12-08T12:43:33.606Z",
   "source": "live",
   "listings": [
     {
@@ -137,16 +137,16 @@
     {
       "retailerSku": "UNTAMED-100ML",
       "url": "https://officialmykonos.com/products/mykonos-untamed-extrait-de-parfum-100ml",
-      "rawTitle": "Mykonos - Untamed Extrait de Parfum 100ml",
+      "rawTitle": "Mykonos - Untamed Extrait de Parfum 50ml & 100ml Nautilus 100ml",
       "rawBrand": "MYKONOS",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/untamed100mlsku-2_918c80ba-1ec4-4c6a-aab3-bd64d5f70d00.jpg?v=1785855552",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/untamed_50ml_sku_1_1.jpg?v=1796731457",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "house-direct",
-      "description": "UNTAMED Extrait de Parfum 100ml . . Freshness with a silver edge. Untamed brings together two modern masterpieces and transforms them into something entirely new. Sparkling aldehydes, smooth musks, and velvety woods create a fragrance that feels impossibly clean, effortlessly luxurious, and endlessly addictive. Velvety. Creamy. Addictive. Luminous. . . Top Notes : Blackcurrant, Bergamot, Lemon, Aldehydes, Crisp Linen Accord . Middle Notes: Praline, Musk, Jasmine, Violet, Coconut Soap Accord . Base Notes: Black Amber, Cedarwood, Vetiver, Musk, Vanilla, Cashmeran . . No. BPOM: NA18260605532 .",
+      "description": "UNTAMED Extrait de Parfum 50ml & 100ml . . Freshness with a silver edge. Untamed brings together two modern masterpieces and transforms them into something entirely new. Sparkling aldehydes, smooth musks, and velvety woods create a fragrance that feels impossibly clean, effortlessly luxurious, and endlessly addictive. Velvety. Creamy. Addictive. Luminous. . . Top Notes : Blackcurrant, Bergamot, Lemon, Aldehydes, Crisp Linen Accord . Middle Notes: Praline, Musk, Jasmine, Violet, Coconut Soap Accord . Base Notes: Black Amber, Cedarwood, Vetiver, Musk, Vanilla, Cashmeran . . No. BPOM: NA18260605532 .",
       "productType": null,
       "nativePrice": {
         "amount": 799000,
@@ -161,18 +161,44 @@
       "variantId": null
     },
     {
-      "retailerSku": "NAUTILUS-100ML",
-      "url": "https://officialmykonos.com/products/mykonos-nautilus-extrait-de-parfum-100ml",
-      "rawTitle": "Mykonos - Nautilus Extrait de Parfum 100ml",
+      "retailerSku": "UNTAMED-50ML",
+      "url": "https://officialmykonos.com/products/mykonos-untamed-extrait-de-parfum-100ml",
+      "rawTitle": "Mykonos - Untamed Extrait de Parfum 50ml & 100ml Nautilus 50ml",
       "rawBrand": "MYKONOS",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/nautlius100mlsku_d9a1f290-95ac-470f-bcd1-63aaca870cba.jpg?v=1785855445",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/untamed_50ml_sku_1_1.jpg?v=1796731457",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "house-direct",
-      "description": "NAUTILUS Extrait de Parfum 100ml . . Nautilus is an oceanic summer freshness dressed in blue and gold. It is a luminous blend of juicy pear, bright bergamot, fresh ginger, and mandarin, softened by orange blossom and jasmine, then anchored by amber, musk, vanilla, guaiac wood, and ambroxan. Fresh on the surface, powerful in the depths. The scent of freedom beneath the sun. . . Top Notes: Pear, Bergamot, Ginger, Mandarin Orange . Middle Notes: Pear, Orange Blossom, Jasmine . Base Notes: Amber, Musk, Vanilla, Guaiac Wood, Ambroxan . . No. BPOM: NA18260606538 .",
+      "description": "UNTAMED Extrait de Parfum 50ml & 100ml . . Freshness with a silver edge. Untamed brings together two modern masterpieces and transforms them into something entirely new. Sparkling aldehydes, smooth musks, and velvety woods create a fragrance that feels impossibly clean, effortlessly luxurious, and endlessly addictive. Velvety. Creamy. Addictive. Luminous. . . Top Notes : Blackcurrant, Bergamot, Lemon, Aldehydes, Crisp Linen Accord . Middle Notes: Praline, Musk, Jasmine, Violet, Coconut Soap Accord . Base Notes: Black Amber, Cedarwood, Vetiver, Musk, Vanilla, Cashmeran . . No. BPOM: NA18260605532 .",
+      "productType": null,
+      "nativePrice": {
+        "amount": 449000,
+        "currency": "IDR"
+      },
+      "retailerId": "mykonos",
+      "firstSeenAt": "2026-12-08T12:43:33.606Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "NAUTILUS-100ML",
+      "url": "https://officialmykonos.com/products/mykonos-nautilus-extrait-de-parfum-100ml",
+      "rawTitle": "Mykonos - Nautilus Extrait de Parfum 50ml & 100ml Nautilus 100ml",
+      "rawBrand": "MYKONOS",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/nautilus_50ml_sku_1.jpg?v=1796731325",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "house-direct",
+      "description": "NAUTILUS Extrait de Parfum 50ml & 100ml . . Nautilus is an oceanic summer freshness dressed in blue and gold. It is a luminous blend of juicy pear, bright bergamot, fresh ginger, and mandarin, softened by orange blossom and jasmine, then anchored by amber, musk, vanilla, guaiac wood, and ambroxan. Fresh on the surface, powerful in the depths. The scent of freedom beneath the sun. . . Top Notes: Pear, Bergamot, Ginger, Mandarin Orange . Middle Notes: Pear, Orange Blossom, Jasmine . Base Notes: Amber, Musk, Vanilla, Guaiac Wood, Ambroxan . . No. BPOM: NA18260606538 .",
       "productType": null,
       "nativePrice": {
         "amount": 799000,
@@ -184,6 +210,32 @@
       "delistedAt": null,
       "relistedAt": null,
       "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
+      "retailerSku": "NAUTILUS-50ML",
+      "url": "https://officialmykonos.com/products/mykonos-nautilus-extrait-de-parfum-100ml",
+      "rawTitle": "Mykonos - Nautilus Extrait de Parfum 50ml & 100ml Nautilus 50ml",
+      "rawBrand": "MYKONOS",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/nautilus_50ml_sku_1.jpg?v=1796731325",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "house-direct",
+      "description": "NAUTILUS Extrait de Parfum 50ml & 100ml . . Nautilus is an oceanic summer freshness dressed in blue and gold. It is a luminous blend of juicy pear, bright bergamot, fresh ginger, and mandarin, softened by orange blossom and jasmine, then anchored by amber, musk, vanilla, guaiac wood, and ambroxan. Fresh on the surface, powerful in the depths. The scent of freedom beneath the sun. . . Top Notes: Pear, Bergamot, Ginger, Mandarin Orange . Middle Notes: Pear, Orange Blossom, Jasmine . Base Notes: Amber, Musk, Vanilla, Guaiac Wood, Ambroxan . . No. BPOM: NA18260606538 .",
+      "productType": null,
+      "nativePrice": {
+        "amount": 449000,
+        "currency": "IDR"
+      },
+      "retailerId": "mykonos",
+      "firstSeenAt": "2026-12-08T12:43:33.606Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
       "variantId": null
     },
     {

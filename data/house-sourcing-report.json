@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T08:52:32.370Z",
+  "checkedAt": "2026-12-08T12:46:35.134Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -229,9 +229,9 @@
       "origin": "https://officialmykonos.com",
       "routeUsed": "shopify-products-json",
       "currency": "IDR",
-      "listings": 91,
+      "listings": 93,
       "pricedInGbp": 0,
-      "withPhoto": 91,
+      "withPhoto": 93,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",

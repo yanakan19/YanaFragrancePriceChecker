@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-08T08:46:09.342Z",
-  "seenAt": "2026-12-08T08:46:09.342Z",
+  "updatedAt": "2026-12-08T12:40:50.091Z",
+  "seenAt": "2026-12-08T12:40:50.091Z",
   "source": "live",
   "listings": [
     {
@@ -129,7 +129,7 @@
       "priceGbp": 46,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Kenzo Flower Eau de Parfum is a floral fragrance created for customers who enjoy a soft and elegant scent. It opens with a fresh floral heart, develops into a balanced amber floral composition, and settles into a warm, smooth base. Suitable for everyday wear or special occasions, this fragrance offers a graceful and refined aroma.. Why customers choose it . Well-suited for everyday use and special occasions. A great option for gifting or daily wear. Designed for customers who prefer floral and amber scents.",
       "productType": "Eau de Parfum",

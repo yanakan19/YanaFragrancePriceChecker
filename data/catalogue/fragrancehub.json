@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-08T08:46:09.342Z",
-  "seenAt": "2026-12-08T08:46:09.342Z",
+  "updatedAt": "2026-12-08T12:40:50.091Z",
+  "seenAt": "2026-12-08T12:40:50.091Z",
   "source": "live",
   "listings": [
     {
@@ -839,8 +839,8 @@
       "rawBrand": "Faan",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/Amjad-Coral-Perfume-200ml-Extrait-De-Parfum-Faan-267799167.jpg?v=1793713998",
-      "priceGbp": 52.99,
-      "wasPriceGbp": 59.99,
+      "priceGbp": 59.99,
+      "wasPriceGbp": 69.99,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",
@@ -3510,7 +3510,7 @@
       "priceGbp": 34.99,
       "wasPriceGbp": 44,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Fresh yet sophisticated, this scent reinterprets the classic cologne style with a modern touch, combining brightness and sensuality in perfect harmony. Light, airy, and versatile, it offers an understated elegance that feels both timeless and contemporary.. The brightness of bergamot opens the door, grapefruit blossom brings light through it, and white musk lingers long after the moment has passed. Rayhaan Azul freshness awaits.. Top Notes: Bergamot Heart Notes: Grapefruit Blossom Base Notes: White Musks.",
       "productType": null,
@@ -5649,7 +5649,7 @@
       "priceGbp": 44.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover the enchanting allure of MARJ Eau De Parfum. This luxurious fragrance captures the essence of compassion, enveloping your spirit and thoughts in a serene, exotic embrace.. Unveiling the Fragrance. Encased in Luxurious Velvet: MARJ perfume is presented in an elegant amaryllis-colored velvet case, reflecting the opulence within. The distinctive vase design is adorned with tulip-like wings, with the name MARJ beautifully etched at its center.. A Symphony of Scintillating Notes. Top Notes: . Scintillating Citrus: Bright and uplifting, these notes provide a sparkling introduction. Spicy Undertones: A touch of spice adds a tantalizing twist. . Heart Notes: . Floral Symphony: A harmonious blend of roses, saffron, and jasmine creates a rich, floral heart. Warm Caress: Cinnamon and cashmere woods add warmth and depth to the fragrance. . Base Notes: . Earthy Embrace: Patchouli, sandalwood, and oakmoss provide a grounding, earthy base. Sweet Richness: Amber and musk add a sweet, warm richness. Hint of Leather: A subtle leathery note enhances the sophistication. .",
       "productType": null,
