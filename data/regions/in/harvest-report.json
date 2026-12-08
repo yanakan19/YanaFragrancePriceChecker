@@ -1,13 +1,13 @@
 {
   "region": "IN",
   "currency": "INR",
-  "ranAt": "2026-12-07T01:56:57.018Z",
-  "minutes": 55.04,
+  "ranAt": "2026-12-08T06:47:21.123Z",
+  "minutes": 55.05,
   "dryRun": false,
   "shopsWired": 21,
   "shopsEnabled": 18,
   "shopsPriced": 17,
-  "listingsKept": 21893,
+  "listingsKept": 21717,
   "shops": [
     {
       "id": "nykaa",
@@ -58,10 +58,10 @@
       "status": "priced",
       "listingsRead": 8112,
       "priced": 8112,
-      "kept": 6795,
+      "kept": 6796,
       "withBarcode": 0,
       "pagesFetched": 36,
-      "seconds": 67,
+      "seconds": 71,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -71,12 +71,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6875,
-      "priced": 6875,
-      "kept": 5703,
+      "listingsRead": 6878,
+      "priced": 6878,
+      "kept": 5706,
       "withBarcode": 0,
       "pagesFetched": 28,
-      "seconds": 50,
+      "seconds": 48,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -91,7 +91,7 @@
       "kept": 1905,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 18,
+      "seconds": 17,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -101,11 +101,11 @@
       "route": "og-price",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1081,
-      "priced": 1081,
-      "kept": 1028,
+      "listingsRead": 901,
+      "priced": 901,
+      "kept": 848,
       "withBarcode": 0,
-      "pagesFetched": 1083,
+      "pagesFetched": 903,
       "seconds": 3302,
       "currency": "og:price tags named: INR",
       "errors": [
@@ -114,7 +114,7 @@
       ],
       "diagnostics": [
         "https://www.aarfragrances.com/product/naseem-aura-3: HTTP 404",
-        "sitemap: 2381 product address(es)"
+        "sitemap: 2383 product address(es)"
       ]
     },
     {
@@ -158,7 +158,7 @@
       "kept": 102,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 5,
+      "seconds": 6,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -183,8 +183,8 @@
       "route": "shopify",
       "singleBrand": true,
       "status": "priced",
-      "listingsRead": 424,
-      "priced": 424,
+      "listingsRead": 432,
+      "priced": 432,
       "kept": 0,
       "withBarcode": 0,
       "pagesFetched": 4,
@@ -282,7 +282,7 @@
       "kept": 1453,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 19,
+      "seconds": 18,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -292,12 +292,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6760,
+      "listingsRead": 6759,
       "priced": 6603,
       "kept": 2474,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 20,
+      "seconds": 22,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },

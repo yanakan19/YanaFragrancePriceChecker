@@ -1,21 +1,21 @@
 {
   "region": "IN",
   "currency": "INR",
-  "builtAt": "2026-12-07T02:52:00.019Z",
+  "builtAt": "2026-12-08T07:42:24.400Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /in/ pages are built from these files at deploy time.",
   "shopsWired": 21,
   "shopsEnabled": 18,
   "shopsPriced": 17,
-  "crawlMinutes": 55.04,
-  "harvestRanAt": "2026-12-07T01:56:57.018Z",
-  "listingsPriced": 33165,
-  "listingsKept": 21893,
+  "crawlMinutes": 55.05,
+  "harvestRanAt": "2026-12-08T06:47:21.123Z",
+  "listingsPriced": 32996,
+  "listingsKept": 21717,
   "staleAfterDays": 7,
-  "products": 19251,
-  "productsWithTwoOrMoreShops": 3715,
+  "products": 19255,
+  "productsWithTwoOrMoreShops": 3717,
   "shareWithTwoOrMoreShops": 0.193,
-  "productsWithTwoOrMoreIndependentShops": 3715,
+  "productsWithTwoOrMoreIndependentShops": 3717,
   "shareWithTwoOrMoreIndependentShops": 0.193,
   "productsWithThreeOrMoreShops": 1308,
   "medianPriceGap": 0.222,
@@ -24,8 +24,8 @@
   "shops": [
     {
       "id": "aar-fragrances",
-      "products": 2325,
-      "shared": 1536
+      "products": 2327,
+      "shared": 1537
     },
     {
       "id": "all-arabic",
@@ -39,8 +39,8 @@
     },
     {
       "id": "fridaycharm",
-      "products": 5659,
-      "shared": 2102
+      "products": 5662,
+      "shared": 2103
     },
     {
       "id": "maison-des-parfums-in",
@@ -60,12 +60,12 @@
     {
       "id": "perfume-network",
       "products": 1898,
-      "shared": 852
+      "shared": 853
     },
     {
       "id": "perfume-palace",
-      "products": 6737,
-      "shared": 2373
+      "products": 6738,
+      "shared": 2374
     },
     {
       "id": "scentido",
@@ -98,13 +98,13 @@
       "shared": 5
     }
   ],
-  "productsShown": 18633,
-  "productsWithUkPhoto": 2902,
-  "productsWithUkPhotoByBarcode": 117,
-  "productsWithUkPhotoByName": 2785,
-  "listingsWithReference": 14759,
+  "productsShown": 18637,
+  "productsWithUkPhoto": 2913,
+  "productsWithUkPhotoByBarcode": 116,
+  "productsWithUkPhotoByName": 2797,
+  "listingsWithReference": 14763,
   "offersWithCorroboratedReference": 3028,
-  "deals": 1081,
+  "deals": 1077,
   "shareWithUkPhoto": 0.156,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
