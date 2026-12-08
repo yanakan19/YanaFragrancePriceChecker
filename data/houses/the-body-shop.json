@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-07T21:16:56.334Z",
-  "seenAt": "2026-12-07T21:16:56.334Z",
+  "updatedAt": "2026-12-08T00:47:38.764Z",
+  "seenAt": "2026-12-08T00:47:38.764Z",
   "source": "live",
   "listings": [
     {
@@ -5189,7 +5189,7 @@
       "priceGbp": 65,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Our iconic Advent calendars are back. And our CLASSIC, like Santa, delivers again. Discover 24 moments of pocket-sized love to treat your beautiful body to some serious festive feels, from head to toe. Day after day..",
       "productType": "Beauty Advent Calendars",

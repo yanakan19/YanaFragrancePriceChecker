@@ -1,7 +1,7 @@
 {
   "retailerId": "maison-asrar",
-  "updatedAt": "2026-12-07T21:11:36.493Z",
-  "seenAt": "2026-12-07T21:11:36.493Z",
+  "updatedAt": "2026-12-08T00:44:18.548Z",
+  "seenAt": "2026-12-08T00:44:18.548Z",
   "source": "live",
   "listings": [
     {
@@ -775,7 +775,7 @@
       "description": "Adorable is an elegant and sophisticated fragrance that combines Floral notes with Woody and Spicy accords. A brave opening of Rose is accompanied with Woody notes in the middle, which melts into a long lasting finale of Amber and Leather. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 50,
+        "amount": 49.99,
         "currency": "AED"
       },
       "retailerId": "maison-asrar",
@@ -909,7 +909,7 @@
       "description": "A fragrance born of noble blood — pure, enduring, and proud. Cardamom and incense meet the calm of florals and musk, anchored by oud and ambergris. Strength in heritage, grace in legacy. . .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 38.89,
+        "amount": 38.88,
         "currency": "AED"
       },
       "retailerId": "maison-asrar",
@@ -935,7 +935,7 @@
       "description": "The horseman of grace — steady, instinctive, and free. Citrus and spice ride through lavender and musk, leaving a smoky trail of quiet strength. A scent that commands presence without a word. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 38.89,
+        "amount": 38.88,
         "currency": "AED"
       },
       "retailerId": "maison-asrar",
@@ -961,7 +961,7 @@
       "description": "The desert’s prized mare — fierce, rare, unforgettable. Saffron and cocoa gallop through suede and praline before settling into oud and vanilla. Bold, sensuous, and born to reign. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 38.89,
+        "amount": 38.88,
         "currency": "AED"
       },
       "retailerId": "maison-asrar",
@@ -3623,7 +3623,7 @@
       "description": "Daham describes the Arabian eagle, hence the shape of the cap. It is a fresh and spicy fragrance that projects youth and togetherness with strong presence of Cardamom and Pink Pepper to communicate warmth and versatility, blending seamlessly with middle notes of Sage and juicy Melon, while the smoky Vanilla forms a magical bond with the Chestnut note to ensure a complement is on the way. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 50,
+        "amount": 49.99,
         "currency": "AED"
       },
       "retailerId": "maison-asrar",
@@ -3702,7 +3702,7 @@
       "description": "Alonoud is a popular female name in the Arabian Gulf which means the fragrant tree. This fragrance has a classy and elegant composition with sweet dried Fruits and sumptuous Leather accords. A beautiful hint of Jasmine blended to perfection with Amber which complements the warm Vanilla and earthy Patchouli to add a dark and mysterious impression. .",
       "productType": "Perfumes",
       "nativePrice": {
-        "amount": 50,
+        "amount": 49.99,
         "currency": "AED"
       },
       "retailerId": "maison-asrar",
