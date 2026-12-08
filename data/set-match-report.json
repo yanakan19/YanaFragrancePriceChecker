@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 397,
+ "folded": 396,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -2298,38 +2298,6 @@
      "signature": "1x100fragrance|1x75body",
      "shops": [
       "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3274872354807",
-   "absorbed": [
-    "set-kenzo-flower-gift-set-100ml-edp-spray-50ml-body-milk-15ml-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3274872354807",
-     "brand": "Kenzo",
-     "name": "Flower Gift Set 100ml EDP Spray + 50ml Body Milk + 15ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "3274872354807",
-     "scent": "flower",
-     "signature": "1x100fragrance|1x15fragrance|1x50body",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-kenzo-flower-gift-set-100ml-edp-spray-50ml-body-milk-15ml-edp",
-     "brand": "Kenzo",
-     "name": "Flower Gift Set 100ml EDP Spray + 50ml Body Milk + 15ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "flower",
-     "signature": "1x100fragrance|1x15fragrance|1x50body",
-     "shops": [
-      "p-eleven"
      ]
     }
    ]
@@ -5339,7 +5307,6 @@
      "signature": "1x100fragrance|1x75deo",
      "shops": [
       "beautybase",
-      "perfume-click",
       "perfume-direct"
      ]
     },
@@ -16005,7 +15972,7 @@
    "reasons": [
     "strengths differ: Eau de Toilette, Parfum",
     "two different barcodes: 3616304957628, 3616305265180, 3616305439444, 8005610460598",
-    "a shop lists more than one: paco-perfumerias-uk"
+    "a shop lists more than one: fragrance-click, paco-perfumerias-uk"
    ],
    "members": [
     {
@@ -16048,12 +16015,13 @@
     {
      "id": "set-ean-8005610460598",
      "brand": "Hugo Boss",
-     "name": "Boss Bottled Eau de Toilette 100ml Spray 3 Pcs Gift Set",
+     "name": "Boss Bottled 100ml Eau de Toilette Set",
      "concentration": "Eau de Toilette",
      "ean": "8005610460598",
      "scent": "boss bottled",
      "signature": "1x100fragrance|3p",
      "shops": [
+      "fragrance-click",
       "paco-perfumerias-uk"
      ]
     }
@@ -17118,12 +17086,13 @@
     {
      "id": "set-ean-8435415118651",
      "brand": "Jean Paul Gaultier",
-     "name": "Le Male Gift Set 125ml EDT + 20ml EDT",
+     "name": "Le Male 125ml Eau de Toilette + 20ml Set",
      "concentration": "Eau de Toilette",
      "ean": "8435415118651",
      "scent": "le male",
      "signature": "1x125fragrance|1x20fragrance",
      "shops": [
+      "fragrance-click",
       "perfume-click"
      ]
     },
