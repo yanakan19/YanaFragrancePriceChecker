@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-08T04:51:28.237Z",
-  "seenAt": "2026-12-08T04:51:28.237Z",
+  "updatedAt": "2026-12-08T08:52:26.884Z",
+  "seenAt": "2026-12-08T08:52:26.884Z",
   "source": "live",
   "listings": [
     {
@@ -2336,7 +2336,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "A sumptuous fragrance that reimagines tradition through exotic florals and fruity sweetness. Patchouli, sandalwood, musk, and tonka create a luxuriously magnetic base that lingers beautifully on skin..",
       "productType": null,
