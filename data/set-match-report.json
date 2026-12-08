@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 393,
+ "folded": 392,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -1232,34 +1232,33 @@
    ]
   },
   {
-   "canonical": "set-ean-0783320427749",
+   "canonical": "set-ean-0783320426964",
    "absorbed": [
-    "set-bvlgari-omnia-crystalline-gift-set-100ml-edt-15ml-edt-40ml-handcream"
+    "set-bvlgari-pour-homme-gift-set-100ml-edp-75ml-shower-gel-5ml-edp"
    ],
    "members": [
     {
-     "id": "set-ean-0783320427749",
+     "id": "set-ean-0783320426964",
      "brand": "Bvlgari",
-     "name": "Omnia Crystalline Gift Set 100ml EDT + 15ml EDT + 40ml Handcream",
-     "concentration": "Eau de Toilette",
-     "ean": "0783320427749",
-     "scent": "crystalline omnia",
-     "signature": "1x100fragrance|1x15fragrance|1x40body",
+     "name": "Pour Homme Eau de Parfum Men's Aftershave Gift Set (100ml EDP + 5ml EDP + 75ml Shower Gel)",
+     "concentration": "Eau de Parfum",
+     "ean": "0783320426964",
+     "scent": "homme pour",
+     "signature": "1x100fragrance|1x5fragrance|1x75wash",
      "shops": [
-      "perfume-click",
       "perfume-direct"
      ]
     },
     {
-     "id": "set-bvlgari-omnia-crystalline-gift-set-100ml-edt-15ml-edt-40ml-handcream",
+     "id": "set-bvlgari-pour-homme-gift-set-100ml-edp-75ml-shower-gel-5ml-edp",
      "brand": "Bvlgari",
-     "name": "Omnia Crystalline Gift Set 100ml Edt + 15ml Edt + 40ml Handcream",
-     "concentration": "Eau de Toilette",
+     "name": "Pour Homme Gift Set 100ml EDP + 75ml Shower Gel + 5ml EDP",
+     "concentration": "Eau de Parfum",
      "ean": null,
-     "scent": "crystalline omnia",
-     "signature": "1x100fragrance|1x15fragrance|1x40body",
+     "scent": "homme pour",
+     "signature": "1x100fragrance|1x5fragrance|1x75wash",
      "shops": [
-      "beaute-boulevard"
+      "p-eleven"
      ]
     }
    ]
@@ -2509,38 +2508,6 @@
      "signature": "1x40wash|1x50fragrance",
      "shops": [
       "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3346130025986",
-   "absorbed": [
-    "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3346130025986",
-     "brand": "Hermès",
-     "name": "Hermes Terre d'Hermes Men's Gift Set (100ml EDT + 40ml Shower Gel + 15ml EDT)",
-     "concentration": "Eau de Toilette",
-     "ean": "3346130025986",
-     "scent": "d hermes terre",
-     "signature": "1x100fragrance|1x15fragrance|1x40wash",
-     "shops": [
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set",
-     "brand": "Hermès",
-     "name": "Terre d’Hermès Eau de Toilette Fragrance Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "d hermes terre",
-     "signature": "1x100fragrance|1x15fragrance|1x40wash",
-     "shops": [
-      "john-lewis"
      ]
     }
    ]
@@ -12395,6 +12362,51 @@
   },
   {
    "reasons": [
+    "two different barcodes: 783320427039, 783320427749",
+    "a shop lists more than one: perfume-direct"
+   ],
+   "members": [
+    {
+     "id": "set-bvlgari-omnia-crystalline-gift-set-100ml-edt-15ml-edt-40ml-handcream",
+     "brand": "Bvlgari",
+     "name": "Omnia Crystalline Gift Set 100ml Edt + 15ml Edt + 40ml Handcream",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "crystalline omnia",
+     "signature": "1x100fragrance|1x15fragrance|1x40body",
+     "shops": [
+      "beaute-boulevard"
+     ]
+    },
+    {
+     "id": "set-ean-0783320427039",
+     "brand": "Bvlgari",
+     "name": "Omnia Crystalline Eau de Toilette Women's Gift Set (100ml EDT + 15ml EDT + 40ml Hand Cream)",
+     "concentration": "Eau de Toilette",
+     "ean": "0783320427039",
+     "scent": "crystalline omnia",
+     "signature": "1x100fragrance|1x15fragrance|1x40body",
+     "shops": [
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-ean-0783320427749",
+     "brand": "Bvlgari",
+     "name": "Omnia Crystalline Gift Set 100ml EDT + 15ml EDT + 40ml Handcream",
+     "concentration": "Eau de Toilette",
+     "ean": "0783320427749",
+     "scent": "crystalline omnia",
+     "signature": "1x100fragrance|1x15fragrance|1x40body",
+     "shops": [
+      "perfume-click",
+      "perfume-direct"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "two different barcodes: 783320423413, 783320424243",
     "a shop lists more than one: perfume-click",
     "price spread 1.59 is over 1.5"
@@ -14867,7 +14879,8 @@
      "scent": "1 gold intense invictus million paco phantom rabanne",
      "signature": "1x5fragrance|1x5fragrance|1x5fragrance|1x5fragrance",
      "shops": [
-      "perfume-click"
+      "perfume-click",
+      "perfume-direct"
      ]
     },
     {
@@ -16873,6 +16886,38 @@
      "signature": "1x50body|1x50fragrance|1x50wash",
      "shops": [
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 8054754400625, 8056669922520",
+    "price spread 1.55 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8054754400625",
+     "brand": "Dolce & Gabbana",
+     "name": "K 100ml Eau de Parfum Intense + 10ml Set",
+     "concentration": "Eau de Parfum",
+     "ean": "8054754400625",
+     "scent": "k",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "fragrance-click"
+     ]
+    },
+    {
+     "id": "set-ean-8056669922520",
+     "brand": "Dolce & Gabbana",
+     "name": "K Eau de Parfum Men's Aftershave Gift Set (100ml EDP + 10ml EDP)",
+     "concentration": "Eau de Parfum",
+     "ean": "8056669922520",
+     "scent": "k",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "perfume-direct"
      ]
     }
    ]

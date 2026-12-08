@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-08T16:22:51.645Z";
+export const DEALS_GENERATED_AT = "2026-12-08T17:31:10.701Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -82,6 +82,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-737052351018",
+    "price": 29.95,
+    "delivered": true,
+    "wasPrice": 60,
+    "percentOff": 50,
+    "retailerId": "fragrance-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-3423470300154",
     "price": 27.6,
     "delivered": true,
@@ -107,16 +117,6 @@ export const DEALS_RAW: RawDeal[] = [
     "delivered": true,
     "wasPrice": 126,
     "percentOff": 34,
-    "retailerId": "fragrance-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-737052351018",
-    "price": 29.95,
-    "delivered": true,
-    "wasPrice": 60,
-    "percentOff": 50,
     "retailerId": "fragrance-click",
     "kind": "retailer",
     "houseName": null
@@ -312,16 +312,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3605521816658",
-    "price": 89.95,
-    "delivered": true,
-    "wasPrice": 110,
-    "percentOff": 18,
-    "retailerId": "fragrance-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3346130009603",
     "price": 66.2,
     "delivered": true,
@@ -432,16 +422,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3365440787858",
-    "price": 48.75,
-    "delivered": true,
-    "wasPrice": 72,
-    "percentOff": 32,
-    "retailerId": "perfume-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3365440787971",
     "price": 85.95,
     "delivered": true,
@@ -528,6 +508,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 105,
     "percentOff": 19,
     "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3605521816658",
+    "price": 89.95,
+    "delivered": true,
+    "wasPrice": 110,
+    "percentOff": 18,
+    "retailerId": "fragrance-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -682,16 +672,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3614273478748",
-    "price": 60,
-    "delivered": true,
-    "wasPrice": 77,
-    "percentOff": 22,
-    "retailerId": "the-beauty-store-uk",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3349668678105",
     "price": 45.45,
     "delivered": true,
@@ -728,6 +708,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 99,
     "percentOff": 48,
     "retailerId": "the-beauty-store-uk",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3365440787858",
+    "price": 48.75,
+    "delivered": true,
+    "wasPrice": 72,
+    "percentOff": 32,
+    "retailerId": "perfume-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -1092,6 +1082,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-3614273478748",
+    "price": 60,
+    "delivered": true,
+    "wasPrice": 77,
+    "percentOff": 22,
+    "retailerId": "the-beauty-store-uk",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-8435137759781",
     "price": 86.15,
     "delivered": true,
@@ -1212,32 +1212,12 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3614274076202",
-    "price": 87.95,
-    "delivered": true,
-    "wasPrice": 135,
-    "percentOff": 34,
-    "retailerId": "fragrance-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3614272648425",
     "price": 116.75,
     "delivered": true,
     "wasPrice": 147,
     "percentOff": 20,
     "retailerId": "perfume-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-3614273069540",
-    "price": 76.95,
-    "delivered": true,
-    "wasPrice": 117,
-    "percentOff": 34,
-    "retailerId": "fragrance-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -1523,11 +1503,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3386460071741",
-    "price": 24.99,
+    "price": 27.55,
     "delivered": true,
     "wasPrice": 50,
-    "percentOff": 50,
-    "retailerId": "lloyds-pharmacy",
+    "percentOff": 44,
+    "retailerId": "perfume-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -1662,16 +1642,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3614273961738",
-    "price": 56.95,
-    "delivered": true,
-    "wasPrice": 75,
-    "percentOff": 24,
-    "retailerId": "fragrance-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3349668630028",
     "price": 58.6,
     "delivered": true,
@@ -1718,6 +1688,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 89,
     "percentOff": 45,
     "retailerId": "scent-warehouse",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3614274076202",
+    "price": 87.95,
+    "delivered": true,
+    "wasPrice": 135,
+    "percentOff": 34,
+    "retailerId": "fragrance-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -2172,6 +2152,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-737052031415",
+    "price": 25.4,
+    "delivered": true,
+    "wasPrice": 50,
+    "percentOff": 49,
+    "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-3616301623410",
     "price": 24.75,
     "delivered": true,
@@ -2452,12 +2442,12 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3614273760713",
-    "price": 63.75,
+    "fragranceId": "ean-3614273961738",
+    "price": 56.95,
     "delivered": true,
     "wasPrice": 75,
-    "percentOff": 15,
-    "retailerId": "perfume-click",
+    "percentOff": 24,
+    "retailerId": "fragrance-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -2542,16 +2532,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3605971512575",
-    "price": 75.99,
-    "delivered": true,
-    "wasPrice": 103,
-    "percentOff": 26,
-    "retailerId": "perfume-direct",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-888066000062",
     "price": 76.95,
     "delivered": true,
@@ -2632,6 +2612,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-3614273069540",
+    "price": 76.95,
+    "delivered": true,
+    "wasPrice": 117,
+    "percentOff": 34,
+    "retailerId": "fragrance-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-3614270561665",
     "price": 59.99,
     "delivered": true,
@@ -2647,16 +2637,6 @@ export const DEALS_RAW: RawDeal[] = [
     "delivered": true,
     "wasPrice": 120,
     "percentOff": 8,
-    "retailerId": "perfume-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-3365440246737",
-    "price": 91.65,
-    "delivered": true,
-    "wasPrice": 99,
-    "percentOff": 7,
     "retailerId": "perfume-click",
     "kind": "retailer",
     "houseName": null
@@ -3252,16 +3232,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-737052031415",
-    "price": 25.4,
-    "delivered": true,
-    "wasPrice": 50,
-    "percentOff": 49,
-    "retailerId": "perfume-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3614229823806",
     "price": 28.85,
     "delivered": true,
@@ -3612,16 +3582,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3423478925656",
-    "price": 43.95,
-    "delivered": true,
-    "wasPrice": 45,
-    "percentOff": 2,
-    "retailerId": "perfume-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3423478925557",
     "price": 36.5,
     "delivered": true,
@@ -3658,6 +3618,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 87,
     "percentOff": 14,
     "retailerId": "fenwick",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3614273760713",
+    "price": 63.75,
+    "delivered": true,
+    "wasPrice": 75,
+    "percentOff": 15,
+    "retailerId": "perfume-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -4008,6 +3978,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 59,
     "percentOff": 62,
     "retailerId": "fragrance-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-088300605514",
+    "price": 60,
+    "delivered": true,
+    "wasPrice": 80,
+    "percentOff": 25,
+    "retailerId": "escentual",
     "kind": "retailer",
     "houseName": null
   },
@@ -4853,11 +4833,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3607342522732",
-    "price": 31.95,
+    "price": 24.99,
     "delivered": true,
-    "wasPrice": 84,
-    "percentOff": 61,
-    "retailerId": "fragrance-click",
+    "wasPrice": 40,
+    "percentOff": 37,
+    "retailerId": "lloyds-pharmacy",
     "kind": "retailer",
     "houseName": null
   },
@@ -4902,7 +4882,7 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "beauty-flash-mgl1601053",
+    "fragranceId": "beauty-flash-htg1601108",
     "price": 79.28,
     "delivered": true,
     "wasPrice": 97,
@@ -4968,6 +4948,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 89,
     "percentOff": 30,
     "retailerId": "beaute-boulevard",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3423478925656",
+    "price": 43.95,
+    "delivered": true,
+    "wasPrice": 45,
+    "percentOff": 2,
+    "retailerId": "perfume-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -5332,6 +5322,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-3365440246737",
+    "price": 91.65,
+    "delivered": true,
+    "wasPrice": 99,
+    "percentOff": 7,
+    "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "justmylook-ysl0066",
     "price": 105.75,
     "delivered": true,
@@ -5598,16 +5598,6 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 62,
     "percentOff": 56,
     "retailerId": "the-beauty-store-uk",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-088300605514",
-    "price": 60,
-    "delivered": true,
-    "wasPrice": 80,
-    "percentOff": 25,
-    "retailerId": "escentual",
     "kind": "retailer",
     "houseName": null
   },
@@ -6183,11 +6173,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3423474874651",
-    "price": 40.98,
+    "price": 50,
     "delivered": true,
-    "wasPrice": 79.2,
-    "percentOff": 48,
-    "retailerId": "perfume-direct",
+    "wasPrice": 75,
+    "percentOff": 33,
+    "retailerId": "escentual",
     "kind": "retailer",
     "houseName": null
   },
@@ -6592,16 +6582,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-8011003878604",
-    "price": 43.62,
-    "delivered": true,
-    "wasPrice": 72,
-    "percentOff": 39,
-    "retailerId": "the-beauty-store-uk",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3614274317855",
     "price": 39.7,
     "delivered": true,
@@ -6817,6 +6797,26 @@ export const DEALS_RAW: RawDeal[] = [
     "delivered": true,
     "wasPrice": 29.99,
     "percentOff": 30,
+    "retailerId": "justmylook",
+    "kind": "house",
+    "houseName": "Rasasi"
+  },
+  {
+    "fragranceId": "ean-614514331033",
+    "price": 25.99,
+    "delivered": true,
+    "wasPrice": 29.99,
+    "percentOff": 13,
+    "retailerId": "justmylook",
+    "kind": "house",
+    "houseName": "Rasasi"
+  },
+  {
+    "fragranceId": "ean-0614514331040",
+    "price": 24.98,
+    "delivered": true,
+    "wasPrice": 29.99,
+    "percentOff": 16,
     "retailerId": "justmylook",
     "kind": "house",
     "houseName": "Rasasi"
@@ -8383,11 +8383,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3760022730268",
-    "price": 54.15,
+    "price": 50.94,
     "delivered": true,
-    "wasPrice": 90,
-    "percentOff": 39,
-    "retailerId": "perfume-click",
+    "wasPrice": 100,
+    "percentOff": 49,
+    "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
   },
@@ -8435,8 +8435,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "ean-3700550218197",
     "price": 171,
     "delivered": true,
-    "wasPrice": 213,
-    "percentOff": 19,
+    "wasPrice": 214,
+    "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -8722,20 +8722,20 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-8011003878611",
-    "price": 49.05,
+    "fragranceId": "ean-8011003878604",
+    "price": 43.62,
     "delivered": true,
-    "wasPrice": 87,
-    "percentOff": 43,
-    "retailerId": "perfume-click",
+    "wasPrice": 72,
+    "percentOff": 39,
+    "retailerId": "the-beauty-store-uk",
     "kind": "retailer",
     "houseName": null
   },
   {
-    "fragranceId": "ean-8011003064106",
-    "price": 25.25,
+    "fragranceId": "ean-8011003878611",
+    "price": 49.05,
     "delivered": true,
-    "wasPrice": 45,
+    "wasPrice": 87,
     "percentOff": 43,
     "retailerId": "perfume-click",
     "kind": "retailer",
@@ -8940,26 +8940,6 @@ export const DEALS_RAW: RawDeal[] = [
     "retailerId": "the-beauty-store-uk",
     "kind": "retailer",
     "houseName": null
-  },
-  {
-    "fragranceId": "ean-614514331033",
-    "price": 25.99,
-    "delivered": true,
-    "wasPrice": 29.99,
-    "percentOff": 13,
-    "retailerId": "justmylook",
-    "kind": "house",
-    "houseName": "Rasasi"
-  },
-  {
-    "fragranceId": "ean-0614514331040",
-    "price": 24.98,
-    "delivered": true,
-    "wasPrice": 29.99,
-    "percentOff": 16,
-    "retailerId": "justmylook",
-    "kind": "house",
-    "houseName": "Rasasi"
   },
   {
     "fragranceId": "ean-6287036280901",
@@ -9932,6 +9912,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-8056669925941",
+    "price": 62.95,
+    "delivered": true,
+    "wasPrice": 141,
+    "percentOff": 55,
+    "retailerId": "fragrance-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-8057971184903",
     "price": 53.8,
     "delivered": true,
@@ -10102,16 +10092,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3605522041004",
-    "price": 59.53,
-    "delivered": true,
-    "wasPrice": 80,
-    "percentOff": 25,
-    "retailerId": "the-beauty-store-uk",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3605520380259",
     "price": 36.1,
     "delivered": true,
@@ -10138,6 +10118,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 70,
     "percentOff": 38,
     "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3614274752038",
+    "price": 54.99,
+    "delivered": true,
+    "wasPrice": 62,
+    "percentOff": 11,
+    "retailerId": "perfume-direct",
     "kind": "retailer",
     "houseName": null
   },
@@ -10673,10 +10663,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3760022731197",
-    "price": 44.99,
+    "price": 41.14,
     "delivered": true,
     "wasPrice": 100,
-    "percentOff": 55,
+    "percentOff": 58,
     "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
@@ -11062,6 +11052,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-8011003064106",
+    "price": 25.25,
+    "delivered": true,
+    "wasPrice": 45,
+    "percentOff": 43,
+    "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "beauty-flash-mgl1601015",
     "price": 44.82,
     "delivered": true,
@@ -11148,6 +11148,26 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 108.5,
     "percentOff": 25,
     "retailerId": "fragrance-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3614274488036",
+    "price": 62.99,
+    "delivered": true,
+    "wasPrice": 72,
+    "percentOff": 12,
+    "retailerId": "perfume-direct",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3614274488005",
+    "price": 135.99,
+    "delivered": true,
+    "wasPrice": 145,
+    "percentOff": 6,
+    "retailerId": "perfume-direct",
     "kind": "retailer",
     "houseName": null
   },
@@ -11252,6 +11272,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-614514465059",
+    "price": 28.98,
+    "delivered": true,
+    "wasPrice": 40,
+    "percentOff": 27,
+    "retailerId": "emirates-oud",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-6297001571033",
     "price": 26.49,
     "delivered": true,
@@ -11283,11 +11313,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-6287036281083",
-    "price": 48.98,
+    "price": 47.49,
     "delivered": true,
-    "wasPrice": 70,
-    "percentOff": 30,
-    "retailerId": "emirates-oud",
+    "wasPrice": 64.99,
+    "percentOff": 26,
+    "retailerId": "fragrancehub",
     "kind": "retailer",
     "houseName": null
   },
@@ -12272,16 +12302,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3432240000989",
-    "price": 58.95,
-    "delivered": true,
-    "wasPrice": 72,
-    "percentOff": 18,
-    "retailerId": "fragrance-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-5050456522743",
     "price": 27.6,
     "delivered": true,
@@ -12482,16 +12502,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-8056669925941",
-    "price": 62.95,
-    "delivered": true,
-    "wasPrice": 141,
-    "percentOff": 55,
-    "retailerId": "fragrance-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-8011003864294",
     "price": 34.45,
     "delivered": true,
@@ -12685,8 +12695,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "ean-6298042001831",
     "price": 32.99,
     "delivered": true,
-    "wasPrice": 40,
-    "percentOff": 17,
+    "wasPrice": 44,
+    "percentOff": 25,
     "retailerId": "oud-arabian",
     "kind": "house",
     "houseName": "French Avenue"
@@ -12732,6 +12742,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-3605522041004",
+    "price": 59.53,
+    "delivered": true,
+    "wasPrice": 80,
+    "percentOff": 25,
+    "retailerId": "the-beauty-store-uk",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-3614274578690",
     "price": 74.6,
     "delivered": true,
@@ -12748,16 +12768,6 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 120,
     "percentOff": 15,
     "retailerId": "fenwick",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-3614274752038",
-    "price": 55.75,
-    "delivered": true,
-    "wasPrice": 62,
-    "percentOff": 10,
-    "retailerId": "perfume-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -12943,11 +12953,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3346470143104",
-    "price": 65.12,
+    "price": 72.15,
     "delivered": true,
-    "wasPrice": 110,
-    "percentOff": 40,
-    "retailerId": "scent-warehouse",
+    "wasPrice": 111,
+    "percentOff": 35,
+    "retailerId": "escentual",
     "kind": "retailer",
     "houseName": null
   },
@@ -13318,6 +13328,26 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 55,
     "percentOff": 3,
     "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3386460169417",
+    "price": 55.99,
+    "delivered": true,
+    "wasPrice": 79,
+    "percentOff": 29,
+    "retailerId": "perfume-direct",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3386460169400",
+    "price": 74.99,
+    "delivered": true,
+    "wasPrice": 102,
+    "percentOff": 26,
+    "retailerId": "perfume-direct",
     "kind": "retailer",
     "houseName": null
   },
@@ -14142,16 +14172,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-614514465059",
-    "price": 28.98,
-    "delivered": true,
-    "wasPrice": 40,
-    "percentOff": 27,
-    "retailerId": "emirates-oud",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-6297001571330",
     "price": 23.98,
     "delivered": true,
@@ -14343,10 +14363,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-8880660506850",
-    "price": 124,
+    "price": 125,
     "delivered": true,
     "wasPrice": 137,
-    "percentOff": 9,
+    "percentOff": 8,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -14368,16 +14388,6 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 290,
     "percentOff": 30,
     "retailerId": "beaute-boulevard",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-0888066048958",
-    "price": 193.99,
-    "delivered": true,
-    "wasPrice": 244.2,
-    "percentOff": 20,
-    "retailerId": "perfume-direct",
     "kind": "retailer",
     "houseName": null
   },
@@ -15148,6 +15158,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 79,
     "percentOff": 16,
     "retailerId": "perfume-direct",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3432240000989",
+    "price": 58.95,
+    "delivered": true,
+    "wasPrice": 72,
+    "percentOff": 18,
+    "retailerId": "fragrance-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -16132,26 +16152,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3386460169417",
-    "price": 63.65,
-    "delivered": true,
-    "wasPrice": 78,
-    "percentOff": 18,
-    "retailerId": "perfume-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-3386460169400",
-    "price": 78,
-    "delivered": true,
-    "wasPrice": 102,
-    "percentOff": 23,
-    "retailerId": "perfume-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3386460082198",
     "price": 28.25,
     "delivered": true,
@@ -16345,8 +16345,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "ean-3700550234869",
     "price": 171,
     "delivered": true,
-    "wasPrice": 213,
-    "percentOff": 19,
+    "wasPrice": 214,
+    "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -16992,6 +16992,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-3700578509536",
+    "price": 213.56,
+    "delivered": true,
+    "wasPrice": 270,
+    "percentOff": 20,
+    "retailerId": "debenhams",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-6293365212230",
     "price": 24.99,
     "delivered": false,
@@ -17038,6 +17048,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 77,
     "percentOff": 25,
     "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3349668662678",
+    "price": 68.99,
+    "delivered": true,
+    "wasPrice": 83,
+    "percentOff": 16,
+    "retailerId": "perfume-direct",
     "kind": "retailer",
     "houseName": null
   },
@@ -17322,16 +17342,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3473311960009",
-    "price": 79.79,
-    "delivered": true,
-    "wasPrice": 116,
-    "percentOff": 31,
-    "retailerId": "debenhams",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-6295124045608",
     "price": 43.98,
     "delivered": true,
@@ -17367,16 +17377,6 @@ export const DEALS_RAW: RawDeal[] = [
     "delivered": true,
     "wasPrice": 32,
     "percentOff": 50,
-    "retailerId": "perfume-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-5060523018505",
-    "price": 12.2,
-    "delivered": true,
-    "wasPrice": 20,
-    "percentOff": 39,
     "retailerId": "perfume-click",
     "kind": "retailer",
     "houseName": null
@@ -17578,6 +17578,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 160,
     "percentOff": 28,
     "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3614274626834",
+    "price": 67.99,
+    "delivered": true,
+    "wasPrice": 73,
+    "percentOff": 6,
+    "retailerId": "perfume-direct",
     "kind": "retailer",
     "houseName": null
   },
@@ -18033,11 +18043,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-6295199823941",
-    "price": 40.98,
+    "price": 46.98,
     "delivered": true,
-    "wasPrice": 42,
-    "percentOff": 2,
-    "retailerId": "debenhams",
+    "wasPrice": 49.99,
+    "percentOff": 6,
+    "retailerId": "fragrancehub",
     "kind": "retailer",
     "houseName": null
   },
@@ -19162,6 +19172,26 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": "Escentric Molecules"
   },
   {
+    "fragranceId": "ean-5060103310111",
+    "price": 75,
+    "delivered": true,
+    "wasPrice": 125,
+    "percentOff": 40,
+    "retailerId": "john-lewis",
+    "kind": "house",
+    "houseName": "Escentric Molecules"
+  },
+  {
+    "fragranceId": "ean-5060103310609",
+    "price": 75,
+    "delivered": true,
+    "wasPrice": 125,
+    "percentOff": 40,
+    "retailerId": "john-lewis",
+    "kind": "house",
+    "houseName": "Escentric Molecules"
+  },
+  {
     "fragranceId": "ean-6291106488203",
     "price": 14.17,
     "delivered": false,
@@ -19435,7 +19465,7 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "ean-9356353001456",
     "price": 131,
     "delivered": true,
-    "wasPrice": 144,
+    "wasPrice": 145,
     "percentOff": 9,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
@@ -19578,16 +19608,6 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 124,
     "percentOff": 60,
     "retailerId": "fragrance-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-3346470144705",
-    "price": 68.25,
-    "delivered": true,
-    "wasPrice": 105,
-    "percentOff": 35,
-    "retailerId": "escentual",
     "kind": "retailer",
     "houseName": null
   },
@@ -19858,6 +19878,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 84.7,
     "percentOff": 48,
     "retailerId": "perfume-direct",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3701415900127",
+    "price": 208.94,
+    "delivered": true,
+    "wasPrice": 260,
+    "percentOff": 19,
+    "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
   },
@@ -20203,10 +20233,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3770000002690",
-    "price": 50.99,
+    "price": 45.94,
     "delivered": true,
     "wasPrice": 100,
-    "percentOff": 49,
+    "percentOff": 54,
     "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
@@ -21232,6 +21262,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-3700578502919",
+    "price": 213.56,
+    "delivered": true,
+    "wasPrice": 270,
+    "percentOff": 20,
+    "retailerId": "debenhams",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-5056245051593",
     "price": 156.5,
     "delivered": true,
@@ -21418,6 +21458,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 34.99,
     "percentOff": 17,
     "retailerId": "emirates-oud",
+    "kind": "house",
+    "houseName": "Rasasi"
+  },
+  {
+    "fragranceId": "ean-614514331057",
+    "price": 24.94,
+    "delivered": true,
+    "wasPrice": 34.99,
+    "percentOff": 28,
+    "retailerId": "justmylook",
     "kind": "house",
     "houseName": "Rasasi"
   },
@@ -21612,11 +21662,21 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-5060523018505",
+    "price": 12.2,
+    "delivered": true,
+    "wasPrice": 20,
+    "percentOff": 39,
+    "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-8016741072482",
-    "price": 99.76,
+    "price": 95.44,
     "delivered": true,
     "wasPrice": 210,
-    "percentOff": 52,
+    "percentOff": 54,
     "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
@@ -21683,9 +21743,9 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-0888066004480",
-    "price": 203,
+    "price": 204,
     "delivered": true,
-    "wasPrice": 254,
+    "wasPrice": 255,
     "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
@@ -21708,6 +21768,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 152,
     "percentOff": 22,
     "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-0888066048958",
+    "price": 193.99,
+    "delivered": true,
+    "wasPrice": 244.2,
+    "percentOff": 20,
+    "retailerId": "perfume-direct",
     "kind": "retailer",
     "houseName": null
   },
@@ -23693,10 +23763,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-6291108323953",
-    "price": 24.99,
+    "price": 23.99,
     "delivered": false,
     "wasPrice": 30,
-    "percentOff": 16,
+    "percentOff": 20,
     "retailerId": "beevora",
     "kind": "house",
     "houseName": "French Avenue"
@@ -23815,8 +23885,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "aromique-10648771658067-default-title",
     "price": 27.95,
     "delivered": true,
-    "wasPrice": 35,
-    "percentOff": 20,
+    "wasPrice": 36,
+    "percentOff": 22,
     "retailerId": "justmylook",
     "kind": "house",
     "houseName": "French Avenue"
@@ -23900,6 +23970,16 @@ export const DEALS_RAW: RawDeal[] = [
     "retailerId": "manchester-ouds",
     "kind": "house",
     "houseName": "French Avenue"
+  },
+  {
+    "fragranceId": "ean-0679602400114",
+    "price": 30.4,
+    "delivered": true,
+    "wasPrice": 72,
+    "percentOff": 57,
+    "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
   },
   {
     "fragranceId": "ean-0679602402125",
@@ -25072,16 +25152,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3614222571704",
-    "price": 29.78,
-    "delivered": true,
-    "wasPrice": 69,
-    "percentOff": 56,
-    "retailerId": "scent-warehouse",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3607341046734",
     "price": 9.54,
     "delivered": true,
@@ -25902,10 +25972,30 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-842185115212",
+    "price": 149.6,
+    "delivered": true,
+    "wasPrice": 176,
+    "percentOff": 15,
+    "retailerId": "fenwick",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-842185115861",
     "price": 207.4,
     "delivered": true,
     "wasPrice": 244,
+    "percentOff": 15,
+    "retailerId": "fenwick",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-811901022776",
+    "price": 149.6,
+    "delivered": true,
+    "wasPrice": 176,
     "percentOff": 15,
     "retailerId": "fenwick",
     "kind": "retailer",
@@ -26543,10 +26633,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-8717774840818",
-    "price": 118.08,
+    "price": 132.69,
     "delivered": true,
     "wasPrice": 155,
-    "percentOff": 23,
+    "percentOff": 14,
     "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
@@ -26732,6 +26822,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-3349668672974",
+    "price": 118.99,
+    "delivered": true,
+    "wasPrice": 130,
+    "percentOff": 8,
+    "retailerId": "perfume-direct",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-3349668617043",
     "price": 55.25,
     "delivered": true,
@@ -26810,16 +26910,6 @@ export const DEALS_RAW: RawDeal[] = [
     "retailerId": "fragrance-click",
     "kind": "retailer",
     "houseName": null
-  },
-  {
-    "fragranceId": "ean-614514331057",
-    "price": 24.94,
-    "delivered": true,
-    "wasPrice": 34.99,
-    "percentOff": 28,
-    "retailerId": "justmylook",
-    "kind": "house",
-    "houseName": "Rasasi"
   },
   {
     "fragranceId": "ean-614514464441",
@@ -27123,21 +27213,21 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-0888066023788",
-    "price": 124,
+    "price": 124.99,
     "delivered": true,
-    "wasPrice": 137,
-    "percentOff": 9,
-    "retailerId": "nicchia-luxury-uk",
+    "wasPrice": 167.2,
+    "percentOff": 25,
+    "retailerId": "perfume-direct",
     "kind": "retailer",
     "houseName": null
   },
   {
     "fragranceId": "ean-8880660240990",
-    "price": 222,
+    "price": 189.86,
     "delivered": true,
-    "wasPrice": 294,
-    "percentOff": 24,
-    "retailerId": "lloyds-pharmacy",
+    "wasPrice": 297,
+    "percentOff": 36,
+    "retailerId": "the-beauty-store-uk",
     "kind": "retailer",
     "houseName": null
   },
@@ -27743,11 +27833,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-6290171077725",
-    "price": 43.98,
+    "price": 50.99,
     "delivered": true,
-    "wasPrice": 50,
-    "percentOff": 12,
-    "retailerId": "emirates-oud",
+    "wasPrice": 59.99,
+    "percentOff": 15,
+    "retailerId": "saad-fragrance",
     "kind": "retailer",
     "houseName": null
   },
@@ -29093,11 +29183,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-0088300603084",
-    "price": 18.9,
+    "price": 18.32,
     "delivered": true,
     "wasPrice": 38,
-    "percentOff": 50,
-    "retailerId": "perfume-click",
+    "percentOff": 51,
+    "retailerId": "the-beauty-store-uk",
     "kind": "retailer",
     "houseName": null
   },
@@ -29313,6 +29403,16 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-5056446642118",
+    "price": 78.99,
+    "delivered": true,
+    "wasPrice": 80,
+    "percentOff": 1,
+    "retailerId": "perfume-direct",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-5056446642088",
     "price": 78.99,
     "delivered": true,
     "wasPrice": 80,
@@ -30092,6 +30192,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "beevora-16415587303756-default-title",
+    "price": 57.98,
+    "delivered": true,
+    "wasPrice": 59.99,
+    "percentOff": 3,
+    "retailerId": "fragrancehub",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-085715003737",
     "price": 11.85,
     "delivered": true,
@@ -30392,16 +30502,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-0679602400114",
-    "price": 30.4,
-    "delivered": true,
-    "wasPrice": 72,
-    "percentOff": 57,
-    "retailerId": "perfume-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-719346021777",
     "price": 21.45,
     "delivered": true,
@@ -30507,6 +30607,16 @@ export const DEALS_RAW: RawDeal[] = [
     "delivered": true,
     "wasPrice": 131,
     "percentOff": 53,
+    "retailerId": "mybeauty-boutique",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3274870002724",
+    "price": 38.98,
+    "delivered": true,
+    "wasPrice": 73.99,
+    "percentOff": 47,
     "retailerId": "mybeauty-boutique",
     "kind": "retailer",
     "houseName": null
@@ -31513,10 +31623,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3760022731753",
-    "price": 61.49,
+    "price": 59.44,
     "delivered": true,
     "wasPrice": 130,
-    "percentOff": 52,
+    "percentOff": 54,
     "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
@@ -31635,8 +31745,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "ean-3700550226543",
     "price": 171,
     "delivered": true,
-    "wasPrice": 213,
-    "percentOff": 19,
+    "wasPrice": 214,
+    "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -33712,6 +33822,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-6297001571460",
+    "price": 33.49,
+    "delivered": false,
+    "wasPrice": 39.99,
+    "percentOff": 16,
+    "retailerId": "beevora",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-6297001571378",
     "price": 29.49,
     "delivered": false,
@@ -33888,6 +34008,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 114,
     "percentOff": 41,
     "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3473311980007",
+    "price": 82.14,
+    "delivered": true,
+    "wasPrice": 116,
+    "percentOff": 29,
+    "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
   },
@@ -34123,10 +34253,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-8016741762581",
-    "price": 150,
+    "price": 151,
     "delivered": true,
     "wasPrice": 188,
-    "percentOff": 20,
+    "percentOff": 19,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -34203,10 +34333,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-8880660084334",
-    "price": 180,
+    "price": 181,
     "delivered": true,
-    "wasPrice": 225,
-    "percentOff": 20,
+    "wasPrice": 226,
+    "percentOff": 19,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -34802,6 +34932,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "aromique-10648451514707-default-title",
+    "price": 59.99,
+    "delivered": true,
+    "wasPrice": 69.99,
+    "percentOff": 14,
+    "retailerId": "aromique",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-6290360618128",
     "price": 24.99,
     "delivered": false,
@@ -34873,11 +35013,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-6290360617442",
-    "price": 39.49,
-    "delivered": true,
-    "wasPrice": 39.99,
-    "percentOff": 1,
-    "retailerId": "fragrancehub",
+    "price": 39.99,
+    "delivered": false,
+    "wasPrice": 44.99,
+    "percentOff": 11,
+    "retailerId": "soghaat",
     "kind": "retailer",
     "houseName": null
   },
@@ -36342,6 +36482,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-3607349630539",
+    "price": 11.49,
+    "delivered": true,
+    "wasPrice": 26,
+    "percentOff": 55,
+    "retailerId": "rowlands-pharmacy",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-3616303476830",
     "price": 52.98,
     "delivered": true,
@@ -36692,6 +36842,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-3508440004369",
+    "price": 242.99,
+    "delivered": true,
+    "wasPrice": 270,
+    "percentOff": 10,
+    "retailerId": "perfume-direct",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "cult-beauty-global-18028456",
     "price": 263.5,
     "delivered": true,
@@ -36918,16 +37078,6 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 74,
     "percentOff": 42,
     "retailerId": "perfume-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-8011003845699",
-    "price": 33.25,
-    "delivered": true,
-    "wasPrice": 59.5,
-    "percentOff": 44,
-    "retailerId": "escentual",
     "kind": "retailer",
     "houseName": null
   },
@@ -37173,20 +37323,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "beevora-16238847557964-default-title",
-    "price": 64.98,
-    "delivered": true,
-    "wasPrice": 69.99,
-    "percentOff": 7,
-    "retailerId": "fragrancehub",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "beevora-15966351950156-default-title",
     "price": 57.98,
     "delivered": true,
-    "wasPrice": 59.99,
-    "percentOff": 3,
+    "wasPrice": 69.99,
+    "percentOff": 17,
     "retailerId": "fragrancehub",
     "kind": "retailer",
     "houseName": null
@@ -38102,6 +38242,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-3614274492170",
+    "price": 58.99,
+    "delivered": true,
+    "wasPrice": 72,
+    "percentOff": 18,
+    "retailerId": "perfume-direct",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-3614273673846",
     "price": 92.1,
     "delivered": true,
@@ -38176,16 +38326,6 @@ export const DEALS_RAW: RawDeal[] = [
     "price": 63.99,
     "delivered": true,
     "wasPrice": 120.99,
-    "percentOff": 47,
-    "retailerId": "mybeauty-boutique",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-3274870002724",
-    "price": 38.98,
-    "delivered": true,
-    "wasPrice": 73.99,
     "percentOff": 47,
     "retailerId": "mybeauty-boutique",
     "kind": "retailer",
@@ -38342,20 +38482,20 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3346470304857",
-    "price": 55.25,
+    "fragranceId": "ean-3346470304819",
+    "price": 48.75,
     "delivered": true,
-    "wasPrice": 85,
+    "wasPrice": 75,
     "percentOff": 35,
     "retailerId": "escentual",
     "kind": "retailer",
     "houseName": null
   },
   {
-    "fragranceId": "ean-3346470304819",
-    "price": 48.75,
+    "fragranceId": "ean-3346470304857",
+    "price": 55.25,
     "delivered": true,
-    "wasPrice": 75,
+    "wasPrice": 85,
     "percentOff": 35,
     "retailerId": "escentual",
     "kind": "retailer",
@@ -39465,8 +39605,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "ean-3700550218319",
     "price": 171,
     "delivered": true,
-    "wasPrice": 213,
-    "percentOff": 19,
+    "wasPrice": 214,
+    "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -40135,8 +40275,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "ean-3770004394685",
     "price": 144,
     "delivered": true,
-    "wasPrice": 179,
-    "percentOff": 19,
+    "wasPrice": 180,
+    "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -40903,10 +41043,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3700458602982",
-    "price": 145.94,
+    "price": 141.94,
     "delivered": true,
     "wasPrice": 235,
-    "percentOff": 37,
+    "percentOff": 39,
     "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
@@ -42422,16 +42562,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3473311980007",
-    "price": 84.59,
-    "delivered": true,
-    "wasPrice": 116,
-    "percentOff": 27,
-    "retailerId": "debenhams",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-810912032255",
     "price": 23.95,
     "delivered": true,
@@ -42653,10 +42783,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "justmylook-ford0033",
-    "price": 242,
+    "price": 243,
     "delivered": true,
     "wasPrice": 303,
-    "percentOff": 20,
+    "percentOff": 19,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -42993,10 +43123,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "justmylook-xerj0012",
-    "price": 191,
+    "price": 192,
     "delivered": true,
     "wasPrice": 239,
-    "percentOff": 20,
+    "percentOff": 19,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -43023,11 +43153,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-8033488155223",
-    "price": 111.7,
+    "price": 108.34,
     "delivered": true,
-    "wasPrice": 142.79,
-    "percentOff": 21,
-    "retailerId": "perfume-click",
+    "wasPrice": 155,
+    "percentOff": 30,
+    "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
   },
@@ -43093,10 +43223,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-8054320900702",
-    "price": 227.79,
+    "price": 189.94,
     "delivered": true,
     "wasPrice": 240,
-    "percentOff": 5,
+    "percentOff": 20,
     "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
@@ -43123,10 +43253,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-8054320901877",
-    "price": 161.64,
+    "price": 116.96,
     "delivered": true,
     "wasPrice": 170,
-    "percentOff": 4,
+    "percentOff": 31,
     "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
@@ -43472,16 +43602,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "aromique-10648451514707-default-title",
-    "price": 59.99,
-    "delivered": true,
-    "wasPrice": 69.99,
-    "percentOff": 14,
-    "retailerId": "aromique",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-6290360616674",
     "price": 24.35,
     "delivered": true,
@@ -43653,10 +43773,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "bloom-perfumery-glow-100-ml-extrait-de-parfum",
-    "price": 133,
+    "price": 134,
     "delivered": true,
     "wasPrice": 167,
-    "percentOff": 20,
+    "percentOff": 19,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -45388,16 +45508,6 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 19.99,
     "percentOff": 36,
     "retailerId": "mybeauty-boutique",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-3607349630539",
-    "price": 13.98,
-    "delivered": true,
-    "wasPrice": 23,
-    "percentOff": 39,
-    "retailerId": "perfume-direct",
     "kind": "retailer",
     "houseName": null
   },
@@ -47933,11 +48043,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "beaute-boulevard-c8928",
-    "price": 30.89,
+    "price": 46.99,
     "delivered": true,
-    "wasPrice": 62,
-    "percentOff": 50,
-    "retailerId": "lloyds-pharmacy",
+    "wasPrice": 67.5,
+    "percentOff": 30,
+    "retailerId": "beaute-boulevard",
     "kind": "retailer",
     "houseName": null
   },
@@ -47958,16 +48068,6 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 70,
     "percentOff": 40,
     "retailerId": "fragrance-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-3614274492170",
-    "price": 62.9,
-    "delivered": true,
-    "wasPrice": 72,
-    "percentOff": 12,
-    "retailerId": "perfume-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -48923,10 +49023,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3770000002904",
-    "price": 58.19,
+    "price": 52.98,
     "delivered": true,
     "wasPrice": 130,
-    "percentOff": 55,
+    "percentOff": 59,
     "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
@@ -49342,16 +49442,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3700550218333",
-    "price": 171,
-    "delivered": true,
-    "wasPrice": 213,
-    "percentOff": 19,
-    "retailerId": "nicchia-luxury-uk",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3700550226574",
     "price": 144.75,
     "delivered": true,
@@ -49363,10 +49453,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "john-lewis-p6156370",
-    "price": 208,
+    "price": 209,
     "delivered": true,
-    "wasPrice": 260,
-    "percentOff": 20,
+    "wasPrice": 261,
+    "percentOff": 19,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -49385,8 +49475,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "fenwick-f-01775806",
     "price": 246,
     "delivered": true,
-    "wasPrice": 307,
-    "percentOff": 19,
+    "wasPrice": 308,
+    "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -50055,8 +50145,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "ean-3770004394500",
     "price": 144,
     "delivered": true,
-    "wasPrice": 179,
-    "percentOff": 19,
+    "wasPrice": 180,
+    "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -50892,6 +50982,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-3616301799764",
+    "price": 17.65,
+    "delivered": true,
+    "wasPrice": 22,
+    "percentOff": 19,
+    "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-0810876037662",
     "price": 14.99,
     "delivered": true,
@@ -51033,10 +51133,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3700458610161",
-    "price": 184.24,
+    "price": 177.19,
     "delivered": true,
     "wasPrice": 235,
-    "percentOff": 21,
+    "percentOff": 24,
     "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
@@ -53963,10 +54063,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-8016741092701",
-    "price": 150,
+    "price": 151,
     "delivered": true,
     "wasPrice": 188,
-    "percentOff": 20,
+    "percentOff": 19,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -54033,10 +54133,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "nicchia-luxury-uk-n02870-02",
-    "price": 242,
+    "price": 243,
     "delivered": true,
     "wasPrice": 303,
-    "percentOff": 20,
+    "percentOff": 19,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -54068,6 +54168,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 189,
     "percentOff": 20,
     "retailerId": "fenwick",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-022548427545",
+    "price": 32.8,
+    "delivered": true,
+    "wasPrice": 56,
+    "percentOff": 41,
+    "retailerId": "perfume-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -54353,10 +54463,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-8033488151980",
-    "price": 286.85,
+    "price": 227.74,
     "delivered": true,
     "wasPrice": 360,
-    "percentOff": 20,
+    "percentOff": 36,
     "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
@@ -54373,20 +54483,20 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-8033488158194",
-    "price": 205.74,
+    "price": 138.38,
     "delivered": true,
     "wasPrice": 238,
-    "percentOff": 13,
+    "percentOff": 41,
     "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
   },
   {
     "fragranceId": "ean-8033488151522",
-    "price": 225.9,
+    "price": 188.36,
     "delivered": true,
     "wasPrice": 238,
-    "percentOff": 5,
+    "percentOff": 20,
     "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
@@ -54508,6 +54618,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 51.99,
     "percentOff": 44,
     "retailerId": "mybeauty-boutique",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3423222106188",
+    "price": 32.05,
+    "delivered": true,
+    "wasPrice": 72,
+    "percentOff": 55,
+    "retailerId": "perfume-click",
     "kind": "retailer",
     "houseName": null
   },
