@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-08T00:43:23.535Z",
-  "seenAt": "2026-12-08T00:43:23.535Z",
+  "updatedAt": "2026-12-08T04:45:26.100Z",
+  "seenAt": "2026-12-08T04:45:26.100Z",
   "source": "live",
   "listings": [
     {
@@ -198,7 +198,7 @@
       "priceGbp": 180,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Santal Calling Eau de Parfum from Maison Ex Nihilo offers a sophisticated expression of contemporary fragrance artistry. This distinctive unisex scent brings understated elegance to your fragrance collection..",
       "productType": "Unisex Fragrance",

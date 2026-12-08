@@ -1,7 +1,7 @@
 {
   "retailerId": "allbeauty",
-  "updatedAt": "2026-12-08T00:43:23.535Z",
-  "seenAt": "2026-12-08T00:43:23.535Z",
+  "updatedAt": "2026-12-08T04:45:26.100Z",
+  "seenAt": "2026-12-08T04:45:26.100Z",
   "source": "live",
   "listings": [
     {
@@ -66144,7 +66144,7 @@
       "ean": "3760168591990",
       "imageUrl": "https://allbeauty.com/cdn/shop/files/1265032.jpg?v=1767791643&width=1920",
       "description": "Exit The King is a proud and rebellious fragrance flaunting a foraged world of chypre, floral, and woody tones. The head features a unique soap foam accord taken from aldehydes and musk, pink pepper, and Timur spice. The heart brings a blossoming accord of sweet jasmine, rose, and lily-of-the-valley. The base brings earthy notes of patchouli, moss, sandalwood, and orcanox.",
-      "priceGbp": 79.05,
+      "priceGbp": 69,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,
@@ -72835,7 +72835,7 @@
       "priceGbp": 192.25,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "allbeauty",
