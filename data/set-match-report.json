@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 395,
+ "folded": 393,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -126,39 +126,6 @@
      "ean": null,
      "scent": "magnetic woman",
      "signature": "1x30fragrance|1x50wash",
-     "shops": [
-      "the-beauty-store-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-cristiano-ronaldo-cr7-discover-gift-set-100ml-edt-150ml-shower-gel-150ml-body-spray",
-   "absorbed": [
-    "set-cristiano-ronaldo-cr7-discover-3-piece-gift-set-eau-de-toilette-100ml-shower-gel-150ml-body-spray-150ml"
-   ],
-   "members": [
-    {
-     "id": "set-cristiano-ronaldo-cr7-discover-gift-set-100ml-edt-150ml-shower-gel-150ml-body-spray",
-     "brand": "Cristiano Ronaldo",
-     "name": "CR7 Discover Gift Set 100ml EDT + 150ml Shower Gel + 150ml Body Spray",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "cr7 discover",
-     "signature": "1x100fragrance|1x150body|1x150wash",
-     "shops": [
-      "mybeauty-boutique",
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-cristiano-ronaldo-cr7-discover-3-piece-gift-set-eau-de-toilette-100ml-shower-gel-150ml-body-spray-150ml",
-     "brand": "Cristiano Ronaldo",
-     "name": "Cr7 Discover 3 Piece Gift Set: Eau de Toilette 100ml - Shower Gel 150ml - Body Spray 150ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "cr7 discover",
-     "signature": "1x100fragrance|1x150body|1x150wash",
      "shops": [
       "the-beauty-store-uk"
      ]
@@ -814,38 +781,6 @@
      "ean": null,
      "scent": "sunflowers",
      "signature": "1x100body|1x100fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-0085805377434",
-   "absorbed": [
-    "set-elizabeth-arden-red-door-gift-set-30ml-edt-50ml-perfumed-body-lotion-50ml-bath-shower-gel"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0085805377434",
-     "brand": "Elizabeth Arden",
-     "name": "Red Door Gift Set 30ml EDT + 50ml Perfumed Body Lotion + 50ml Bath & Shower Gel",
-     "concentration": "Eau de Toilette",
-     "ean": "0085805377434",
-     "scent": "door red",
-     "signature": "1x30fragrance|1x50?|1x50body|1x?wash",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-elizabeth-arden-red-door-gift-set-30ml-edt-50ml-perfumed-body-lotion-50ml-bath-shower-gel",
-     "brand": "Elizabeth Arden",
-     "name": "Red Door Gift Set 30ml EDT + 50ml Perfumed Body Lotion + 50ml Bath & Shower Gel",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "door red",
-     "signature": "1x30fragrance|1x50?|1x50body|1x?wash",
      "shops": [
       "p-eleven"
      ]
@@ -4750,39 +4685,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3614274336986",
-   "absorbed": [
-    "set-giorgio-armani-my-way-gift-set-50ml-edp-50ml-body-lotion-50ml-shower-gel"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3614274336986",
-     "brand": "Giorgio Armani",
-     "name": "My Way Gift Set 50ml EDP + 50ml Body Lotion + 50ml Shower Gel",
-     "concentration": "Eau de Parfum",
-     "ean": "3614274336986",
-     "scent": "my way",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "perfume-click",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-giorgio-armani-my-way-gift-set-50ml-edp-50ml-body-lotion-50ml-shower-gel",
-     "brand": "Giorgio Armani",
-     "name": "My Way Gift Set 50ml EDP + 50ml Body Lotion + 50ml Shower Gel",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "my way",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3614274337129",
    "absorbed": [
     "set-giorgio-armani-armani-code-eau-de-toilette-gift-set-50ml-edt-75ml-shower-gel"
@@ -5008,6 +4910,38 @@
      "signature": "1x100fragrance|1x10fragrance",
      "shops": [
       "perfume-closet"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3614275040882",
+   "absorbed": [
+    "set-giorgio-armani-my-way-gift-set-50ml-edp-50ml-body-lotion-50ml-shower-gel"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3614275040882",
+     "brand": "Giorgio Armani",
+     "name": "My Way Gift Set 50ml EDP + 50ml Body Lotion + 50ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": "3614275040882",
+     "scent": "my way",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-giorgio-armani-my-way-gift-set-50ml-edp-50ml-body-lotion-50ml-shower-gel",
+     "brand": "Giorgio Armani",
+     "name": "My Way Gift Set 50ml EDP + 50ml Body Lotion + 50ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "my way",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "p-eleven"
      ]
     }
    ]
@@ -10439,32 +10373,31 @@
    ]
   },
   {
-   "canonical": "set-ean-8411061111321",
+   "canonical": "set-ean-8411061110058",
    "absorbed": [
-    "set-carolina-herrera-la-bomba-gift-set-80ml-edp-10ml-edp"
+    "set-carolina-herrera-bad-boy-cobalt-gift-set-50ml-edp-100ml-shower-gel"
    ],
    "members": [
     {
-     "id": "set-ean-8411061111321",
+     "id": "set-ean-8411061110058",
      "brand": "Carolina Herrera",
-     "name": "La Bomba 80ml +10ml Eau de Parfum Gift Set",
+     "name": "Bad Boy Cobalt Gift Set 50ml EDP + 100ml Shower Gel",
      "concentration": "Eau de Parfum",
-     "ean": "8411061111321",
-     "scent": "bomba la",
-     "signature": "1x10fragrance|1x80fragrance",
+     "ean": "8411061110058",
+     "scent": "bad boy cobalt",
+     "signature": "1x100wash|1x50fragrance",
      "shops": [
-      "fragrance-click",
       "perfume-click"
      ]
     },
     {
-     "id": "set-carolina-herrera-la-bomba-gift-set-80ml-edp-10ml-edp",
+     "id": "set-carolina-herrera-bad-boy-cobalt-gift-set-50ml-edp-100ml-shower-gel",
      "brand": "Carolina Herrera",
-     "name": "La Bomba Gift Set 80ml EDP + 10ml EDP",
+     "name": "Bad Boy Cobalt Gift Set 50ml EDP + 100ml Shower Gel",
      "concentration": "Eau de Parfum",
      "ean": null,
-     "scent": "bomba la",
-     "signature": "1x10fragrance|1x80fragrance",
+     "scent": "bad boy cobalt",
+     "signature": "1x100wash|1x50fragrance",
      "shops": [
       "p-eleven"
      ]
@@ -12714,6 +12647,38 @@
   },
   {
    "reasons": [
+    "price spread 1.53 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-carolina-herrera-la-bomba-gift-set-80ml-edp-10ml-edp",
+     "brand": "Carolina Herrera",
+     "name": "La Bomba Gift Set 80ml EDP + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "bomba la",
+     "signature": "1x10fragrance|1x80fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-ean-8411061111321",
+     "brand": "Carolina Herrera",
+     "name": "La Bomba 80ml +10ml Eau de Parfum Gift Set",
+     "concentration": "Eau de Parfum",
+     "ean": "8411061111321",
+     "scent": "bomba la",
+     "signature": "1x10fragrance|1x80fragrance",
+     "shops": [
+      "fragrance-click",
+      "perfume-click"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "two different barcodes: 5050456005697, 5050456009404, 5050456013074",
     "a shop lists more than one: perfume-click",
     "price spread 1.63 is over 1.5"
@@ -12938,6 +12903,50 @@
      "signature": "3p",
      "shops": [
       "armaf"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.83 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-cristiano-ronaldo-cr7-discover-3-piece-gift-set-eau-de-toilette-100ml-shower-gel-150ml-body-spray-150ml",
+     "brand": "Cristiano Ronaldo",
+     "name": "Cr7 Discover 3 Piece Gift Set: Eau de Toilette 100ml - Shower Gel 150ml - Body Spray 150ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "cr7 discover",
+     "signature": "1x100fragrance|1x150body|1x150wash",
+     "shops": [
+      "the-beauty-store-uk"
+     ]
+    },
+    {
+     "id": "set-cristiano-ronaldo-cr7-discover-gift-set-100ml-edt-150ml-shower-gel-150ml-body-spray",
+     "brand": "Cristiano Ronaldo",
+     "name": "CR7 Discover Gift Set 100ml EDT + 150ml Shower Gel + 150ml Body Spray",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "cr7 discover",
+     "signature": "1x100fragrance|1x150body|1x150wash",
+     "shops": [
+      "mybeauty-boutique",
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-ean-5060524511562",
+     "brand": "Cristiano Ronaldo",
+     "name": "CR7 Discover Gift Set 100ml EDT + 150ml Shower Gel + 150ml Body Spray",
+     "concentration": "Eau de Toilette",
+     "ean": "5060524511562",
+     "scent": "cr7 discover",
+     "signature": "1x100fragrance|1x150body|1x150wash",
+     "shops": [
+      "perfume-click"
      ]
     }
    ]
