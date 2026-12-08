@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-07T13:28:23.288Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-08T14:30:08.413Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -1461,6 +1461,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "armaf|desertflowerforeter|edp": ["","https://armaf.uk/products/desert-flower-for-eter-eau-de-parfum-100ml"],
   "armaf|desertroseforeter|edp": ["","https://armaf.uk/products/desert-rose-for-eter-eau-de-parfum-100ml"],
   "armaf|desertstarforeter|edp": ["","https://armaf.uk/products/desert-star-for-eter-eau-de-parfum-100ml"],
+  "armaf|dubainightsmidnight|edp": ["","https://armaf.uk/products/dubai-nights-midnight-eau-de-parfum-100ml"],
   "armaf|dubainightsumbraperfume|edp": ["","https://armaf.uk/products/dubai-nights-umbra-eau-de-parfum-100ml"],
   "armaf|dunescape": ["Armaf/Dunescape-130942",""],
   "armaf|dunescape|edp": ["Armaf/Dunescape-130942","https://armaf.uk/products/dunescape-eau-de-parfum-100ml"],
@@ -8010,10 +8011,16 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "ruebroca|theoremematrix|edp": ["","https://ruebrocaparfums.com/products/theoreme-matrix"],
   "sabrinacarpenter|carameldream75mlgiftset75mledp10mledp": ["","https://fragrancebysabrina.com/products/caramel-dream-30ml-gift-set"],
   "sabrinacarpenter|carameldream75mlgiftset75mledp10mledp|edp": ["","https://fragrancebysabrina.com/products/caramel-dream-30ml-gift-set"],
+  "sabrinacarpenter|carameldreamgiftset75mledp10mledp": ["","https://fragrancebysabrina.com/products/caramel-dream-30ml-gift-set"],
+  "sabrinacarpenter|carameldreamgiftset75mledp10mledp|edp": ["","https://fragrancebysabrina.com/products/caramel-dream-30ml-gift-set"],
   "sabrinacarpenter|cherrybaby30mlgiftset30mledp10mledp": ["","https://fragrancebysabrina.com/products/cherry-baby-30ml-gift-set"],
   "sabrinacarpenter|cherrybaby30mlgiftset30mledp10mledp|edp": ["","https://fragrancebysabrina.com/products/cherry-baby-30ml-gift-set"],
+  "sabrinacarpenter|cherrybabygiftset75mledp10mledp": ["","https://fragrancebysabrina.com/products/cherry-baby-30ml-gift-set"],
+  "sabrinacarpenter|cherrybabygiftset75mledp10mledp|edp": ["","https://fragrancebysabrina.com/products/cherry-baby-30ml-gift-set"],
   "sabrinacarpenter|lemonpie75mlgiftset75mledp10mledp": ["","https://fragrancebysabrina.com/products/lemon-pie-75ml-gift-set"],
   "sabrinacarpenter|lemonpie75mlgiftset75mledp10mledp|edp": ["","https://fragrancebysabrina.com/products/lemon-pie-75ml-gift-set"],
+  "sabrinacarpenter|lemonpiegiftset75mledp10mledp": ["","https://fragrancebysabrina.com/products/lemon-pie-75ml-gift-set"],
+  "sabrinacarpenter|lemonpiegiftset75mledp10mledp|edp": ["","https://fragrancebysabrina.com/products/lemon-pie-75ml-gift-set"],
   "sabrinacarpenter|lemonpie|edp": ["","https://fragrancebysabrina.com/products/lemon-pie-edp"],
   "sabrinacarpenter|meespresso30mlgiftset30mledp10mledp": ["","https://fragrancebysabrina.com/products/me-espresso-30ml-gift-set"],
   "sabrinacarpenter|meespresso30mlgiftset30mledp10mledp|edp": ["","https://fragrancebysabrina.com/products/me-espresso-30ml-gift-set"],
@@ -8021,6 +8028,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "sabrinacarpenter|sweettooth75mlgiftset75mledp10mledp": ["","https://fragrancebysabrina.com/products/sweet-tooth-30ml-gift-set"],
   "sabrinacarpenter|sweettooth75mlgiftset75mledp10mledp|edp": ["","https://fragrancebysabrina.com/products/sweet-tooth-30ml-gift-set"],
   "sabrinacarpenter|sweettoothbitesize|edp": ["","https://fragrancebysabrina.com/products/sweet-tooth-eau-de-parfum-bitesize"],
+  "sabrinacarpenter|sweettoothgiftset75mledp10mledp": ["","https://fragrancebysabrina.com/products/sweet-tooth-30ml-gift-set"],
+  "sabrinacarpenter|sweettoothgiftset75mledp10mledp|edp": ["","https://fragrancebysabrina.com/products/sweet-tooth-30ml-gift-set"],
   "sabrinacarpenter|sweettooth|edp": ["","https://fragrancebysabrina.com/products/sweet-tooth-eau-de-parfum"],
   "salleprivee|celluloidheroes|edp": ["","https://www.salle-privee.com/products/celluloid-heroes-eau-de-parfum"],
   "salleprivee|concorde|edp": ["","https://www.salle-privee.com/products/concorde-eau-de-parfum"],
