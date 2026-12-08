@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-08T16:31:20.116Z",
-  "seenAt": "2026-12-08T16:31:20.116Z",
+  "updatedAt": "2026-12-08T20:15:19.032Z",
+  "seenAt": "2026-12-08T20:15:19.032Z",
   "source": "live",
   "listings": [
     {
@@ -2978,7 +2978,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Sand flying around you. An adrenaline rush. Unscripted rhythm. . . Cheiroso 10 Cologne Mist is inspired by the 10 jersey, the visionary playmaker who defines the game. This aromatic gourmand scent taps in with notes of crushed cardamom, Brazilian pineapple, smooth cedarwood. Plus, it's boosted with freshness tech to keep odor in check. Play freely with a fresh and energized scent that lasts for 10 hours.* *Based on the evaluation of a trained panel in a blinded quantitative sensory study. . .",
       "productType": "Fragrance",

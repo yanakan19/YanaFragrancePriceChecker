@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-08T16:31:23.922Z",
-  "seenAt": "2026-12-08T16:31:23.922Z",
+  "updatedAt": "2026-12-08T20:15:22.997Z",
+  "seenAt": "2026-12-08T20:15:22.997Z",
   "source": "live",
   "listings": [
     {
@@ -819,7 +819,7 @@
       "priceGbp": 45,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Discover Snowflakes, a wonderfully festive fragrance where fresh Eucalyptus weaves beautifully together with the warming spice of Cinnamon to create a unique yet comforting scent that captures the magic of the season. Contents: Snowflakes Diffuser Oil (100ml), 3 Reeds. Please note the sphere is not included.",
       "productType": null,
@@ -888,7 +888,7 @@
       "priceGbp": 60,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Notes of fresh pine weave beautifully together with aromatic lavender, incense and amber to create a wonderfully warm and comforting fragrance. A Fragrance Diffuser Refill comes with 200ml Fragrance Oil and 3 Reeds and is perfect to top-up your Jo Loves Fragrance Diffuser. Contents: Christmas Trees Diffuser Oil (200ml), 3 Reeds. Please note the sphere is not included.",
       "productType": null,
@@ -2843,7 +2843,7 @@
       "priceGbp": 55,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Indulge in the captivating aroma of our artisan Mango Thai Lime scented candle, hand-poured in England using high-quality ingredients and encased in a stunning hand-blown glass vessel. Savour the blend of succulent mango, zesty lime, aromatic thyme, freesia, and mint leaves, which dance together to create a truly mesmerizing scent experience. As the candle burns for approximately 37.5 hours, allow the warm base notes of white thyme absolute and vetiver to envelop you in a cosy ambience, transporting you to the vibrant streets of Thailand.",
       "productType": null,

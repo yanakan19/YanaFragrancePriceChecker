@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T16:31:24.455Z",
+  "checkedAt": "2026-12-08T20:15:23.434Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -57,18 +57,16 @@
       "houseId": "pairfum-london",
       "name": "Pairfum London",
       "origin": "https://www.pairfum.com",
-      "routeUsed": null,
-      "currency": "USD",
-      "listings": 0,
+      "routeUsed": "sitemap-jsonld",
+      "currency": "GBP",
+      "listings": 488,
       "pricedInGbp": 0,
-      "withPhoto": 0,
+      "withPhoto": 456,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
         "single-brand seller (InovAir Ltd, trading as Pairfum London), so this is a house rather than a retailers.ts entry despite already being UK-based and GBP-priced — no other shop stocks this brand to compare against",
-        "delivery threshold conflicts across sources (£50 free-over in one, £120 in another) — read pairfum.com directly before quoting either figure anywhere",
-        "prices are in USD, not GBP — needs a UK price source before these are comparable",
-        "no listings retrieved from the storefront on this run"
+        "delivery threshold conflicts across sources (£50 free-over in one, £120 in another) — read pairfum.com directly before quoting either figure anywhere"
       ]
     },
     {
@@ -260,13 +258,13 @@
       "houseId": "maison-alhambra",
       "name": "Maison Alhambra",
       "origin": "https://maisonalhambra.co",
-      "routeUsed": "sitemap-jsonld",
+      "routeUsed": null,
       "currency": null,
-      "listings": 57,
+      "listings": 0,
       "pricedInGbp": 0,
-      "withPhoto": 57,
+      "withPhoto": 0,
       "errors": [
-        "storefront currency could not be established — no sterling price recorded"
+        "robots.txt unreachable at https://maisonalhambra.co and https://www.maisonalhambra.co — holding off rather than guessing we are welcome"
       ],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",

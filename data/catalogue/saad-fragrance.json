@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-08T16:26:59.605Z",
-  "seenAt": "2026-12-08T16:26:59.605Z",
+  "updatedAt": "2026-12-08T20:10:42.486Z",
+  "seenAt": "2026-12-08T20:10:42.486Z",
   "source": "live",
   "listings": [
     {
@@ -2981,7 +2981,7 @@
       "priceGbp": 26.99,
       "wasPriceGbp": 29.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Swisz Pro Tresor D Oud Extrait De Parfum 100ml opens with a lush blend of saffron and velvet rose, creating an elegant and captivating introduction. At its heart, smoky oud and resinous woods add depth and sensuality, enveloping the wearer in a rich, mysterious aura. The fragrance trails decadently with notes of praline, vanilla, and creamy amber, offering a warm and indulgent finish. Expertly crafted, this extrait de parfum balances complexity and sophistication for a lasting, memorable scent experience..",
       "productType": "Extrait De Parfum",

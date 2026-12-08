@@ -1,7 +1,7 @@
 {
   "retailerId": "french-avenue",
-  "updatedAt": "2026-12-08T16:26:32.454Z",
-  "seenAt": "2026-12-08T16:26:32.454Z",
+  "updatedAt": "2026-12-08T20:10:55.920Z",
+  "seenAt": "2026-12-08T20:10:55.920Z",
   "source": "live",
   "listings": [
     {
@@ -1831,7 +1831,7 @@
       "priceGbp": 36,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Zenith Blue is a refreshing aromatic-fougère fragrance that opens with the sparkling brightness of bergamot and the resinous clarity of elemi. The heart unfolds with the green elegance of geranium, the subtle heat of pepper, and the calming touch of lavender. Finally, a sophisticated base of earthy patchouli, smoky vetiver, and modern ambroxan creates a clean yet powerful trail. Dynamic, uplifting, and effortlessly refined, Zenith Blue captures the essence of confidence in motion. .",
       "productType": "Storable Product",
