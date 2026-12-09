@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-08T20:15:22.997Z",
-  "seenAt": "2026-12-08T20:15:22.997Z",
+  "updatedAt": "2026-12-09T00:22:39.926Z",
+  "seenAt": "2026-12-09T00:22:39.926Z",
   "source": "live",
   "listings": [
     {
@@ -681,7 +681,7 @@
       "priceGbp": 32,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Immerse in 7 iconic scents spanning fruity, floral, and sensual accords - Pomelo, Jo by Jo Loves, Mango Thai Lime, Cobalt Patchouli & Cedar, White Rose & Lemon Leaves, Green Orange & Coriander, and Amber, Lime & Bergamot. Embark on a fragrance adventure with this bestselling miniature discovery collection.",
       "productType": null,

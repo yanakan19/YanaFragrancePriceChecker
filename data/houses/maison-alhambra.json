@@ -1,7 +1,7 @@
 {
   "retailerId": "maison-alhambra",
-  "updatedAt": "2026-12-08T16:29:57.275Z",
-  "seenAt": "2026-12-08T16:29:57.275Z",
+  "updatedAt": "2026-12-09T00:21:12.399Z",
+  "seenAt": "2026-12-09T00:21:12.399Z",
   "source": "live",
   "listings": [
     {
@@ -320,6 +320,58 @@
       },
       "retailerId": "maison-alhambra",
       "firstSeenAt": "2026-10-29T20:46:20.310Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "jean-lowe-vibe-maison-alhambra",
+      "url": "https://maisonalhambra.co/product/jean-lowe-vibe-maison-alhambra/",
+      "rawTitle": "Jean Lowe Vibe - Maison Alhambra - Maison Alhambra Perfume Website",
+      "rawBrand": "Maison Alhambra",
+      "ean": null,
+      "imageUrl": "https://maisonalhambra.co/wp-content/uploads/2026/01/edited_2-3-min.webp",
+      "description": "Jean Lowe Vibe by Maison Alhambra — vibrant, aromatic, and woody unisex fragrance for confident, all-day irresistible presence. 🌿 Citrus and aromatic herbs wake up your senses 🔥 Subtle spices add boldness and character 🌲 Sandalwood and musk ensure lasting depth ⏱️ Long-Lasting – 8–10 hours of reliable wear 💎 Perfect for work, evening, or casual adventures",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": "2027-12-31T00:00:00.000Z",
+      "inStock": true,
+      "sectionId": "house-direct",
+      "rating": null,
+      "nativePrice": {
+        "amount": 25.95,
+        "currency": "USD"
+      },
+      "retailerId": "maison-alhambra",
+      "firstSeenAt": "2026-09-06T07:06:36.886Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
+      "retailerSku": "maison-alhambra-bright-peach",
+      "url": "https://maisonalhambra.co/product/maison-alhambra-bright-peach/",
+      "rawTitle": "Maison Alhambra Coral Blush (Bright Peach) – Bitter Peach Dupe",
+      "rawBrand": "Maison Alhambra",
+      "ean": null,
+      "imageUrl": "https://maisonalhambra.co/wp-content/uploads/2026/10/21_793ab547-608a-4d94-83c5-5fe18d1694de.png",
+      "description": "Maison Alhambra Coral Blush, formerly Bright Peach: 80 ml eau de parfum inspired by Tom Ford Bitter Peach. Notes, when to wear it and today’s Amazon price.",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": "2027-12-31T00:00:00.000Z",
+      "inStock": true,
+      "sectionId": "house-direct",
+      "rating": null,
+      "nativePrice": {
+        "amount": 23.41,
+        "currency": "USD"
+      },
+      "retailerId": "maison-alhambra",
+      "firstSeenAt": "2026-10-07T22:13:20.631Z",
       "status": "active",
       "delistedAt": null,
       "relistedAt": null,
@@ -769,13 +821,13 @@
       "variantId": null
     },
     {
-      "retailerSku": "jean-lowe-vibe-maison-alhambra",
-      "url": "https://maisonalhambra.co/product/jean-lowe-vibe-maison-alhambra/",
-      "rawTitle": "Jean Lowe Vibe - Maison Alhambra - Maison Alhambra Perfume Website",
+      "retailerSku": "rose-origami",
+      "url": "https://maisonalhambra.co/product/rose-origami/",
+      "rawTitle": "Rose Origami – Maison Alhambra - Maison Alhambra Perfume Website",
       "rawBrand": "Maison Alhambra",
       "ean": null,
-      "imageUrl": "https://maisonalhambra.co/wp-content/uploads/2026/01/edited_2-3-min.webp",
-      "description": "Jean Lowe Vibe by Maison Alhambra — vibrant, aromatic, and woody unisex fragrance for confident, all-day irresistible presence. 🌿 Citrus and aromatic herbs wake up your senses 🔥 Subtle spices add boldness and character 🌲 Sandalwood and musk ensure lasting depth ⏱️ Long-Lasting – 8–10 hours of reliable wear 💎 Perfect for work, evening, or casual adventures",
+      "imageUrl": "https://maisonalhambra.co/wp-content/uploads/2025/11/edited_3.png",
+      "description": "Rose Origami by Maison Alhambra is a unisex Eau de Parfum with rose, bergamot, geranium, violet, cedar, amber, and musk — fresh, floral, woody. ✨ Fresh, floral, woody 🌹 Damask rose, peony, musk, cedarwood ⏳ Longevity: ~7–8 hours 🌙 Best for daytime, office, or elegant evening wear 🪪 Similar vibe to: Maison Francis Kurkdjian À la Rose",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": "2027-12-31T00:00:00.000Z",
@@ -783,7 +835,7 @@
       "sectionId": "house-direct",
       "rating": null,
       "nativePrice": {
-        "amount": 25.95,
+        "amount": 17.11,
         "currency": "USD"
       },
       "retailerId": "maison-alhambra",
@@ -792,32 +844,6 @@
       "delistedAt": null,
       "relistedAt": null,
       "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
-      "retailerSku": "maison-alhambra-bright-peach",
-      "url": "https://maisonalhambra.co/product/maison-alhambra-bright-peach/",
-      "rawTitle": "Maison Alhambra Coral Blush (Bright Peach) – Bitter Peach Dupe",
-      "rawBrand": "Maison Alhambra",
-      "ean": null,
-      "imageUrl": "https://maisonalhambra.co/wp-content/uploads/2026/10/21_793ab547-608a-4d94-83c5-5fe18d1694de.png",
-      "description": "Maison Alhambra Coral Blush, formerly Bright Peach: 80 ml eau de parfum inspired by Tom Ford Bitter Peach. Notes, when to wear it and today’s Amazon price.",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": "2027-12-31T00:00:00.000Z",
-      "inStock": true,
-      "sectionId": "house-direct",
-      "rating": null,
-      "nativePrice": {
-        "amount": 23.41,
-        "currency": "USD"
-      },
-      "retailerId": "maison-alhambra",
-      "firstSeenAt": "2026-10-07T22:13:20.631Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": true,
       "variantId": null
     },
     {
@@ -1237,13 +1263,13 @@
       "variantId": null
     },
     {
-      "retailerSku": "rose-origami",
-      "url": "https://maisonalhambra.co/product/rose-origami/",
-      "rawTitle": "Rose Origami – Maison Alhambra - Maison Alhambra Perfume Website",
+      "retailerSku": "maison-alhambra-decadent-dream",
+      "url": "https://maisonalhambra.co/product/maison-alhambra-decadent-dream/",
+      "rawTitle": "Maison Alhambra Decadent Dream (Amouage Guidance Inspired)",
       "rawBrand": "Maison Alhambra",
       "ean": null,
-      "imageUrl": "https://maisonalhambra.co/wp-content/uploads/2025/11/edited_3.png",
-      "description": "Rose Origami by Maison Alhambra is a unisex Eau de Parfum with rose, bergamot, geranium, violet, cedar, amber, and musk — fresh, floral, woody. ✨ Fresh, floral, woody 🌹 Damask rose, peony, musk, cedarwood ⏳ Longevity: ~7–8 hours 🌙 Best for daytime, office, or elegant evening wear 🪪 Similar vibe to: Maison Francis Kurkdjian À la Rose",
+      "imageUrl": "https://maisonalhambra.co/wp-content/uploads/2026/10/02xs5scop5.png",
+      "description": "Maison Alhambra Decadent Dream Eau de Parfum, 100 ml, a pear-hazelnut-osmanthus scent inspired by Amouage Guidance. Notes and where to buy.",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": "2027-12-31T00:00:00.000Z",
@@ -1251,15 +1277,15 @@
       "sectionId": "house-direct",
       "rating": null,
       "nativePrice": {
-        "amount": 17.11,
+        "amount": 36.99,
         "currency": "USD"
       },
       "retailerId": "maison-alhambra",
-      "firstSeenAt": "2026-09-06T07:06:36.886Z",
+      "firstSeenAt": "2026-10-23T19:32:00.131Z",
       "status": "active",
       "delistedAt": null,
       "relistedAt": null,
-      "eligibleForNewBadge": false,
+      "eligibleForNewBadge": true,
       "variantId": null
     },
     {
@@ -1408,32 +1434,6 @@
       "rating": null,
       "nativePrice": {
         "amount": 18.92,
-        "currency": "USD"
-      },
-      "retailerId": "maison-alhambra",
-      "firstSeenAt": "2026-10-23T19:32:00.131Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": true,
-      "variantId": null
-    },
-    {
-      "retailerSku": "maison-alhambra-decadent-dream",
-      "url": "https://maisonalhambra.co/product/maison-alhambra-decadent-dream/",
-      "rawTitle": "Maison Alhambra Decadent Dream (Amouage Guidance Inspired)",
-      "rawBrand": "Maison Alhambra",
-      "ean": null,
-      "imageUrl": "https://maisonalhambra.co/wp-content/uploads/2026/10/02xs5scop5.png",
-      "description": "Maison Alhambra Decadent Dream Eau de Parfum, 100 ml, a pear-hazelnut-osmanthus scent inspired by Amouage Guidance. Notes and where to buy.",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": "2027-12-31T00:00:00.000Z",
-      "inStock": true,
-      "sectionId": "house-direct",
-      "rating": null,
-      "nativePrice": {
-        "amount": 36.99,
         "currency": "USD"
       },
       "retailerId": "maison-alhambra",

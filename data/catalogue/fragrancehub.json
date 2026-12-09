@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-08T20:10:42.486Z",
-  "seenAt": "2026-12-08T20:10:42.486Z",
+  "updatedAt": "2026-12-09T00:16:32.380Z",
+  "seenAt": "2026-12-09T00:16:32.380Z",
   "source": "live",
   "listings": [
     {
@@ -126,7 +126,7 @@
       "rawBrand": "Ahmed Al Maghribi Perfumes",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/Oud-_-Roses-Auric-Perfume-60ml-EDP-Ahmed-Al-Maghribi-283409059.jpg?v=1795698615",
-      "priceGbp": 49.99,
+      "priceGbp": 55.99,
       "wasPriceGbp": 69.99,
       "promoEndsAt": null,
       "inStock": true,
@@ -1946,7 +1946,7 @@
       "priceGbp": 49.99,
       "wasPriceGbp": 54.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Reef Pure Fruity opens with a burst of Lemon for an immediate sensation of tart brightness and sparkling citrus clarity. The heart reveals a sophisticated core where Lavender provides a unique velvet texture with a lush aromatic lift. The drydown reveals a majestic, grounded foundation of Tonka. This blend leaves a persistent, shimmering trail that remains vibrant on the skin for over 10 hours.. Top Note: Lemon Middle Note: Lavender Base Note: Tonka.",
       "productType": null,
@@ -9395,7 +9395,7 @@
       "rawBrand": "swiss arabian",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/sacasablanca1.jpg?v=1753350626",
-      "priceGbp": 49.99,
+      "priceGbp": 54.99,
       "wasPriceGbp": 74.99,
       "promoEndsAt": null,
       "inStock": true,

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T20:15:23.434Z",
+  "checkedAt": "2026-12-09T00:22:40.471Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -258,13 +258,13 @@
       "houseId": "maison-alhambra",
       "name": "Maison Alhambra",
       "origin": "https://maisonalhambra.co",
-      "routeUsed": null,
+      "routeUsed": "sitemap-jsonld",
       "currency": null,
-      "listings": 0,
+      "listings": 57,
       "pricedInGbp": 0,
-      "withPhoto": 0,
+      "withPhoto": 57,
       "errors": [
-        "robots.txt unreachable at https://maisonalhambra.co and https://www.maisonalhambra.co — holding off rather than guessing we are welcome"
+        "storefront currency could not be established — no sterling price recorded"
       ],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",

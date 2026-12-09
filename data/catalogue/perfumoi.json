@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-08T20:10:42.486Z",
-  "seenAt": "2026-12-08T20:10:42.486Z",
+  "updatedAt": "2026-12-09T00:16:32.380Z",
+  "seenAt": "2026-12-09T00:16:32.380Z",
   "source": "live",
   "listings": [
     {
@@ -2656,7 +2656,7 @@
       "rawBrand": "Estee Lauder",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0937/0035/8473/files/images_1_a4e96939-00d5-4d86-b389-6a744d20f40e.png?v=1781079157",
-      "priceGbp": 44.99,
+      "priceGbp": 49.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": false,
