@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-09T16:29:45.900Z",
-  "seenAt": "2026-12-09T16:29:45.900Z",
+  "updatedAt": "2026-12-09T20:16:10.450Z",
+  "seenAt": "2026-12-09T20:16:10.450Z",
   "source": "live",
   "listings": [
     {
@@ -1392,7 +1392,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Our latest scent drops, all in one bundle. The N ew Intense Perfume Mists feature three bold, rich fragrances that last 10 hours.* Cheiroso Cologne Mists are our first-ever scents for guys. Some for him, more for you. Or spritz them all for yourself. .",
       "productType": "bundle-dg",
@@ -2952,7 +2952,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Vibing with the energy. Shared rhythm. The game is on. . Cheiroso 7 Cologne Mist is inspired by the 7 jersey, the star who lights it up with speed and flair. This amber aromatic scent goes all out with notes of wild lavender, salted macadamia nut & vanilla woods. Plus, it's boosted with freshness tech to keep odor in check. Feel limitless with a sun-drenched & adventurous scent that lasts for 10 hours.* *Based on the evaluation of a trained panel in a blinded quantitative sensory study. . .",
       "productType": "Fragrance",
@@ -16993,7 +16993,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Our new + improved conditioner addresses the concerns for fine to medium hair: damage repair, dryness, frizz, split ends, and hair weighed down by heavy formulas. Sulfate-free and color-safe. .",
       "productType": "Hair",

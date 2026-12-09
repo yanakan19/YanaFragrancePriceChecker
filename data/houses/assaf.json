@@ -1,9 +1,35 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2026-12-09T16:24:48.083Z",
-  "seenAt": "2026-12-09T16:24:48.083Z",
+  "updatedAt": "2026-12-09T20:11:06.579Z",
+  "seenAt": "2026-12-09T20:11:06.579Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "LGD-200-08700",
+      "url": "https://assaf.ae/products/legend",
+      "rawTitle": "LEGEND 200",
+      "rawBrand": "Assaf",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/e07a847e-ac6a-44fe-9001-bfcc8d7a4d81-1000x1000-STvgyzDyAmN8ZCq1YIxUld41xBqqWo6VJkHn8TmD.png?v=1741868850",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "The fragrance of the luxurious personality. A summery fragrance with an attractive effect. Does not lose its effect over time. . LEGND is a sophisticated fragrance with a sophisticated character. It is a rich fragrance that expresses luxury.. . . Sources of inspiration and naming. Legend perfume is the perfume of the elegant personality. Its composition reveals a personality that prefers freshness and flexibility, and the spirit of a man who loves difference and adventure.. . The composition. Legend is characterized by its coolness. Its top notes highlight the scent of bergamot, lavender and cardamom, while the heart of the fragrance contains the scent of orange blossom, cedar wood and cloves to provide you with distinctive pungent notes. Then the fragrance extends to reveal a wonderful harmony enhanced by amber, tonka beans and sandalwood. The scent of these luxurious and elegant notes spreads to leave an attractive effect everywhere.. . . Warranty and the art of applying perfume:. For a more lasting and intense fragrance and to enjoy the full rich notes of the fragrance, it is preferable to spray the fragrance directly on the warmer areas of the skin (neck and wrists)..",
+      "productType": "unisex",
+      "nativePrice": {
+        "amount": 75,
+        "currency": "AED"
+      },
+      "retailerId": "assaf",
+      "firstSeenAt": "2026-12-09T20:11:06.579Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "11404456394919-Default Title",
       "url": "https://assaf.ae/products/pink-strike-musk-collection-bundle",
