@@ -624,6 +624,38 @@
    ]
   },
   {
+   "canonical": "set-ean-0085715676641",
+   "absorbed": [
+    "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0085715676641",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": "0085715676641",
+     "scent": "s",
+     "signature": "4x18travel",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "s",
+     "signature": "4x18travel",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-0085715809964",
    "absorbed": [
     "set-dunhill-driven-blue-gift-set-100ml-edt-15ml-edt-90ml-shower-gel"
@@ -4504,38 +4536,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3430750166003",
-   "absorbed": [
-    "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3430750166003",
-     "brand": "Jeanne Arthes",
-     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
-     "concentration": "Eau de Toilette",
-     "ean": "3430750166003",
-     "scent": "man rocky",
-     "signature": "1x100fragrance|1x200deo",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray",
-     "brand": "Jeanne Arthes",
-     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "man rocky",
-     "signature": "1x100fragrance|1x200deo",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3430750368605",
    "absorbed": [
     "set-jeanne-arthes-amore-mio-gift-set-100ml-edp-200ml-body-lotion"
@@ -4627,6 +4627,39 @@
      "ean": null,
      "scent": "club private",
      "signature": "1x100fragrance|1x150wash",
+     "shops": [
+      "mybeauty-boutique",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3430750901215",
+   "absorbed": [
+    "set-jeanne-arthes-cassandra-roses-blanches-gift-set-100ml-edp-100ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3430750901215",
+     "brand": "Jeanne Arthes",
+     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "3430750901215",
+     "scent": "blanches cassandra roses",
+     "signature": "1x100body|1x100fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-jeanne-arthes-cassandra-roses-blanches-gift-set-100ml-edp-100ml-body-lotion",
+     "brand": "Jeanne Arthes",
+     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "blanches cassandra roses",
+     "signature": "1x100body|1x100fragrance",
      "shops": [
       "mybeauty-boutique",
       "p-eleven"
@@ -10443,39 +10476,6 @@
    ]
   },
   {
-   "canonical": "set-ean-8411061092521",
-   "absorbed": [
-    "set-carolina-herrera-bad-boy-cobalt-gift-set-100ml-edp-100ml-shower-gel"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8411061092521",
-     "brand": "Carolina Herrera",
-     "name": "Bad Boy Cobalt Gift Set 100ml EDP + 100ml Shower Gel",
-     "concentration": "Eau de Parfum",
-     "ean": "8411061092521",
-     "scent": "bad boy cobalt",
-     "signature": "1x100fragrance|1x100wash",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-carolina-herrera-bad-boy-cobalt-gift-set-100ml-edp-100ml-shower-gel",
-     "brand": "Carolina Herrera",
-     "name": "Bad Boy Cobalt Gift Set 100ml EDP + 100ml Shower Gel",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "bad boy cobalt",
-     "signature": "1x100fragrance|1x100wash",
-     "shops": [
-      "mybeauty-boutique",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-8411061092545",
    "absorbed": [
     "set-carolina-herrera-bad-boy-gift-set-100ml-edt-10ml-edt-100ml-deodorant-spray"
@@ -10636,32 +10636,33 @@
    ]
   },
   {
-   "canonical": "set-ean-8411061110058",
+   "canonical": "set-ean-8411061110096",
    "absorbed": [
-    "set-carolina-herrera-bad-boy-cobalt-gift-set-50ml-edp-100ml-shower-gel"
+    "set-carolina-herrera-bad-boy-cobalt-gift-set-100ml-edp-100ml-shower-gel"
    ],
    "members": [
     {
-     "id": "set-ean-8411061110058",
+     "id": "set-ean-8411061110096",
      "brand": "Carolina Herrera",
-     "name": "Bad Boy Cobalt Gift Set 50ml EDP + 100ml Shower Gel",
+     "name": "Bad Boy Cobalt Gift Set 100ml EDP + 100ml Shower Gel",
      "concentration": "Eau de Parfum",
-     "ean": "8411061110058",
+     "ean": "8411061110096",
      "scent": "bad boy cobalt",
-     "signature": "1x100wash|1x50fragrance",
+     "signature": "1x100fragrance|1x100wash",
      "shops": [
       "perfume-click"
      ]
     },
     {
-     "id": "set-carolina-herrera-bad-boy-cobalt-gift-set-50ml-edp-100ml-shower-gel",
+     "id": "set-carolina-herrera-bad-boy-cobalt-gift-set-100ml-edp-100ml-shower-gel",
      "brand": "Carolina Herrera",
-     "name": "Bad Boy Cobalt Gift Set 50ml EDP + 100ml Shower Gel",
+     "name": "Bad Boy Cobalt Gift Set 100ml EDP + 100ml Shower Gel",
      "concentration": "Eau de Parfum",
      "ean": null,
      "scent": "bad boy cobalt",
-     "signature": "1x100wash|1x50fragrance",
+     "signature": "1x100fragrance|1x100wash",
      "shops": [
+      "mybeauty-boutique",
       "p-eleven"
      ]
     }
@@ -11096,40 +11097,6 @@
    ]
   },
   {
-   "canonical": "set-ean-8435415103183",
-   "absorbed": [
-    "set-jean-paul-gaultier-scandal-gift-set-50ml-edp-75ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8435415103183",
-     "brand": "Jean Paul Gaultier",
-     "name": "Scandal Gift Set 50ml EDP + 75ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "8435415103183",
-     "scent": "scandal",
-     "signature": "1x50fragrance|1x75body",
-     "shops": [
-      "perfume-click",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-jean-paul-gaultier-scandal-gift-set-50ml-edp-75ml-body-lotion",
-     "brand": "Jean Paul Gaultier",
-     "name": "Scandal Gift Set 50ml EDP + 75ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "scandal",
-     "signature": "1x50fragrance|1x75body",
-     "shops": [
-      "beaute-boulevard",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-8435415113076",
    "absorbed": [
     "set-jean-paul-gaultier-le-male-gift-set-125ml-edt-50ml-aftershave-balm-75g-deodorant-stick"
@@ -11255,6 +11222,39 @@
      "ean": null,
      "scent": "scandal",
      "signature": "1x6fragrance|1x75body|1x80fragrance",
+     "shops": [
+      "beaute-boulevard",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-8435415116695",
+   "absorbed": [
+    "set-jean-paul-gaultier-scandal-gift-set-50ml-edp-75ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8435415116695",
+     "brand": "Jean Paul Gaultier",
+     "name": "Scandal Gift Set 50ml EDP + 75ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "8435415116695",
+     "scent": "scandal",
+     "signature": "1x50fragrance|1x75body",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-jean-paul-gaultier-scandal-gift-set-50ml-edp-75ml-body-lotion",
+     "brand": "Jean Paul Gaultier",
+     "name": "Scandal Gift Set 50ml EDP + 75ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "scandal",
+     "signature": "1x50fragrance|1x75body",
      "shops": [
       "beaute-boulevard",
       "p-eleven"
@@ -13739,37 +13739,6 @@
   },
   {
    "reasons": [
-    "price spread 1.63 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0085715676641",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": "0085715676641",
-     "scent": "s",
-     "signature": "4x18travel",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "s",
-     "signature": "4x18travel",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "two different barcodes: 85715676726, 85715676733",
     "a shop lists more than one: p-eleven, perfume-click"
    ],
@@ -15784,6 +15753,37 @@
   },
   {
    "reasons": [
+    "price spread 1.70 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3430750166003",
+     "brand": "Jeanne Arthes",
+     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
+     "concentration": "Eau de Toilette",
+     "ean": "3430750166003",
+     "scent": "man rocky",
+     "signature": "1x100fragrance|1x200deo",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray",
+     "brand": "Jeanne Arthes",
+     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "man rocky",
+     "signature": "1x100fragrance|1x200deo",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "price spread 1.64 is over 1.5"
    ],
    "members": [
@@ -15807,38 +15807,6 @@
      "ean": null,
      "scent": "club night",
      "signature": "1x100fragrance|1x150wash",
-     "shops": [
-      "mybeauty-boutique",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.51 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3430750901215",
-     "brand": "Jeanne Arthes",
-     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "3430750901215",
-     "scent": "blanches cassandra roses",
-     "signature": "1x100body|1x100fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-jeanne-arthes-cassandra-roses-blanches-gift-set-100ml-edp-100ml-body-lotion",
-     "brand": "Jeanne Arthes",
-     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "blanches cassandra roses",
-     "signature": "1x100body|1x100fragrance",
      "shops": [
       "mybeauty-boutique",
       "p-eleven"
@@ -16494,65 +16462,6 @@
   },
   {
    "reasons": [
-    "strengths differ: Eau de Parfum, Eau de Toilette",
-    "two different barcodes: 3616305443588, 3616306127869",
-    "a shop lists more than one: mybeauty-boutique, perfume-click"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3616305443588",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Eau de Parfum Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "3616305443588",
-     "scent": "boss bottled",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-ean-3616306127869",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Gift Set 100ml EDT + 100ml Shower Gel + 10ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "3616306127869",
-     "scent": "boss bottled",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-hugo-boss-boss-bottled-eau-de-parfum-gift-set-100ml-edp-100ml-shower-gel-10ml-edp",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Eau de Parfum Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "boss bottled",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    },
-    {
-     "id": "set-hugo-boss-boss-bottled-gift-set-100ml-edt-100ml-shower-gel-10ml-edt",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Gift Set 100ml EDT - 100ml Shower Gel - 10ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "boss bottled",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "beaute-boulevard",
-      "mybeauty-boutique",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "price spread 1.62 is over 1.5"
    ],
    "members": [
@@ -16643,6 +16552,52 @@
      "signature": "1x30fragrance|1x50body",
      "shops": [
       "parfumdreams-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "strengths differ: Eau de Parfum, Eau de Toilette",
+    "a shop lists more than one: mybeauty-boutique"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3616306127869",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Gift Set 100ml EDT + 100ml Shower Gel + 10ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "3616306127869",
+     "scent": "boss bottled",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-hugo-boss-boss-bottled-eau-de-parfum-gift-set-100ml-edp-100ml-shower-gel-10ml-edp",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Eau de Parfum Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "boss bottled",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    },
+    {
+     "id": "set-hugo-boss-boss-bottled-gift-set-100ml-edt-100ml-shower-gel-10ml-edt",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Gift Set 100ml EDT - 100ml Shower Gel - 10ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "boss bottled",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "beaute-boulevard",
+      "mybeauty-boutique",
+      "p-eleven"
      ]
     }
    ]
@@ -17561,21 +17516,10 @@
   },
   {
    "reasons": [
-    "two different barcodes: 8435415103145, 8435415113151"
+    "strengths differ: Eau de Parfum, Parfum",
+    "two different barcodes: 8435415113151, 8435415116572"
    ],
    "members": [
-    {
-     "id": "set-ean-8435415103145",
-     "brand": "Jean Paul Gaultier",
-     "name": "Le Male Elixir Gift Set 125ml EDP + 75ml Shower Gel",
-     "concentration": "Eau de Parfum",
-     "ean": "8435415103145",
-     "scent": "elixir le male",
-     "signature": "1x125fragrance|1x75wash",
-     "shops": [
-      "perfume-click"
-     ]
-    },
     {
      "id": "set-ean-8435415113151",
      "brand": "Jean Paul Gaultier",
@@ -17586,6 +17530,19 @@
      "signature": "1x125fragrance|1x75wash",
      "shops": [
       "beautybase"
+     ]
+    },
+    {
+     "id": "set-ean-8435415116572",
+     "brand": "Jean Paul Gaultier",
+     "name": "Le Male Elixir 125ml Parfum Set",
+     "concentration": "Parfum",
+     "ean": "8435415116572",
+     "scent": "elixir le male",
+     "signature": "1x125fragrance|1x75wash",
+     "shops": [
+      "fragrance-click",
+      "perfume-click"
      ]
     },
     {
