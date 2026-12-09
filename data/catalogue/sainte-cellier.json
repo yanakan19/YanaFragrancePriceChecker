@@ -1,7 +1,7 @@
 {
   "retailerId": "sainte-cellier",
-  "updatedAt": "2026-12-09T08:17:38.722Z",
-  "seenAt": "2026-12-09T08:17:38.722Z",
+  "updatedAt": "2026-12-09T12:10:50.815Z",
+  "seenAt": "2026-12-09T12:10:50.815Z",
   "source": "live",
   "listings": [
     {
@@ -152,7 +152,7 @@
       "priceGbp": 139,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Eau de Parfum. . WABI-SABI , the beauty of impermanence. An olfactive haiku built to carry you into the depths of Kyoto, to the heart of Shōren-in Temple, the place where the idea of Dor Olfactory was born.. It is not built around top, heart and base notes but around a place: the garden outside and the silence within.. Wabi-sabi is a thing the Japanese themselves rarely describe. Leonard Koren wrote two beautiful volumes deciphering its aesthetic and philosophical universe. At Dor they prefer to think of it simply as the beauty of impermanence.. Alina, the perfumer: “Putting this scent into the world feels like a big leap. Wabi-Sabi comes from deep admiration for a place, a feeling, and a culture that is not mine. I can only approach it with care, respect and gratitude, and hope that appreciation comes through in the composition.”. . Composition: . Yuzu, Green tea, Bamboo, Lotus bloom, Rice, Paper, Ink, Incense. Perfumer: Alina Miron, 2026. . Dor Olfactory is a small, independent, perfumer-owned brand. Every fragrance is made in small batches in a North London studio. Because of the high concentration of natural materials, which can vary in colour and odour profile from one harvest to the next, batches differ slightly. The caps are 3d printed locally in London, so small variations occur there too.. . inci list: Alcohol Denat., Parfum, Tetramethyl acetyloctahydronaphthalenes*, Hexamethylindanopyran*, Juniperus Virginiana Oil*, Linalool*, Rose Flower Oil/Extract*, Limonene*, Pinene*, Beta-Caryophyllene*, Benzaldehyde*, Citronellol*, Rose Ketones*, Coumarin*, Geraniol*, Eugenol*, Farnesol*, Terpinolene*. *Present as part of parfum. .",
       "productType": "EAU DE PARFUM",

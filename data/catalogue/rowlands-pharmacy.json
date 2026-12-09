@@ -1,7 +1,7 @@
 {
   "retailerId": "rowlands-pharmacy",
-  "updatedAt": "2026-12-09T08:17:38.722Z",
-  "seenAt": "2026-12-09T08:17:38.722Z",
+  "updatedAt": "2026-12-09T12:10:50.815Z",
+  "seenAt": "2026-12-09T12:10:50.815Z",
   "source": "live",
   "listings": [
     {
@@ -14,7 +14,7 @@
       "priceGbp": 29,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Boss Bottled Eau De Toilette 50ml. Key Features. ##features##. Fragrance Family: Woody Spicy . . Top Notes: Apple, Citrus Fruits . . Heart Notes: Geranium, Cinnamon, Clove . . Base Notes: Sandalwood, Cedar, Vetiver. . ##end-features##. Product Details. An iconic masculine fragrance blending fresh apple and citrus with a spicy heart of cinnamon and geranium, and a warm woody base of sandalwood, cedar, and vetiver..",
       "productType": "Fragrance",

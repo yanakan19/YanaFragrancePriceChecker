@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-09T08:17:44.677Z",
-  "seenAt": "2026-12-09T08:17:44.677Z",
+  "updatedAt": "2026-12-09T12:10:55.300Z",
+  "seenAt": "2026-12-09T12:10:55.300Z",
   "source": "live",
   "listings": [
     {
@@ -3073,7 +3073,7 @@
       "priceGbp": 34.99,
       "wasPriceGbp": 39.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Experience the captivating blend of vanilla, lilly of the valley, and amber with Enz 80ml Extrait De Parfum by Escalo. The delicate floral notes are complemented by a touch of musk and spices for a truly irresistible scent. Elevate your fragrance game with this expertly crafted parfum..",
       "productType": "Extrait De Parfum",

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T08:24:30.269Z",
+  "checkedAt": "2026-12-09T12:18:48.141Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -59,10 +59,12 @@
       "origin": "https://www.pairfum.com",
       "routeUsed": "sitemap-jsonld",
       "currency": "GBP",
-      "listings": 488,
+      "listings": 486,
       "pricedInGbp": 0,
       "withPhoto": 456,
-      "errors": [],
+      "errors": [
+        "stopped early: exceeded this house's time budget"
+      ],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
         "single-brand seller (InovAir Ltd, trading as Pairfum London), so this is a house rather than a retailers.ts entry despite already being UK-based and GBP-priced — no other shop stocks this brand to compare against",
@@ -533,9 +535,9 @@
       "origin": "https://www.joloves.com",
       "routeUsed": "shopify-products-json",
       "currency": "GBP",
-      "listings": 172,
-      "pricedInGbp": 172,
-      "withPhoto": 172,
+      "listings": 152,
+      "pricedInGbp": 152,
+      "withPhoto": 152,
       "errors": [],
       "blockers": [
         "UK delivery terms not yet established (currency now is: confirmed 2026-08-12, joloves.com carts in GBP)",

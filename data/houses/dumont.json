@@ -1,7 +1,7 @@
 {
   "retailerId": "dumont",
-  "updatedAt": "2026-12-09T08:23:04.063Z",
-  "seenAt": "2026-12-09T08:23:04.063Z",
+  "updatedAt": "2026-12-09T12:17:20.134Z",
+  "seenAt": "2026-12-09T12:17:20.134Z",
   "source": "live",
   "listings": [
     {
@@ -281,7 +281,7 @@
       "description": "Nitro Elixir is a fragrance that embodies elegance, mystery, and bold sophistication. Its unique blend of freshness, sweetness, and warmth makes it ideal for those who seek to leave a lasting mark. Immerse yourself in the power of Nitro Elixir and captivate the world with your presence.. Fragrance Notes: . Top Notes: BERGAMOT, APPLE, ORANGE, CARDAMOM. Heart Notes: GERANIUM, MINT, ORANGE BLOSSOM, PRALINE. Base Notes: AMBERGRIS, TONKA BEANS, DRY AMBER, MOSS.",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 210,
+        "amount": 240,
         "currency": "AED"
       },
       "retailerId": "dumont",
