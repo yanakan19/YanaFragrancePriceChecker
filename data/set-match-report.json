@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 393,
+ "folded": 400,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -126,6 +126,71 @@
      "ean": null,
      "scent": "magnetic woman",
      "signature": "1x30fragrance|1x50wash",
+     "shops": [
+      "the-beauty-store-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-calvin-klein-eternity-eau-de-parfum-50ml-fragrance-gift-set",
+   "absorbed": [
+    "set-calvin-klein-eternity-gift-set-50ml-edp-100ml-shower-gel-100ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-calvin-klein-eternity-eau-de-parfum-50ml-fragrance-gift-set",
+     "brand": "Calvin Klein",
+     "name": "Eternity Eau de Parfum 50ml Fragrance Gift Set",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "eternity",
+     "signature": "1x100body|1x100wash|1x50fragrance",
+     "shops": [
+      "john-lewis"
+     ]
+    },
+    {
+     "id": "set-calvin-klein-eternity-gift-set-50ml-edp-100ml-shower-gel-100ml-body-lotion",
+     "brand": "Calvin Klein",
+     "name": "Eternity Gift Set 50ml EDP + 100ml Shower Gel + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "eternity",
+     "signature": "1x100body|1x100wash|1x50fragrance",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-cristiano-ronaldo-cr7-discover-gift-set-100ml-edt-150ml-shower-gel-150ml-body-spray",
+   "absorbed": [
+    "set-cristiano-ronaldo-cr7-discover-3-piece-gift-set-eau-de-toilette-100ml-shower-gel-150ml-body-spray-150ml"
+   ],
+   "members": [
+    {
+     "id": "set-cristiano-ronaldo-cr7-discover-gift-set-100ml-edt-150ml-shower-gel-150ml-body-spray",
+     "brand": "Cristiano Ronaldo",
+     "name": "CR7 Discover Gift Set 100ml EDT + 150ml Shower Gel + 150ml Body Spray",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "cr7 discover",
+     "signature": "1x100fragrance|1x150body|1x150wash",
+     "shops": [
+      "mybeauty-boutique",
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-cristiano-ronaldo-cr7-discover-3-piece-gift-set-eau-de-toilette-100ml-shower-gel-150ml-body-spray-150ml",
+     "brand": "Cristiano Ronaldo",
+     "name": "Cr7 Discover 3 Piece Gift Set: Eau de Toilette 100ml - Shower Gel 150ml - Body Spray 150ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "cr7 discover",
+     "signature": "1x100fragrance|1x150body|1x150wash",
      "shops": [
       "the-beauty-store-uk"
      ]
@@ -424,6 +489,38 @@
      "ean": null,
      "scent": "elephant zen",
      "signature": "1x10fragrance|1x15fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0085715165749",
+   "absorbed": [
+    "set-abercrombie-fitch-away-woman-gift-set-50ml-edp-200ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0085715165749",
+     "brand": "Abercrombie & Fitch",
+     "name": "Away Woman Gift Set 50ml EDP + 200ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "0085715165749",
+     "scent": "away woman",
+     "signature": "1x200body|1x50fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-abercrombie-fitch-away-woman-gift-set-50ml-edp-200ml-body-lotion",
+     "brand": "Abercrombie & Fitch",
+     "name": "Away Woman Gift Set 50ml EDP + 200ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "away woman",
+     "signature": "1x200body|1x50fragrance",
      "shops": [
       "p-eleven"
      ]
@@ -781,6 +878,38 @@
      "ean": null,
      "scent": "sunflowers",
      "signature": "1x100body|1x100fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0085805377434",
+   "absorbed": [
+    "set-elizabeth-arden-red-door-gift-set-30ml-edt-50ml-perfumed-body-lotion-50ml-bath-shower-gel"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0085805377434",
+     "brand": "Elizabeth Arden",
+     "name": "Red Door Gift Set 30ml EDT + 50ml Perfumed Body Lotion + 50ml Bath & Shower Gel",
+     "concentration": "Eau de Toilette",
+     "ean": "0085805377434",
+     "scent": "door red",
+     "signature": "1x30fragrance|1x50?|1x50body|1x?wash",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-elizabeth-arden-red-door-gift-set-30ml-edt-50ml-perfumed-body-lotion-50ml-bath-shower-gel",
+     "brand": "Elizabeth Arden",
+     "name": "Red Door Gift Set 30ml EDT + 50ml Perfumed Body Lotion + 50ml Bath & Shower Gel",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "door red",
+     "signature": "1x30fragrance|1x50?|1x50body|1x?wash",
      "shops": [
       "p-eleven"
      ]
@@ -1948,6 +2077,64 @@
      "signature": "1x10fragrance|1x50fragrance",
      "shops": [
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0888066136808",
+   "absorbed": [
+    "set-tom-ford-blend-roses-3-piece-gift-set-rose-d-amalfi-eau-de-parfum-10ml-rose-de-chine-eau-de-parfum-10ml-rose-de-russie-eau-de-parfum-10ml",
+    "set-tom-ford-blend-roses-gift-set-rose-d-amalfi-edp-10ml-rose-de-chine-edp-10ml-rose-de-russie-edp-10ml",
+    "set-tom-ford-blend-roses-gift-set-rose-d-amalfi-edp-10ml-rose-de-chine-edp-10ml-rose-de-russie-edp-10ml-10ml"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0888066136808",
+     "brand": "Tom Ford",
+     "name": "Blend Roses Gift Set - Rose D'Amalfi EDP 10ml - Rose De Chine EDP 10ml - Rose De Russie EDP 10ml",
+     "concentration": "Eau de Parfum",
+     "ean": "0888066136808",
+     "scent": "amalfi blend chine d de rose roses russie",
+     "signature": "3x10fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-tom-ford-blend-roses-3-piece-gift-set-rose-d-amalfi-eau-de-parfum-10ml-rose-de-chine-eau-de-parfum-10ml-rose-de-russie-eau-de-parfum-10ml",
+     "brand": "Tom Ford",
+     "name": "Blend Roses 3 Piece Gift Set: Rose D'Amalfi Eau de Parfum 10ml - Rose De Chine Eau de Parfum 10ml - Rose De Russie Eau de Parfum 10ml",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "amalfi blend chine d de rose roses russie",
+     "signature": "3x10fragrance",
+     "shops": [
+      "the-beauty-store-uk"
+     ]
+    },
+    {
+     "id": "set-tom-ford-blend-roses-gift-set-rose-d-amalfi-edp-10ml-rose-de-chine-edp-10ml-rose-de-russie-edp-10ml",
+     "brand": "Tom Ford",
+     "name": "Blend Roses Gift Set - Rose D'Amalfi EDP 10ml - Rose De Chine EDP 10ml - Rose De Russie EDP 10ml",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "amalfi blend chine d de rose roses russie",
+     "signature": "3x10fragrance",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    },
+    {
+     "id": "set-tom-ford-blend-roses-gift-set-rose-d-amalfi-edp-10ml-rose-de-chine-edp-10ml-rose-de-russie-edp-10ml-10ml",
+     "brand": "Tom Ford",
+     "name": "Blend Roses Gift Set - Rose D'Amalfi EDP 10ml - Rose De Chine EDP 10ml - Rose De Russie EDP 10ml 10ml",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "amalfi blend chine d de rose roses russie",
+     "signature": "3x10fragrance",
+     "shops": [
+      "beaute-boulevard"
      ]
     }
    ]
@@ -3166,6 +3353,39 @@
      "signature": "1x4fragrance|1x5fragrance|1x5fragrance|1x6fragrance",
      "shops": [
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3349668666836",
+   "absorbed": [
+    "set-paco-rabanne-invictus-2-piece-gift-set-eau-de-toilette-100ml-eau-de-toilette-10ml"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668666836",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Invictus Eau de Toilette 100ml + 10ml Spray Gift Set",
+     "concentration": "Eau de Toilette",
+     "ean": "3349668666836",
+     "scent": "invictus paco rabanne",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "paco-perfumerias-uk",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-invictus-2-piece-gift-set-eau-de-toilette-100ml-eau-de-toilette-10ml",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Invictus 2 Piece Gift Set: Eau de Toilette 100ml - Eau de Toilette 10ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "invictus paco rabanne",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "mybeauty-boutique"
      ]
     }
    ]
@@ -5101,51 +5321,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3616304678325",
-   "absorbed": [
-    "set-calvin-klein-eternity-eau-de-parfum-50ml-fragrance-gift-set",
-    "set-calvin-klein-eternity-gift-set-50ml-edp-100ml-shower-gel-100ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3616304678325",
-     "brand": "Calvin Klein",
-     "name": "Eternity Gift Set 50ml EDP + 100ml Shower Gel + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "3616304678325",
-     "scent": "eternity",
-     "signature": "1x100body|1x100wash|1x50fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-calvin-klein-eternity-eau-de-parfum-50ml-fragrance-gift-set",
-     "brand": "Calvin Klein",
-     "name": "Eternity Eau de Parfum 50ml Fragrance Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "eternity",
-     "signature": "1x100body|1x100wash|1x50fragrance",
-     "shops": [
-      "john-lewis"
-     ]
-    },
-    {
-     "id": "set-calvin-klein-eternity-gift-set-50ml-edp-100ml-shower-gel-100ml-body-lotion",
-     "brand": "Calvin Klein",
-     "name": "Eternity Gift Set 50ml EDP + 100ml Shower Gel + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "eternity",
-     "signature": "1x100body|1x100wash|1x50fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3616304957017",
    "absorbed": [
     "set-gucci-guilty-pour-homme-gift-set-50ml-edt-50ml-shower-gel"
@@ -5883,6 +6058,38 @@
      "signature": "1x50body|1x50fragrance|1x?body",
      "shops": [
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3660732069484",
+   "absorbed": [
+    "set-yves-saint-laurent-black-opium-gift-set-edp-spray-50ml-b-lotion-50ml"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3660732069484",
+     "brand": "Yves Saint Laurent",
+     "name": "Black Opium Gift Set 50ml EDP + 50ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "3660732069484",
+     "scent": "black opium",
+     "signature": "1x50body|1x50fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-yves-saint-laurent-black-opium-gift-set-edp-spray-50ml-b-lotion-50ml",
+     "brand": "Yves Saint Laurent",
+     "name": "Black Opium Gift Set EDP Spray 50ml + B/Lotion 50ml",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "black opium",
+     "signature": "1x50body|1x50fragrance",
+     "shops": [
+      "the-beauty-store-uk"
      ]
     }
    ]
@@ -12953,50 +13160,6 @@
   },
   {
    "reasons": [
-    "price spread 1.83 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-cristiano-ronaldo-cr7-discover-3-piece-gift-set-eau-de-toilette-100ml-shower-gel-150ml-body-spray-150ml",
-     "brand": "Cristiano Ronaldo",
-     "name": "Cr7 Discover 3 Piece Gift Set: Eau de Toilette 100ml - Shower Gel 150ml - Body Spray 150ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "cr7 discover",
-     "signature": "1x100fragrance|1x150body|1x150wash",
-     "shops": [
-      "the-beauty-store-uk"
-     ]
-    },
-    {
-     "id": "set-cristiano-ronaldo-cr7-discover-gift-set-100ml-edt-150ml-shower-gel-150ml-body-spray",
-     "brand": "Cristiano Ronaldo",
-     "name": "CR7 Discover Gift Set 100ml EDT + 150ml Shower Gel + 150ml Body Spray",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "cr7 discover",
-     "signature": "1x100fragrance|1x150body|1x150wash",
-     "shops": [
-      "mybeauty-boutique",
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-ean-5060524511562",
-     "brand": "Cristiano Ronaldo",
-     "name": "CR7 Discover Gift Set 100ml EDT + 150ml Shower Gel + 150ml Body Spray",
-     "concentration": "Eau de Toilette",
-     "ean": "5060524511562",
-     "scent": "cr7 discover",
-     "signature": "1x100fragrance|1x150body|1x150wash",
-     "shops": [
-      "perfume-click"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "two different barcodes: 3614273587716, 3614274673999",
     "price spread 1.60 is over 1.5"
    ],
@@ -14036,61 +14199,6 @@
   },
   {
    "reasons": [
-    "price spread 1.60 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0888066136808",
-     "brand": "Tom Ford",
-     "name": "Blend Roses Gift Set - Rose D'Amalfi EDP 10ml - Rose De Chine EDP 10ml - Rose De Russie EDP 10ml",
-     "concentration": "Eau de Parfum",
-     "ean": "0888066136808",
-     "scent": "amalfi blend chine d de rose roses russie",
-     "signature": "3x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-tom-ford-blend-roses-3-piece-gift-set-rose-d-amalfi-eau-de-parfum-10ml-rose-de-chine-eau-de-parfum-10ml-rose-de-russie-eau-de-parfum-10ml",
-     "brand": "Tom Ford",
-     "name": "Blend Roses 3 Piece Gift Set: Rose D'Amalfi Eau de Parfum 10ml - Rose De Chine Eau de Parfum 10ml - Rose De Russie Eau de Parfum 10ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "amalfi blend chine d de rose roses russie",
-     "signature": "3x10fragrance",
-     "shops": [
-      "the-beauty-store-uk"
-     ]
-    },
-    {
-     "id": "set-tom-ford-blend-roses-gift-set-rose-d-amalfi-edp-10ml-rose-de-chine-edp-10ml-rose-de-russie-edp-10ml",
-     "brand": "Tom Ford",
-     "name": "Blend Roses Gift Set - Rose D'Amalfi EDP 10ml - Rose De Chine EDP 10ml - Rose De Russie EDP 10ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "amalfi blend chine d de rose roses russie",
-     "signature": "3x10fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    },
-    {
-     "id": "set-tom-ford-blend-roses-gift-set-rose-d-amalfi-edp-10ml-rose-de-chine-edp-10ml-rose-de-russie-edp-10ml-10ml",
-     "brand": "Tom Ford",
-     "name": "Blend Roses Gift Set - Rose D'Amalfi EDP 10ml - Rose De Chine EDP 10ml - Rose De Russie EDP 10ml 10ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "amalfi blend chine d de rose roses russie",
-     "signature": "3x10fragrance",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "price spread 1.59 is over 1.5"
    ],
    "members": [
@@ -14691,50 +14799,6 @@
      "signature": "1x100fragrance|1x10fragrance|1x?deo",
      "shops": [
       "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "two different barcodes: 3349668643127, 3349668666836"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668643127",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Invictus Gift Set 100ml EDT + 10ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "3349668643127",
-     "scent": "invictus paco rabanne",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-ean-3349668666836",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Invictus Eau de Toilette 100ml + 10ml Spray Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": "3349668666836",
-     "scent": "invictus paco rabanne",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "paco-perfumerias-uk",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-invictus-2-piece-gift-set-eau-de-toilette-100ml-eau-de-toilette-10ml",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Invictus 2 Piece Gift Set: Eau de Toilette 100ml - Eau de Toilette 10ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "invictus paco rabanne",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "mybeauty-boutique"
      ]
     }
    ]
