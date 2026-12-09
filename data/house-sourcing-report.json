@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T12:18:48.141Z",
+  "checkedAt": "2026-12-09T16:29:50.559Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -59,12 +59,10 @@
       "origin": "https://www.pairfum.com",
       "routeUsed": "sitemap-jsonld",
       "currency": "GBP",
-      "listings": 486,
+      "listings": 488,
       "pricedInGbp": 0,
       "withPhoto": 456,
-      "errors": [
-        "stopped early: exceeded this house's time budget"
-      ],
+      "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
         "single-brand seller (InovAir Ltd, trading as Pairfum London), so this is a house rather than a retailers.ts entry despite already being UK-based and GBP-priced — no other shop stocks this brand to compare against",

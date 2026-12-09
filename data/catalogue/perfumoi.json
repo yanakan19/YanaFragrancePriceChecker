@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-09T12:10:55.300Z",
-  "seenAt": "2026-12-09T12:10:55.300Z",
+  "updatedAt": "2026-12-09T16:23:09.177Z",
+  "seenAt": "2026-12-09T16:23:09.177Z",
   "source": "live",
   "listings": [
     {
@@ -911,7 +911,7 @@
       "priceGbp": 69.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Giorgio Armani Sì Passione Éclat Eau de Parfum is an eau de parfum created for customers who enjoy a fresh, fruity floral scent. It opens with a bright citrus and fruity impression, develops into a delicate floral heart, and settles into a soft, woody musk base. Suitable for everyday wear or special occasions, this fragrance is a great choice for anyone looking for a scent that feels feminine, elegant, and modern. . Why customers choose it ● Well-suited for spring and summer ● A great option for daily wear or gifting ● Designed for customers who prefer fresh fruity floral scents .",
       "productType": "Eau de Parfum",
@@ -5189,7 +5189,7 @@
       "priceGbp": 19.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Versace Blue Jeans Eau de Toilette is a fresh fragrance created for customers who enjoy a clean and uplifting scent. It opens with a distinctive first impression, develops into a balanced heart, and settles into a smooth lasting base. Suitable for daytime and warmer seasons, this fragrance is a strong choice for anyone looking for a scent that feels comfortable and effortlessly cool.. Why customers choose it . Well-suited for warmer seasons and daytime use. A great option for daily wear and work settings. Designed for customers who prefer fresh and light scents.",
       "productType": "Eau de Toilette",

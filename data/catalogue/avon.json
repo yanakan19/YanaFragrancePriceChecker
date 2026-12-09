@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-09T12:10:50.815Z",
-  "seenAt": "2026-12-09T12:10:50.815Z",
+  "updatedAt": "2026-12-09T16:24:01.022Z",
+  "seenAt": "2026-12-09T16:24:01.022Z",
   "source": "live",
   "listings": [
     {
@@ -41046,7 +41046,7 @@
       "priceGbp": 4.5,
       "wasPriceGbp": 6.5,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About me: . Brow down to this! Our Micro Fine Brow Definer adds oomph to your brows thanks to its pigmented, buildable formula. With 5 shades to suit you (and you, and you!), you’ll love the smudge-proof, budge-proof formula that lasts all day.. . . Product specification: . Our thinnest ever tip to mimic micro-fine hairs Natural-looking definition that lasts all day No sharpener needed. . How to use me: . Starting at the base of your brow, draw tiny flicks upwards to match the direction of your hair growth. The best brows? You’re looking at them..",
       "productType": "COLOR",

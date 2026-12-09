@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-12-09T12:10:55.300Z",
-  "seenAt": "2026-12-09T12:10:55.300Z",
+  "updatedAt": "2026-12-09T16:23:09.177Z",
+  "seenAt": "2026-12-09T16:23:09.177Z",
   "source": "live",
   "listings": [
     {
@@ -2130,7 +2130,7 @@
       "priceGbp": 75,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Key Notes: smooth black fur, mischievous eyes. Style: conceptual. Soft, milky, woody, sparkly, molecular.. Kitten fur and purrs.. A goth skin scent.. Your local witch’s molecule n. 1.. Eau de Parfum.",
       "productType": "Perfume",
@@ -2935,7 +2935,7 @@
       "priceGbp": 170,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A salty breeze by the see at night, a faded memory. Wet rocks, fallen leafs, ripe fruits, burnt sugar, velvet void. Dusty stage drapes in a theatre, a reflection in a hazy mirror.. Top Violet leaf abs, Davana, Freesia. Middle Narcisse abs, Lovage, Cist abs, Salt accord. Base Dates, Oakwood, Opoponax resin, Vetiver, Patchouli, Cedar atlas.",
       "productType": "Perfume",

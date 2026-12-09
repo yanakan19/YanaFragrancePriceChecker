@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-09T12:10:55.300Z",
-  "seenAt": "2026-12-09T12:10:55.300Z",
+  "updatedAt": "2026-12-09T16:23:09.177Z",
+  "seenAt": "2026-12-09T16:23:09.177Z",
   "source": "live",
   "listings": [
     {
@@ -1923,7 +1923,7 @@
       "priceGbp": 34.99,
       "wasPriceGbp": 49.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Liquid Brun French Avenue 100ml Eau de Parfum features a complex scent profile, beginning with top notes of Cinnamon, Orange Blossom, Cardamom, and Bergamot. The heart reveals Bourbon Vanilla and Elemi, leading to a rich base of Praline, Ambroxan, Guaiac Wood, and Musk. This composition offers an elegant, long-lasting fragrance experience. .",
       "productType": null,
