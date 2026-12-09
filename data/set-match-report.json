@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 402,
+ "folded": 404,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -617,38 +617,6 @@
      "ean": null,
      "scent": "wave",
      "signature": "1x15fragrance|1x50fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-0085715676641",
-   "absorbed": [
-    "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0085715676641",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": "0085715676641",
-     "scent": "s",
-     "signature": "4x18travel",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "s",
-     "signature": "4x18travel",
      "shops": [
       "p-eleven"
      ]
@@ -2051,6 +2019,38 @@
    ]
   },
   {
+   "canonical": "set-ean-0887167697232",
+   "absorbed": [
+    "set-estee-lauder-beautiful-gift-set-75ml-eau-de-parfum-10ml-eau-de-parfum-75ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0887167697232",
+     "brand": "Estée Lauder",
+     "name": "Beautiful Gift Set 75ml Eau de Parfum + 10ml Eau de Parfum + 75ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "0887167697232",
+     "scent": "beautiful",
+     "signature": "1x10fragrance|1x75body|1x75fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-estee-lauder-beautiful-gift-set-75ml-eau-de-parfum-10ml-eau-de-parfum-75ml-body-lotion",
+     "brand": "Estée Lauder",
+     "name": "Beautiful Gift Set 75ml Eau de Parfum + 10ml Eau de Parfum + 75ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "beautiful",
+     "signature": "1x10fragrance|1x75body|1x75fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-0887167846197",
    "absorbed": [
     "set-estee-lauder-glimmer-gift-set-50ml-edp-10ml-edp"
@@ -3293,6 +3293,51 @@
    ]
   },
   {
+   "canonical": "set-ean-3349668645602",
+   "absorbed": [
+    "set-paco-rabanne-gift-set-10ml-phantom-edt-10ml-invictus-edt-10ml-1-million-edt",
+    "set-paco-rabanne-giftset-for-men-3x10ml-invictus-edt-spray-1-million-edt-spray-phantom-edt-spray"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668645602",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Gift Set 10ml Phantom EDT + 10ml Invictus EDT + 10ml 1 Million EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "3349668645602",
+     "scent": "1 invictus million paco phantom rabanne",
+     "signature": "3x10fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-gift-set-10ml-phantom-edt-10ml-invictus-edt-10ml-1-million-edt",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Gift Set 10ml Phantom EDT + 10ml Invictus EDT + 10ml 1 Million EDT",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "1 invictus million paco phantom rabanne",
+     "signature": "3x10fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-giftset-for-men-3x10ml-invictus-edt-spray-1-million-edt-spray-phantom-edt-spray",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Giftset for Men - 3x10ml Invictus EDT Spray + 1 Million EDT Spray + Phantom EDT Spray",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "1 invictus million paco phantom rabanne",
+     "signature": "3x10fragrance",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3349668649310",
    "absorbed": [
     "set-paco-rabanne-lady-million-gift-set-50ml-edp-100ml-body-lotion"
@@ -4447,6 +4492,38 @@
    ]
   },
   {
+   "canonical": "set-ean-3430750166003",
+   "absorbed": [
+    "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3430750166003",
+     "brand": "Jeanne Arthes",
+     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
+     "concentration": "Eau de Toilette",
+     "ean": "3430750166003",
+     "scent": "man rocky",
+     "signature": "1x100fragrance|1x200deo",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray",
+     "brand": "Jeanne Arthes",
+     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "man rocky",
+     "signature": "1x100fragrance|1x200deo",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3430750368605",
    "absorbed": [
     "set-jeanne-arthes-amore-mio-gift-set-100ml-edp-200ml-body-lotion"
@@ -4538,39 +4615,6 @@
      "ean": null,
      "scent": "club private",
      "signature": "1x100fragrance|1x150wash",
-     "shops": [
-      "mybeauty-boutique",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3430750901215",
-   "absorbed": [
-    "set-jeanne-arthes-cassandra-roses-blanches-gift-set-100ml-edp-100ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3430750901215",
-     "brand": "Jeanne Arthes",
-     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "3430750901215",
-     "scent": "blanches cassandra roses",
-     "signature": "1x100body|1x100fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-jeanne-arthes-cassandra-roses-blanches-gift-set-100ml-edp-100ml-body-lotion",
-     "brand": "Jeanne Arthes",
-     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "blanches cassandra roses",
-     "signature": "1x100body|1x100fragrance",
      "shops": [
       "mybeauty-boutique",
       "p-eleven"
@@ -10975,6 +11019,38 @@
    ]
   },
   {
+   "canonical": "set-ean-8435415058728",
+   "absorbed": [
+    "set-christian-louboutin-loubiworld-scent-library-set-edp-10x4ml"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8435415058728",
+     "brand": "Christian Louboutin",
+     "name": "Loubiworld Scent Library Set - EDP - 10x4ml",
+     "concentration": "Eau de Parfum",
+     "ean": "8435415058728",
+     "scent": "library loubiworld scent",
+     "signature": "10x4fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-christian-louboutin-loubiworld-scent-library-set-edp-10x4ml",
+     "brand": "Christian Louboutin",
+     "name": "Loubiworld Scent Library Set - EDP - 10x4ml",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "library loubiworld scent",
+     "signature": "10x4fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-8435415092111",
    "absorbed": [
     "set-jean-paul-gaultier-classique-gift-set-100ml-edt-20ml-edt"
@@ -11966,38 +12042,6 @@
      "signature": "4x25fragrance",
      "shops": [
       "emirates-oud"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-paco-rabanne-gift-set-10ml-phantom-edt-10ml-invictus-edt-10ml-1-million-edt",
-   "absorbed": [
-    "set-paco-rabanne-giftset-for-men-3x10ml-invictus-edt-spray-1-million-edt-spray-phantom-edt-spray"
-   ],
-   "members": [
-    {
-     "id": "set-paco-rabanne-gift-set-10ml-phantom-edt-10ml-invictus-edt-10ml-1-million-edt",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Gift Set 10ml Phantom EDT + 10ml Invictus EDT + 10ml 1 Million EDT",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "1 invictus million paco phantom rabanne",
-     "signature": "3x10fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-giftset-for-men-3x10ml-invictus-edt-spray-1-million-edt-spray-phantom-edt-spray",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Giftset for Men - 3x10ml Invictus EDT Spray + 1 Million EDT Spray + Phantom EDT Spray",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "1 invictus million paco phantom rabanne",
-     "signature": "3x10fragrance",
-     "shops": [
-      "mybeauty-boutique"
      ]
     }
    ]
@@ -13707,6 +13751,37 @@
      "ean": null,
      "scent": "alibi",
      "signature": "1x100wash|1x50fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.63 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0085715676641",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": "0085715676641",
+     "scent": "s",
+     "signature": "4x18travel",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "s",
+     "signature": "4x18travel",
      "shops": [
       "p-eleven"
      ]
@@ -15729,37 +15804,6 @@
   },
   {
    "reasons": [
-    "price spread 1.70 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3430750166003",
-     "brand": "Jeanne Arthes",
-     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
-     "concentration": "Eau de Toilette",
-     "ean": "3430750166003",
-     "scent": "man rocky",
-     "signature": "1x100fragrance|1x200deo",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray",
-     "brand": "Jeanne Arthes",
-     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "man rocky",
-     "signature": "1x100fragrance|1x200deo",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "price spread 1.64 is over 1.5"
    ],
    "members": [
@@ -15783,6 +15827,38 @@
      "ean": null,
      "scent": "club night",
      "signature": "1x100fragrance|1x150wash",
+     "shops": [
+      "mybeauty-boutique",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.51 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3430750901215",
+     "brand": "Jeanne Arthes",
+     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "3430750901215",
+     "scent": "blanches cassandra roses",
+     "signature": "1x100body|1x100fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-jeanne-arthes-cassandra-roses-blanches-gift-set-100ml-edp-100ml-body-lotion",
+     "brand": "Jeanne Arthes",
+     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "blanches cassandra roses",
+     "signature": "1x100body|1x100fragrance",
      "shops": [
       "mybeauty-boutique",
       "p-eleven"
@@ -16438,6 +16514,65 @@
   },
   {
    "reasons": [
+    "strengths differ: Eau de Parfum, Eau de Toilette",
+    "two different barcodes: 3616305443588, 3616306127869",
+    "a shop lists more than one: mybeauty-boutique, perfume-click"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3616305443588",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Eau de Parfum Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "3616305443588",
+     "scent": "boss bottled",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-ean-3616306127869",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Gift Set 100ml EDT + 100ml Shower Gel + 10ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "3616306127869",
+     "scent": "boss bottled",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-hugo-boss-boss-bottled-eau-de-parfum-gift-set-100ml-edp-100ml-shower-gel-10ml-edp",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Eau de Parfum Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "boss bottled",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    },
+    {
+     "id": "set-hugo-boss-boss-bottled-gift-set-100ml-edt-100ml-shower-gel-10ml-edt",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Gift Set 100ml EDT - 100ml Shower Gel - 10ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "boss bottled",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "beaute-boulevard",
+      "mybeauty-boutique",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "price spread 1.62 is over 1.5"
    ],
    "members": [
@@ -16528,52 +16663,6 @@
      "signature": "1x30fragrance|1x50body",
      "shops": [
       "parfumdreams-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "strengths differ: Eau de Parfum, Eau de Toilette",
-    "a shop lists more than one: mybeauty-boutique"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3616306127869",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Gift Set 100ml EDT + 100ml Shower Gel + 10ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "3616306127869",
-     "scent": "boss bottled",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-hugo-boss-boss-bottled-eau-de-parfum-gift-set-100ml-edp-100ml-shower-gel-10ml-edp",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Eau de Parfum Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "boss bottled",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    },
-    {
-     "id": "set-hugo-boss-boss-bottled-gift-set-100ml-edt-100ml-shower-gel-10ml-edt",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Gift Set 100ml EDT - 100ml Shower Gel - 10ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "boss bottled",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "beaute-boulevard",
-      "mybeauty-boutique",
-      "p-eleven"
      ]
     }
    ]
