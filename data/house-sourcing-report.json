@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T04:21:00.985Z",
+  "checkedAt": "2026-12-09T08:24:30.269Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -244,9 +244,9 @@
       "origin": "https://bujairami.ae",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 136,
+      "listings": 140,
       "pricedInGbp": 0,
-      "withPhoto": 136,
+      "withPhoto": 140,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",

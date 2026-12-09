@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-09T04:14:56.507Z",
-  "seenAt": "2026-12-09T04:14:56.507Z",
+  "updatedAt": "2026-12-09T08:17:44.677Z",
+  "seenAt": "2026-12-09T08:17:44.677Z",
   "source": "live",
   "listings": [
     {
@@ -152,7 +152,7 @@
       "priceGbp": 180,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Discover Fleur Narcotique Eau de Parfum from Maison Ex Nihilo, an iconic expression of contemporary French perfumery. This sophisticated unisex fragrance celebrates elegance and individuality..",
       "productType": "Unisex Fragrance",
@@ -7236,7 +7236,7 @@
       "priceGbp": 55,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "A captivating addition to the I Want Choo fragrance collection, Jimmy Choo I Want Choo Midnight Eau de Parfum offers an alluring scent designed for after-dark glamour. Presented in the collection's signature statement style, it makes an elegant addition to a fragrance wardrobe..",
       "productType": "Women's Fragrances",
@@ -26050,7 +26050,7 @@
       "priceGbp": 97.75,
       "wasPriceGbp": 115,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "J'adore Intense is a bold, floral fragrance that amplifies Dior's iconic scent. Rich jasmine with apricot notes, luscious rose, and honeyed ylang-ylang create an intoxicating bouquet, while sandalwood and vanilla add creamy warmth at the base. The redesigned bottle is 53% lighter with an elegant golden pearl-adorned cap, making this luxurious fragrance as beautiful to display as it is to wear.",
       "productType": "Women's Fragrances",
