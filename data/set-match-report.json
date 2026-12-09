@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 404,
+ "folded": 405,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -3405,7 +3405,8 @@
   {
    "canonical": "set-ean-3349668666836",
    "absorbed": [
-    "set-paco-rabanne-invictus-2-piece-gift-set-eau-de-toilette-100ml-eau-de-toilette-10ml"
+    "set-paco-rabanne-invictus-2-piece-gift-set-eau-de-toilette-100ml-eau-de-toilette-10ml",
+    "set-paco-rabanne-invictus-eau-de-toilette-men-s-aftershave-gift-set-100ml-edt-10ml-edt"
    ],
    "members": [
     {
@@ -3417,8 +3418,7 @@
      "scent": "invictus paco rabanne",
      "signature": "1x100fragrance|1x10fragrance",
      "shops": [
-      "paco-perfumerias-uk",
-      "perfume-direct"
+      "paco-perfumerias-uk"
      ]
     },
     {
@@ -3431,6 +3431,18 @@
      "signature": "1x100fragrance|1x10fragrance",
      "shops": [
       "mybeauty-boutique"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-invictus-eau-de-toilette-men-s-aftershave-gift-set-100ml-edt-10ml-edt",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Invictus Eau de Toilette Men's Aftershave Gift Set (100ml EDT + 10ml EDT)",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "invictus paco rabanne",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "perfume-direct"
      ]
     }
    ]
