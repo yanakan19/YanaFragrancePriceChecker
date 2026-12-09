@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 400,
+ "folded": 401,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -714,6 +714,7 @@
      "scent": "be blossom delicious fresh",
      "signature": "2x30fragrance",
      "shops": [
+      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -2484,7 +2485,6 @@
      "scent": "absolue by flower kenzo l",
      "signature": "1x100fragrance|1x10fragrance|1x75body",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -5030,6 +5030,39 @@
      "signature": "1x50fragrance|1x75wash",
      "shops": [
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3614274769616",
+   "absorbed": [
+    "set-yves-saint-laurent-myslf-gift-set-100ml-edp-10ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3614274769616",
+     "brand": "Yves Saint Laurent",
+     "name": "MYSLF Eau de Parfum 100ml Spray Set",
+     "concentration": "Eau de Parfum",
+     "ean": "3614274769616",
+     "scent": "myslf",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "paco-perfumerias-uk",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-yves-saint-laurent-myslf-gift-set-100ml-edp-10ml-edp",
+     "brand": "Yves Saint Laurent",
+     "name": "MYSLF Gift Set 100ml EDP + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "myslf",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "mybeauty-boutique"
      ]
     }
    ]
