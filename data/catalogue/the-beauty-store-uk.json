@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-09T20:09:27.426Z",
-  "seenAt": "2026-12-09T20:09:27.426Z",
+  "updatedAt": "2026-12-09T23:46:12.516Z",
+  "seenAt": "2026-12-09T23:46:12.516Z",
   "source": "live",
   "listings": [
     {
@@ -27269,7 +27269,7 @@
       "priceGbp": 19.95,
       "wasPriceGbp": 70,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Emporio Armani Diamonds for Men . Discover the captivating essence of Emporio Armani Diamonds for Men. This luxurious fragrance combines a natural blend of Japanese yuzu, sage, and cardamom, creating an aromatic experience like no other. Designed for the modern man, its sparkling notes harmonize perfectly with warm musks and precious woods, resulting in a versatile scent that is as unique and timeless as a diamond.. Emporio Armani Diamonds for Men features a meticulously crafted blend of top-quality ingredients. The initial burst of Japanese yuzu sets a refreshing tone, while the heart of sage and cardamom adds a sophisticated touch. The base notes of warm musks and precious woods provide a lasting, memorable finish, making this eau de toilette spray the perfect choice for those seeking a luxurious and refined scent.. Emporio Armani Diamonds for Men is not just a fragrance; it's an experience. Ideal for any occasion, its versatile scent transitions seamlessly from day to night, making it a staple in any man's collection. Whether you're dressing for a formal event or a casual day out, this fragrance adds an air of sophistication and luxury to your presence.. Shop Emporio Armani Diamonds for Men at TheBeautyStore.com and elevate your fragrance collection with this timeless scent..",
       "productType": "Eau de Toilette",
@@ -97925,7 +97925,7 @@
       "priceGbp": 4.61,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Absolutely Knackered Oil Control Shampoo 200ml.",
       "productType": "Shampoo",

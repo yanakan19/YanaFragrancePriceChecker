@@ -1,7 +1,7 @@
 {
   "retailerId": "oud-arabian",
-  "updatedAt": "2026-12-09T20:09:21.776Z",
-  "seenAt": "2026-12-09T20:09:21.776Z",
+  "updatedAt": "2026-12-09T23:46:17.352Z",
+  "seenAt": "2026-12-09T23:46:17.352Z",
   "source": "live",
   "listings": [
     {
@@ -1613,9 +1613,9 @@
       "ean": "11386369311062",
       "imageUrl": "https://oudarabian.co.uk/cdn/shop/files/Bujairami-Drip-No_-7-Perfume-100ml-EDP-Bujairami-Sydney-196768445_jpg.webp?v=1792507705&width=1946",
       "description": "Drip No. 7 by Bujairami Sydney is a 100ml Eau de Parfum celebrating tropical intensity through unexpected marine composition and confidence",
-      "priceGbp": 39.99,
+      "priceGbp": 24.99,
       "wasPriceGbp": null,
-      "promoEndsAt": "2027-10-21T00:00:00.000Z",
+      "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {
@@ -2288,9 +2288,9 @@
       "ean": "10486020047190",
       "imageUrl": "https://oudarabian.co.uk/cdn/shop/files/IMG-0956.webp?v=1778165046&width=1000",
       "description": "Bujairami Rizz is a bold, confident, and effortlessly magnetic luxury-inspired fragrance designed for those who naturally stand out. Smooth yet attention-grabbing, this scent blends fresh citrus brightness with warm spicy accords and a deep musky-woody base, creating an addictive aroma that feels charismatic, modern, and powerful.Perfect for nights out, dates, parties, and signature everyday wear, Rizz delivers strong projection and long-lasting performance that keeps you noticed from the first impression to the final dry-down. It’s built for confidence, energy, and undeniable presence.",
-      "priceGbp": 49.99,
+      "priceGbp": 39.99,
       "wasPriceGbp": null,
-      "promoEndsAt": "2027-10-03T00:00:00.000Z",
+      "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {

@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-09T20:09:21.776Z",
-  "seenAt": "2026-12-09T20:09:21.776Z",
+  "updatedAt": "2026-12-09T23:46:17.352Z",
+  "seenAt": "2026-12-09T23:46:17.352Z",
   "source": "live",
   "listings": [
     {
@@ -32531,7 +32531,7 @@
       "priceGbp": 14.99,
       "wasPriceGbp": 40,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Revitalise your skincare routine with the Nivea Feel Rejuvenated 3pc Gift Set. This nourishing trio includes a 200ml lotion, 50ml day cream, 50ml night cream and a 150ml face wash, designed to hydrate, smooth, and refresh your skin around the clock. Enriched with caring ingredients, it helps reduce signs of fatigue and aging, leaving skin feeling soft, firm, and radiant. Perfect for gifting or daily rejuvenation.. Gift Set Includes: - 50ml Day Cream - 50ml Night Cream - 150ml Face Wash - 200ml Lotion.",
       "productType": "Skin Care",
@@ -73841,7 +73841,7 @@
       "priceGbp": 87.99,
       "wasPriceGbp": 244.2,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Acqua Di Parma Blu Mediterraneo Arancia Di Capri is an aromatic-citrus unisex fragrance. Dream of relaxing summer days in the med with this fresh aromatic fragrance full of fruity fresh citrus notes of orange, mandarin and lemon. It's heart is notes of petitgrain and intense cardamom, on a light base of caramel and musk. . Fragrance Type: Fruity. Fragrance Notes: - Top notes: Italian Orange, Italian Mandarin, Italian Lemon - Middle notes: Petitgrain, Cardamom - Base notes: Caramel, Musk. Launched: 1999.",
       "productType": "Unisex Perfume",
@@ -88286,7 +88286,7 @@
       "priceGbp": 28.99,
       "wasPriceGbp": 83,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Couture Couture by Juicy Couture is an Amber Floral fragrance for women. An exciting and sweet fragrance which screams couture. A timeless classy fragrance that adds a hint of glamour. Top notes are mandarin orange, African orange flower and grapefruit; middle notes are jasmine, honeysuckle and plum; base notes are amber, vanilla and sandalwood. Fragrance Type: Amber Floral Fragrance Notes: - Top notes: African Orange flower, Mandarin Orange, Grapefruit - Middle notes: Plum, Jasmine, Honeysuckle - Base notes: Amber, Vanilla, Sandalwood Launched: 2009.",
       "productType": "Women's Perfume",
