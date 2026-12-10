@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 406,
+ "folded": 407,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -4293,39 +4293,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3423222121846",
-   "absorbed": [
-    "set-narciso-rodriguez-bleu-noir-gift-set-100ml-edp-10ml-edp-50ml-shower-gel"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3423222121846",
-     "brand": "Narciso Rodriguez",
-     "name": "Bleu Noir For Him Eau de Parfum 100ml Spray Set",
-     "concentration": "Eau de Parfum",
-     "ean": "3423222121846",
-     "scent": "bleu noir",
-     "signature": "1x100fragrance|1x10fragrance|1x50wash",
-     "shops": [
-      "paco-perfumerias-uk",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-narciso-rodriguez-bleu-noir-gift-set-100ml-edp-10ml-edp-50ml-shower-gel",
-     "brand": "Narciso Rodriguez",
-     "name": "Bleu Noir Gift Set 100ml EDP + 10ml EDP + 50ml Shower Gel",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "bleu noir",
-     "signature": "1x100fragrance|1x10fragrance|1x50wash",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3423222121860",
    "absorbed": [
     "set-narciso-rodriguez-all-of-me-gift-set-50ml-edp-50ml-body-lotion"
@@ -4882,6 +4849,39 @@
    ]
   },
   {
+   "canonical": "set-ean-3614274093117",
+   "absorbed": [
+    "set-yves-saint-laurent-la-nuit-de-l-homme-gift-set-100ml-edt-50ml-shower-gel"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3614274093117",
+     "brand": "Yves Saint Laurent",
+     "name": "La Nuit de L'Homme Eau de Toilette 100ml Gift Set",
+     "concentration": "Eau de Toilette",
+     "ean": "3614274093117",
+     "scent": "de homme l la nuit",
+     "signature": "1x100fragrance|1x50wash",
+     "shops": [
+      "paco-perfumerias-uk",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-yves-saint-laurent-la-nuit-de-l-homme-gift-set-100ml-edt-50ml-shower-gel",
+     "brand": "Yves Saint Laurent",
+     "name": "La Nuit de L'Homme Gift Set 100ml EDT + 50ml Shower Gel",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "de homme l la nuit",
+     "signature": "1x100fragrance|1x50wash",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3614274102680",
    "absorbed": [
     "set-thierry-mugler-angel-gift-set-25ml-edp-50ml-body-lotion-50ml-shower-gel"
@@ -4973,6 +4973,39 @@
      "signature": "1x50body|1x7fragrance",
      "shops": [
       "the-beauty-store-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3614274185751",
+   "absorbed": [
+    "set-giorgio-armani-si-eau-de-parfum-intense-gift-set-100ml-edp-15ml-edp-50ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3614274185751",
+     "brand": "Giorgio Armani",
+     "name": "SÌ Eau De Parfum Intense Gift Set 100ml EDP + 15ml EDP + 50ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "3614274185751",
+     "scent": "si",
+     "signature": "1x100fragrance|1x15fragrance|1x50body",
+     "shops": [
+      "perfume-click",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-giorgio-armani-si-eau-de-parfum-intense-gift-set-100ml-edp-15ml-edp-50ml-body-lotion",
+     "brand": "Giorgio Armani",
+     "name": "SÌ Eau De Parfum Intense Gift Set 100ml EDP + 15ml EDP + 50ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "si",
+     "signature": "1x100fragrance|1x15fragrance|1x50body",
+     "shops": [
+      "mybeauty-boutique"
      ]
     }
    ]
@@ -5665,38 +5698,6 @@
      "signature": "3x10fragrance",
      "shops": [
       "perfume-market-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3616305433855",
-   "absorbed": [
-    "set-calvin-klein-euphoria-gift-set-50ml-edp-100ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3616305433855",
-     "brand": "Calvin Klein",
-     "name": "Euphoria Gift Set 50ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "3616305433855",
-     "scent": "euphoria",
-     "signature": "1x100body|1x50fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-calvin-klein-euphoria-gift-set-50ml-edp-100ml-body-lotion",
-     "brand": "Calvin Klein",
-     "name": "Euphoria Gift Set 50ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "euphoria",
-     "signature": "1x100body|1x50fragrance",
-     "shops": [
-      "p-eleven"
      ]
     }
    ]
@@ -6471,38 +6472,6 @@
      "ean": null,
      "scent": "black opium",
      "signature": "1x10fragrance|1x90fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3660732667116",
-   "absorbed": [
-    "set-yves-saint-laurent-libre-miniatures-gift-set-7-5ml-black-opium-edp-7-5ml-mon-paris-edp-7-5ml-libre-edp-7-5ml-libre-intense-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3660732667116",
-     "brand": "Yves Saint Laurent",
-     "name": "Libre Miniatures Gift Set 7.5ml Black Opium EDP + 7.5ml Mon Paris EDP + 7.5ml Libre EDP + 7.5ml Libre Intense EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "3660732667116",
-     "scent": "black intense libre mon opium paris",
-     "signature": "4x7.5fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-yves-saint-laurent-libre-miniatures-gift-set-7-5ml-black-opium-edp-7-5ml-mon-paris-edp-7-5ml-libre-edp-7-5ml-libre-intense-edp",
-     "brand": "Yves Saint Laurent",
-     "name": "Libre Miniatures Gift Set 7.5ml Black Opium EDP + 7.5ml Mon Paris EDP + 7.5ml Libre EDP + 7.5ml Libre Intense EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "black intense libre mon opium paris",
-     "signature": "4x7.5fragrance",
      "shops": [
       "p-eleven"
      ]
@@ -7563,6 +7532,38 @@
      "ean": null,
      "scent": "discovery molecule",
      "signature": "6x8.5fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-5060412679114",
+   "absorbed": [
+    "set-ted-baker-floralicious-discovery-gift-set-10ml-polly-edt-10ml-isla-edt-10ml-kasia-edt"
+   ],
+   "members": [
+    {
+     "id": "set-ean-5060412679114",
+     "brand": "Ted Baker",
+     "name": "Floralicious Discovery Gift Set 10ml Polly EDT + 10ml Isla EDT + 10ml Kasia EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "5060412679114",
+     "scent": "discovery floralicious isla kasia polly",
+     "signature": "3x10fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-ted-baker-floralicious-discovery-gift-set-10ml-polly-edt-10ml-isla-edt-10ml-kasia-edt",
+     "brand": "Ted Baker",
+     "name": "Floralicious Discovery Gift Set 10ml Polly EDT + 10ml Isla EDT + 10ml Kasia EDT",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "discovery floralicious isla kasia polly",
+     "signature": "3x10fragrance",
      "shops": [
       "p-eleven"
      ]
@@ -9599,6 +9600,38 @@
    ]
   },
   {
+   "canonical": "set-ean-8011003907106",
+   "absorbed": [
+    "set-versace-eros-najim-parfum-100ml-fragrance-gift-set"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8011003907106",
+     "brand": "Versace",
+     "name": "Eros Najim Gift Set 100ml Parfum + 10ml Parfum",
+     "concentration": "Parfum",
+     "ean": "8011003907106",
+     "scent": "eros najim",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-versace-eros-najim-parfum-100ml-fragrance-gift-set",
+     "brand": "Versace",
+     "name": "Eros Najim Parfum 100ml Fragrance Gift Set",
+     "concentration": "Parfum",
+     "ean": null,
+     "scent": "eros najim",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "john-lewis"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-8011003917129",
    "absorbed": [
     "set-versace-miniatures-for-him-gift-set-5ml-eros-edt-5ml-eros-flame-edt-5ml-eau-fraiche-edt-5ml-pour-homme-edt-5ml-eros-energy-edt"
@@ -10106,12 +10139,13 @@
     {
      "id": "set-ean-8057971185481",
      "brand": "Dolce & Gabbana",
-     "name": "Q Eau de Parfum 100ml Spray + 10ml Set",
+     "name": "Q 100ml Eau de Parfum + 10ml Set",
      "concentration": "Eau de Parfum",
      "ean": "8057971185481",
      "scent": "q",
      "signature": "1x100fragrance|1x10fragrance",
      "shops": [
+      "fragrance-click",
       "paco-perfumerias-uk",
       "perfume-click"
      ]
@@ -14591,13 +14625,12 @@
     {
      "id": "set-ean-3349668571819",
      "brand": "Rabanne",
-     "name": "Paco Rabanne Invictus 100ml Eau de Toilette + 20ml Set",
+     "name": "Paco Rabanne Invictus Eau de Toilette 100ml Spray + 20ml Set",
      "concentration": "Eau de Toilette",
      "ean": "3349668571819",
      "scent": "invictus paco rabanne",
      "signature": "1x100fragrance|1x20fragrance",
      "shops": [
-      "fragrance-click",
       "paco-perfumerias-uk"
      ]
     },
@@ -15468,7 +15501,6 @@
   },
   {
    "reasons": [
-    "two different barcodes: 3423222092528, 3423222110857",
     "price spread 1.79 is over 1.5"
    ],
    "members": [
@@ -15482,18 +15514,6 @@
      "signature": "1x50body|1x50fragrance|1x50wash",
      "shops": [
       "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-ean-3423222110857",
-     "brand": "Narciso Rodriguez",
-     "name": "All Of Me Gift Set 50ml EDP + 50ml Body Lotion + 50ml Shower Gel",
-     "concentration": "Eau de Parfum",
-     "ean": "3423222110857",
-     "scent": "all me",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "perfume-click"
      ]
     },
     {
@@ -15564,6 +15584,50 @@
      "shops": [
       "fragrance-click",
       "paco-perfumerias-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 3423222107925, 3423222121846"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3423222107925",
+     "brand": "Narciso Rodriguez",
+     "name": "Bleu Noir Gift Set 100ml EDP + 10ml EDP + 50ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": "3423222107925",
+     "scent": "bleu noir",
+     "signature": "1x100fragrance|1x10fragrance|1x50wash",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-ean-3423222121846",
+     "brand": "Narciso Rodriguez",
+     "name": "Bleu Noir For Him Eau de Parfum 100ml Spray Set",
+     "concentration": "Eau de Parfum",
+     "ean": "3423222121846",
+     "scent": "bleu noir",
+     "signature": "1x100fragrance|1x10fragrance|1x50wash",
+     "shops": [
+      "paco-perfumerias-uk",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-narciso-rodriguez-bleu-noir-gift-set-100ml-edp-10ml-edp-50ml-shower-gel",
+     "brand": "Narciso Rodriguez",
+     "name": "Bleu Noir Gift Set 100ml EDP + 10ml EDP + 50ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "bleu noir",
+     "signature": "1x100fragrance|1x10fragrance|1x50wash",
+     "shops": [
+      "p-eleven"
      ]
     }
    ]
@@ -15899,53 +15963,6 @@
      "signature": "1x100fragrance|1x10fragrance",
      "shops": [
       "paco-perfumerias-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "two different barcodes: 3614274093117, 3660732601493",
-    "a shop lists more than one: paco-perfumerias-uk"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3614274093117",
-     "brand": "Yves Saint Laurent",
-     "name": "La Nuit de L'Homme Eau de Toilette 100ml Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": "3614274093117",
-     "scent": "de homme l la nuit",
-     "signature": "1x100fragrance|1x50wash",
-     "shops": [
-      "paco-perfumerias-uk",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-ean-3660732601493",
-     "brand": "Yves Saint Laurent",
-     "name": "La Nuit de L'Homme Eau de Toilette 100ml Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": "3660732601493",
-     "scent": "de homme l la nuit",
-     "signature": "1x100fragrance|1x50wash",
-     "shops": [
-      "fragrance-click",
-      "paco-perfumerias-uk",
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-yves-saint-laurent-la-nuit-de-l-homme-gift-set-100ml-edt-50ml-shower-gel",
-     "brand": "Yves Saint Laurent",
-     "name": "La Nuit de L'Homme Gift Set 100ml EDT + 50ml Shower Gel",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "de homme l la nuit",
-     "signature": "1x100fragrance|1x50wash",
-     "shops": [
-      "mybeauty-boutique"
      ]
     }
    ]
@@ -17097,37 +17114,6 @@
      "signature": "1x100body|1x50fragrance",
      "shops": [
       "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.52 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8011003907106",
-     "brand": "Versace",
-     "name": "Eros Najim Gift Set 100ml Parfum + 10ml Parfum",
-     "concentration": "Parfum",
-     "ean": "8011003907106",
-     "scent": "eros najim",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-versace-eros-najim-parfum-100ml-fragrance-gift-set",
-     "brand": "Versace",
-     "name": "Eros Najim Parfum 100ml Fragrance Gift Set",
-     "concentration": "Parfum",
-     "ean": null,
-     "scent": "eros najim",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "john-lewis"
      ]
     }
    ]
