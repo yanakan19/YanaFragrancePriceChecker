@@ -1,7 +1,7 @@
 {
   "retailerId": "bujairami",
-  "updatedAt": "2026-12-10T15:25:17.027Z",
-  "seenAt": "2026-12-10T15:25:17.027Z",
+  "updatedAt": "2026-12-10T19:15:09.273Z",
+  "seenAt": "2026-12-10T19:15:09.273Z",
   "source": "live",
   "listings": [
     {
@@ -1522,7 +1522,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "A captivating floral-woody fragrance opening with spicy ginger, pink pepper, and dark berries. The heart blends fresh rose and rich jasmine, while warm woods, musk, and amber create a smooth, sensual finish. . Fragrance Notes . Top: Spicy Ginger, Pink Pepper, Dark Berries . Heart: Rose, Jasmine . Base: Warm Woods, Musk, Amber . Profile: Floral • Spicy • Woody • Musky • Amber .",
       "productType": "Perfume",

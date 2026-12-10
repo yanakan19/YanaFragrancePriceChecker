@@ -1,9 +1,31 @@
 {
   "retailerId": "rasasi-uk-store",
-  "updatedAt": "2026-12-10T15:23:46.989Z",
-  "seenAt": "2026-12-10T15:23:46.989Z",
+  "updatedAt": "2026-12-10T19:10:02.175Z",
+  "seenAt": "2026-12-10T19:10:02.175Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "hawas-viper",
+      "url": "https://www.rasasistore.co.uk/product/hawas-viper",
+      "rawTitle": "Hawas Viper EDP 100ml",
+      "rawBrand": "Rasasi",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/hawas-viper-1.jpg?v=1796732634",
+      "description": "Hawas Viper is the warm, spicy side of the Hawas family, wrapped in a gold textured bottle. Smoky tobacco and coffee meet cinnamon and a sweet raspberry edge for a rich evening scent.",
+      "priceGbp": 29.99,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "sitemap",
+      "rating": null,
+      "retailerId": "rasasi-uk-store",
+      "firstSeenAt": "2026-12-10T15:23:46.989Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "hawas-viper-gift-set",
       "url": "https://www.rasasistore.co.uk/product/hawas-viper-gift-set",
@@ -181,28 +203,6 @@
       "variantId": null
     },
     {
-      "retailerSku": "hawas-viper",
-      "url": "https://www.rasasistore.co.uk/product/hawas-viper",
-      "rawTitle": "Hawas Viper EDP 100ml",
-      "rawBrand": "Rasasi",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/hawas-viper-1.jpg?v=1796732634",
-      "description": "Hawas Viper is the warm, spicy side of the Hawas family, wrapped in a gold textured bottle. Smoky tobacco and coffee meet cinnamon and a sweet raspberry edge for a rich evening scent.",
-      "priceGbp": 29.99,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "sitemap",
-      "rating": null,
-      "retailerId": "rasasi-uk-store",
-      "firstSeenAt": "2026-12-10T15:23:46.989Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": true,
-      "variantId": null
-    },
-    {
       "retailerSku": "hawas-venom",
       "url": "https://www.rasasistore.co.uk/product/hawas-venom",
       "rawTitle": "Hawas Venom EDP 100ml",
@@ -289,7 +289,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.9,
-        "count": 294
+        "count": 295
       },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",

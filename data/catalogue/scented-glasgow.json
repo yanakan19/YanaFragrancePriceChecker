@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-12-10T15:23:42.109Z",
-  "seenAt": "2026-12-10T15:23:42.109Z",
+  "updatedAt": "2026-12-10T19:10:05.634Z",
+  "seenAt": "2026-12-10T19:10:05.634Z",
   "source": "live",
   "listings": [
     {
@@ -1601,7 +1601,7 @@
       "priceGbp": 50,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A floral bouquet inspired by the idealised memory of a 1980s face cream and cosmetics. Orris and rose de mai form the centre of this sentimental creation, bringing powdery softness, whilst neroli and tuberose impart freshness and natural complexity.. A previous version of ICONIC, designed specifically for skincare applications, was exhibited in Unveiling the Essence: A Journey into Perfumery Formulas at the Institute of Art and Olfaction in 2025. The formula has been modified to perform as perfume.. NOTES / SCENT IMPRESSIONS. Neroli, Violet. Orris, Rose de Mai, Tuberose. Sandalwood, Patchouli, Musk, Vanilla. FRAGRANCE GENRE / FAMILY. Powdery, Floral, Creamy.",
       "productType": "Perfume",
@@ -7328,7 +7328,7 @@
       "priceGbp": 89,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "New Make, Ylang-Ylang, Pear, Chamomile, Malt, Cognac, Jasmine, Rum Absolute. . Leather, Cocoa, Maple, Cedarwood, Whisky Lactone, Caramel, Labdanum, Guaiacwood, Coffee, Bourbon Vanilla Absolute, Oakwood Extract..",
       "productType": "Perfume",

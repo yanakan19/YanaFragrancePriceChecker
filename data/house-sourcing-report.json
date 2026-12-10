@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T15:26:49.023Z",
+  "checkedAt": "2026-12-10T19:18:18.269Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -57,18 +57,18 @@
       "houseId": "pairfum-london",
       "name": "Pairfum London",
       "origin": "https://www.pairfum.com",
-      "routeUsed": null,
-      "currency": "CNY",
-      "listings": 0,
+      "routeUsed": "sitemap-jsonld",
+      "currency": "GBP",
+      "listings": 485,
       "pricedInGbp": 0,
-      "withPhoto": 0,
-      "errors": [],
+      "withPhoto": 456,
+      "errors": [
+        "stopped early: exceeded this house's time budget"
+      ],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
         "single-brand seller (InovAir Ltd, trading as Pairfum London), so this is a house rather than a retailers.ts entry despite already being UK-based and GBP-priced — no other shop stocks this brand to compare against",
-        "delivery threshold conflicts across sources (£50 free-over in one, £120 in another) — read pairfum.com directly before quoting either figure anywhere",
-        "prices are in CNY, not GBP — needs a UK price source before these are comparable",
-        "no listings retrieved from the storefront on this run"
+        "delivery threshold conflicts across sources (£50 free-over in one, £120 in another) — read pairfum.com directly before quoting either figure anywhere"
       ]
     },
     {
@@ -260,13 +260,13 @@
       "houseId": "maison-alhambra",
       "name": "Maison Alhambra",
       "origin": "https://maisonalhambra.co",
-      "routeUsed": null,
+      "routeUsed": "sitemap-jsonld",
       "currency": null,
-      "listings": 0,
+      "listings": 57,
       "pricedInGbp": 0,
-      "withPhoto": 0,
+      "withPhoto": 57,
       "errors": [
-        "robots.txt unreachable at https://maisonalhambra.co and https://www.maisonalhambra.co — holding off rather than guessing we are welcome"
+        "storefront currency could not be established — no sterling price recorded"
       ],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -465,9 +465,9 @@
       "origin": "https://bdkparfums.com",
       "routeUsed": "shopify-products-json",
       "currency": "EUR",
-      "listings": 135,
+      "listings": 133,
       "pricedInGbp": 0,
-      "withPhoto": 135,
+      "withPhoto": 133,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
