@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-closet",
-  "updatedAt": "2026-12-10T11:39:24.154Z",
-  "seenAt": "2026-12-10T11:39:24.154Z",
+  "updatedAt": "2026-12-10T15:23:46.989Z",
+  "seenAt": "2026-12-10T15:23:46.989Z",
   "source": "live",
   "listings": [
     {
@@ -6178,7 +6178,7 @@
       "priceGbp": 105,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The gift set contains, a 50ml refillable Eau de parfum spray and a 10ml mini eau de parfum spray.. This a floral ambery fragrance that embraces the paradoxes of iconic ingredients to reveal new scented sensations. Reinventing freshness with the first Neroli bud extraction for Prada, to capture the flower’s fresh dimension. Reinventing sensuality with Ambrofix™, a bio-converted amber, revealing a vibrant warmth. Reinventing intensity through a new revolutionary musk molecule: the Serenolide™, for an intense yet subtle and comfortable trail noticeable right from the top.. Fragrance Notes. Top Notes: Calabrian Bergamot Heart, Tangerine Essence, Pear Accord. Heart Notes: Neroli Essence, Neroli Bud Essence, Tunisian Orange Flower Heart Absolute Blossom, Jasmine Sambac Absolute. Base Notes: Amber Accord, Madagascar Premium Bourbon Vanilla Infusion, White Musk Accord.",
       "productType": null,

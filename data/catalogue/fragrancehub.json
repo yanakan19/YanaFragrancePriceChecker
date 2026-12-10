@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-10T11:39:30.352Z",
-  "seenAt": "2026-12-10T11:39:30.352Z",
+  "updatedAt": "2026-12-10T15:23:42.109Z",
+  "seenAt": "2026-12-10T15:23:42.109Z",
   "source": "live",
   "listings": [
     {
@@ -7834,7 +7834,7 @@
       "priceGbp": 44.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Laathani is more than just a perfume it’s a statement of refinement and uniqueness. Its enduring trail of sophistication and intrigue makes it a must-have for those who appreciate the finer things in life. With Laathani, there is no alternative – it stands alone as a symbol of unparalleled elegance and enchantment.. Fragrance Notes:. Top Notes -Cinnamon, Cardamom & Bergamot Middle Notes - Saffron, Sandalwood, Cedar & Carnation Base Notes - Vanilla, Agarwood (Oud), Amber & Leather..",
       "productType": null,
@@ -9740,7 +9740,7 @@
       "rawBrand": "Arabiyat Prestige",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/Nyla-80ml-Perfume-Eau-De-Parfum-by-Arabiyat-Prestige.jpg?v=1751362116",
-      "priceGbp": 24.99,
+      "priceGbp": 19.99,
       "wasPriceGbp": 39.99,
       "promoEndsAt": null,
       "inStock": true,

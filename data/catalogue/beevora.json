@@ -1,7 +1,7 @@
 {
   "retailerId": "beevora",
-  "updatedAt": "2026-12-10T11:39:30.352Z",
-  "seenAt": "2026-12-10T11:39:30.352Z",
+  "updatedAt": "2026-12-10T15:23:42.109Z",
+  "seenAt": "2026-12-10T15:23:42.109Z",
   "source": "live",
   "listings": [
     {
@@ -41690,7 +41690,7 @@
       "priceGbp": 21.99,
       "wasPriceGbp": 29.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Step into the world of Paris Corner Minya Green Eau de Parfum , a luxurious gourmand Arabic fragrance that beautifully blends nutty, floral, and creamy notes into an irresistible scent. Designed for both men and women, this sophisticated yet playful perfume strikes the perfect balance between indulgence and elegance.. Fragrance Notes: . Top Notes: Pistachio, Almond. Heart Notes: Jasmine, Heliotrope, Cashmeran. Base Notes: Sandalwood, Vanilla, Salted Caramel.",
       "productType": "Perfume",
