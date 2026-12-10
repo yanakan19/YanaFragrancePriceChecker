@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-09T23:46:12.516Z",
-  "seenAt": "2026-12-09T23:46:12.516Z",
+  "updatedAt": "2026-12-10T03:44:23.041Z",
+  "seenAt": "2026-12-10T03:44:23.041Z",
   "source": "live",
   "listings": [
     {
@@ -38723,7 +38723,7 @@
       "priceGbp": 25.79,
       "wasPriceGbp": 34,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Coach For Men Eau de Toilette 40ml.",
       "productType": "Eau de Toilette",

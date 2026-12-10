@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-09T23:46:17.352Z",
-  "seenAt": "2026-12-09T23:46:17.352Z",
+  "updatedAt": "2026-12-10T03:44:48.869Z",
+  "seenAt": "2026-12-10T03:44:48.869Z",
   "source": "live",
   "listings": [
     {
@@ -28304,7 +28304,7 @@
       "priceGbp": 207.4,
       "wasPriceGbp": 244,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "THÉ NOIR 29 is an ode to the noble leaf and the craft that surrounds it. THÉ NOIR 29 combines depth and freshness, softness and strength through permanent oscillation between the light of bergamot, fig, and bay leaves and the depth of cedarwood, vetiver, and musk..",
       "productType": "Men's Fragrances",
