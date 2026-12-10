@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 404,
+ "folded": 406,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -714,7 +714,6 @@
      "scent": "be blossom delicious fresh",
      "signature": "2x30fragrance",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -2732,6 +2731,38 @@
    ]
   },
   {
+   "canonical": "set-ean-3346130025986",
+   "absorbed": [
+    "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3346130025986",
+     "brand": "Hermès",
+     "name": "Hermes Terre d'Hermes Men's Gift Set (100ml EDT + 40ml Shower Gel + 15ml EDT)",
+     "concentration": "Eau de Toilette",
+     "ean": "3346130025986",
+     "scent": "d hermes terre",
+     "signature": "1x100fragrance|1x15fragrance|1x40wash",
+     "shops": [
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set",
+     "brand": "Hermès",
+     "name": "Terre d’Hermès Eau de Toilette Fragrance Gift Set",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "d hermes terre",
+     "signature": "1x100fragrance|1x15fragrance|1x40wash",
+     "shops": [
+      "john-lewis"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3346130027942",
    "absorbed": [
     "set-hermes-barenia-pleine-fleur-gift-set-100ml-edp-spray-15ml-edp-spray-25g-perfumed-soap"
@@ -3713,6 +3744,7 @@
      "scent": "blanc legend mont",
      "signature": "1x100fragrance|1x100wash|1x7.5fragrance",
      "shops": [
+      "beaute-boulevard",
       "mybeauty-boutique"
      ]
     }
@@ -9305,6 +9337,38 @@
      "signature": "1x100fragrance|1x30fragrance",
      "shops": [
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-8011003899821",
+   "absorbed": [
+    "set-versace-yellow-diamond-gift-set-50ml-edt-50ml-shower-gel-50ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8011003899821",
+     "brand": "Versace",
+     "name": "Yellow Diamond Gift Set 50ml EDT + 50ml Shower Gel + 50ml Body Lotion",
+     "concentration": "Eau de Toilette",
+     "ean": "8011003899821",
+     "scent": "diamond yellow",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-versace-yellow-diamond-gift-set-50ml-edt-50ml-shower-gel-50ml-body-lotion",
+     "brand": "Versace",
+     "name": "Yellow Diamond Gift Set 50ml EDT + 50ml Shower Gel + 50ml Body Lotion",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "diamond yellow",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "beaute-boulevard"
      ]
     }
    ]
