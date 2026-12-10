@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-10T07:47:49.894Z",
-  "seenAt": "2026-12-10T07:47:49.894Z",
+  "updatedAt": "2026-12-10T11:39:30.352Z",
+  "seenAt": "2026-12-10T11:39:30.352Z",
   "source": "live",
   "listings": [
     {
@@ -2222,7 +2222,7 @@
       "priceGbp": 125,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "An atmospheric blend of aromatic Fir Balsam and earthy Gentian Absolute, warmed by Cashmere and Amber Woods and brightened with a touch of citrus ‘zing’ on top. Mellows to a dreamy, seductive spiciness. A great gift for all ages and genders..",
       "productType": "Fragrance",

@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-10T07:47:49.894Z",
-  "seenAt": "2026-12-10T07:47:49.894Z",
+  "updatedAt": "2026-12-10T11:39:30.352Z",
+  "seenAt": "2026-12-10T11:39:30.352Z",
   "source": "live",
   "listings": [
     {
@@ -2820,7 +2820,7 @@
       "priceGbp": 29.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Calvin Klein Euphoria Men Eau de Toilette is a woody fragrance created for customers who enjoy a modern and stylish scent. It opens with aromatic ginger and pepper, develops into a heart of sage, black basil, and cedar, and settles into a warm base of Brazilian redwood, amber, and suede. Suitable for daytime and evening wear, this fragrance feels confident and balanced.. Why customers choose it Well-suited for both day and evening occasions. A great option for daily wear or special events. Designed for customers who prefer woody and aromatic scents.",
       "productType": "Eau de Toilette",

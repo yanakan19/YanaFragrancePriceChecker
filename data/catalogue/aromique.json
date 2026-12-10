@@ -1,7 +1,7 @@
 {
   "retailerId": "aromique",
-  "updatedAt": "2026-12-10T07:47:30.311Z",
-  "seenAt": "2026-12-10T07:47:30.311Z",
+  "updatedAt": "2026-12-10T11:39:24.154Z",
+  "seenAt": "2026-12-10T11:39:24.154Z",
   "source": "live",
   "listings": [
     {
@@ -5393,7 +5393,7 @@
       "rawBrand": "Fragrance World",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1004/5508/8467/files/image-2025-12-16T110741.932.jpg?v=1781728769",
-      "priceGbp": 14.99,
+      "priceGbp": 17.99,
       "wasPriceGbp": 19.99,
       "promoEndsAt": null,
       "inStock": true,

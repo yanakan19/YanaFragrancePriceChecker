@@ -1,7 +1,7 @@
 {
   "retailerId": "armaf",
-  "updatedAt": "2026-12-10T07:47:30.311Z",
-  "seenAt": "2026-12-10T07:47:30.311Z",
+  "updatedAt": "2026-12-10T11:39:24.154Z",
+  "seenAt": "2026-12-10T11:39:24.154Z",
   "source": "live",
   "listings": [
     {
@@ -1279,7 +1279,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A clean and energizing fragrance that embodies refined freshness. Opening with Calabrian Bergamot, Citrus, the heart reveals Tunisian Orange Blossom, resting on a base of Amber, Patchouli.. Top Notes. Calabrian Bergamot. Citrus. . Middle Notes. Tunisian. Orange. Blossom. . Base Notes. Amber. Patchouli. . Seasons / Occasions. Daytime. Office. Casual. Spring. Summer. .",
       "productType": "Men",
