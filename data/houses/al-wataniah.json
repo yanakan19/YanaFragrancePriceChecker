@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-10T03:52:15.104Z",
-  "seenAt": "2026-12-10T03:52:15.104Z",
+  "updatedAt": "2026-12-10T07:55:19.944Z",
+  "seenAt": "2026-12-10T07:55:19.944Z",
   "source": "live",
   "listings": [
     {
@@ -2876,7 +2876,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Built around its woody aquatic character, Kenz Al Malik reveals a fresh, refined and warm signature designed to leave a lasting impression..",
       "productType": null,

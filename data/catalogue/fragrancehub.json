@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-10T03:44:48.869Z",
-  "seenAt": "2026-12-10T03:44:48.869Z",
+  "updatedAt": "2026-12-10T07:47:49.894Z",
+  "seenAt": "2026-12-10T07:47:49.894Z",
   "source": "live",
   "listings": [
     {
@@ -152,7 +152,7 @@
       "priceGbp": 29.99,
       "wasPriceGbp": 39.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Essence of Casablanca oil captures the spirit of a city steeped in beauty and heritage. Opening with luscious notes of ripe apples and grapes, it draws you into a world of richness and elegance. A heart of deep patchouli and precious iris root adds sophistication, while sensual musk, sweet balsams, and warm amber create a lasting, golden aura. Timeless and captivating, this fragrance is a journey of luxury and mystique.. Top Notes: Grapes and Apple Heart Notes: Patchouli, Orris Base Notes: Balsamic Notes, Vanilla, Amber and Musk.",
       "productType": null,

@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-10T03:44:48.869Z",
-  "seenAt": "2026-12-10T03:44:48.869Z",
+  "updatedAt": "2026-12-10T07:47:49.894Z",
+  "seenAt": "2026-12-10T07:47:49.894Z",
   "source": "live",
   "listings": [
     {
@@ -7742,7 +7742,7 @@
       "priceGbp": 32,
       "wasPriceGbp": 96,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The L Interdit ED Limitee 50ml by Givenchy reveals a bold reinterpretation of a modern classic, balancing white florals with deep, elegant undertones. Its limited-edition presentation adds a sense of exclusivity. Ideal for collectors and evening fragrance rituals..",
       "productType": "Women's Fragrances",

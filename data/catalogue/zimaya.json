@@ -1,7 +1,7 @@
 {
   "retailerId": "zimaya",
-  "updatedAt": "2026-12-10T03:44:23.041Z",
-  "seenAt": "2026-12-10T03:44:23.041Z",
+  "updatedAt": "2026-12-10T07:47:30.311Z",
+  "seenAt": "2026-12-10T07:47:30.311Z",
   "source": "live",
   "listings": [
     {
@@ -37,7 +37,7 @@
       "priceGbp": 35,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Kibria Glory is a graceful and modern fragrance that celebrates femininity with effortless charm. Soft yet captivating, it blends luminous elegance with a warm, sensual finish, creating a scent that feels both sophisticated and inviting. Perfect for everyday wear or special occasions, it leaves a lasting impression of confidence and refinement. TOP NOTES Blackcurrant – Pear Blossom – Musk MID NOTES Peony – Orange Blossom BASE NOTES Vanilla – Amberwood .",
       "productType": "Perfume",
@@ -129,7 +129,7 @@
       "priceGbp": 35,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Ode to Rose Royale is bright, elegant, and gently feminine. It opens with a soft fruity freshness that feels light and uplifting, setting a graceful tone. As it develops, a smooth floral character comes through, adding a touch of softness and charm without being too strong. The scent settles into a warm, slightly creamy base that feels comforting and balanced. Clean, modern, and easy to wear, this fragrance is perfect for everyday elegance. TOP NOTES Orange – Peach – Pear MID NOTES Peony – Musk – Violet BASE NOTES Vanilla – Amber – Vetiver .",
       "productType": "Perfume",
@@ -566,7 +566,7 @@
       "priceGbp": 23,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "A soft yet captivating musky creation that wraps the skin in elegance. Opening with delicate white florals and airy musk, it unfolds into warm saffron and golden amber, settling into a smooth, powdery base. A refined unisex perfume oil blend perfect for everyday wear. . TOP NOTE Musk - White Floral MID NOTE Saffron - Amber BASE NOTE Powdery - Musk .",
       "productType": "Perfume",
