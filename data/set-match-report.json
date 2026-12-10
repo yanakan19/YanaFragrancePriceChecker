@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 406,
+ "folded": 405,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -2693,38 +2693,6 @@
      "signature": "1x40wash|1x50fragrance",
      "shops": [
       "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3346130025986",
-   "absorbed": [
-    "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3346130025986",
-     "brand": "Hermès",
-     "name": "Hermes Terre d'Hermes Men's Gift Set (100ml EDT + 40ml Shower Gel + 15ml EDT)",
-     "concentration": "Eau de Toilette",
-     "ean": "3346130025986",
-     "scent": "d hermes terre",
-     "signature": "1x100fragrance|1x15fragrance|1x40wash",
-     "shops": [
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set",
-     "brand": "Hermès",
-     "name": "Terre d’Hermès Eau de Toilette Fragrance Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "d hermes terre",
-     "signature": "1x100fragrance|1x15fragrance|1x40wash",
-     "shops": [
-      "john-lewis"
      ]
     }
    ]
@@ -12694,6 +12662,7 @@
   },
   {
    "reasons": [
+    "two different barcodes: 783320407277, 783320423444",
     "price spread 1.68 is over 1.5"
    ],
    "members": [
@@ -12708,6 +12677,18 @@
      "shops": [
       "mybeauty-boutique",
       "p-eleven"
+     ]
+    },
+    {
+     "id": "set-ean-0783320423444",
+     "brand": "Bvlgari",
+     "name": "Man Wood Essence Eau de Parfum Men's Aftershave Gift Set (100ml EDP + 15ml EDP)",
+     "concentration": "Eau de Parfum",
+     "ean": "0783320423444",
+     "scent": "essence man wood",
+     "signature": "1x100fragrance|1x15fragrance",
+     "shops": [
+      "perfume-direct"
      ]
     },
     {
@@ -15144,38 +15125,6 @@
   },
   {
    "reasons": [
-    "two different barcodes: 3349668656578, 3349668672813"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668656578",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Olympea Eau De Parfum Gift Set 50ml",
-     "concentration": "Eau de Parfum",
-     "ean": "3349668656578",
-     "scent": "olympea paco rabanne",
-     "signature": "1x100body|1x10fragrance|1x50fragrance",
-     "shops": [
-      "justmylook",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-ean-3349668672813",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Olympea Gift Set 50ml EDP + 100ml Body Lotion + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "3349668672813",
-     "scent": "olympea paco rabanne",
-     "signature": "1x100body|1x10fragrance|1x50fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "two different barcodes: 3349668656615, 3349668672479"
    ],
    "members": [
@@ -15233,6 +15182,38 @@
      "signature": "1x5fragrance|1x5fragrance|1x5fragrance|1x5fragrance",
      "shops": [
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.50 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668672813",
+     "brand": "Rabanne",
+     "name": "Olympéa Eau De Parfum 50ml & Travel Spray 10ml & Body Lotion 100ml Gift Set",
+     "concentration": "Eau de Parfum",
+     "ean": "3349668672813",
+     "scent": "olympea",
+     "signature": "1x100body|1x10travel|1x50fragrance",
+     "shops": [
+      "beautybase",
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-rabanne-olympea-eau-de-parfum-fragrance-gift-set",
+     "brand": "Rabanne",
+     "name": "Olympéa Eau de Parfum Fragrance Gift Set",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "olympea",
+     "signature": "1x100body|1x10travel|1x50fragrance",
+     "shops": [
+      "john-lewis"
      ]
     }
    ]
