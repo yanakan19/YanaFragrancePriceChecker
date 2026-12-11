@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-10T19:10:05.634Z",
-  "seenAt": "2026-12-10T19:10:05.634Z",
+  "updatedAt": "2026-12-10T23:17:46.738Z",
+  "seenAt": "2026-12-10T23:17:46.738Z",
   "source": "live",
   "listings": [
     {
@@ -16196,7 +16196,7 @@
       "priceGbp": 22.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: . Let imaginations take flight with the LEGO Technic 42198 Bush Plane. This detailed build features a spinning propeller, adjustable wings and a visible piston engine for realistic movement. Designed to introduce young builders to engineering concepts, it offers an engaging and rewarding experience. With its bold design and interactive features, it’s perfect for play and display, delivering hands-on fun for aviation fans. . . Age: . 8+ . . Pieces: . 333 . . Dimensions: . 14cm x 25cm x 29cm .",
       "productType": "LEGO",
@@ -44306,7 +44306,7 @@
       "priceGbp": 9.99,
       "wasPriceGbp": 16,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About the Product: The Gillette ProGlide Razor 2Up features five precision blades designed for an ultra-smooth, close shave. With FlexBall technology, it adapts to the contours of your face, providing optimal contact even in tricky areas. The lubricating strip helps reduce irritation for a comfortable experience, while the ergonomic handle ensures precise control. Ideal for sensitive skin, the ProGlide Razor delivers a consistently smooth, effortless shave, leaving your skin feeling fresh and irritation-free..",
       "productType": "Skin Care",
@@ -67137,7 +67137,7 @@
       "priceGbp": 44.99,
       "wasPriceGbp": 72,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Discover the enchanting allure of Estee Lauder Spellbound Eau de Parfum Spray, a bottle of captivating fragrance. This timeless scent weaves together rich floral, spicy, and amber notes, creating a mesmerizing and sensual aroma. Perfect for evening wear, Spellbound EDP spray envelops you in an aura of mystery and sophistication. Indulge in the luxurious essence of Spellbound, and let its magic leave a lasting impression.. Fragrance Type: Warm Spicy, Floral. Fragrance Notes: - Top notes: Apricot, Rose, Lily-of-the-Valley - Middle notes: Carnation, Cardamom, Orange Blossom - Base notes: Sandalwood, Vanilla, Amber. Launched: 2014.",
       "productType": "Women's Perfume",

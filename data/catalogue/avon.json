@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-10T19:10:02.175Z",
-  "seenAt": "2026-12-10T19:10:02.175Z",
+  "updatedAt": "2026-12-10T23:17:29.358Z",
+  "seenAt": "2026-12-10T23:17:29.358Z",
   "source": "live",
   "listings": [
     {
@@ -39574,7 +39574,7 @@
       "priceGbp": 14,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About me: Express yourself your way, day or night with the floral, musk and woody fragrance of Little Black Dress Lace Eau de Parfum. Match your confidence with a radiant burst of bright citrus, beautiful jasmine and sensual amber. Product specification: • Top note: citrus. • Middle note: jasmine. • Base note: amber. • 50ml. How to wear me: Spritz the floral, musk and woody perfume onto your pulse points to make you feel radiant and confident. For a longer-lasting scent experience, pair with the matching scented body lotion.",
       "productType": "FRAGRANCE",

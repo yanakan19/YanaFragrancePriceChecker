@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-10T19:10:05.634Z",
-  "seenAt": "2026-12-10T19:10:05.634Z",
+  "updatedAt": "2026-12-10T23:17:46.738Z",
+  "seenAt": "2026-12-10T23:17:46.738Z",
   "source": "live",
   "listings": [
     {
@@ -290,7 +290,7 @@
       "priceGbp": 180,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Gold Immortals Eau de Parfum from Maison Ex Nihilo captures the spirit of contemporary luxury. This sophisticated unisex fragrance offers an elegant expression of individuality..",
       "productType": "Unisex Fragrance",
@@ -7282,7 +7282,7 @@
       "priceGbp": 108,
       "wasPriceGbp": 135,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover the distinctive character of Tom Ford Ombré Leather Reserve Eau De Parfum. Sophisticated and expressive, this luxurious fragrance offers a refined interpretation of the Ombré Leather collection for a memorable addition to a fragrance wardrobe..",
       "productType": "Men's Fragrances",

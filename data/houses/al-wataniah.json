@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-10T19:18:13.460Z",
-  "seenAt": "2026-12-10T19:18:13.460Z",
+  "updatedAt": "2026-12-10T23:25:09.325Z",
+  "seenAt": "2026-12-10T23:25:09.325Z",
   "source": "live",
   "listings": [
     {
@@ -2363,7 +2363,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Al Daiem by Al Wataniah is a bold, long-lasting oriental fragrance designed for those who appreciate intensity, warmth, and a striking presence..",
       "productType": null,
