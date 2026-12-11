@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-11T15:26:36.479Z",
-  "seenAt": "2026-12-11T15:26:36.479Z",
+  "updatedAt": "2026-12-11T19:17:27.968Z",
+  "seenAt": "2026-12-11T19:17:27.968Z",
   "source": "live",
   "listings": [
     {
@@ -3326,7 +3326,7 @@
       "priceGbp": 48,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Indulge in Jo's \"Shot of\" concept: a luxurious Mango Thai Lime Body Lotion that captures the essence of her Thai holiday, blending succulent mango with zesty lime, enriched with nourishing cocoa butter and vitamin E for silky-smooth skin. Immerse yourself in this tropical delight.",
       "productType": null,

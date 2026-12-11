@@ -1,7 +1,7 @@
 {
   "retailerId": "mykonos",
-  "updatedAt": "2026-12-11T15:25:03.668Z",
-  "seenAt": "2026-12-11T15:25:03.668Z",
+  "updatedAt": "2026-12-11T19:14:13.321Z",
+  "seenAt": "2026-12-11T19:14:13.321Z",
   "source": "live",
   "listings": [
     {
@@ -71,9 +71,10 @@
       "description": "Constantine Extrait de Parfum 50ml. . THE SUMMER KING . Constantine opens with the refined warmth of cardamom, the crisp green character of violet leaf, and the luminous freshness of pineapple and mandarin orange. . At its heart, lily of the valley, jasmine, lavender, and artemisia create a clean aromatic character—polished, composed, and effortlessly luxurious. . Amberwood, moss, and white musk form a smooth, commanding foundation that remains refined on the skin. . Fresh without feeling casual. Powerful without becoming loud. . Constantine is modern nobility in its freest form. . Rule the season. . . Top Notes: Cardamom, Violet Leaf, Pineapple, Mandarin Orange . Middle Notes: Lily of the Valley, Jasmine, Lavender, Artemisia . Base Notes: Amberwood, Moss, White Musk . . No. BPOM: NA18260606287 .",
       "productType": null,
       "nativePrice": {
-        "amount": 449000,
+        "amount": 213000,
         "currency": "IDR"
       },
+      "nativeWasPrice": 449000,
       "retailerId": "mykonos",
       "firstSeenAt": "2026-08-05T11:11:16.884Z",
       "status": "active",
@@ -137,7 +138,7 @@
     {
       "retailerSku": "UNTAMED-100ML",
       "url": "https://officialmykonos.com/products/mykonos-untamed-extrait-de-parfum-100ml",
-      "rawTitle": "Mykonos - Untamed Extrait de Parfum 50ml & 100ml Nautilus 100ml",
+      "rawTitle": "Mykonos - Untamed Extrait de Parfum 50ml & 100ml Untamed 100ml",
       "rawBrand": "MYKONOS",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/untamed_50ml_sku_1_1.jpg?v=1796731457",
@@ -163,7 +164,7 @@
     {
       "retailerSku": "UNTAMED-50ML",
       "url": "https://officialmykonos.com/products/mykonos-untamed-extrait-de-parfum-100ml",
-      "rawTitle": "Mykonos - Untamed Extrait de Parfum 50ml & 100ml Nautilus 50ml",
+      "rawTitle": "Mykonos - Untamed Extrait de Parfum 50ml & 100ml Untamed 50ml",
       "rawBrand": "MYKONOS",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/untamed_50ml_sku_1_1.jpg?v=1796731457",
@@ -175,9 +176,10 @@
       "description": "UNTAMED Extrait de Parfum 50ml & 100ml . . Freshness with a silver edge. Untamed brings together two modern masterpieces and transforms them into something entirely new. Sparkling aldehydes, smooth musks, and velvety woods create a fragrance that feels impossibly clean, effortlessly luxurious, and endlessly addictive. Velvety. Creamy. Addictive. Luminous. . . Top Notes : Blackcurrant, Bergamot, Lemon, Aldehydes, Crisp Linen Accord . Middle Notes: Praline, Musk, Jasmine, Violet, Coconut Soap Accord . Base Notes: Black Amber, Cedarwood, Vetiver, Musk, Vanilla, Cashmeran . . No. BPOM: NA18260605532 .",
       "productType": null,
       "nativePrice": {
-        "amount": 449000,
+        "amount": 241000,
         "currency": "IDR"
       },
+      "nativeWasPrice": 449000,
       "retailerId": "mykonos",
       "firstSeenAt": "2026-12-08T12:43:33.606Z",
       "status": "active",
@@ -227,9 +229,10 @@
       "description": "NAUTILUS Extrait de Parfum 50ml & 100ml . . Nautilus is an oceanic summer freshness dressed in blue and gold. It is a luminous blend of juicy pear, bright bergamot, fresh ginger, and mandarin, softened by orange blossom and jasmine, then anchored by amber, musk, vanilla, guaiac wood, and ambroxan. Fresh on the surface, powerful in the depths. The scent of freedom beneath the sun. . . Top Notes: Pear, Bergamot, Ginger, Mandarin Orange . Middle Notes: Pear, Orange Blossom, Jasmine . Base Notes: Amber, Musk, Vanilla, Guaiac Wood, Ambroxan . . No. BPOM: NA18260606538 .",
       "productType": null,
       "nativePrice": {
-        "amount": 449000,
+        "amount": 241000,
         "currency": "IDR"
       },
+      "nativeWasPrice": 449000,
       "retailerId": "mykonos",
       "firstSeenAt": "2026-12-08T12:43:33.606Z",
       "status": "active",
@@ -669,9 +672,10 @@
       "description": "Mykonos - Sorrneto Extrait de Parfum 50ml & 100ml Where time moves slower, and style is inherited. Sorrento captures the ease of Mediterranean luxury. Bright citrus of grapefruit and bergamot greets you like morning light on limestone walls, softened by the natural poise of jasmine and magnolia. Beneath, a subtle blend of ginger, herbs, and powdery notes unfolds with understated confidence. As it settles, clean musk, deep cedar, and warm amber rest on the grounding touch of orris root and patchouli. It’s not about standing out, it’s about belonging to a world where taste is instinctive, and elegance speaks softly. Top Notes: Fizzy Grapefruit, Bergamot, Mandarin Orange, Magnolia, Ginger Middle Notes: Fizzy Grapefruit, Neroli, Ginger, Powdery Notes, Water Notes Base Notes : Fizzy Grapefruit, Amber, Musk, Cedar, Patchouli, Orris Root No BPOM : NA18250606280 .",
       "productType": null,
       "nativePrice": {
-        "amount": 799000,
+        "amount": 297000,
         "currency": "IDR"
       },
+      "nativeWasPrice": 799000,
       "retailerId": "mykonos",
       "firstSeenAt": "2026-08-05T11:11:16.884Z",
       "status": "active",
@@ -1336,7 +1340,7 @@
       "rawTitle": "Mykonos - Royal Ispahan Extrait de Parfum 50ml & 100ml Royal Ispahan 50ml",
       "rawBrand": "Mykonos",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/royal_ispahan_100ml_sku_1.jpg?v=1778043195",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/royalispahan50mlsku-2.jpg?v=1788493327",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
@@ -1345,9 +1349,10 @@
       "description": "Mykonos - Royal Ispahan Extrait de Parfum 50ml & 100ml . . Whisked from a fairytale daydream, where rose and raspberry are dusted with magic. . A scent spun with softness — fluffy, dreamy, and effortlessly refined. . . The opening shimmers with the playful brightness of bergamot, wrapped in the tart sweetness of raspberry and the lush juiciness of lychee. Cotton flower brings a fluffy, airy softness — as if the scent is drifting through a dreamy cloud. . . At its heart, violet petals bloom beside creamy rose milk, unfolding with elegance and quiet charm. Soft woods anchor the florals, creating a gentle, silken depth. As it settles, warm vanilla melts into guaiac wood and golden amber, leaving behind a soft- comforting warmth that wraps like velvet. . . Top Notes: Bergamot, Raspberry, Lychee, Cotton Flower . Middle Notes: Violet, Rose Milk, Soft Wood . Base Notes: Vanilla, Guaiac Wood, Amber . . No. BPOM: NA18250604162 .",
       "productType": null,
       "nativePrice": {
-        "amount": 449000,
+        "amount": 185000,
         "currency": "IDR"
       },
+      "nativeWasPrice": 449000,
       "retailerId": "mykonos",
       "firstSeenAt": "2026-08-05T11:11:16.884Z",
       "status": "active",
@@ -1362,7 +1367,7 @@
       "rawTitle": "Mykonos - Royal Ispahan Extrait de Parfum 50ml & 100ml Royal Ispahan 100ml",
       "rawBrand": "Mykonos",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/royal_ispahan_100ml_sku_1.jpg?v=1778043195",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/royalispahan50mlsku-2.jpg?v=1788493327",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
@@ -1700,7 +1705,7 @@
       "rawTitle": "Mykonos - Monaco Royale Extrait de Parfum 50ml & 100ml Monaco Royale 50Ml",
       "rawBrand": "MYKONOS",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/monaco_royale_100ml_sku_6df6437d-47fe-4d1f-be38-9dd6e20d4c68.jpg?v=1791442837",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/monaco_royale_100ml_sku_2.jpg?v=1791442836",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
@@ -1726,7 +1731,7 @@
       "rawTitle": "Mykonos - Monaco Royale Extrait de Parfum 50ml & 100ml Monaco Royale 100ml",
       "rawBrand": "MYKONOS",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/monaco_royale_100ml_sku_6df6437d-47fe-4d1f-be38-9dd6e20d4c68.jpg?v=1791442837",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/monaco_royale_100ml_sku_2.jpg?v=1791442836",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
@@ -1735,9 +1740,10 @@
       "description": "Mykonos - Monaco Royale Extrait de Parfum 50ml & 100ml Monaco Royale is a fragrance of contrasts—fresh and breezy yet deep and sensual. It opens with fresh and crisp notes of melon, pear, and green accords, evoking the breezy elegance of the French Riviera. The heart reveals warm cedarwood, adding depth and refinement. It dries down to a luxurious blend of caramel, musk, and moss, exuding sophistication of a romantic night in Monaco. A perfect balance of radiant freshness and sensual allure. Top Notes: Pear, Melon, Green Notes Middle Notes: Soft Wood, Cedarwood Base Notes: Moss, Caramel, Musk No. BPOM: NA18240609900, NA18240609900 .",
       "productType": null,
       "nativePrice": {
-        "amount": 799000,
+        "amount": 316000,
         "currency": "IDR"
       },
+      "nativeWasPrice": 799000,
       "retailerId": "mykonos",
       "firstSeenAt": "2026-08-05T11:11:16.884Z",
       "status": "active",
@@ -1752,7 +1758,7 @@
       "rawTitle": "Mykonos - Inception Extrait de Parfum 50ml & 100ml Inception 50ml",
       "rawBrand": "MYKONOS",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/inception_100ml_sku.jpg?v=1778043194",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/inception_50ml_sku_1.jpg?v=1778043194",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
@@ -1761,9 +1767,10 @@
       "description": "Inception Extrait de Parfum 50ml & 100ml The fragrance begins with the sharp clarity of Bergamot, Ginger, and bright citrus notes, instantly awakening the senses. . A warm fusion of Neroli, Cinnamon, Black Tea, and Biga Flower forms the heart, blending spice, florals, and tea into a modern aromatic core. . In the dry down, Guaiac, Musk, Cedarwood, and Lorenox™ create a deep, woody finish that feels grounded, smooth, and confidently refined. . Top Notes : Bergamot, Ginger, Orange, Lemon Middle Notes : Neroli, Cinnamon, Black Tea, Biga Flower Base Notes : Guaiac, Musk, Cedarwood, LorenoxTM No BPOM : NA18250611824 .",
       "productType": null,
       "nativePrice": {
-        "amount": 449000,
+        "amount": 213000,
         "currency": "IDR"
       },
+      "nativeWasPrice": 449000,
       "retailerId": "mykonos",
       "firstSeenAt": "2026-08-05T11:11:16.884Z",
       "status": "active",
@@ -1778,7 +1785,7 @@
       "rawTitle": "Mykonos - Inception Extrait de Parfum 50ml & 100ml Inception 100ml",
       "rawBrand": "MYKONOS",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/inception_100ml_sku.jpg?v=1778043194",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/inception_50ml_sku_1.jpg?v=1778043194",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
