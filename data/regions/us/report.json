@@ -1,26 +1,26 @@
 {
   "region": "US",
   "currency": "USD",
-  "builtAt": "2026-12-09T23:46:01.439Z",
+  "builtAt": "2026-12-11T01:43:52.538Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /us/ pages are built from these files at deploy time.",
   "shopsWired": 29,
   "shopsEnabled": 26,
   "shopsPriced": 25,
-  "crawlMinutes": 57.09,
-  "harvestRanAt": "2026-12-09T22:48:55.173Z",
-  "listingsPriced": 108280,
-  "listingsKept": 61245,
+  "crawlMinutes": 57.04,
+  "harvestRanAt": "2026-12-11T00:46:49.323Z",
+  "listingsPriced": 108175,
+  "listingsKept": 61150,
   "staleAfterDays": 7,
-  "products": 40332,
-  "productsWithTwoOrMoreShops": 10744,
-  "shareWithTwoOrMoreShops": 0.266,
-  "productsWithTwoOrMoreIndependentShops": 7750,
+  "products": 40324,
+  "productsWithTwoOrMoreShops": 10747,
+  "shareWithTwoOrMoreShops": 0.267,
+  "productsWithTwoOrMoreIndependentShops": 7753,
   "shareWithTwoOrMoreIndependentShops": 0.192,
-  "productsWithThreeOrMoreShops": 6213,
+  "productsWithThreeOrMoreShops": 6215,
   "medianPriceGap": 0.429,
   "listingBarcodeShare": 0.127,
-  "productsMatchingUkByBarcode": 2676,
+  "productsMatchingUkByBarcode": 2678,
   "shops": [
     {
       "id": "aedes",
@@ -30,11 +30,11 @@
     {
       "id": "beauty-encounter",
       "products": 5120,
-      "shared": 2144
+      "shared": 2143
     },
     {
       "id": "beautyhabit",
-      "products": 844,
+      "products": 842,
       "shared": 257
     },
     {
@@ -69,12 +69,12 @@
     },
     {
       "id": "la-belle-perfumes",
-      "products": 4910,
-      "shared": 2506
+      "products": 4912,
+      "shared": 2508
     },
     {
       "id": "luckyscent",
-      "products": 3704,
+      "products": 3702,
       "shared": 757
     },
     {
@@ -90,7 +90,7 @@
     {
       "id": "ministry-of-scent",
       "products": 1647,
-      "shared": 626
+      "shared": 628
     },
     {
       "id": "parfums-raffy",
@@ -104,13 +104,13 @@
     },
     {
       "id": "perfumes-america",
-      "products": 5576,
-      "shared": 3857
+      "products": 5579,
+      "shared": 3861
     },
     {
       "id": "perfumes4all",
-      "products": 15573,
-      "shared": 4739
+      "products": 15566,
+      "shared": 4736
     },
     {
       "id": "sol-de-janeiro",
@@ -119,18 +119,18 @@
     },
     {
       "id": "the-perfume-spot",
-      "products": 818,
+      "products": 816,
       "shared": 727
     },
     {
       "id": "triple-traders",
-      "products": 4694,
-      "shared": 1315
+      "products": 4697,
+      "shared": 1317
     },
     {
       "id": "twisted-lily",
-      "products": 137,
-      "shared": 74
+      "products": 139,
+      "shared": 76
     },
     {
       "id": "ulta",
@@ -138,13 +138,13 @@
       "shared": 573
     }
   ],
-  "productsShown": 40221,
-  "productsWithUkPhoto": 6878,
+  "productsShown": 40213,
+  "productsWithUkPhoto": 6882,
   "productsWithUkPhotoByBarcode": 2004,
-  "productsWithUkPhotoByName": 4874,
-  "listingsWithReference": 37207,
-  "offersWithCorroboratedReference": 15345,
-  "deals": 2681,
+  "productsWithUkPhotoByName": 4878,
+  "listingsWithReference": 37223,
+  "offersWithCorroboratedReference": 15350,
+  "deals": 2701,
   "shareWithUkPhoto": 0.171,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
