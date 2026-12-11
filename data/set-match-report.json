@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 413,
+ "folded": 411,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -2790,38 +2790,6 @@
      "signature": "1x40wash|1x50fragrance",
      "shops": [
       "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3346130025986",
-   "absorbed": [
-    "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3346130025986",
-     "brand": "Hermès",
-     "name": "Hermes Terre d'Hermes Men's Gift Set (100ml EDT + 40ml Shower Gel + 15ml EDT)",
-     "concentration": "Eau de Toilette",
-     "ean": "3346130025986",
-     "scent": "d hermes terre",
-     "signature": "1x100fragrance|1x15fragrance|1x40wash",
-     "shops": [
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set",
-     "brand": "Hermès",
-     "name": "Terre d’Hermès Eau de Toilette Fragrance Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "d hermes terre",
-     "signature": "1x100fragrance|1x15fragrance|1x40wash",
-     "shops": [
-      "john-lewis"
      ]
     }
    ]
@@ -10457,39 +10425,6 @@
    ]
   },
   {
-   "canonical": "set-ean-8410225599418",
-   "absorbed": [
-    "set-jean-paul-gaultier-le-male-elixir-parfum-gift-set-le-male-elixir-parfum-125ml-shower-gel-75ml-travel-size-10ml"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8410225599418",
-     "brand": "Jean Paul Gaultier",
-     "name": "Le Male Elixir Parfum Gift Set - Le Male Elixir Parfum 125ml + Shower Gel 75ml + Travel Size 10ml",
-     "concentration": "Parfum",
-     "ean": "8410225599418",
-     "scent": "elixir le male",
-     "signature": "1x10travel|1x125fragrance|1x75wash",
-     "shops": [
-      "perfume-click",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-jean-paul-gaultier-le-male-elixir-parfum-gift-set-le-male-elixir-parfum-125ml-shower-gel-75ml-travel-size-10ml",
-     "brand": "Jean Paul Gaultier",
-     "name": "Le Male Elixir Parfum Gift Set - Le Male Elixir Parfum 125ml + Shower Gel 75ml + Travel Size 10ml",
-     "concentration": "Parfum",
-     "ean": null,
-     "scent": "elixir le male",
-     "signature": "1x10travel|1x125fragrance|1x75wash",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-8410225601203",
    "absorbed": [
     "set-jean-paul-gaultier-classique-gift-set-50ml-edt-75ml-body-lotion-christmas-edition"
@@ -14873,38 +14808,6 @@
   },
   {
    "reasons": [
-    "two different barcodes: 3349668608096, 3349668656608"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668608096",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Invictus Eau De Toilette 100ml Spray + 150ml Deo + 10ml Set",
-     "concentration": "Eau de Toilette",
-     "ean": "3349668608096",
-     "scent": "invictus paco rabanne",
-     "signature": "1x100fragrance|1x10?|1x150deo",
-     "shops": [
-      "paco-perfumerias-uk"
-     ]
-    },
-    {
-     "id": "set-ean-3349668656608",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Invictus 100ml Eau De Toilette + 150ml Deo + 10ml Set",
-     "concentration": "Eau de Toilette",
-     "ean": "3349668656608",
-     "scent": "invictus paco rabanne",
-     "signature": "1x100fragrance|1x10?|1x150deo",
-     "shops": [
-      "fragrance-click",
-      "justmylook"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "two different barcodes: 3349668608416, 3349668628278",
     "a shop lists more than one: perfume-direct"
    ],
@@ -17097,38 +17000,6 @@
   },
   {
    "reasons": [
-    "two different barcodes: 66667150, 66667151",
-    "a shop lists more than one: parfumdreams-uk"
-   ],
-   "members": [
-    {
-     "id": "set-ean-66667150",
-     "brand": "Giorgio Armani",
-     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
-     "concentration": "Eau de Parfum",
-     "ean": "66667150",
-     "scent": "1 armani emporio stk you",
-     "signature": "1x30fragrance|2x50fragrance",
-     "shops": [
-      "parfumdreams-uk"
-     ]
-    },
-    {
-     "id": "set-ean-66667151",
-     "brand": "Giorgio Armani",
-     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
-     "concentration": "Eau de Parfum",
-     "ean": "66667151",
-     "scent": "1 armani emporio stk you",
-     "signature": "1x30fragrance|2x50fragrance",
-     "shops": [
-      "parfumdreams-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "price spread 2.12 is over 1.5"
    ],
    "members": [
@@ -17263,6 +17134,39 @@
      "shops": [
       "fragrance-click",
       "paco-perfumerias-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "strengths differ: Eau de Parfum, Parfum"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8410225599418",
+     "brand": "Jean Paul Gaultier",
+     "name": "Le Male Elixir Eau de Parfum 125ml Spray Set",
+     "concentration": "Eau de Parfum",
+     "ean": "8410225599418",
+     "scent": "elixir le male",
+     "signature": "1x10travel|1x125fragrance|1x75wash",
+     "shops": [
+      "paco-perfumerias-uk",
+      "perfume-click",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-jean-paul-gaultier-le-male-elixir-parfum-gift-set-le-male-elixir-parfum-125ml-shower-gel-75ml-travel-size-10ml",
+     "brand": "Jean Paul Gaultier",
+     "name": "Le Male Elixir Parfum Gift Set - Le Male Elixir Parfum 125ml + Shower Gel 75ml + Travel Size 10ml",
+     "concentration": "Parfum",
+     "ean": null,
+     "scent": "elixir le male",
+     "signature": "1x10travel|1x125fragrance|1x75wash",
+     "shops": [
+      "p-eleven"
      ]
     }
    ]
