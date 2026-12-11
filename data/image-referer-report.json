@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T18:42:25.801Z",
+  "checkedAt": "2026-12-11T20:03:15.903Z",
   "note": "referrerpolicy=\"no-referrer\" is set on every product <img> in demo/photo.ts, so \"blocksNoReferer\" is the finding that predicts a broken tile for a real reader today; \"blocks-pricesniffs-referer\" currently has no effect on what readers see.",
   "sampledUrls": 763,
   "perRetailer": [
@@ -776,7 +776,7 @@
       "retailer": "logo:brand:laura biagiotti",
       "sampled": 1,
       "counts": {
-        "blocks-both": 1
+        "ok": 1
       },
       "blocksNoReferer": 0
     },
@@ -2353,7 +2353,7 @@
     },
     {
       "retailer": "beaute-boulevard",
-      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/Parfumsamples_Noten_Paco_Rabanne_Pure_XS_For_Her_Eau_de_Parfum_2.webp?v=1778627272",
+      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/Xerjoff.webp?v=1788602261",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2369,23 +2369,7 @@
     },
     {
       "retailer": "beaute-boulevard",
-      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/img_15454953242956.jpg?v=1795112183",
-      "verdict": "ok",
-      "reason": "served the image regardless of referer",
-      "withReferer": {
-        "status": 200,
-        "contentType": "image/webp",
-        "error": null
-      },
-      "withoutReferer": {
-        "status": 200,
-        "contentType": "image/webp",
-        "error": null
-      }
-    },
-    {
-      "retailer": "beaute-boulevard",
-      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/98082.jpg?v=1756986269",
+      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/thierry-mugler-angel-for-women-edp-100mleee.jpg?v=1756991414",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2401,7 +2385,7 @@
     },
     {
       "retailer": "beaute-boulevard",
-      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/14909649617228_padded.jpg?v=1790607063",
+      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/14909677666636image.jpg?v=1756993123",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2417,7 +2401,7 @@
     },
     {
       "retailer": "beaute-boulevard",
-      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/ADI-459147_1200x1200_a888fe0c-fb6b-42f3-8502-4b1c96a46a2e.jpg?v=1789955200",
+      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/img_15471699460428.jpg?v=1781710495",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2433,7 +2417,7 @@
     },
     {
       "retailer": "beaute-boulevard",
-      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/La-Viola-Paradise-4.jpg?v=1789513718",
+      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/1252872047-1.jpg?v=1784119996",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2449,7 +2433,7 @@
     },
     {
       "retailer": "beaute-boulevard",
-      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/1487613081-1.jpg?v=1791222096",
+      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/Passion_Scent-4.jpg?v=1789513716",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2465,7 +2449,7 @@
     },
     {
       "retailer": "beaute-boulevard",
-      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/41D7am5maTL.jpg?v=1789002136",
+      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/1487613028-1.jpg?v=1791222096",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2481,7 +2465,7 @@
     },
     {
       "retailer": "beaute-boulevard",
-      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/226963_DS_Men_Power_Gel_150ml.png?v=1789496837",
+      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/p2394.jpg?v=1791368217",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2497,7 +2481,23 @@
     },
     {
       "retailer": "beaute-boulevard",
-      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/14909429842252image.jpg?v=1756987575",
+      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/t16.jpg?v=1791369046",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
+      "withReferer": {
+        "status": 200,
+        "contentType": "image/avif",
+        "error": null
+      },
+      "withoutReferer": {
+        "status": 200,
+        "contentType": "image/avif",
+        "error": null
+      }
+    },
+    {
+      "retailer": "beaute-boulevard",
+      "url": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/14909792485708image.jpg?v=1756992137",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2657,7 +2657,7 @@
     },
     {
       "retailer": "beauty-bay",
-      "url": "https://cdn.beautybay.com/images/eoaaqxyywn6o/SHAY0013F_1.jpg_s3.lmb_9303y7/93fdc745e96bde356f31549b40f164e9/SHAY0013F_1.jpg",
+      "url": "https://cdn.beautybay.com/images/eoaaqxyywn6o/SHAY0015F_1.jpg_s3.lmb_sznwg/5b3eb4408293c4cd6f91e373c06d4ef4/SHAY0015F_1.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2673,7 +2673,7 @@
     },
     {
       "retailer": "beauty-flash",
-      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/t/i/tigerlily_100ml.jpg",
+      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/l/a/la-biosthetique-soleil-sun-care-invisible-body-spray-spf-20-medium-150ml.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2689,7 +2689,7 @@
     },
     {
       "retailer": "beauty-flash",
-      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/c/o/coach_for_men_eau_de_toilette_spray_40ml.jpg",
+      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/m/u/mugler_angel_fantasm_eau_de_parfum_25ml.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2705,7 +2705,7 @@
     },
     {
       "retailer": "beauty-flash",
-      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/b/o/boucheron-place-vendome-perfume.jpg",
+      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/3/6/3605972910240_1.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2721,7 +2721,7 @@
     },
     {
       "retailer": "beauty-flash",
-      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/8/1/810192821518_1.jpg",
+      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/3/3/3349668579822_7_800x800.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2737,7 +2737,23 @@
     },
     {
       "retailer": "beauty-flash",
-      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/f/r/fragrance-image_23.jpg",
+      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/h/t/htg1601772.png",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
+      "withReferer": {
+        "status": 200,
+        "contentType": "image/png",
+        "error": null
+      },
+      "withoutReferer": {
+        "status": 200,
+        "contentType": "image/png",
+        "error": null
+      }
+    },
+    {
+      "retailer": "beauty-flash",
+      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/3/6/3605970416003_1.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2753,7 +2769,7 @@
     },
     {
       "retailer": "beauty-flash",
-      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/3/6/3614221537848_7.jpg",
+      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/j/o/joop_homme_eau_de_toilette_spray_75ml_.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2769,7 +2785,7 @@
     },
     {
       "retailer": "beauty-flash",
-      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/3/3/3360373048861.jpg",
+      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/5/1/51h7-mvdf_l.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2785,23 +2801,7 @@
     },
     {
       "retailer": "beauty-flash",
-      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/3/6/3614274503203_1.jpg",
-      "verdict": "ok",
-      "reason": "served the image regardless of referer",
-      "withReferer": {
-        "status": 200,
-        "contentType": "image/jpeg",
-        "error": null
-      },
-      "withoutReferer": {
-        "status": 200,
-        "contentType": "image/jpeg",
-        "error": null
-      }
-    },
-    {
-      "retailer": "beauty-flash",
-      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/3/3/3348901182348_7.jpg",
+      "url": "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/3/2/3274872372153_7_800x800.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2833,7 +2833,7 @@
     },
     {
       "retailer": "beautybase",
-      "url": "https://www.beautybase.com/cdn/shop/files/legendgiftset.jpg?v=1796897164&width=1920",
+      "url": "https://www.beautybase.com/cdn/shop/files/1750415067-04039400.jpg?v=1763397806&width=1920",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -2993,7 +2993,23 @@
     },
     {
       "retailer": "beevora",
-      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/ahmed-al-maghribi-bin-shaikh-perfume-90ml-edp-bottle-uk.webp_d3e908cf-79be-45a5-8a05-1a5382824e89.jpg?v=1796740072",
+      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/LunarPulse_1.webp?v=1796994027",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
+      "withReferer": {
+        "status": 200,
+        "contentType": "image/webp",
+        "error": null
+      },
+      "withoutReferer": {
+        "status": 200,
+        "contentType": "image/webp",
+        "error": null
+      }
+    },
+    {
+      "retailer": "beevora",
+      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Fatal_Embrace_Perfume_100ml_EDP_Paris_Corner.png?v=1793971796",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3009,7 +3025,7 @@
     },
     {
       "retailer": "beevora",
-      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/eshal-musk-perfume-paris-corner.png?v=1793971241",
+      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/fragrance-world-marque-157-perfume-100ml.jpg?v=1791033496",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3025,7 +3041,7 @@
     },
     {
       "retailer": "beevora",
-      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/riiffs-momento-liquid-gold-extrait-de-parfum-100ml.jpg?v=1791032609",
+      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Freya-Perfume-100ml-EDP-Al-Absar.png?v=1764855410",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3041,7 +3057,7 @@
     },
     {
       "retailer": "beevora",
-      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Shahoor-Platinium-Perfume-100ml-EDP-Al-Absar.png?v=1764855403",
+      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Velvet-Era-Perfume-100ml-EDP-by-Fragrance-World.png?v=1789969963",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3057,7 +3073,7 @@
     },
     {
       "retailer": "beevora",
-      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Icy-Roses-Perfume-100ml-EDP-by-Fragrance-World.png?v=1789969568",
+      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Fusion-Intense-Perfume-80ml-EDP-by-Maison-Alhambra.jpg?v=1784456635",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3073,7 +3089,7 @@
     },
     {
       "retailer": "beevora",
-      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Forbidden-Love-Perfume-80ml-EDP-by-Maison-Alhambra.jpg?v=1784455868",
+      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Inimitable-Perfume-80ml-EDP-by-Fragrance-World.jpg?v=1783584581",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3089,7 +3105,7 @@
     },
     {
       "retailer": "beevora",
-      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Picky-Rose-Perfume-80ml-EDP-by-Fragrance-World.jpg?v=1783584003",
+      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Axis_Perfume_100ml_EDP_French_Avenue_By_Fragrance_World.png?v=1764855581",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3105,7 +3121,7 @@
     },
     {
       "retailer": "beevora",
-      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Vanille-Bouquet-Perfume-by-Fragrance-World.jpg?v=1777711375",
+      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Demure_Luxe_Perfume_80ml_EDP_Fragrance_World.jpg?v=1764856389",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3121,23 +3137,7 @@
     },
     {
       "retailer": "beevora",
-      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/flower-addiction-perfume-100ml-edp-maison-alhambra.png?v=1764854856",
-      "verdict": "ok",
-      "reason": "served the image regardless of referer",
-      "withReferer": {
-        "status": 200,
-        "contentType": "image/avif",
-        "error": null
-      },
-      "withoutReferer": {
-        "status": 200,
-        "contentType": "image/avif",
-        "error": null
-      }
-    },
-    {
-      "retailer": "beevora",
-      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Venti_Silky_Princess_Perfume_100ml_EDP_Fragrance_World.png?v=1764855498",
+      "url": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Arrogate-Blue-De-Perfume-200ml-EDP-Assaf-for-Men-and-Women.png?v=1775720815",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3153,7 +3153,7 @@
     },
     {
       "retailer": "bellavita-luxury",
-      "url": "https://bellavitaluxury.uk/cdn/shop/files/Artboard_10_37569998-c900-4c6b-a4a2-70fdefba4280.jpg?v=1749471230",
+      "url": "https://bellavitaluxury.uk/cdn/shop/files/1_1_0161d7d3-f5e1-4e46-9582-40fe9e20c650.jpg?v=1783511584",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3169,7 +3169,7 @@
     },
     {
       "retailer": "bellavita-luxury",
-      "url": "https://bellavitaluxury.uk/cdn/shop/files/GOATMANCEOMAN_HONEYOUD1.jpg?v=1761809048",
+      "url": "https://bellavitaluxury.uk/cdn/shop/files/Artboard_34_1.jpg?v=1749471343",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3185,7 +3185,7 @@
     },
     {
       "retailer": "bellavita-luxury",
-      "url": "https://bellavitaluxury.uk/cdn/shop/files/CEOMANCEOMAN_HONEYOUD1.jpg?v=1761808763",
+      "url": "https://bellavitaluxury.uk/cdn/shop/files/Artboard_11_f2828f37-3fdf-4694-ae56-767f67ddab5d.jpg?v=1749471077",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3201,7 +3201,7 @@
     },
     {
       "retailer": "bellavita-luxury",
-      "url": "https://bellavitaluxury.uk/cdn/shop/files/1_1_f310cba1-620d-4145-9933-d98d86884964.jpg?v=1783514091",
+      "url": "https://bellavitaluxury.uk/cdn/shop/files/1_7bc5fa13-2ebf-48ab-9230-6b55f606807d.jpg?v=1786188449",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3217,23 +3217,7 @@
     },
     {
       "retailer": "bellavita-luxury",
-      "url": "https://bellavitaluxury.uk/cdn/shop/files/1_35.jpg?v=1790244237",
-      "verdict": "ok",
-      "reason": "served the image regardless of referer",
-      "withReferer": {
-        "status": 200,
-        "contentType": "image/avif",
-        "error": null
-      },
-      "withoutReferer": {
-        "status": 200,
-        "contentType": "image/avif",
-        "error": null
-      }
-    },
-    {
-      "retailer": "bellavita-luxury",
-      "url": "https://bellavitaluxury.uk/cdn/shop/files/1_121edcca-43cc-4e05-92ef-b4fd30d3265c.jpg?v=1783521267",
+      "url": "https://bellavitaluxury.uk/cdn/shop/files/1_51.jpg?v=1791373851",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3265,7 +3249,7 @@
     },
     {
       "retailer": "bellavita-luxury",
-      "url": "https://bellavitaluxury.uk/cdn/shop/files/1_1_221b421c-d56e-4f77-9673-2f8d3110b625.jpg?v=1783510337",
+      "url": "https://bellavitaluxury.uk/cdn/shop/files/1_7fa21ed9-bb8f-4c4e-9881-46eb881a9d70.jpg?v=1783520497",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3281,7 +3265,7 @@
     },
     {
       "retailer": "bellavita-luxury",
-      "url": "https://bellavitaluxury.uk/cdn/shop/files/1_1_a6384cab-78ee-4ee4-8487-6e2d544d20eb.jpg?v=1783512222",
+      "url": "https://bellavitaluxury.uk/cdn/shop/files/1_6268d26b-4ec2-4946-927e-e4209e04468a.jpg?v=1761810040",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3297,7 +3281,23 @@
     },
     {
       "retailer": "bellavita-luxury",
-      "url": "https://bellavitaluxury.uk/cdn/shop/files/1_fd1d2744-d734-46fb-9b00-bf9ba3efc694.jpg?v=1783511535",
+      "url": "https://bellavitaluxury.uk/cdn/shop/files/WHITECEOMAN_HONEYOUD1.jpg?v=1761810865",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
+      "withReferer": {
+        "status": 200,
+        "contentType": "image/avif",
+        "error": null
+      },
+      "withoutReferer": {
+        "status": 200,
+        "contentType": "image/avif",
+        "error": null
+      }
+    },
+    {
+      "retailer": "bellavita-luxury",
+      "url": "https://bellavitaluxury.uk/cdn/shop/files/1_d796b154-21dd-4205-af97-80e50046761d.jpg?v=1791463013",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3313,7 +3313,7 @@
     },
     {
       "retailer": "bloom-perfumery",
-      "url": "https://cdn.shopify.com/s/files/1/2129/6897/files/whisper.jpg?v=1796759355",
+      "url": "https://cdn.shopify.com/s/files/1/2129/6897/files/canelo_negro.jpg?v=1796932135",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3329,7 +3329,7 @@
     },
     {
       "retailer": "bloom-perfumery",
-      "url": "https://cdn.shopify.com/s/files/1/2129/6897/files/boka_ziveli_bb007d5c-9e42-44d8-aed1-d3c0500c3290.jpg?v=1786786659",
+      "url": "https://cdn.shopify.com/s/files/1/2129/6897/files/beso_deseo.jpg?v=1787565125",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3345,7 +3345,7 @@
     },
     {
       "retailer": "bloom-perfumery",
-      "url": "https://cdn.shopify.com/s/files/1/2129/6897/files/lotus_01.jpg?v=1770030576",
+      "url": "https://cdn.shopify.com/s/files/1/2129/6897/files/neydo_cloud_1a934fe1-5740-42fa-8bcb-3b97d3db4657.jpg?v=1770373674",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3361,7 +3361,7 @@
     },
     {
       "retailer": "bloom-perfumery",
-      "url": "https://cdn.shopify.com/s/files/1/2129/6897/files/granado_acafrao.jpg?v=1753452273",
+      "url": "https://cdn.shopify.com/s/files/1/2129/6897/files/Energy.png?v=1754909195",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3377,7 +3377,7 @@
     },
     {
       "retailer": "bloom-perfumery",
-      "url": "https://cdn.shopify.com/s/files/1/2129/6897/files/HAUTBOIS_BOTTLE_STRAIGHTcopy.png?v=1721596027",
+      "url": "https://cdn.shopify.com/s/files/1/2129/6897/files/ARQUISTE_VENICE_ROCOCO.jpg?v=1722410926",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3393,7 +3393,7 @@
     },
     {
       "retailer": "bloom-perfumery",
-      "url": "https://cdn.shopify.com/s/files/1/2129/6897/products/HS.png?v=1675750468",
+      "url": "https://cdn.shopify.com/s/files/1/2129/6897/products/NV.png?v=1675750716",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3409,7 +3409,7 @@
     },
     {
       "retailer": "bloom-perfumery",
-      "url": "https://cdn.shopify.com/s/files/1/2129/6897/products/unnamed_f2fb790f-acec-4c6c-a57d-ba43127d74ef.jpg?v=1649182690",
+      "url": "https://cdn.shopify.com/s/files/1/2129/6897/products/swedoft-barbarian.jpg?v=1638376846",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3425,7 +3425,7 @@
     },
     {
       "retailer": "bloom-perfumery",
-      "url": "https://cdn.shopify.com/s/files/1/2129/6897/files/MARIEJEANNE_Perfumes_Jasmin-patchouli_shadow.jpg?v=1738671313",
+      "url": "https://cdn.shopify.com/s/files/1/2129/6897/products/eau-de-parfum-heresy.jpg?v=1625874111",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3441,7 +3441,7 @@
     },
     {
       "retailer": "bloom-perfumery",
-      "url": "https://cdn.shopify.com/s/files/1/2129/6897/products/salado_carner_new_31711230-12fe-4fbb-8095-c76db3712baf.jpg?v=1625876119",
+      "url": "https://cdn.shopify.com/s/files/1/2129/6897/products/black_calamus_carner_df7d5c99-788b-4681-b571-f9e5247486c7.jpg?v=1625873617",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3457,7 +3457,7 @@
     },
     {
       "retailer": "bloom-perfumery",
-      "url": "https://cdn.shopify.com/s/files/1/2129/6897/products/Putain-des-Palaces-100-ml-570x708_cb7c601d-5eab-4fde-a646-1c66b57c5622.jpg?v=1625876094",
+      "url": "https://cdn.shopify.com/s/files/1/2129/6897/files/301.jpg?v=1779905209",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3473,7 +3473,7 @@
     },
     {
       "retailer": "cult-beauty-global",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/17947799-1605365082896215.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/18110683-9385381365580340.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3489,7 +3489,7 @@
     },
     {
       "retailer": "cult-beauty-global",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/13318790-3394896619356915.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/13555273-1435350809900201.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3505,7 +3505,7 @@
     },
     {
       "retailer": "cult-beauty-global",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/13318788-8264896619260117.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/15335081-1735350015970688.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3521,7 +3521,7 @@
     },
     {
       "retailer": "cult-beauty-global",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/17717706-1405365558950969.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/15066578-1515116714449516.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3537,7 +3537,7 @@
     },
     {
       "retailer": "cult-beauty-global",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/17728612-1705315536013865.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/17692031-2045308542563517.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3553,7 +3553,7 @@
     },
     {
       "retailer": "cult-beauty-global",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/15239149-1295131024891974.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/14867588-1105332092272172.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3569,7 +3569,7 @@
     },
     {
       "retailer": "cult-beauty-global",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/18031800-6485371032293919.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/17649909-1605309548026630.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3585,7 +3585,7 @@
     },
     {
       "retailer": "cult-beauty-global",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/13625345-2585096799095373.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/16540621-5355253817020111.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3601,7 +3601,7 @@
     },
     {
       "retailer": "cult-beauty-global",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/17784442-4015370277787967.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/16443265-2015232886509567.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3617,7 +3617,7 @@
     },
     {
       "retailer": "cult-beauty-global",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/14967227-1155156153705784.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/18002842-7295358020262552.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3633,7 +3633,7 @@
     },
     {
       "retailer": "debenhams",
-      "url": "https://mediahub.debenhams.com/m5063402124441_white_xl.jpeg",
+      "url": "https://mediahub.debenhams.com/m5098858173217_clear_xl.jpeg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3649,7 +3649,7 @@
     },
     {
       "retailer": "debenhams",
-      "url": "https://mediahub.debenhams.com/m5063402285647_black_xl.jpeg",
+      "url": "https://mediahub.debenhams.com/m7640111500568_white_xl.jpeg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3665,7 +3665,7 @@
     },
     {
       "retailer": "debenhams",
-      "url": "https://mediahub.debenhams.com/m5063886061638_green_xl.jpeg",
+      "url": "https://mediahub.debenhams.com/m9782013488709_multi_xl.jpeg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3681,7 +3681,7 @@
     },
     {
       "retailer": "debenhams",
-      "url": "https://mediahub.debenhams.com/m5056703630889_clear_xl.jpeg",
+      "url": "https://mediahub.debenhams.com/m8691541001117_purple_xl.jpeg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3697,7 +3697,7 @@
     },
     {
       "retailer": "debenhams",
-      "url": "https://mediahub.debenhams.com/m5063402123147_black_xl.jpeg",
+      "url": "https://mediahub.debenhams.com/m3346132600044_clear_xl.jpeg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3713,7 +3713,7 @@
     },
     {
       "retailer": "debenhams",
-      "url": "https://mediahub.debenhams.com/m5063886020536_silver_xl.jpeg",
+      "url": "https://mediahub.debenhams.com/m0886767831268_cool%20white_xl.jpeg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3729,7 +3729,7 @@
     },
     {
       "retailer": "debenhams",
-      "url": "https://mediahub.debenhams.com/m8581766475636_silver_xl.jpeg",
+      "url": "https://mediahub.debenhams.com/m5056422987257_blue_xl.jpeg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3745,7 +3745,7 @@
     },
     {
       "retailer": "debenhams",
-      "url": "https://mediahub.debenhams.com/m5056589136390_green_xl.jpeg",
+      "url": "https://mediahub.debenhams.com/m5056223174351_pink_xl.jpeg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3761,7 +3761,7 @@
     },
     {
       "retailer": "debenhams",
-      "url": "https://mediahub.debenhams.com/m6290360832241_clear_xl.jpeg",
+      "url": "https://mediahub.debenhams.com/m4008832028793_light%20brown_xl.jpeg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3777,7 +3777,7 @@
     },
     {
       "retailer": "debenhams",
-      "url": "https://mediahub.debenhams.com/m5063402281328_black_xl.jpeg",
+      "url": "https://mediahub.debenhams.com/m5056564749065_multi_xl.jpeg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3793,7 +3793,7 @@
     },
     {
       "retailer": "direct-cosmetics",
-      "url": "https://www.directcosmetics.com/images/que-sais-je-collection-heritage-eau-de-parfum-spray-100ml-jean-patou-p14339-26347_zoom.jpg",
+      "url": "https://www.directcosmetics.com/images/angel-stellar-eau-de-parfum-lumineueuse-mini-5ml-gwp-thierry-mugler-p14261-26237_zoom.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3809,7 +3809,7 @@
     },
     {
       "retailer": "direct-cosmetics",
-      "url": "https://www.directcosmetics.com/images/this-is-her-undressed-zadig-voltaire-eau-de-parfum-spray-30ml-zadig-and-voltaire-p11669-18424_zoom.jpg",
+      "url": "https://www.directcosmetics.com/images/legend-spirit-eau-de-toilette-spray-30ml-mont-blanc-p10530-27300_zoom.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3825,7 +3825,7 @@
     },
     {
       "retailer": "direct-cosmetics",
-      "url": "https://www.directcosmetics.com/images/miracle-eau-de-parfum-spray-50ml-lancome-p10958-21945_zoom.jpg",
+      "url": "https://www.directcosmetics.com/images/call-of-duty-mug-and-keyring-duo-set-colour-stealth-p13359-23272_zoom.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3841,7 +3841,7 @@
     },
     {
       "retailer": "direct-cosmetics",
-      "url": "https://www.directcosmetics.com/images/terre-dhermes-men-eau-de-parfum-eau-givree-vials-2ml-x-20-equivalent-40ml-hermes-p13145-22779_zoom.jpg",
+      "url": "https://www.directcosmetics.com/images/new-york-pret-a-porter-fashion-collectn-gift-set-eau-de-parfum-spray-100ml-shower-gel-50ml-and-body-lotion-50ml-pret-a-porter-p13085-22675_zoom.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3857,7 +3857,7 @@
     },
     {
       "retailer": "direct-cosmetics",
-      "url": "https://www.directcosmetics.com/images/exclamation-queen-eau-de-parfum-spray-15ml-coty-p9756-14684_zoom.jpg",
+      "url": "https://www.directcosmetics.com/images/natural-vitality-eau-de-toilette-spray-30ml-adidas-p4814-5693_zoom.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3873,7 +3873,7 @@
     },
     {
       "retailer": "direct-cosmetics",
-      "url": "https://www.directcosmetics.com/images/pink-sugar-eau-de-toilette-spray-100ml-aquolina-p705-879_zoom.jpg",
+      "url": "https://www.directcosmetics.com/images/le-parfum-eau-de-parfum-spray-100ml-lalique-p8286-11647_zoom.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3889,7 +3889,7 @@
     },
     {
       "retailer": "direct-cosmetics",
-      "url": "https://www.directcosmetics.com/images/be-100-delicious-eau-de-parfum-spray-100ml-dkny-donna-karan-p12371-21533_zoom.jpg",
+      "url": "https://www.directcosmetics.com/images/forever-laura-biagiotti-eau-de-parfum-spray-100ml-tester-laura-biagiotti-p5640-7014_zoom.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3905,7 +3905,7 @@
     },
     {
       "retailer": "direct-cosmetics",
-      "url": "https://www.directcosmetics.com/images/invictus-rabanne-eau-de-toilette-mini-5ml-gwp-paco-rabanne-p14607-27152_zoom.jpg",
+      "url": "https://www.directcosmetics.com/images/la-fantastique-bourjois-eau-de-parfum-spray-50ml-volume-glamour-mascara-7ml-black-bourjois-p11355-19419_zoom.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3921,7 +3921,7 @@
     },
     {
       "retailer": "direct-cosmetics",
-      "url": "https://www.directcosmetics.com/images/just-cavalli-him-eau-de-toilette-spray-90ml-tester-roberto-cavalli-p14505-26891_zoom.jpg",
+      "url": "https://www.directcosmetics.com/images/elie-saab-eau-de-parfum-spray-30ml-p13816-24629_zoom.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -3937,7 +3937,7 @@
     },
     {
       "retailer": "direct-cosmetics",
-      "url": "https://www.directcosmetics.com/images/chiffon-sorbet-escada-eau-de-toilette-spray-100ml-escada-p14704-27506_zoom.jpg",
+      "url": "https://www.directcosmetics.com/images/tutti-twilly-d-hermes-eau-de-parfum-spray-50ml-hermes-p12720-21670_zoom.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4065,7 +4065,7 @@
     },
     {
       "retailer": "emirates-oud",
-      "url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Sabaya-Perfume-Oil-6ml-Al-Rehab-114283620.jpg?v=1741898079",
+      "url": "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Soft-Perfume-Oil-6ml-Al-Rehab-114282026.jpg?v=1713477491",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4273,7 +4273,7 @@
     },
     {
       "retailer": "escentual",
-      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Bvlgari_Omnia_Amethyste_Eau_de_Parfum_100ml.png?v=1793867630",
+      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Issey_Miyake_Le_Sel_d_Issey_Eau_de_Parfum_100ml_Gift_Set_with_Products.png?v=1795782200",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4289,7 +4289,7 @@
     },
     {
       "retailer": "escentual",
-      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Michael_Kors_Pour_Homme_Green_Infinity_Eau_de_Parfum_100ml.png?v=1786969636",
+      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Annick_Goutal_Encens_Flamboyant_Eau_de_Parfum_Spray_100ml_5385eb72-f7fa-4e12-94e0-50717b31cc99.png?v=1785320176",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4305,7 +4305,7 @@
     },
     {
       "retailer": "escentual",
-      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/SVR_Topialyse_Barrier_Cream_50ml.png?v=1772713777",
+      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/SVR_Xerial_40_Nails_10ml_-_85.png?v=1772716322",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4321,7 +4321,7 @@
     },
     {
       "retailer": "escentual",
-      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Guerlain_Aqua_Allegoria_Rosa_Verde_Eau_de_Toilette_Spray_200ml_Refill_c21e6dbd-f813-40c0-9430-626303836ff5.png?v=1740645957",
+      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/GUERLAIN_Absolus_Allegoria_Santal_Royal_Hair_Perfume_Mist_9ffeb66b-f60e-4aa6-8a02-4d5d07ec34fd.png?v=1740646234",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4337,7 +4337,7 @@
     },
     {
       "retailer": "escentual",
-      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/moschino_toy_2_pearl_eau_de_parfum_spray_100ml.png?v=1761834539",
+      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/HUGO_BOSS_BOSS_The_Scent_For_Her_Elixir_Parfum_Intense_Spray_50ml.png?v=1740149436",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4353,7 +4353,7 @@
     },
     {
       "retailer": "escentual",
-      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/kenzo_flower_by_kenzo_l_absolue_eau_de_parfum_spray_30ml.png?v=1729190348",
+      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/burberry_hero_eau_de_parfum_spray_50ml.png?v=1729189934",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4369,7 +4369,7 @@
     },
     {
       "retailer": "escentual",
-      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Shiseido_Vital_Perfection_LiftDefine_Radiance_Serum_80ml.png?v=1787993323",
+      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/versace_eros_eau_de_parfum_spray_50ml.png?v=1729190628",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4385,7 +4385,7 @@
     },
     {
       "retailer": "escentual",
-      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/urban-decay-subversion-lash-primer-8.5ml.png?v=1729191837",
+      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/urban-decay-naked-heat-eyeshadow-palette-open-side.png?v=1729191839",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4401,7 +4401,7 @@
     },
     {
       "retailer": "escentual",
-      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/issey_miyake_nuit_d_issey_eau_de_toilette_spray_75ml.png?v=1729190331",
+      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/tigi_bed_head_after_party_100ml_1.png?v=1729191749",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4417,7 +4417,7 @@
     },
     {
       "retailer": "escentual",
-      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/HUGOBOSSBOSSFemmeEaudeParfumSpray50ml.png?v=1786525369",
+      "url": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/hugo_boss_hugo_man_eau_de_toilette_spray_40ml_1.png?v=1729190309",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4449,7 +4449,7 @@
     },
     {
       "retailer": "fenwick",
-      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/0000126432_aaa12e0d-48be-468c-a2ac-46625ca2073c.jpg?v=1741858547",
+      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/0000126142.jpg?v=1741858544",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4465,7 +4465,7 @@
     },
     {
       "retailer": "fenwick",
-      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0939315_000_001.jpg?v=1790852992",
+      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A923971_000_001.jpg?v=1790939338",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4481,7 +4481,7 @@
     },
     {
       "retailer": "fenwick",
-      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A768792_000_001.jpg?v=1755860238",
+      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A768797_000_001.jpg?v=1755860215",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4497,7 +4497,7 @@
     },
     {
       "retailer": "fenwick",
-      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A932276_000_001.jpg?v=1787828964",
+      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A932272_000_001.jpg?v=1787828983",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4513,7 +4513,7 @@
     },
     {
       "retailer": "fenwick",
-      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A909385_000_001.jpg?v=1782815994",
+      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A906819_000_001.jpg?v=1781781080",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4529,7 +4529,7 @@
     },
     {
       "retailer": "fenwick",
-      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A779685_000_001.jpg?v=1792657389",
+      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A779684_000_001.jpg?v=1756724464",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4545,7 +4545,7 @@
     },
     {
       "retailer": "fenwick",
-      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A815631_000_001.jpg?v=1768305507",
+      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A815632_000_001.jpg?v=1768305587",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4561,7 +4561,7 @@
     },
     {
       "retailer": "fenwick",
-      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A862126_000_001.jpg?v=1776173021",
+      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A862164_000_001.jpg?v=1776088522",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4577,7 +4577,7 @@
     },
     {
       "retailer": "fenwick",
-      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A902879_000_001.jpg?v=1780568452",
+      "url": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A903236_000_001.jpg?v=1781003908",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4609,7 +4609,7 @@
     },
     {
       "retailer": "fragrance-click",
-      "url": "https://www.fragranceclick.co.uk/media/catalog/product/c/h/chloe_chloe_75ml_eau_de_parfum.jpg",
+      "url": "https://www.fragranceclick.co.uk/media/catalog/product/c/a/cartier_pasha_de_cartier_edition_noire_sport_eau_de_toilette_100ml_spray_.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4625,7 +4625,7 @@
     },
     {
       "retailer": "fragrance-click",
-      "url": "https://www.fragranceclick.co.uk/media/catalog/product/1/2/122.jpg",
+      "url": "https://www.fragranceclick.co.uk/media/catalog/product/5/5/558.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4641,7 +4641,7 @@
     },
     {
       "retailer": "fragrance-click",
-      "url": "https://www.fragranceclick.co.uk/media/catalog/product/9/1/916.jpg",
+      "url": "https://www.fragranceclick.co.uk/media/catalog/product/j/o/joop_homme_absolute_for_him_120ml_eau_de_parfum.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4657,7 +4657,7 @@
     },
     {
       "retailer": "fragrance-click",
-      "url": "https://www.fragranceclick.co.uk/media/catalog/product/p/a/paco_rabanne_invictus_200ml_eau_de_toilette.jpg",
+      "url": "https://www.fragranceclick.co.uk/media/catalog/product/1/1/1161.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4673,7 +4673,7 @@
     },
     {
       "retailer": "fragrance-click",
-      "url": "https://www.fragranceclick.co.uk/media/catalog/product/1/8/180571857.jpg",
+      "url": "https://www.fragranceclick.co.uk/media/catalog/product/u/k/uk200034626_tatcha.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4689,7 +4689,39 @@
     },
     {
       "retailer": "fragrance-click",
-      "url": "https://www.fragranceclick.co.uk/media/catalog/product/e/s/esseza_1.jpg",
+      "url": "https://www.fragranceclick.co.uk/media/catalog/product/a/c/acqua_di_parma_sandalo_bottle_1.png",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
+      "withReferer": {
+        "status": 200,
+        "contentType": "image/png",
+        "error": null
+      },
+      "withoutReferer": {
+        "status": 200,
+        "contentType": "image/png",
+        "error": null
+      }
+    },
+    {
+      "retailer": "fragrance-click",
+      "url": "https://www.fragranceclick.co.uk/media/catalog/product/3/4/3423222110888.png",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
+      "withReferer": {
+        "status": 200,
+        "contentType": "image/png",
+        "error": null
+      },
+      "withoutReferer": {
+        "status": 200,
+        "contentType": "image/png",
+        "error": null
+      }
+    },
+    {
+      "retailer": "fragrance-click",
+      "url": "https://www.fragranceclick.co.uk/media/catalog/product/3/4/3423222143947_2.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -4705,39 +4737,7 @@
     },
     {
       "retailer": "fragrance-click",
-      "url": "https://www.fragranceclick.co.uk/media/catalog/product/1/4/140_1.jpg",
-      "verdict": "ok",
-      "reason": "served the image regardless of referer",
-      "withReferer": {
-        "status": 200,
-        "contentType": "image/jpeg",
-        "error": null
-      },
-      "withoutReferer": {
-        "status": 200,
-        "contentType": "image/jpeg",
-        "error": null
-      }
-    },
-    {
-      "retailer": "fragrance-click",
-      "url": "https://www.fragranceclick.co.uk/media/catalog/product/3/5/350_1.jpg",
-      "verdict": "ok",
-      "reason": "served the image regardless of referer",
-      "withReferer": {
-        "status": 200,
-        "contentType": "image/jpeg",
-        "error": null
-      },
-      "withoutReferer": {
-        "status": 200,
-        "contentType": "image/jpeg",
-        "error": null
-      }
-    },
-    {
-      "retailer": "fragrance-click",
-      "url": "https://www.fragranceclick.co.uk/media/catalog/product/6/5/654.jpg",
+      "url": "https://www.fragranceclick.co.uk/media/catalog/product/1/6/166_1.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5142,12 +5142,12 @@
       "reason": "served the image regardless of referer",
       "withReferer": {
         "status": 200,
-        "contentType": "image/avif",
+        "contentType": "image/webp",
         "error": null
       },
       "withoutReferer": {
         "status": 200,
-        "contentType": "image/avif",
+        "contentType": "image/webp",
         "error": null
       }
     },
@@ -5158,12 +5158,12 @@
       "reason": "served the image regardless of referer",
       "withReferer": {
         "status": 200,
-        "contentType": "image/webp",
+        "contentType": "image/avif",
         "error": null
       },
       "withoutReferer": {
         "status": 200,
-        "contentType": "image/webp",
+        "contentType": "image/avif",
         "error": null
       }
     },
@@ -5174,12 +5174,12 @@
       "reason": "served the image regardless of referer",
       "withReferer": {
         "status": 200,
-        "contentType": "image/webp",
+        "contentType": "image/avif",
         "error": null
       },
       "withoutReferer": {
         "status": 200,
-        "contentType": "image/webp",
+        "contentType": "image/avif",
         "error": null
       }
     },
@@ -5233,7 +5233,7 @@
     },
     {
       "retailer": "gorgeous-shop",
-      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/s/a/sabrina_carpenter_perfume_00021.jpg",
+      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/s/c/scottish-fine-soaps-mens-grooming-vetiver-sandalwood-eau-de-toilette.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5249,7 +5249,7 @@
     },
     {
       "retailer": "gorgeous-shop",
-      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/7/6/7640233340004_7_800x800.jpg",
+      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/3/6/3614272761421_7_800x800.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5265,7 +5265,7 @@
     },
     {
       "retailer": "gorgeous-shop",
-      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/m/u/mugler_angel_refillable_eau_de_parfum_25ml_1.jpg",
+      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/3/3/3346131430734_1_800x800.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5281,7 +5281,7 @@
     },
     {
       "retailer": "gorgeous-shop",
-      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/p/r/prada-paradoxe-50ml-eau-de-parfum.jpg",
+      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/3/3/3386460087261_1_800x800.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5297,7 +5297,7 @@
     },
     {
       "retailer": "gorgeous-shop",
-      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/a/v/avgoustos_edt_1.jpg",
+      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/3/1/3145891174601_7_800x800.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5313,7 +5313,7 @@
     },
     {
       "retailer": "gorgeous-shop",
-      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/j/o/joy-essence.jpg",
+      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/t/i/tis1105035_product_800_5.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5329,7 +5329,7 @@
     },
     {
       "retailer": "gorgeous-shop",
-      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/s/h/shay-and-blue-white-peaches-30ml.jpg",
+      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/8/4/8435415076937_7_800x800.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5345,7 +5345,7 @@
     },
     {
       "retailer": "gorgeous-shop",
-      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/h/t/htg-calvin-klein-obsession-for-men-edt-spray-75ml.jpg",
+      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/z/w/zwgsrwsnomo4.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5361,7 +5361,7 @@
     },
     {
       "retailer": "gorgeous-shop",
-      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/0/8/085715950048_7_800x800.jpg",
+      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/a/z/azz1601023-forever-wanted-absolute-mens-edp-spray.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5377,7 +5377,7 @@
     },
     {
       "retailer": "gorgeous-shop",
-      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/3/6/3605521816658_7.jpg",
+      "url": "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/p/r/prada-paradoxe-intense.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5553,7 +5553,7 @@
     },
     {
       "retailer": "john-lewis",
-      "url": "https://media.johnlewiscontent.com/i/JohnLewis/112300778",
+      "url": "https://media.johnlewiscontent.com/i/JohnLewis/112174354",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5569,7 +5569,7 @@
     },
     {
       "retailer": "john-lewis",
-      "url": "https://media.johnlewiscontent.com/i/JohnLewis/238213840",
+      "url": "https://media.johnlewiscontent.com/i/JohnLewis/111879728",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5585,7 +5585,7 @@
     },
     {
       "retailer": "john-lewis",
-      "url": "https://media.johnlewiscontent.com/i/JohnLewis/234222673",
+      "url": "https://media.johnlewiscontent.com/i/JohnLewis/113610067",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5601,7 +5601,7 @@
     },
     {
       "retailer": "john-lewis",
-      "url": "https://media.johnlewiscontent.com/i/JohnLewis/233986578",
+      "url": "https://media.johnlewiscontent.com/i/JohnLewis/115455265",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5617,7 +5617,7 @@
     },
     {
       "retailer": "john-lewis",
-      "url": "https://media.johnlewiscontent.com/i/JohnLewis/114134065",
+      "url": "https://media.johnlewiscontent.com/i/JohnLewis/240029936",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5633,7 +5633,7 @@
     },
     {
       "retailer": "john-lewis",
-      "url": "https://media.johnlewiscontent.com/i/JohnLewis/236926605",
+      "url": "https://media.johnlewiscontent.com/i/JohnLewis/237518250",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5649,7 +5649,7 @@
     },
     {
       "retailer": "john-lewis",
-      "url": "https://media.johnlewiscontent.com/i/JohnLewis/111326330",
+      "url": "https://media.johnlewiscontent.com/i/JohnLewis/115419427",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5665,7 +5665,7 @@
     },
     {
       "retailer": "john-lewis",
-      "url": "https://media.johnlewiscontent.com/i/JohnLewis/111054337",
+      "url": "https://media.johnlewiscontent.com/i/JohnLewis/113477789",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -5681,7 +5681,7 @@
     },
     {
       "retailer": "john-lewis",
-      "url": "https://media.johnlewiscontent.com/i/JohnLewis/115671216",
+      "url": "https://media.johnlewiscontent.com/i/JohnLewis/115777693",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -6033,7 +6033,7 @@
     },
     {
       "retailer": "liberty-london",
-      "url": "https://i8.amplience.net/i/liberty/000811258-R578458006-1?$large$",
+      "url": "https://i8.amplience.net/i/liberty/000827587-R613210006-1?$large$",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -6049,7 +6049,7 @@
     },
     {
       "retailer": "liberty-london",
-      "url": "https://i8.amplience.net/i/liberty/000880028-R752063006-1?$large$",
+      "url": "https://i8.amplience.net/i/liberty/000888637-R768760006-1?$large$",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -6065,7 +6065,7 @@
     },
     {
       "retailer": "liberty-london",
-      "url": "https://i8.amplience.net/i/liberty/000828441-R615670006-1?$large$",
+      "url": "https://i8.amplience.net/i/liberty/000883940-R760063006-1?$large$",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -6081,7 +6081,7 @@
     },
     {
       "retailer": "liberty-london",
-      "url": "https://i8.amplience.net/i/liberty/000800929-R554371006-1?$large$",
+      "url": "https://i8.amplience.net/i/liberty/264455-1000990143-1?$large$",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -6097,7 +6097,7 @@
     },
     {
       "retailer": "liberty-london",
-      "url": "https://i8.amplience.net/i/liberty/000811981-R579703006-1?$large$",
+      "url": "https://i8.amplience.net/i/liberty/000783853-R516870006-1?$large$",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -6113,7 +6113,7 @@
     },
     {
       "retailer": "liberty-london",
-      "url": "https://i8.amplience.net/i/liberty/000843233-R651535006-1?$large$",
+      "url": "https://i8.amplience.net/i/liberty/000859870-R702200006-1?$large$",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -6129,7 +6129,7 @@
     },
     {
       "retailer": "liberty-london",
-      "url": "https://i8.amplience.net/i/liberty/000800213-R553036006-1?$large$",
+      "url": "https://i8.amplience.net/i/liberty/000856753-R694300006-1?$large$",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -6145,7 +6145,7 @@
     },
     {
       "retailer": "liberty-london",
-      "url": "https://i8.amplience.net/i/liberty/000884410-R761196006-1?$large$",
+      "url": "https://i8.amplience.net/i/liberty/000888068-R767601006-1?$large$",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -6161,7 +6161,7 @@
     },
     {
       "retailer": "liberty-london",
-      "url": "https://i8.amplience.net/i/liberty/000871074-R730199006-1?$large$",
+      "url": "https://i8.amplience.net/i/liberty/000832351-R624789006-1?$large$",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -6177,7 +6177,7 @@
     },
     {
       "retailer": "liberty-london",
-      "url": "https://i8.amplience.net/i/liberty/000810857-R577735006-1?$large$",
+      "url": "https://i8.amplience.net/i/liberty/000646356-R325819006-1?$large$",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -7474,16 +7474,16 @@
     {
       "retailer": "logo:brand:laura biagiotti",
       "url": "https://laurabiagiotti.it/wp-content/uploads/2026/07/cropped-favicon-192x192.jpeg",
-      "verdict": "blocks-both",
-      "reason": "refused the image either way — not referer-specific; check the URL itself, not referer handling",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
       "withReferer": {
-        "status": 415,
-        "contentType": "text/html",
+        "status": 200,
+        "contentType": "image/jpeg",
         "error": null
       },
       "withoutReferer": {
-        "status": 415,
-        "contentType": "text/html",
+        "status": 200,
+        "contentType": "image/jpeg",
         "error": null
       }
     },
@@ -7990,12 +7990,12 @@
       "reason": "served the image regardless of referer",
       "withReferer": {
         "status": 200,
-        "contentType": "image/webp",
+        "contentType": "image/png",
         "error": null
       },
       "withoutReferer": {
         "status": 200,
-        "contentType": "image/webp",
+        "contentType": "image/png",
         "error": null
       }
     },
@@ -8961,7 +8961,7 @@
     },
     {
       "retailer": "lookfantastic",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/17947799-1605365082896215.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/13806730-1515013102863193.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -8977,7 +8977,7 @@
     },
     {
       "retailer": "lookfantastic",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/12663264-5225331107633295.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/15216362-1575321308196430.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -8993,7 +8993,7 @@
     },
     {
       "retailer": "lookfantastic",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/12853992-1145318377650522.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/12020417-1275339371395882.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9009,7 +9009,7 @@
     },
     {
       "retailer": "lookfantastic",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/13278806-1125320710613740.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/15828009-1355327411955072.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9025,7 +9025,7 @@
     },
     {
       "retailer": "lookfantastic",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/12079087-1335331110763060.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/14512161-3275318191656813.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9041,7 +9041,7 @@
     },
     {
       "retailer": "lookfantastic",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/14237290-1715330269510968.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/11210489-2015318197673067.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9057,7 +9057,7 @@
     },
     {
       "retailer": "lookfantastic",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/17895263-4015337293481141.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/17597028-1515330378211891.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9073,7 +9073,7 @@
     },
     {
       "retailer": "lookfantastic",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/15379015-7595321813770689.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/17694618-1305352338116260.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9089,7 +9089,7 @@
     },
     {
       "retailer": "lookfantastic",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/17690745-1005352340576257.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/14265335-9485328530560167.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9105,7 +9105,7 @@
     },
     {
       "retailer": "lookfantastic",
-      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/17895260-1905337293382873.jpg&format=webp&width=1500&height=1500&fit=cover",
+      "url": "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/15921669-3245321296274790.jpg&format=webp&width=1500&height=1500&fit=cover",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9297,7 +9297,7 @@
     },
     {
       "retailer": "marks-and-spencer",
-      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/MS_07_T23_7585D_NC_X_EC_0/Intuition-Eau-de-Parfum-Intense-Travel-Spray-10-ml",
+      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/SD_07_T22_6199_NC_X_EC_90/Satin-Ember-Eau-De-Parfum-50ml",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9313,7 +9313,7 @@
     },
     {
       "retailer": "marks-and-spencer",
-      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/SD_07_T22_0990D_NC_X_EC_0/Black-Pepper-Eau-de-Toilette-100ml",
+      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/SD_07_T23_1172I_NC_X_EC_0/Atropa-Belladonna-Vegan-Fragrance-100ml",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9329,7 +9329,7 @@
     },
     {
       "retailer": "marks-and-spencer",
-      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/SD_07_T22_2991D_NC_X_EC_0/Spiced-Wood-Eau-De-Toilette-100ml",
+      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/SD_07_T22_0590D_NC_X_EC_0/Warm-Neroli-Eau-De-Toilette-100ml",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9345,7 +9345,23 @@
     },
     {
       "retailer": "marks-and-spencer",
-      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/MS_07_T23_3117I_NC_X_EC_0/Rose-de-Mai-Eau-de-Toilette-100ml",
+      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/MS_07_T23_0273_NC_X_EC_0/Perfume-Mini-Mist-Trio-Wonderland-Peony-Arizona-Bloom-Wild-Vanilla-Orchid-3-x-50ml",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
+      "withReferer": {
+        "status": 200,
+        "contentType": "image/avif",
+        "error": null
+      },
+      "withoutReferer": {
+        "status": 200,
+        "contentType": "image/avif",
+        "error": null
+      }
+    },
+    {
+      "retailer": "marks-and-spencer",
+      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/SD_07_T22_7040_NC_X_EC_90/Dark-Cedar-Eau-De-Parfum-100ml",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9377,7 +9393,7 @@
     },
     {
       "retailer": "marks-and-spencer",
-      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/SD_07_T23_5282D_NC_X_EC_0/Knowing-Eau-de-Parfum-75ml",
+      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/MS_07_T23_7458P_NC_X_EC_0/Happy-Perfume-Spray-100ml",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9393,7 +9409,7 @@
     },
     {
       "retailer": "marks-and-spencer",
-      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/MS_07_T23_7383D_NC_X_EC_0/Sea-Salt-Eau-De-Toilette-100ml",
+      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/SD_07_T23_5663D_NC_X_EC_0/Beautiful-Eau-de-Parfum-30ml",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9409,23 +9425,7 @@
     },
     {
       "retailer": "marks-and-spencer",
-      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/SD_07_T22_5594_NC_X_EC_0/Black-Pepper-Eau-de-Parfum-50ml",
-      "verdict": "ok",
-      "reason": "served the image regardless of referer",
-      "withReferer": {
-        "status": 200,
-        "contentType": "image/avif",
-        "error": null
-      },
-      "withoutReferer": {
-        "status": 200,
-        "contentType": "image/avif",
-        "error": null
-      }
-    },
-    {
-      "retailer": "marks-and-spencer",
-      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/SD_07_T22_1132_NC_X_EC_90/Golden-Myrrh-100ml-Eau-De-Parfum",
+      "url": "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/SD_07_T22_2011R_NC_X_EC_90/Eau-de-Toilette-Gift-Set",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9558,12 +9558,12 @@
       "reason": "served the image regardless of referer",
       "withReferer": {
         "status": 200,
-        "contentType": "image/webp",
+        "contentType": "image/avif",
         "error": null
       },
       "withoutReferer": {
         "status": 200,
-        "contentType": "image/webp",
+        "contentType": "image/avif",
         "error": null
       }
     },
@@ -9761,7 +9761,7 @@
     },
     {
       "retailer": "niche-beauty-uk",
-      "url": "https://media.niche-beauty.com/images/generated/rdet/13/20/murad-blemish-invisiscar-resurfacing-treatment.jpg",
+      "url": "https://media.niche-beauty.com/images/logos/share.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9777,7 +9777,7 @@
     },
     {
       "retailer": "niche-beauty-uk",
-      "url": "https://media.niche-beauty.com/images/generated/rdet/1/35/la-bonne-brosse-the-detangling-comb.jpg",
+      "url": "https://media.niche-beauty.com/images/generated/rdet/21/91/fugazzi-goudh.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9793,7 +9793,7 @@
     },
     {
       "retailer": "niche-beauty-uk",
-      "url": "https://media.niche-beauty.com/images/generated/rdet/21/10/saint-charles-love-divine-body-massage-oil.jpg",
+      "url": "https://media.niche-beauty.com/images/generated/rdet/86/84/akt-london-the-fragrance-haze-body-deodorising-mist.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9809,7 +9809,7 @@
     },
     {
       "retailer": "niche-beauty-uk",
-      "url": "https://media.niche-beauty.com/images/generated/rdet/92/86/surratt-beauty-expressioniste-brow-pencil-refill-cartridge-brunette.jpg",
+      "url": "https://media.niche-beauty.com/images/generated/rdet/60/84/matiere-premiere-metal-lavender.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9825,7 +9825,7 @@
     },
     {
       "retailer": "niche-beauty-uk",
-      "url": "https://media.niche-beauty.com/images/generated/rdet/70/8/frama-herbarium-hand-wash.jpg",
+      "url": "https://media.niche-beauty.com/images/generated/rdet/44/36/valjues-two.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9841,7 +9841,7 @@
     },
     {
       "retailer": "niche-beauty-uk",
-      "url": "https://media.niche-beauty.com/images/generated/rdet/69/7/venn-age-recharge-compound-k-eye-concentrate.jpg",
+      "url": "https://media.niche-beauty.com/images/generated/rdet/22/50/chantecaille-compact-makeup.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9857,7 +9857,7 @@
     },
     {
       "retailer": "niche-beauty-uk",
-      "url": "https://media.niche-beauty.com/images/generated/rdet/93/34/bala-bala-bangles.jpg",
+      "url": "https://media.niche-beauty.com/images/generated/rdet/19/46/byredo-gypsy-water-shower-gel.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9873,7 +9873,7 @@
     },
     {
       "retailer": "niche-beauty-uk",
-      "url": "https://media.niche-beauty.com/images/generated/rdet/65/27/peter-thomas-roth-instant-firmx-collagen-bounce-stick.jpg",
+      "url": "https://media.niche-beauty.com/images/generated/rdet/27/18/nood-shape-tape-breast-tape.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9889,7 +9889,7 @@
     },
     {
       "retailer": "niche-beauty-uk",
-      "url": "https://media.niche-beauty.com/images/generated/rdet/37/62/lisa-eldridge-seamless-skin-enhancing-tint.jpg",
+      "url": "https://media.niche-beauty.com/images/generated/rdet/46/68/bjoerk-and-berries-botanist.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -9905,7 +9905,7 @@
     },
     {
       "retailer": "niche-beauty-uk",
-      "url": "https://media.niche-beauty.com/images/generated/rdet/34/10/casamorati-1888.jpg",
+      "url": "https://media.niche-beauty.com/images/generated/rdet/72/5/borntostandout-black-mango.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10401,7 +10401,7 @@
     },
     {
       "retailer": "p-eleven",
-      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/NEZqdGc4NVQwYjhzdHdZZVJFL2lqRkZDR3ZQTmpkS0M_3D.jpg?v=1796817668",
+      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/MGpFVjlvYXBEaU9MMEtuN2gxd0liVFJIRTBxaTJ4cDI_3D.jpg?v=1796990739",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10417,7 +10417,7 @@
     },
     {
       "retailer": "p-eleven",
-      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/TEk5VW1Va0hDTDlnZStkNmVoaVF4bEZDR3ZQTmpkS0M_3D.jpg?v=1795032355",
+      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/375x500.67808_460fedd7-357a-4ef2-bf34-2b972a0acd97.jpg?v=1776836821",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10433,7 +10433,7 @@
     },
     {
       "retailer": "p-eleven",
-      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/K195207.jpg?v=1781161369",
+      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/51uzhBV0peL._AC_SL1500_8382b012-0426-4ea6-bfe0-d6d7b9f50b52.jpg?v=1778477435",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10449,7 +10449,7 @@
     },
     {
       "retailer": "p-eleven",
-      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Givenchy-Gentleman-Eau-de-Parfum-Boisee-Gift-Set-1.jpg?v=1778401851",
+      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Lacoste-Match-Point-Cologne-Eau-de-Toilette-100ml-3.jpg?v=1778404457",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10465,7 +10465,7 @@
     },
     {
       "retailer": "p-eleven",
-      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Dolce-Gabbana-K-Gift-Set-100ml-EDP-50ml-After-Shav-7.jpg?v=1778394256",
+      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Bvlgari-Man-Glacial-Essence-Gift-Set-100ml-EDP-15m-6.jpg?v=1778397156",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10481,7 +10481,7 @@
     },
     {
       "retailer": "p-eleven",
-      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Alyssa-Ashley-Ambre-Gris-Eau-de-Parfum-50ml-Spray-9.jpg?v=1778395531",
+      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Alyssa-Ashley-Ambre-Rouge-Eau-de-Parfum-30ml-Spray-0.jpg?v=1778395536",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10497,7 +10497,7 @@
     },
     {
       "retailer": "p-eleven",
-      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Jean-Paul-Gaultier-Le-Male-Eau-de-Toilette-125ml-S-8.jpg?v=1778403198",
+      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Jojo-Siwa-Be-You-Gift-Set-30ml-EDP-100ml-Luxury-Bo-3.jpg?v=1778403744",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10513,7 +10513,7 @@
     },
     {
       "retailer": "p-eleven",
-      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Jenny-Glow-Floraison-Eau-De-Parfum-100ml-Spray-1.jpg?v=1778403476",
+      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Jenny-Glow-Angelica-Sinensis-Eau-de-Parfum-30ml-Sp-3.jpg?v=1778403447",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10529,7 +10529,7 @@
     },
     {
       "retailer": "p-eleven",
-      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Floris-Soulle-Ambar-Eau-de-Toilette-10ml-Spray-4.jpg?v=1778400171",
+      "url": "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Carolina-Herrera-Bad-Boy-Eau-de-Toilette-100ml-Spr-6.jpg?v=1778397726",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10561,7 +10561,7 @@
     },
     {
       "retailer": "paco-perfumerias-uk",
-      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/j/e/jean_paul_gaultier_scandal_pour_homme_le_parfum_150ml_spray_1.webp",
+      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/3/7/3760022732767_1.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10577,7 +10577,7 @@
     },
     {
       "retailer": "paco-perfumerias-uk",
-      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/p/r/prada_candy_gloss_unboxed_1.webp",
+      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/8/4/8411061057209_1.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10593,7 +10593,7 @@
     },
     {
       "retailer": "paco-perfumerias-uk",
-      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/i/n/indiangarnetnobox_1.webp",
+      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/j/o/jouerdeamour_1.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10609,7 +10609,7 @@
     },
     {
       "retailer": "paco-perfumerias-uk",
-      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/3/3/3386460151085_1.webp",
+      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/0/1/01146820003_1.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10625,7 +10625,7 @@
     },
     {
       "retailer": "paco-perfumerias-uk",
-      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/3/3/3386460148436__1.webp",
+      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/i/m/image_9_1_2.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10641,7 +10641,7 @@
     },
     {
       "retailer": "paco-perfumerias-uk",
-      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/p/e/perfume_21nov_25282405_1.webp",
+      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/2/1/21496_stockzoom_7c91d42c-dabb-47d3_1.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10657,7 +10657,7 @@
     },
     {
       "retailer": "paco-perfumerias-uk",
-      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/1/2/12644207-1424804172751141_1.webp",
+      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/g/i/gift_sets_5yh_july_2024-879_1.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10673,7 +10673,7 @@
     },
     {
       "retailer": "paco-perfumerias-uk",
-      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/1/2/1218199-tom-ford-metallique-eau-de-parfum-spray-50ml_1.webp",
+      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/g/o/goldendelicious_1.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10689,7 +10689,7 @@
     },
     {
       "retailer": "paco-perfumerias-uk",
-      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/p/r/product_only_2025-260_1.webp",
+      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/i/m/image_1109.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10705,7 +10705,7 @@
     },
     {
       "retailer": "paco-perfumerias-uk",
-      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/1/7/17_1.webp",
+      "url": "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/n/a/narciso_rodriguez_for_him_bleu_noir_eau_de_toilette_100ml_spray_1.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10721,55 +10721,7 @@
     },
     {
       "retailer": "parfumdreams-uk",
-      "url": "https://cdn2.parfumdreams.de/image/product/33901-0-0-2.webp",
-      "verdict": "ok",
-      "reason": "served the image regardless of referer",
-      "withReferer": {
-        "status": 200,
-        "contentType": "image/avif",
-        "error": null
-      },
-      "withoutReferer": {
-        "status": 200,
-        "contentType": "image/avif",
-        "error": null
-      }
-    },
-    {
-      "retailer": "parfumdreams-uk",
-      "url": "https://cdn2.parfumdreams.de/image/product/115762-182847-0-0.webp",
-      "verdict": "ok",
-      "reason": "served the image regardless of referer",
-      "withReferer": {
-        "status": 200,
-        "contentType": "image/avif",
-        "error": null
-      },
-      "withoutReferer": {
-        "status": 200,
-        "contentType": "image/avif",
-        "error": null
-      }
-    },
-    {
-      "retailer": "parfumdreams-uk",
-      "url": "https://cdn2.parfumdreams.de/image/product/126389-201444-0-0.webp",
-      "verdict": "ok",
-      "reason": "served the image regardless of referer",
-      "withReferer": {
-        "status": 200,
-        "contentType": "image/avif",
-        "error": null
-      },
-      "withoutReferer": {
-        "status": 200,
-        "contentType": "image/avif",
-        "error": null
-      }
-    },
-    {
-      "retailer": "parfumdreams-uk",
-      "url": "https://cdn2.parfumdreams.de/image/product/132048-212003-2-2.webp",
+      "url": "https://cdn2.parfumdreams.de/image/product/90880-0-0-0.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10785,7 +10737,7 @@
     },
     {
       "retailer": "parfumdreams-uk",
-      "url": "https://cdn2.parfumdreams.de/image/product/146450-239479-22-33.webp",
+      "url": "https://cdn2.parfumdreams.de/image/product/137473-222758-0-0.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10801,7 +10753,7 @@
     },
     {
       "retailer": "parfumdreams-uk",
-      "url": "https://cdn2.parfumdreams.de/image/product/15436-8703-2-49.webp",
+      "url": "https://cdn2.parfumdreams.de/image/product/47438-113928-0-41.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10817,7 +10769,23 @@
     },
     {
       "retailer": "parfumdreams-uk",
-      "url": "https://cdn2.parfumdreams.de/image/product/101886-0-0-0.webp",
+      "url": "https://cdn2.parfumdreams.de/image/product/23050-22845-1-2.webp",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
+      "withReferer": {
+        "status": 200,
+        "contentType": "image/webp",
+        "error": null
+      },
+      "withoutReferer": {
+        "status": 200,
+        "contentType": "image/webp",
+        "error": null
+      }
+    },
+    {
+      "retailer": "parfumdreams-uk",
+      "url": "https://cdn2.parfumdreams.de/image/product/146092-238716-0-0.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10833,23 +10801,7 @@
     },
     {
       "retailer": "parfumdreams-uk",
-      "url": "https://cdn2.parfumdreams.de/image/product/88034-0-0-0.webp",
-      "verdict": "ok",
-      "reason": "served the image regardless of referer",
-      "withReferer": {
-        "status": 200,
-        "contentType": "image/jpeg",
-        "error": null
-      },
-      "withoutReferer": {
-        "status": 200,
-        "contentType": "image/jpeg",
-        "error": null
-      }
-    },
-    {
-      "retailer": "parfumdreams-uk",
-      "url": "https://cdn2.parfumdreams.de/image/product/119909-190570-1-1.webp",
+      "url": "https://cdn2.parfumdreams.de/image/product/93784-0-0-0.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10865,7 +10817,55 @@
     },
     {
       "retailer": "parfumdreams-uk",
-      "url": "https://cdn2.parfumdreams.de/image/product/12154-0-0-1.webp",
+      "url": "https://cdn2.parfumdreams.de/image/product/147818-241886-0-0.webp",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
+      "withReferer": {
+        "status": 200,
+        "contentType": "image/avif",
+        "error": null
+      },
+      "withoutReferer": {
+        "status": 200,
+        "contentType": "image/avif",
+        "error": null
+      }
+    },
+    {
+      "retailer": "parfumdreams-uk",
+      "url": "https://cdn2.parfumdreams.de/image/product/18665-14643-1-9.webp",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
+      "withReferer": {
+        "status": 200,
+        "contentType": "image/avif",
+        "error": null
+      },
+      "withoutReferer": {
+        "status": 200,
+        "contentType": "image/avif",
+        "error": null
+      }
+    },
+    {
+      "retailer": "parfumdreams-uk",
+      "url": "https://cdn2.parfumdreams.de/image/product/93781-0-0-0.webp",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
+      "withReferer": {
+        "status": 200,
+        "contentType": "image/avif",
+        "error": null
+      },
+      "withoutReferer": {
+        "status": 200,
+        "contentType": "image/avif",
+        "error": null
+      }
+    },
+    {
+      "retailer": "parfumdreams-uk",
+      "url": "https://cdn2.parfumdreams.de/image/product/146893-0-0-0.webp",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10897,7 +10897,7 @@
     },
     {
       "retailer": "perfume-click",
-      "url": "https://bgstatic.net/photos/184608_ml.jpg",
+      "url": "https://bgstatic.net/photos/191071_ml.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10913,7 +10913,7 @@
     },
     {
       "retailer": "perfume-click",
-      "url": "https://bgstatic.net/photos/196431_ml.jpg",
+      "url": "https://bgstatic.net/photos/96510_ml.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10929,7 +10929,7 @@
     },
     {
       "retailer": "perfume-click",
-      "url": "https://bgstatic.net/photos/169571_ml.jpg",
+      "url": "https://bgstatic.net/photos/176415_ml.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10945,7 +10945,7 @@
     },
     {
       "retailer": "perfume-click",
-      "url": "https://bgstatic.net/photos/194030_ml.jpg",
+      "url": "https://bgstatic.net/photos/111650_ml.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10961,7 +10961,7 @@
     },
     {
       "retailer": "perfume-click",
-      "url": "https://bgstatic.net/photos/93463_ml.jpg",
+      "url": "https://bgstatic.net/photos/174421_ml.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10977,7 +10977,7 @@
     },
     {
       "retailer": "perfume-click",
-      "url": "https://bgstatic.net/photos/184505_ml.jpg",
+      "url": "https://bgstatic.net/photos/193322_ml.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -10993,7 +10993,7 @@
     },
     {
       "retailer": "perfume-click",
-      "url": "https://bgstatic.net/photos/197245_ml.jpg",
+      "url": "https://bgstatic.net/photos/95934_ml.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11009,7 +11009,7 @@
     },
     {
       "retailer": "perfume-click",
-      "url": "https://bgstatic.net/photos/165975_ml.jpg",
+      "url": "https://bgstatic.net/photos/194559_ml.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11025,7 +11025,7 @@
     },
     {
       "retailer": "perfume-click",
-      "url": "https://bgstatic.net/photos/179476_ml.jpg",
+      "url": "https://bgstatic.net/photos/188021_ml.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11201,7 +11201,7 @@
     },
     {
       "retailer": "perfume-direct",
-      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/EcomImage_38.jpg?v=1796910048",
+      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/EcomImage_81.jpg?v=1796998621",
       "verdict": "blocks-both",
       "reason": "refused the image either way — not referer-specific; check the URL itself, not referer handling",
       "withReferer": {
@@ -11217,7 +11217,7 @@
     },
     {
       "retailer": "perfume-direct",
-      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/vonshef-home-accessories-vonshef-granite-effect-pans-8-piece-set-1013228-1259591979.png?v=1790095299",
+      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/homcom-seasonal-homcom-6ft-christmas-tree-pink-830-285v02-1259986937.png?v=1790347152",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11233,7 +11233,7 @@
     },
     {
       "retailer": "perfume-direct",
-      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/bvlgari-men-s-aftershave-bvlgari-man-in-black-parfum-men-s-aftershave-spray-60ml-100ml-1239049169.png?v=1779122833",
+      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/paco-rabanne-men-s-aftershave-paco-rabanne-invictus-eau-de-toilette-men-s-aftershave-gift-set-100ml-with-20ml-edt-1238064365.png?v=1778604072",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11249,7 +11249,7 @@
     },
     {
       "retailer": "perfume-direct",
-      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/christian-dior-men-s-aftershave-dior-eau-sauvage-parfum-men-s-aftershave-spray-100ml-71240395260281.png?v=1729589861",
+      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/armani-women-s-perfume-armani-si-eau-de-parfum-women-s-gift-set-50ml-10ml-1211528278.png?v=1765975510",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11265,7 +11265,7 @@
     },
     {
       "retailer": "perfume-direct",
-      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/victoria-s-secret-women-s-perfume-victoria-s-secret-bare-vanilla-body-mist-250ml-1196278100.png?v=1759755315",
+      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/kenzo-women-s-perfume-kenzo-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-women-s-perfume-spray-40ml-75ml-1197081448.png?v=1760114843",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11281,7 +11281,7 @@
     },
     {
       "retailer": "perfume-direct",
-      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/hugo-boss-men-s-aftershave-hugo-boss-hugo-man-eau-de-toilette-men-s-aftershave-spray-75ml-with-deodorant-1154354559.png?v=1743789068",
+      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/gucci-women-s-perfume-gucci-flora-miniature-gift-set-4-x-5ml-edp-gorgeous-gardenia-x2-gorgeous-jasmine-x1-gorgeous-magnolia-x1-1154842824.png?v=1744116666",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11297,7 +11297,7 @@
     },
     {
       "retailer": "perfume-direct",
-      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/penhaligon-s-unisex-perfume-penhaligon-s-a-balm-of-calm-eau-de-parfum-unisex-fragrance-spray-100ml-72391961411961.png?v=1733535117",
+      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/lego-lego-lego-christmas-tree-40573-72422810190201.png?v=1733880893",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11313,7 +11313,7 @@
     },
     {
       "retailer": "perfume-direct",
-      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/carolina-herrera-women-s-perfume-carolina-herrera-good-girl-gift-set-80ml-edp-100ml-body-lotion-10ml-edp-42370501345439.png?v=1726244398",
+      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/gucci-men-s-aftershave-gucci-guilty-pour-homme-aftershave-parfum-spray-gift-set-90ml-with-shower-gel-and-deodorant-stick-42724157227167.png?v=1726243492",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11329,7 +11329,7 @@
     },
     {
       "retailer": "perfume-direct",
-      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/clarins-skin-care-clarins-multi-active-nuit-revitalising-night-cream-for-normal-dry-skin-50ml-36818818498719.png?v=1699887534",
+      "url": "https://cdn.shopify.com/s/files/1/1442/8846/files/maison-margiela-unisex-perfume-maison-margiela-replica-bubble-bath-eau-de-toilette-unisex-perfume-spray-100ml-36804935614623.png?v=1699612319",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11345,7 +11345,7 @@
     },
     {
       "retailer": "perfume-direct",
-      "url": "https://cdn.shopify.com/s/files/1/1442/8846/products/thierry-mugler-body-lotion-thierry-mugler-angel-women-s-body-lotion-200ml-34152553971871.png?v=1666788614",
+      "url": "https://cdn.shopify.com/s/files/1/1442/8846/products/azzaro-men-s-aftershave-azzaro-sport-eau-de-toilette-men-s-aftershave-spray-100ml-34193517117599.png?v=1667400972",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11489,7 +11489,7 @@
     },
     {
       "retailer": "perfume-market-uk",
-      "url": "https://www.perfumemarketuk.com/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/e/r/eros_flame_bab.jpg",
+      "url": "https://www.perfumemarketuk.com/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/i/c/icon_absolute_bab.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11505,7 +11505,7 @@
     },
     {
       "retailer": "perfume-market-uk",
-      "url": "https://www.perfumemarketuk.com/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/f/a/faubourg_bab.jpg",
+      "url": "https://www.perfumemarketuk.com/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/g/o/goddess_bab.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11521,7 +11521,7 @@
     },
     {
       "retailer": "perfumeo",
-      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/12/Lunar_Blush_1_Perfumeo_Watermarked.webp",
+      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/norm-9146.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11537,7 +11537,7 @@
     },
     {
       "retailer": "perfumeo",
-      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/ff_0.jpg",
+      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/07/cute-girl-velvet-perfume-90ml-edp-mega-collection-by-ard-al-zaafaran-emirates-oud-2.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11553,7 +11553,7 @@
     },
     {
       "retailer": "perfumeo",
-      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/g_18465_1.jpg",
+      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/norm-14820.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11569,7 +11569,7 @@
     },
     {
       "retailer": "perfumeo",
-      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/norm-8086.jpg",
+      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/norm-9082.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11585,7 +11585,7 @@
     },
     {
       "retailer": "perfumeo",
-      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/norm-8203.jpg",
+      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/norm-8199.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11601,7 +11601,7 @@
     },
     {
       "retailer": "perfumeo",
-      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/norm-13361.jpg",
+      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/norm-13377.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11617,7 +11617,7 @@
     },
     {
       "retailer": "perfumeo",
-      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/norm-12767.jpg",
+      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/norm-12437.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11633,7 +11633,7 @@
     },
     {
       "retailer": "perfumeo",
-      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/norm-360.jpg",
+      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/06/d8ehp2.png",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11649,7 +11649,7 @@
     },
     {
       "retailer": "perfumeo",
-      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/norm-10460.jpg",
+      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/norm-10411.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11665,7 +11665,7 @@
     },
     {
       "retailer": "perfumeo",
-      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/norm-7379.jpg",
+      "url": "https://perfumeo.co.uk/wp-content/uploads/2026/08/norm-8190.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11681,7 +11681,7 @@
     },
     {
       "retailer": "perfumeuk",
-      "url": "https://www.perfumeuk.co.uk/user/products/large/paco_rabanne_perfumes_invictus_eau_de_toilette_edt_100ml.jpg",
+      "url": "https://www.perfumeuk.co.uk/user/products/large/prada_perfume_luna_rossa_carbon_for_men_eau_de_toilette_edt_150ml.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11697,55 +11697,7 @@
     },
     {
       "retailer": "perfumeuk",
-      "url": "https://www.perfumeuk.co.uk/user/products/large/versace_perfume_women_crystal_absolu_pour_femme_eau_de_parfum_90ml.jpg",
-      "verdict": "ok",
-      "reason": "served the image regardless of referer",
-      "withReferer": {
-        "status": 200,
-        "contentType": "image/jpeg",
-        "error": null
-      },
-      "withoutReferer": {
-        "status": 200,
-        "contentType": "image/jpeg",
-        "error": null
-      }
-    },
-    {
-      "retailer": "perfumeuk",
-      "url": "https://www.perfumeuk.co.uk/user/products/large/billie_eilish_perfume_women_your_turn_eau_de_parfum_edp_30ml.jpg",
-      "verdict": "ok",
-      "reason": "served the image regardless of referer",
-      "withReferer": {
-        "status": 200,
-        "contentType": "image/jpeg",
-        "error": null
-      },
-      "withoutReferer": {
-        "status": 200,
-        "contentType": "image/jpeg",
-        "error": null
-      }
-    },
-    {
-      "retailer": "perfumeuk",
-      "url": "https://www.perfumeuk.co.uk/user/products/large/versace_perfume_men_eros_flame_eau_de_parfum_edp_100ml.jpg",
-      "verdict": "ok",
-      "reason": "served the image regardless of referer",
-      "withReferer": {
-        "status": 200,
-        "contentType": "image/jpeg",
-        "error": null
-      },
-      "withoutReferer": {
-        "status": 200,
-        "contentType": "image/jpeg",
-        "error": null
-      }
-    },
-    {
-      "retailer": "perfumeuk",
-      "url": "https://www.perfumeuk.co.uk/user/products/large/calvin_Klein_ck_in2u_her_eau_de_toilette_him_150ml.jpg",
+      "url": "https://www.perfumeuk.co.uk/user/products/large/azzaro_perfume_wanted_by_night_for_men_eau_de_parfum_edp_50ml.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -11826,6 +11778,54 @@
     {
       "retailer": "perfumeuk",
       "url": "https://www.perfumeuk.co.uk/user/products/large/mugler_perfume_women_angel_gift_set_eau_de_parfum_25ml_2024.jpg",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
+      "withReferer": {
+        "status": 200,
+        "contentType": "image/jpeg",
+        "error": null
+      },
+      "withoutReferer": {
+        "status": 200,
+        "contentType": "image/jpeg",
+        "error": null
+      }
+    },
+    {
+      "retailer": "perfumeuk",
+      "url": "https://www.perfumeuk.co.uk/user/products/large/billie_eilish_perfume_women_no_2_eau_de_parfum_edp_50ml.jpg",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
+      "withReferer": {
+        "status": 200,
+        "contentType": "image/jpeg",
+        "error": null
+      },
+      "withoutReferer": {
+        "status": 200,
+        "contentType": "image/jpeg",
+        "error": null
+      }
+    },
+    {
+      "retailer": "perfumeuk",
+      "url": "https://www.perfumeuk.co.uk/user/products/large/tommy_hilfiger_perfume_women_tommy_girl_now_eau_de_toilette_edt_100ml.jpg",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
+      "withReferer": {
+        "status": 200,
+        "contentType": "image/jpeg",
+        "error": null
+      },
+      "withoutReferer": {
+        "status": 200,
+        "contentType": "image/jpeg",
+        "error": null
+      }
+    },
+    {
+      "retailer": "perfumeuk",
+      "url": "https://www.perfumeuk.co.uk/user/products/large/jean_paul_gaultier_perfume_la_belle_le_parfum_edp_100ml.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -12001,7 +12001,7 @@
     },
     {
       "retailer": "rasasi-uk-store",
-      "url": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/hawas-viper-gift-set-1.jpg?v=1796732637",
+      "url": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/hawas-viper-1.jpg?v=1796732634",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -12017,7 +12017,7 @@
     },
     {
       "retailer": "rasasi-uk-store",
-      "url": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/fawaar-1.jpg?v=1796732644",
+      "url": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/rafan-pour-femme-1.jpg?v=1796732642",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -12033,7 +12033,7 @@
     },
     {
       "retailer": "rasasi-uk-store",
-      "url": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/madih-1.jpg?v=1796732651",
+      "url": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/maahi-1.jpg?v=1796732649",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -12641,7 +12641,7 @@
     },
     {
       "retailer": "sainte-cellier",
-      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/odette-5_4.png?v=1796825567",
+      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/OeilDeBiche_transparent.png?v=1796919629",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -12657,7 +12657,7 @@
     },
     {
       "retailer": "sainte-cellier",
-      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/odette-71_1.png?v=1791378848",
+      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/IsabelleLarignon_1_-5.png?v=1792598193",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -12673,7 +12673,7 @@
     },
     {
       "retailer": "sainte-cellier",
-      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/AmericanPerfumer-8.png?v=1781952035",
+      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/AmericanPerfumer-5_2.png?v=1781970963",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -12689,7 +12689,7 @@
     },
     {
       "retailer": "sainte-cellier",
-      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/Serviette-5.png?v=1774551723",
+      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/Aromag-1.png?v=1775496453",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -12705,7 +12705,7 @@
     },
     {
       "retailer": "sainte-cellier",
-      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/StudioTanais-9.png?v=1769678100",
+      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/StudioTanais-11.png?v=1769693668",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -12721,7 +12721,7 @@
     },
     {
       "retailer": "sainte-cellier",
-      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/StoraSkuggan-3.png?v=1756745670",
+      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/StoraSkuggan-5.png?v=1756747604",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -12737,7 +12737,7 @@
     },
     {
       "retailer": "sainte-cellier",
-      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/OrangerSirocco_ExtraitAbsolu.png?v=1744487837",
+      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/VoyagesImaginaires-1.png?v=1745186505",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -12753,7 +12753,7 @@
     },
     {
       "retailer": "sainte-cellier",
-      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/ElDescanso_transparent.png?v=1714073444",
+      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/smokedplumteaBottlecopy2.png?v=1715896803",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -12769,7 +12769,7 @@
     },
     {
       "retailer": "sainte-cellier",
-      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/NeelaVermeire-Niralcopy.png?v=1694267632",
+      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/NeelaVermeire-Picholasmall.png?v=1694370024",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -12785,7 +12785,7 @@
     },
     {
       "retailer": "sainte-cellier",
-      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/products/CuirDeChinecopy.png?v=1663697419",
+      "url": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/IsabelleLarignon_1_-2.png?v=1792598014",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13121,7 +13121,7 @@
     },
     {
       "retailer": "scentstore",
-      "url": "https://www.scentstore.com/wp-content/uploads/2017/07/111765-150x150.jpg",
+      "url": "https://www.scentstore.com/wp-content/uploads/2017/06/102217-150x150.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13137,7 +13137,7 @@
     },
     {
       "retailer": "scentstore",
-      "url": "https://www.scentstore.com/wp-content/uploads/2025/10/3614274707380.jpg",
+      "url": "https://www.scentstore.com/wp-content/uploads/2026/05/DSkU2RE0mEQfgkyeOETxEDNEnMMLGw73aPdvI1Ke-150x150.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13153,7 +13153,7 @@
     },
     {
       "retailer": "scentstore",
-      "url": "https://www.scentstore.com/wp-content/uploads/2024/09/Moncler-Pour-Homme-EDP-150ML-REFILL.jpg",
+      "url": "https://www.scentstore.com/wp-content/uploads/2019/10/YSL-Libre-Eau-de-Parfum-30ml-150x150.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13169,7 +13169,7 @@
     },
     {
       "retailer": "scentstore",
-      "url": "https://www.scentstore.com/wp-content/uploads/2023/10/Parfums-de-Marly-Althair-Eau-de-Parfum-75ml-150x150.jpg",
+      "url": "https://www.scentstore.com/wp-content/uploads/2024/10/Ariana-Grande-Cloud-30ml-Gift-Set-2025.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13185,7 +13185,7 @@
     },
     {
       "retailer": "scentstore",
-      "url": "https://www.scentstore.com/wp-content/uploads/2021/05/Mont-Blanc-Explorer-Ultra-Blue-Eau-de-Parfum-150x150.jpg",
+      "url": "https://www.scentstore.com/wp-content/uploads/2021/10/Laboratorio-Olfattivo-Decou-Vert-Eau-de-Parfum.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13201,7 +13201,7 @@
     },
     {
       "retailer": "scentstore",
-      "url": "https://www.scentstore.com/wp-content/uploads/2026/07/hZ5tigERW4vZ1VUDwX5h3kGU6xWoxs5zl0CpiJIZ-150x150.jpg",
+      "url": "https://www.scentstore.com/wp-content/uploads/2025/09/Miu-Miu-LEau-Rosee-Eau-de-Toilette-100ml-150x150.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13217,7 +13217,7 @@
     },
     {
       "retailer": "scentstore",
-      "url": "https://www.scentstore.com/wp-content/uploads/2025/01/Emporio-Armani-Stronger-With-You-Intensely-Eau-de-Parfum-150ml-150x150.jpg",
+      "url": "https://www.scentstore.com/wp-content/uploads/2025/09/Coach-Gold-Eau-de-Parfum-90ml-Bottle-150x150.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13233,7 +13233,7 @@
     },
     {
       "retailer": "scentstore",
-      "url": "https://www.scentstore.com/wp-content/uploads/2025/09/Miu-Miu-LEau-Bleue-Eau-de-Parfum-30ml-150x150.jpg",
+      "url": "https://www.scentstore.com/wp-content/uploads/2024/06/Michael-Kors-Pour-Homme-Eau-de-Parfum-30ml-150x150.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13249,7 +13249,7 @@
     },
     {
       "retailer": "scentstore",
-      "url": "https://www.scentstore.com/wp-content/uploads/2025/05/Jean-Paul-Gaultier-Scandal-Intense-EDP-50ml-150x150.jpg",
+      "url": "https://www.scentstore.com/wp-content/uploads/2024/01/Valentino-Uomo-Born-In-Roma-Green-Stravaganza-EDT-50ml-150x150.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13265,7 +13265,7 @@
     },
     {
       "retailer": "scentstore",
-      "url": "https://www.scentstore.com/wp-content/uploads/2023/09/Paco-Rabanne-FAME-Parfum-50ml-150x150.jpg",
+      "url": "https://www.scentstore.com/wp-content/uploads/2023/02/bottle-and-box-150x150.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13441,7 +13441,7 @@
     },
     {
       "retailer": "space-nk",
-      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwd1f85546/products/PHLUR/UK200049607_PHLUR.jpg",
+      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw0ecd8d47/products/BULGARI/UK200059272_BULGARI.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13457,7 +13457,7 @@
     },
     {
       "retailer": "space-nk",
-      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw40b35e28/products/TOM_FORD/UK200038936_TOM_FORD.jpg",
+      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw8c0013da/products/VB_BEAUTY/UK200062918_VB_BEAUTY.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13473,7 +13473,7 @@
     },
     {
       "retailer": "space-nk",
-      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw2c91b89d/products/CHLOE/UK200056613_CHLOE.jpg",
+      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwa6d81827/products/ARMANI/UK200065866_ARMANI.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13489,23 +13489,7 @@
     },
     {
       "retailer": "space-nk",
-      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwe8cde2f9/products/BIBBI_PARF/UK200057377_BIBBI_PARF.jpg",
-      "verdict": "ok",
-      "reason": "served the image regardless of referer",
-      "withReferer": {
-        "status": 200,
-        "contentType": "image/webp",
-        "error": null
-      },
-      "withoutReferer": {
-        "status": 200,
-        "contentType": "image/webp",
-        "error": null
-      }
-    },
-    {
-      "retailer": "space-nk",
-      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw38184230/products/ESCENT_MOL/UK200032917_ESCENT_MOL.jpg",
+      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw20c2e364/products/ACQUA_DI/UK200050844_ACQUA_DI.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13521,7 +13505,7 @@
     },
     {
       "retailer": "space-nk",
-      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw81026152/products/WHIND/UK200059661_WHIND.jpg",
+      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwbb38d401/products/CREED/UK200053336_CREED.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13537,7 +13521,7 @@
     },
     {
       "retailer": "space-nk",
-      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw31048fbc/products/ARMANI/UK200065826_ARMANI.jpg",
+      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwaa0388ea/products/BAMFORD/UK200041632_BAMFORD.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13553,7 +13537,7 @@
     },
     {
       "retailer": "space-nk",
-      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw3d86a439/products/PENHAL/UK200061312_PENHAL.jpg",
+      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwc500cb0f/products/JULIETTE_H/UK200040482_JULIETTE_H.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13569,7 +13553,7 @@
     },
     {
       "retailer": "space-nk",
-      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw5cb72f59/products/HERMÈS/UK200052738_HERMÈS.jpg",
+      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw696a38a3/products/YSL/UK200065940_YSL.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13585,7 +13569,23 @@
     },
     {
       "retailer": "space-nk",
-      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwa28374e9/products/BULGARI/UK200037019_BULGARI.jpg",
+      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw9b81af8e/products/LE_LABO/UK200068703_LE_LABO.jpg",
+      "verdict": "ok",
+      "reason": "served the image regardless of referer",
+      "withReferer": {
+        "status": 200,
+        "contentType": "image/jpeg",
+        "error": null
+      },
+      "withoutReferer": {
+        "status": 200,
+        "contentType": "image/jpeg",
+        "error": null
+      }
+    },
+    {
+      "retailer": "space-nk",
+      "url": "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwad85cafe/products/BYREDO/UK300052659_BYREDO.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13633,7 +13633,7 @@
     },
     {
       "retailer": "the-beauty-store-uk",
-      "url": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/jean-paul-gaultier-mens-le-beau-paradise-garden-edp-42-oz-fragrances-8435415091275_2.jpg?v=1779195787",
+      "url": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/61YNIGd7VEL.jpg?v=1786544429",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13649,7 +13649,7 @@
     },
     {
       "retailer": "the-beauty-store-uk",
-      "url": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10058023.jpg?v=1771606426",
+      "url": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10056439.jpg?v=1771606414",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13665,7 +13665,7 @@
     },
     {
       "retailer": "the-beauty-store-uk",
-      "url": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/rn-image_picker_lib_temp_46cddf5f-ddcf-4ae5-b4f1-38eb4fc30831.png?v=1778521435",
+      "url": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/s-l400_b539849c-cdc3-4492-89f9-bdd9f9cbee48.jpg?v=1771604497",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13681,7 +13681,7 @@
     },
     {
       "retailer": "the-beauty-store-uk",
-      "url": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/0D283655-E114-4880-AA50-8677C4B8242A.jpg?v=1723235375",
+      "url": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/DC33CF1C-112C-4786-A010-73BAA95650A4.jpg?v=1723235723",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13761,7 +13761,7 @@
     },
     {
       "retailer": "the-fragrance-counter",
-      "url": "https://www.thefragrancecounter.co.uk/user/products/large/jeanpaulgaultierscandalavsoluforherbottle.jpg",
+      "url": "https://www.thefragrancecounter.co.uk/user/products/large/rabannephantomparfumlargeset.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
@@ -13777,7 +13777,7 @@
     },
     {
       "retailer": "the-fragrance-counter",
-      "url": "https://www.thefragrancecounter.co.uk/user/products/large/korresblackpeppergiftsetaftershave.jpg",
+      "url": "https://www.thefragrancecounter.co.uk/user/products/large/korresvetiverspicescologne.jpg",
       "verdict": "ok",
       "reason": "served the image regardless of referer",
       "withReferer": {
