@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 407,
+ "folded": 411,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -1796,6 +1796,102 @@
    ]
   },
   {
+   "canonical": "set-ean-0850016678614",
+   "absorbed": [
+    "set-tumi-continuum-3-piece-gift-set-100ml-edp-30ml-edp-200ml-body-wash"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0850016678614",
+     "brand": "Tumi",
+     "name": "Continuum 3 Piece Gift Set: 100ml EDP + 30ml EDP + 200ml Body Wash",
+     "concentration": "Eau de Parfum",
+     "ean": "0850016678614",
+     "scent": "continuum",
+     "signature": "1x100fragrance|1x200wash|1x30fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-tumi-continuum-3-piece-gift-set-100ml-edp-30ml-edp-200ml-body-wash",
+     "brand": "Tumi",
+     "name": "Continuum 3 Piece Gift Set: 100ml EDP + 30ml EDP + 200ml Body Wash",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "continuum",
+     "signature": "1x100fragrance|1x200wash|1x30fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0850016678621",
+   "absorbed": [
+    "set-tumi-awaken-3-piece-gift-set-100ml-edp-30ml-edp-200ml-body-wash"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0850016678621",
+     "brand": "Tumi",
+     "name": "Awaken 3 Piece Gift Set: 100ml EDP + 30ml EDP + 200ml Body Wash",
+     "concentration": "Eau de Parfum",
+     "ean": "0850016678621",
+     "scent": "awaken",
+     "signature": "1x100fragrance|1x200wash|1x30fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-tumi-awaken-3-piece-gift-set-100ml-edp-30ml-edp-200ml-body-wash",
+     "brand": "Tumi",
+     "name": "Awaken 3 Piece Gift Set: 100ml EDP + 30ml EDP + 200ml Body Wash",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "awaken",
+     "signature": "1x100fragrance|1x200wash|1x30fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0850016678645",
+   "absorbed": [
+    "set-tumi-unwind-3-piece-gift-set-100ml-edp-30ml-edp-200ml-body-wash"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0850016678645",
+     "brand": "Tumi",
+     "name": "Unwind 3 Piece Gift Set: 100ml EDP + 30ml EDP + 200ml Body Wash",
+     "concentration": "Eau de Parfum",
+     "ean": "0850016678645",
+     "scent": "unwind",
+     "signature": "1x100fragrance|1x200wash|1x30fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-tumi-unwind-3-piece-gift-set-100ml-edp-30ml-edp-200ml-body-wash",
+     "brand": "Tumi",
+     "name": "Unwind 3 Piece Gift Set: 100ml EDP + 30ml EDP + 200ml Body Wash",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "unwind",
+     "signature": "1x100fragrance|1x200wash|1x30fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-0850049716871",
    "absorbed": [
     "set-michael-kors-fragrance-gift-set-5ml-gorgeous-edp-4ml-wonderlust-edp-5ml-sexy-amber-edp-5ml-pour-femme-edp-5ml-pour-homme-edp"
@@ -2982,6 +3078,51 @@
    ]
   },
   {
+   "canonical": "set-ean-3349668626861",
+   "absorbed": [
+    "set-paco-rabanne-invictus-2-piece-gift-set-eau-de-toilette-100ml-eau-de-toilette-20ml",
+    "set-paco-rabanne-invictus-eau-de-toilette-100ml-eau-de-toilette-20ml-gift-set"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668626861",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Invictus Eau de Toilette Men's Aftershave Gift Set (100ml) with 20ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "3349668626861",
+     "scent": "invictus paco rabanne",
+     "signature": "1x100fragrance|1x20fragrance",
+     "shops": [
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-invictus-2-piece-gift-set-eau-de-toilette-100ml-eau-de-toilette-20ml",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Invictus 2 Piece Gift Set: Eau de Toilette 100ml - Eau de Toilette 20ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "invictus paco rabanne",
+     "signature": "1x100fragrance|1x20fragrance",
+     "shops": [
+      "the-beauty-store-uk"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-invictus-eau-de-toilette-100ml-eau-de-toilette-20ml-gift-set",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Invictus Eau de Toilette 100ml + Eau de Toilette 20ml Gift Set",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "invictus paco rabanne",
+     "signature": "1x100fragrance|1x20fragrance",
+     "shops": [
+      "scent-warehouse"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3349668628254",
    "absorbed": [
     "set-paco-rabanne-phantom-2-piece-gift-set-eau-de-toilette-50ml-shower-gel-100ml"
@@ -3396,51 +3537,6 @@
      "signature": "1x4fragrance|1x5fragrance|1x5fragrance|1x6fragrance",
      "shops": [
       "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3349668666836",
-   "absorbed": [
-    "set-paco-rabanne-invictus-2-piece-gift-set-eau-de-toilette-100ml-eau-de-toilette-10ml",
-    "set-paco-rabanne-invictus-eau-de-toilette-men-s-aftershave-gift-set-100ml-edt-10ml-edt"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668666836",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Invictus Eau de Toilette 100ml + 10ml Spray Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": "3349668666836",
-     "scent": "invictus paco rabanne",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "paco-perfumerias-uk"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-invictus-2-piece-gift-set-eau-de-toilette-100ml-eau-de-toilette-10ml",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Invictus 2 Piece Gift Set: Eau de Toilette 100ml - Eau de Toilette 10ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "invictus paco rabanne",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-invictus-eau-de-toilette-men-s-aftershave-gift-set-100ml-edt-10ml-edt",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Invictus Eau de Toilette Men's Aftershave Gift Set (100ml EDT + 10ml EDT)",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "invictus paco rabanne",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "perfume-direct"
      ]
     }
    ]
@@ -5005,7 +5101,8 @@
      "scent": "si",
      "signature": "1x100fragrance|1x15fragrance|1x50body",
      "shops": [
-      "mybeauty-boutique"
+      "mybeauty-boutique",
+      "p-eleven"
      ]
     }
    ]
@@ -12141,6 +12238,38 @@
    ]
   },
   {
+   "canonical": "set-paco-rabanne-invictus-2-piece-gift-set-eau-de-toilette-100ml-eau-de-toilette-10ml",
+   "absorbed": [
+    "set-paco-rabanne-invictus-eau-de-toilette-men-s-aftershave-gift-set-100ml-edt-10ml-edt"
+   ],
+   "members": [
+    {
+     "id": "set-paco-rabanne-invictus-2-piece-gift-set-eau-de-toilette-100ml-eau-de-toilette-10ml",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Invictus 2 Piece Gift Set: Eau de Toilette 100ml - Eau de Toilette 10ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "invictus paco rabanne",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-invictus-eau-de-toilette-men-s-aftershave-gift-set-100ml-edt-10ml-edt",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Invictus Eau de Toilette Men's Aftershave Gift Set (100ml EDT + 10ml EDT)",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "invictus paco rabanne",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "perfume-direct"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-peace-love-3-piece-gift-set-lattafa-pride",
    "absorbed": [
     "set-peace-love-3-piece-perfume-lattafa-pride"
@@ -14611,92 +14740,6 @@
      "ean": "3349668628537",
      "scent": "lady million paco rabanne",
      "signature": "1x5fragrance|1x80fragrance|1x?body",
-     "shops": [
-      "perfume-direct"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "two different barcodes: 3349668571819, 3349668626861"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668571819",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Invictus Eau de Toilette 100ml Spray + 20ml Set",
-     "concentration": "Eau de Toilette",
-     "ean": "3349668571819",
-     "scent": "invictus paco rabanne",
-     "signature": "1x100fragrance|1x20fragrance",
-     "shops": [
-      "paco-perfumerias-uk"
-     ]
-    },
-    {
-     "id": "set-ean-3349668626861",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Invictus Eau de Toilette Men's Aftershave Gift Set (100ml) with 20ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "3349668626861",
-     "scent": "invictus paco rabanne",
-     "signature": "1x100fragrance|1x20fragrance",
-     "shops": [
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-invictus-2-piece-gift-set-eau-de-toilette-100ml-eau-de-toilette-20ml",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Invictus 2 Piece Gift Set: Eau de Toilette 100ml - Eau de Toilette 20ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "invictus paco rabanne",
-     "signature": "1x100fragrance|1x20fragrance",
-     "shops": [
-      "the-beauty-store-uk"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-invictus-eau-de-toilette-100ml-eau-de-toilette-20ml-gift-set",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Invictus Eau de Toilette 100ml + Eau de Toilette 20ml Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "invictus paco rabanne",
-     "signature": "1x100fragrance|1x20fragrance",
-     "shops": [
-      "scent-warehouse"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "two different barcodes: 3349668604623, 3349668628728"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668604623",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Lady Million Eau de Parfum 80ml + 20ml Spray Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": "3349668604623",
-     "scent": "lady million paco rabanne",
-     "signature": "1x20fragrance|1x80fragrance",
-     "shops": [
-      "paco-perfumerias-uk"
-     ]
-    },
-    {
-     "id": "set-ean-3349668628728",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Lady Million Women's Perfume Gift Set (80ml EDP + 20ml EDP)",
-     "concentration": "Eau de Parfum",
-     "ean": "3349668628728",
-     "scent": "lady million paco rabanne",
-     "signature": "1x20fragrance|1x80fragrance",
      "shops": [
       "perfume-direct"
      ]
@@ -17209,38 +17252,6 @@
      "signature": "1x100fragrance|1x10fragrance",
      "shops": [
       "fragrance-click",
-      "paco-perfumerias-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "two different barcodes: 8056669922247, 8056669923992",
-    "a shop lists more than one: paco-perfumerias-uk"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8056669922247",
-     "brand": "Dolce & Gabbana",
-     "name": "Light Blue Eau de Toilette 100ml Spray 3Pcs Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": "8056669922247",
-     "scent": "blue light",
-     "signature": "1x100fragrance|3p",
-     "shops": [
-      "paco-perfumerias-uk"
-     ]
-    },
-    {
-     "id": "set-ean-8056669923992",
-     "brand": "Dolce & Gabbana",
-     "name": "Light Blue Eau de Toilette 100ml Spray 3pc Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": "8056669923992",
-     "scent": "blue light",
-     "signature": "1x100fragrance|3p",
-     "shops": [
       "paco-perfumerias-uk"
      ]
     }
