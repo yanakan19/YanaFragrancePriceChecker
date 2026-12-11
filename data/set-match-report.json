@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 411,
+ "folded": 413,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -714,6 +714,7 @@
      "scent": "be blossom delicious fresh",
      "signature": "2x30fragrance",
      "shops": [
+      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -3287,6 +3288,39 @@
    ]
   },
   {
+   "canonical": "set-ean-3349668628650",
+   "absorbed": [
+    "set-paco-rabanne-1-million-gift-set-100ml-edt-20ml-edt"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668628650",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne 1 Million Gift Set 100ml EDT + 20ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "3349668628650",
+     "scent": "1 million paco rabanne",
+     "signature": "1x100fragrance|1x20fragrance",
+     "shops": [
+      "perfume-click",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-1-million-gift-set-100ml-edt-20ml-edt",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne 1 Million Gift Set 100ml EDT + 20ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "1 million paco rabanne",
+     "signature": "1x100fragrance|1x20fragrance",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3349668628674",
    "absorbed": [
     "set-paco-rabanne-1-million-gift-set-100ml-edt-spray-75ml-deodorant-stick"
@@ -5095,12 +5129,13 @@
     {
      "id": "set-giorgio-armani-si-eau-de-parfum-intense-gift-set-100ml-edp-15ml-edp-50ml-body-lotion",
      "brand": "Giorgio Armani",
-     "name": "SÌ Eau De Parfum Intense Gift Set 100ml EDP + 15ml EDP + 50ml Body Lotion",
+     "name": "SÌ Eau De Parfum Intense Gift Set 100ml Edp + 15ml Edp + 50ml Body Lotion",
      "concentration": "Eau de Parfum",
      "ean": null,
      "scent": "si",
      "signature": "1x100fragrance|1x15fragrance|1x50body",
      "shops": [
+      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -9183,14 +9218,46 @@
     {
      "id": "set-tommy-hilfiger-tommy-girl-gift-set-100ml-edt-100ml-body-lotion",
      "brand": "Tommy Hilfiger",
-     "name": "Tommy Girl Gift Set 100ml Edt + 100ml Body Lotion",
+     "name": "Tommy Girl Gift Set 100ml EDT + 100ml Body Lotion",
      "concentration": "Eau de Toilette",
      "ean": null,
      "scent": "girl tommy",
      "signature": "1x100body|1x100fragrance",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-7640496672478",
+   "absorbed": [
+    "set-tommy-hilfiger-tommy-girl-2-piece-gift-set-eau-de-toilette-50ml-body-lotion-100ml"
+   ],
+   "members": [
+    {
+     "id": "set-ean-7640496672478",
+     "brand": "Tommy Hilfiger",
+     "name": "Tommy Girl Gift Set 50ml EDT + 100ml Body Lotion",
+     "concentration": "Eau de Toilette",
+     "ean": "7640496672478",
+     "scent": "girl tommy",
+     "signature": "1x100body|1x50fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-tommy-hilfiger-tommy-girl-2-piece-gift-set-eau-de-toilette-50ml-body-lotion-100ml",
+     "brand": "Tommy Hilfiger",
+     "name": "Tommy Girl 2 Piece Gift Set: Eau de Toilette 50ml - Body Lotion 100ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "girl tommy",
+     "signature": "1x100body|1x50fragrance",
+     "shops": [
+      "mybeauty-boutique",
+      "the-beauty-store-uk"
      ]
     }
    ]
@@ -11383,12 +11450,13 @@
     {
      "id": "set-ean-8435415116541",
      "brand": "Jean Paul Gaultier",
-     "name": "Scandal Gift Set 80ml EDP + 75ml Body Lotion + 6ml EDP",
+     "name": "Scandal Eau de Parfum 80ml Spray Gift Set",
      "concentration": "Eau de Parfum",
      "ean": "8435415116541",
      "scent": "scandal",
      "signature": "1x6fragrance|1x75body|1x80fragrance",
      "shops": [
+      "paco-perfumerias-uk",
       "perfume-click",
       "perfume-direct"
      ]
@@ -11435,7 +11503,6 @@
      "scent": "scandal",
      "signature": "1x50fragrance|1x75body",
      "shops": [
-      "beaute-boulevard",
       "p-eleven"
      ]
     }
@@ -14984,50 +15051,6 @@
   },
   {
    "reasons": [
-    "two different barcodes: 3349668625284, 3349668628650"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668625284",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne 1 Million Eau de Toilette 100ml Spray + 20ml Spray Set",
-     "concentration": "Eau de Toilette",
-     "ean": "3349668625284",
-     "scent": "1 million paco rabanne",
-     "signature": "1x100fragrance|1x20fragrance",
-     "shops": [
-      "paco-perfumerias-uk"
-     ]
-    },
-    {
-     "id": "set-ean-3349668628650",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne 1 Million Gift Set 100ml EDT + 20ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "3349668628650",
-     "scent": "1 million paco rabanne",
-     "signature": "1x100fragrance|1x20fragrance",
-     "shops": [
-      "perfume-click",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-1-million-gift-set-100ml-edt-20ml-edt",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne 1 Million Gift Set 100ml EDT + 20ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "1 million paco rabanne",
-     "signature": "1x100fragrance|1x20fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "two different barcodes: 3349668628209, 3349668666577"
    ],
    "members": [
@@ -15885,7 +15908,6 @@
      "scent": "d eau homme issey l pour",
      "signature": "1x50wash|1x75fragrance",
      "shops": [
-      "beaute-boulevard",
       "p-eleven"
      ]
     },
@@ -17075,6 +17097,38 @@
   },
   {
    "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "price spread 2.12 is over 1.5"
    ],
    "members": [
@@ -17111,50 +17165,6 @@
      "ean": null,
      "scent": "tommy",
      "signature": "1x100wash|1x50fragrance",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 2.02 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-7640496672478",
-     "brand": "Tommy Hilfiger",
-     "name": "Tommy Girl Gift Set 50ml EDT + 100ml Body Lotion",
-     "concentration": "Eau de Toilette",
-     "ean": "7640496672478",
-     "scent": "girl tommy",
-     "signature": "1x100body|1x50fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-tommy-hilfiger-tommy-girl-2-piece-gift-set-eau-de-toilette-50ml-body-lotion-100ml",
-     "brand": "Tommy Hilfiger",
-     "name": "Tommy Girl 2 Piece Gift Set: Eau de Toilette 50ml - Body Lotion 100ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "girl tommy",
-     "signature": "1x100body|1x50fragrance",
-     "shops": [
-      "mybeauty-boutique",
-      "the-beauty-store-uk"
-     ]
-    },
-    {
-     "id": "set-tommy-hilfiger-tommy-girl-gift-set-50ml-edt-100ml-body-lotion",
-     "brand": "Tommy Hilfiger",
-     "name": "Tommy Girl Gift Set 50ml EDT + 100ml Body Lotion",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "girl tommy",
-     "signature": "1x100body|1x50fragrance",
      "shops": [
       "beaute-boulevard"
      ]
