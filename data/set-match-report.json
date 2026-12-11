@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 413,
+ "folded": 416,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -2587,38 +2587,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3274872472891",
-   "absorbed": [
-    "set-kenzo-flower-ikebana-sakura-gift-set-75ml-edp-10ml-edp-75ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3274872472891",
-     "brand": "Kenzo",
-     "name": "Flower Ikebana Sakura Gift Set 75ml EDP + 10ml EDP + 75ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "3274872472891",
-     "scent": "flower ikebana sakura",
-     "signature": "1x10fragrance|1x75body|1x75fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-kenzo-flower-ikebana-sakura-gift-set-75ml-edp-10ml-edp-75ml-body-lotion",
-     "brand": "Kenzo",
-     "name": "Flower Ikebana Sakura Gift Set 75ml EDP + 10ml EDP + 75ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "flower ikebana sakura",
-     "signature": "1x10fragrance|1x75body|1x75fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3274872473232",
    "absorbed": [
     "set-givenchy-gentleman-society-gift-set-100ml-edp-12-5ml-edp",
@@ -2888,6 +2856,38 @@
      "signature": "1x100fragrance|1x12.5fragrance",
      "shops": [
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3346130422822",
+   "absorbed": [
+    "set-hermes-terre-d-hermes-gift-set-100ml-edt-12-5ml-edt-40ml-aftershave-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3346130422822",
+     "brand": "Hermès",
+     "name": "Hermes Terre D'Hermes Gift Set 100ml EDT + 12.5ml EDT + 40ml Aftershave Lotion",
+     "concentration": "Eau de Toilette",
+     "ean": "3346130422822",
+     "scent": "d hermes terre",
+     "signature": "1x100fragrance|1x12.5fragrance|1x40body",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-hermes-terre-d-hermes-gift-set-100ml-edt-12-5ml-edt-40ml-aftershave-lotion",
+     "brand": "Hermès",
+     "name": "Hermes Terre D'Hermes Gift Set 100ml EDT + 12.5ml EDT + 40ml Aftershave Lotion",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "d hermes terre",
+     "signature": "1x100fragrance|1x12.5fragrance|1x40body",
+     "shops": [
+      "p-eleven"
      ]
     }
    ]
@@ -3576,6 +3576,38 @@
    ]
   },
   {
+   "canonical": "set-ean-3349668666553",
+   "absorbed": [
+    "set-paco-rabanne-men-s-mini-fragrance-gift-set-4-x-5ml"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668666553",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Men's Miniatures Aftershave Gift Set (4 x 5ml)",
+     "concentration": "Aftershave",
+     "ean": "3349668666553",
+     "scent": "paco rabanne",
+     "signature": "4x5fragrance",
+     "shops": [
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-men-s-mini-fragrance-gift-set-4-x-5ml",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Men's Mini Fragrance Gift Set 4 x 5ml",
+     "concentration": "Not stated",
+     "ean": null,
+     "scent": "paco rabanne",
+     "signature": "4x5fragrance",
+     "shops": [
+      "justmylook"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3349668666911",
    "absorbed": [
     "set-paco-rabanne-phantom-parfum-gift-set-100ml-edp-150ml-deodorant-spray-10ml-edp"
@@ -3637,6 +3669,38 @@
      "shops": [
       "beaute-boulevard",
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3349668672172",
+   "absorbed": [
+    "set-paco-rabanne-1-million-gift-set-100ml-edt-150ml-deodorant-spray-10ml-edt"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668672172",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne 1 Million Gift Set 100ml EDT + 150ml Deodorant Spray + 10ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "3349668672172",
+     "scent": "1 million paco rabanne",
+     "signature": "1x100fragrance|1x10fragrance|1x150deo",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-1-million-gift-set-100ml-edt-150ml-deodorant-spray-10ml-edt",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne 1 Million Gift Set 100ml EDT + 150ml Deodorant Spray + 10ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "1 million paco rabanne",
+     "signature": "1x100fragrance|1x10fragrance|1x150deo",
+     "shops": [
+      "mybeauty-boutique"
      ]
     }
    ]
@@ -4515,38 +4579,6 @@
      "ean": null,
      "scent": "zadig",
      "signature": "1x50body|1x50fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3423222142261",
-   "absorbed": [
-    "set-narciso-rodriguez-narciso-radiante-gift-set-50ml-edp-50ml-body-lotion-50ml-shower-gel"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3423222142261",
-     "brand": "Narciso Rodriguez",
-     "name": "Narciso Radiante Gift Set 50ml EDP + 50ml Body Lotion + 50ml Shower Gel",
-     "concentration": "Eau de Parfum",
-     "ean": "3423222142261",
-     "scent": "narciso radiante",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-narciso-rodriguez-narciso-radiante-gift-set-50ml-edp-50ml-body-lotion-50ml-shower-gel",
-     "brand": "Narciso Rodriguez",
-     "name": "Narciso Radiante Gift Set 50ml EDP + 50ml Body Lotion + 50ml Shower Gel",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "narciso radiante",
-     "signature": "1x50body|1x50fragrance|1x50wash",
      "shops": [
       "p-eleven"
      ]
@@ -6734,6 +6766,38 @@
      "ean": null,
      "scent": "bamboo by discovery harmony heaven holiday in kilian kologne moonlight on rocks vodka",
      "signature": "4x7.5fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3700573894026",
+   "absorbed": [
+    "set-montana-parfum-de-peau-gift-set-100ml-edt-150ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3700573894026",
+     "brand": "Montana",
+     "name": "Parfum de Peau Gift Set 100ml EDT + 150ml Body Lotion",
+     "concentration": "Eau de Toilette",
+     "ean": "3700573894026",
+     "scent": "de peau",
+     "signature": "1x100fragrance|1x150body",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-montana-parfum-de-peau-gift-set-100ml-edt-150ml-body-lotion",
+     "brand": "Montana",
+     "name": "Parfum de Peau Gift Set 100ml EDT + 150ml Body Lotion",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "de peau",
+     "signature": "1x100fragrance|1x150body",
      "shops": [
       "p-eleven"
      ]
@@ -9603,39 +9667,6 @@
    ]
   },
   {
-   "canonical": "set-ean-8011003899944",
-   "absorbed": [
-    "set-versace-pour-homme-gift-set-50ml-edt-50ml-shower-gel-50ml-aftershave-balm"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8011003899944",
-     "brand": "Versace",
-     "name": "pour Homme Gift Set 50ml EDT + 50ml Shower Gel + 50ml Aftershave Balm",
-     "concentration": "Eau de Toilette",
-     "ean": "8011003899944",
-     "scent": "homme pour",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-versace-pour-homme-gift-set-50ml-edt-50ml-shower-gel-50ml-aftershave-balm",
-     "brand": "Versace",
-     "name": "pour Homme Gift Set 50ml EDT - 50ml Shower Gel - 50ml Aftershave Balm",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "homme pour",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "beaute-boulevard",
-      "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-8011003899968",
    "absorbed": [
     "set-versace-pour-homme-gift-set-100ml-edt-150ml-bath-and-shower-gel-5ml-edt"
@@ -9728,6 +9759,39 @@
      "signature": "1x100fragrance|1x50body|1x50wash",
      "shops": [
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-8011003902989",
+   "absorbed": [
+    "set-versace-pour-homme-gift-set-50ml-edt-50ml-shower-gel-50ml-aftershave-balm"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8011003902989",
+     "brand": "Versace",
+     "name": "pour Homme Gift Set 50ml EDT + 50ml Shower Gel + 50ml Aftershave Balm",
+     "concentration": "Eau de Toilette",
+     "ean": "8011003902989",
+     "scent": "homme pour",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-versace-pour-homme-gift-set-50ml-edt-50ml-shower-gel-50ml-aftershave-balm",
+     "brand": "Versace",
+     "name": "pour Homme Gift Set 50ml EDT - 50ml Shower Gel - 50ml Aftershave Balm",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "homme pour",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "beaute-boulevard",
+      "mybeauty-boutique"
      ]
     }
    ]
@@ -9933,6 +9997,38 @@
      "signature": "1x100body|1x50fragrance",
      "shops": [
       "the-beauty-store-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-8028713829468",
+   "absorbed": [
+    "set-acqua-di-parma-colonia-gift-set-100ml-edc-75ml-shower-gel-75ml-body-cream"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8028713829468",
+     "brand": "Acqua di Parma",
+     "name": "Colonia Gift Set 100ml EDC + 75ml Shower Gel + 75ml Body Cream",
+     "concentration": "Eau de Cologne",
+     "ean": "8028713829468",
+     "scent": "colonia",
+     "signature": "1x100fragrance|1x75body|1x75wash",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-acqua-di-parma-colonia-gift-set-100ml-edc-75ml-shower-gel-75ml-body-cream",
+     "brand": "Acqua di Parma",
+     "name": "Colonia Gift Set 100ml EDC + 75ml Shower Gel + 75ml Body Cream",
+     "concentration": "Eau de Cologne",
+     "ean": null,
+     "scent": "colonia",
+     "signature": "1x100fragrance|1x75body|1x75wash",
+     "shops": [
+      "p-eleven"
      ]
     }
    ]
@@ -12945,12 +13041,13 @@
     {
      "id": "set-ean-0783320423444",
      "brand": "Bvlgari",
-     "name": "Man Wood Essence Eau de Parfum Men's Aftershave Gift Set (100ml EDP + 15ml EDP)",
+     "name": "Man Wood Essence Gift Set 100ml EDP + 15ml EDP",
      "concentration": "Eau de Parfum",
      "ean": "0783320423444",
      "scent": "essence man wood",
      "signature": "1x100fragrance|1x15fragrance",
      "shops": [
+      "perfume-click",
       "perfume-direct"
      ]
     },
@@ -14119,6 +14216,37 @@
   },
   {
    "reasons": [
+    "two different barcodes: 85715962157, 85715962560"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0085715962560",
+     "brand": "DKNY",
+     "name": "Be Delicious Gift set 100ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "0085715962560",
+     "scent": "be delicious",
+     "signature": "1x100fragrance|1x30fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-ean-85715962157",
+     "brand": "DKNY",
+     "name": "BE Delicious 100ml + 30ml Eau de Parfum Gift Set",
+     "concentration": "Eau de Parfum",
+     "ean": "85715962157",
+     "scent": "be delicious",
+     "signature": "1x100fragrance|1x30fragrance",
+     "shops": [
+      "fragrance-click"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "strengths differ: Eau de Parfum, Eau de Toilette",
     "two different barcodes: 85805258757, 85805377519",
     "a shop lists more than one: p-eleven, perfume-click"
@@ -14582,7 +14710,7 @@
   },
   {
    "reasons": [
-    "price spread 1.54 is over 1.5"
+    "price spread 1.93 is over 1.5"
    ],
    "members": [
     {
@@ -15189,38 +15317,6 @@
   },
   {
    "reasons": [
-    "price spread 1.83 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668666553",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Miniatures Gift Set 5ml 1 Million EDT + 5ml Million Gold EDP Intense + 5ml Invictus EDT + 5ml Phantom Parfum",
-     "concentration": "Eau de Parfum",
-     "ean": "3349668666553",
-     "scent": "1 gold intense invictus million paco phantom rabanne",
-     "signature": "1x5fragrance|1x5fragrance|1x5fragrance|1x5fragrance",
-     "shops": [
-      "perfume-click",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-miniatures-gift-set-5ml-1-million-edt-5ml-million-gold-edp-intense-5ml-invictus-edt-5ml-phantom-parfum",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Miniatures Gift Set 5ml 1 Million EDT + 5ml Million Gold EDP Intense + 5ml Invictus EDT + 5ml Phantom Parfum",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "1 gold intense invictus million paco phantom rabanne",
-     "signature": "1x5fragrance|1x5fragrance|1x5fragrance|1x5fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "price spread 3.97 is over 1.5"
    ],
    "members": [
@@ -15504,6 +15600,7 @@
   },
   {
    "reasons": [
+    "two different barcodes: 3423222092528, 3423222110857",
     "price spread 1.79 is over 1.5"
    ],
    "members": [
@@ -15517,6 +15614,18 @@
      "signature": "1x50body|1x50fragrance|1x50wash",
      "shops": [
       "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-ean-3423222110857",
+     "brand": "Narciso Rodriguez",
+     "name": "All Of Me Gift Set 50ml EDP + 50ml Body Lotion + 50ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": "3423222110857",
+     "scent": "all me",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "perfume-click"
      ]
     },
     {
@@ -15638,7 +15747,7 @@
   {
    "reasons": [
     "two different barcodes: 3423222107994, 3423222147082",
-    "price spread 1.77 is over 1.5"
+    "price spread 1.81 is over 1.5"
    ],
    "members": [
     {
@@ -16807,7 +16916,7 @@
   },
   {
    "reasons": [
-    "price spread 1.82 is over 1.5"
+    "price spread 1.97 is over 1.5"
    ],
    "members": [
     {
