@@ -1,7 +1,7 @@
 {
   "retailerId": "amouage",
-  "updatedAt": "2026-12-11T03:19:43.185Z",
-  "seenAt": "2026-12-11T03:19:43.185Z",
+  "updatedAt": "2026-12-11T07:19:32.506Z",
+  "seenAt": "2026-12-11T07:19:32.506Z",
   "source": "live",
   "listings": [
     {
@@ -1086,32 +1086,6 @@
       "productType": "SET",
       "nativePrice": {
         "amount": 64,
-        "currency": "USD"
-      },
-      "retailerId": "amouage",
-      "firstSeenAt": "2026-08-05T18:12:05.174Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
-      "retailerSku": "92744",
-      "url": "https://amouage.com/products/new-secret-garden-sampler-set",
-      "rawTitle": "Secret Garden Set 4x2ml",
-      "rawBrand": "The House of Amouage",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/SECRET_GARDEN_COLLECTION_SAMPLER_SET_4X2ML.jpg?v=1759215210",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "house-direct",
-      "description": "An exclusive discovery sampler set, containing four Eau de Parfum spray samples of the House of Amouage's Secret Garden Collection.. The Secret Garden Discovery Coffret contains the following fragrances: Lilac Love , Blossom Love , Love Tuberose and Love Delight .. Size: 4 x 2ml individual samples.",
-      "productType": "SET",
-      "nativePrice": {
-        "amount": 60,
         "currency": "USD"
       },
       "retailerId": "amouage",
@@ -2782,6 +2756,33 @@
       "firstSeenAt": "2026-08-05T18:12:05.174Z",
       "status": "active",
       "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
+      "retailerSku": "92744",
+      "url": "https://amouage.com/products/new-secret-garden-sampler-set",
+      "rawTitle": "Secret Garden Set 4x2ml",
+      "rawBrand": "The House of Amouage",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/SECRET_GARDEN_COLLECTION_SAMPLER_SET_4X2ML.jpg?v=1759215210",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "An exclusive discovery sampler set, containing four Eau de Parfum spray samples of the House of Amouage's Secret Garden Collection.. The Secret Garden Discovery Coffret contains the following fragrances: Lilac Love , Blossom Love , Love Tuberose and Love Delight .. Size: 4 x 2ml individual samples.",
+      "productType": "SET",
+      "nativePrice": {
+        "amount": 60,
+        "currency": "USD"
+      },
+      "retailerId": "amouage",
+      "firstSeenAt": "2026-08-05T18:12:05.174Z",
+      "lastSeenAt": "2026-12-11T03:19:43.185Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-11T07:19:32.506Z",
       "relistedAt": null,
       "eligibleForNewBadge": false,
       "variantId": null
