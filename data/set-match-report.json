@@ -13791,6 +13791,49 @@
   },
   {
    "reasons": [
+    "two different barcodes: 85715962157, 85715962560"
+   ],
+   "members": [
+    {
+     "id": "set-dkny-be-delicious-gift-set-100ml-edp-30ml-edp",
+     "brand": "DKNY",
+     "name": "Be Delicious Gift set 100ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "be delicious",
+     "signature": "1x100fragrance|1x30fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-ean-0085715962560",
+     "brand": "DKNY",
+     "name": "Be Delicious Gift set 100ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "0085715962560",
+     "scent": "be delicious",
+     "signature": "1x100fragrance|1x30fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-ean-85715962157",
+     "brand": "DKNY",
+     "name": "BE Delicious 100ml + 30ml Eau de Parfum Gift Set",
+     "concentration": "Eau de Parfum",
+     "ean": "85715962157",
+     "scent": "be delicious",
+     "signature": "1x100fragrance|1x30fragrance",
+     "shops": [
+      "fragrance-click"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "a shop lists more than one: perfume-direct"
    ],
    "members": [
@@ -14210,37 +14253,6 @@
      "signature": "3x25fragrance",
      "shops": [
       "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "two different barcodes: 85715962157, 85715962560"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0085715962560",
-     "brand": "DKNY",
-     "name": "Be Delicious Gift set 100ml EDP + 30ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "0085715962560",
-     "scent": "be delicious",
-     "signature": "1x100fragrance|1x30fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-ean-85715962157",
-     "brand": "DKNY",
-     "name": "BE Delicious 100ml + 30ml Eau de Parfum Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": "85715962157",
-     "scent": "be delicious",
-     "signature": "1x100fragrance|1x30fragrance",
-     "shops": [
-      "fragrance-click"
      ]
     }
    ]
@@ -17137,38 +17149,6 @@
      "shops": [
       "beaute-boulevard",
       "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "two different barcodes: 66667150, 66667151",
-    "a shop lists more than one: parfumdreams-uk"
-   ],
-   "members": [
-    {
-     "id": "set-ean-66667150",
-     "brand": "Giorgio Armani",
-     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
-     "concentration": "Eau de Parfum",
-     "ean": "66667150",
-     "scent": "1 armani emporio stk you",
-     "signature": "1x30fragrance|2x50fragrance",
-     "shops": [
-      "parfumdreams-uk"
-     ]
-    },
-    {
-     "id": "set-ean-66667151",
-     "brand": "Giorgio Armani",
-     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
-     "concentration": "Eau de Parfum",
-     "ean": "66667151",
-     "scent": "1 armani emporio stk you",
-     "signature": "1x30fragrance|2x50fragrance",
-     "shops": [
-      "parfumdreams-uk"
      ]
     }
    ]
