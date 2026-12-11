@@ -1,9 +1,61 @@
 {
   "retailerId": "bujairami",
-  "updatedAt": "2026-12-11T07:18:11.404Z",
-  "seenAt": "2026-12-11T07:18:11.404Z",
+  "updatedAt": "2026-12-11T11:13:11.667Z",
+  "seenAt": "2026-12-11T11:13:11.667Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "11158620012855-Default Title",
+      "url": "https://bujairami.ae/products/too-damn-good-inspired-by-bal-dafrique-absolu-byredo-extrait-500ml",
+      "rawTitle": "Too Damn Good Inspired By Bal d'Afrique Absolu Byredo - Extrait 500ML",
+      "rawBrand": "Bujairami UAE",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1005/1957/5863/files/WarmCreamStudioProductLayout.avif?v=1796974348",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "A vibrant and captivating fragrance that opens with the juicy sweetness of blackcurrant, bright bergamot, and zesty lemon. The heart reveals a delicious blend of luscious praline, delicate violet, and sensual musk, while black amber, cedarwood, and vetiver create a warm, woody, and long-lasting finish.. Fragrance Notes . Top: Blackcurrant, Bergamot, Lemon. . Heart: Praline, Violet, Musk. . Base: Black Amber, Cedarwood, Vetiver. . Profile: Fruity • Citrus • Sweet • Floral • Musky • Woody • Warm. Presentation & Set Includes . Sleek leather-look presentation box.. . Refillable 500 mL bottle of Too Damn Good.. . Separate flask of Too Damn Good.. . Funnel for easy and convenient refilling.. .",
+      "productType": "Perfume",
+      "nativePrice": {
+        "amount": 725,
+        "currency": "AED"
+      },
+      "retailerId": "bujairami",
+      "firstSeenAt": "2026-12-11T11:13:11.667Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "11158908895543-Default Title",
+      "url": "https://bujairami.ae/products/hectic-inspired-by-imagination-from-louis-vuitton-extrait-500ml",
+      "rawTitle": "Hectic - Inspired by Imagination from Louis Vuitton (EXTRAIT) - 500mL",
+      "rawBrand": "Bujairami UAE",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1005/1957/5863/files/3808586e-adf0-4342-8fb7-97a5c9d9293a.png?v=1796980380",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "A fresh citrus-aromatic fragrance opening with citron, Calabrian bergamot, and ginger for a crisp, energetic start. The heart blends neroli, cinnamon, and black tea for smooth warmth and depth. It dries down into a clean base of ambroxan, olibanum, and guaiac wood.. Fragrance Notes . Top: Citron, Calabrian Bergamot, Ginger. . Heart: Neroli, Cinnamon, Black Tea. . Base: Ambroxan, Olibanum, Guaiac Wood. . Profile: Citrus • Aromatic • Spicy • Woody. Bright, elegant, and modern with a clean tea-woody signature.. Presentation & Set Includes . Sleek leather-look presentation box.. . Refillable 500 mL bottle of Hectic.. . Separate flask of Hectic.. . Funnel for easy and convenient refilling.. .",
+      "productType": "Perfume",
+      "nativePrice": {
+        "amount": 725,
+        "currency": "AED"
+      },
+      "retailerId": "bujairami",
+      "firstSeenAt": "2026-12-11T11:13:11.667Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "11147216683319-Default Title",
       "url": "https://bujairami.ae/products/vanguard-inspired-by-envy-me-gucci",
@@ -1732,7 +1784,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": "Top notes are Blackcurrant, Bergamot and Lemon; . Middle notes are Praline, Musk and Violet; . Base notes are Black Amber, Cedarwood and Vetiver. .",
+      "description": "A vibrant and captivating fragrance that opens with the juicy sweetness of blackcurrant, bright bergamot, and zesty lemon. The heart reveals a delicious blend of luscious praline, delicate violet, and sensual musk, while black amber, cedarwood, and vetiver create a warm, woody, and long-lasting finish.. Fragrance Notes . Top: Blackcurrant, Bergamot, Lemon. . Heart: Praline, Violet, Musk. . Base: Black Amber, Cedarwood, Vetiver. . Profile: Fruity • Citrus • Sweet • Floral • Musky • Woody • Warm.",
       "productType": null,
       "nativePrice": {
         "amount": 170,

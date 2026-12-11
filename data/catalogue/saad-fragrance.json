@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-11T07:16:36.782Z",
-  "seenAt": "2026-12-11T07:16:36.782Z",
+  "updatedAt": "2026-12-11T11:11:50.064Z",
+  "seenAt": "2026-12-11T11:11:50.064Z",
   "source": "live",
   "listings": [
     {
@@ -267,7 +267,7 @@
       "priceGbp": 30.99,
       "wasPriceGbp": 34.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Rayhaan Lion is a bold, masculine fragrance that pairs crisp fruity freshness with aromatic herbs and warming spice. Pear opens the scent alongside lavender and mint, leading into a heart of cinnamon and earthy cumin. In the dry-down, creamy vanilla and amber meet cedar and patchouli for a warm, woody finish. Inspired by the style of Jean Paul Gaultier’s Ultra Male, Lion adds its own distinctive spicy character, with notable longevity and sillage.",
       "productType": null,

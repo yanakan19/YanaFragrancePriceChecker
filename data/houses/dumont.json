@@ -1,9 +1,35 @@
 {
   "retailerId": "dumont",
-  "updatedAt": "2026-12-11T07:18:17.693Z",
-  "seenAt": "2026-12-11T07:18:17.693Z",
+  "updatedAt": "2026-12-11T11:13:18.046Z",
+  "seenAt": "2026-12-11T11:13:18.046Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "15454339334454-100ml",
+      "url": "https://dumontparfums.com/products/soprano-ice-buy-one-get-one-offer-1",
+      "rawTitle": "Soprano Ice + FREE Soprano Elite 100ml",
+      "rawBrand": "Panucci",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0742/3105/4646/files/Bundle_Soprano_copy.jpg?v=1793176420",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "Soprano Ice presents a sophisticated juxtaposition of freshness and amber warmth, creating a complex olfactory profile with multiple dimensions. This composition is ideally suited for individuals who project composure externally while harboring intensity beneath—a fragrance that establishes presence through its subtle yet authoritative character rather than overt projection. . Fragrance Notes: . Top Notes: GINGER, BERGAMOT, GRAPEFRUIT, ALDEHYDIC. Heart Notes: APPLE, INCENSE, GERANIUM, LAVENDER, AMBERY. Base Notes: MUSK, VANILLA, SANDALWOOD, PATCHOULI, BALSAMIC. .",
+      "productType": "Perfume",
+      "nativePrice": {
+        "amount": 250,
+        "currency": "AED"
+      },
+      "retailerId": "dumont",
+      "firstSeenAt": "2026-11-02T10:22:46.956Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": "2026-12-11T11:13:18.046Z",
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "3770004268207",
       "url": "https://dumontparfums.com/products/nitro-red-intensely-nitro-discovery-set",
@@ -3856,33 +3882,6 @@
       "lastSeenAt": "2026-12-07T05:48:21.358Z",
       "status": "delisted",
       "delistedAt": "2026-12-07T09:18:22.191Z",
-      "relistedAt": null,
-      "eligibleForNewBadge": true,
-      "variantId": null
-    },
-    {
-      "retailerSku": "15454339334454-100ml",
-      "url": "https://dumontparfums.com/products/soprano-ice-buy-one-get-one-offer-1",
-      "rawTitle": "Soprano Ice + FREE Soprano Elite 100ml",
-      "rawBrand": "Panucci",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0742/3105/4646/files/Bundle_Soprano_copy.jpg?v=1793176420",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "house-direct",
-      "description": "Soprano Ice presents a sophisticated juxtaposition of freshness and amber warmth, creating a complex olfactory profile with multiple dimensions. This composition is ideally suited for individuals who project composure externally while harboring intensity beneath—a fragrance that establishes presence through its subtle yet authoritative character rather than overt projection. . Fragrance Notes: . Top Notes: GINGER, BERGAMOT, GRAPEFRUIT, ALDEHYDIC. Heart Notes: APPLE, INCENSE, GERANIUM, LAVENDER, AMBERY. Base Notes: MUSK, VANILLA, SANDALWOOD, PATCHOULI, BALSAMIC. .",
-      "productType": "Perfume",
-      "nativePrice": {
-        "amount": 250,
-        "currency": "AED"
-      },
-      "retailerId": "dumont",
-      "firstSeenAt": "2026-11-02T10:22:46.956Z",
-      "lastSeenAt": "2026-11-29T03:20:29.686Z",
-      "status": "delisted",
-      "delistedAt": "2026-11-29T07:18:56.565Z",
       "relistedAt": null,
       "eligibleForNewBadge": true,
       "variantId": null

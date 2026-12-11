@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-12-11T07:16:36.782Z",
-  "seenAt": "2026-12-11T07:16:36.782Z",
+  "updatedAt": "2026-12-11T11:11:50.064Z",
+  "seenAt": "2026-12-11T11:11:50.064Z",
   "source": "live",
   "listings": [
     {
@@ -2797,7 +2797,7 @@
       "priceGbp": 85,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Notes: Rainier Cherry, Marzipan, Patchouli, Saffron, Demerara Sugar, Rum-Soaked Tonka, Pastry Crust. . Memories this fragrance may conjure: Diners, truckstops, and dives of yore, candy-colored recollections of adolescent infatuations, Devouring a slice of Grandma’s cherry pie.. . Memories this fragrance may create: A pilgrimage to Central Washington, a marathon of magnificent television on the couch with your crush, a new tradition of doing something nice for yourself each and every day..",
       "productType": "Perfume",
