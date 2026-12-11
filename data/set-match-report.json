@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 411,
+ "folded": 413,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -2795,6 +2795,38 @@
    ]
   },
   {
+   "canonical": "set-ean-3346130025986",
+   "absorbed": [
+    "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3346130025986",
+     "brand": "Hermès",
+     "name": "Hermes Terre d'Hermes Men's Gift Set (100ml EDT + 40ml Shower Gel + 15ml EDT)",
+     "concentration": "Eau de Toilette",
+     "ean": "3346130025986",
+     "scent": "d hermes terre",
+     "signature": "1x100fragrance|1x15fragrance|1x40wash",
+     "shops": [
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set",
+     "brand": "Hermès",
+     "name": "Terre d’Hermès Eau de Toilette Fragrance Gift Set",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "d hermes terre",
+     "signature": "1x100fragrance|1x15fragrance|1x40wash",
+     "shops": [
+      "john-lewis"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3346130027942",
    "absorbed": [
     "set-hermes-barenia-pleine-fleur-gift-set-100ml-edp-spray-15ml-edp-spray-25g-perfumed-soap"
@@ -3746,6 +3778,39 @@
      "signature": "1x100body|1x50fragrance",
      "shops": [
       "beaute-boulevard"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3349668672813",
+   "absorbed": [
+    "set-rabanne-olympea-eau-de-parfum-fragrance-gift-set"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668672813",
+     "brand": "Rabanne",
+     "name": "Olympéa Eau De Parfum 50ml & Travel Spray 10ml & Body Lotion 100ml Gift Set",
+     "concentration": "Eau de Parfum",
+     "ean": "3349668672813",
+     "scent": "olympea",
+     "signature": "1x100body|1x10travel|1x50fragrance",
+     "shops": [
+      "beautybase",
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-rabanne-olympea-eau-de-parfum-fragrance-gift-set",
+     "brand": "Rabanne",
+     "name": "Olympéa Eau de Parfum Fragrance Gift Set",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "olympea",
+     "signature": "1x100body|1x10travel|1x50fragrance",
+     "shops": [
+      "john-lewis"
      ]
     }
    ]
@@ -11093,12 +11158,13 @@
     {
      "id": "set-ean-8411061145852",
      "brand": "Carolina Herrera",
-     "name": "Good Girl Blush Women's Gift Set (80ml EDP + 100ml Body Lotion + 10ml EDP)",
+     "name": "Good Girl Blush Eau de Parfum 80ml Spray Set",
      "concentration": "Eau de Parfum",
      "ean": "8411061145852",
      "scent": "blush girl good",
      "signature": "1x100body|1x10fragrance|1x80fragrance",
      "shops": [
+      "paco-perfumerias-uk",
       "perfume-direct"
      ]
     },
@@ -15155,38 +15221,6 @@
   },
   {
    "reasons": [
-    "price spread 1.50 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668672813",
-     "brand": "Rabanne",
-     "name": "Olympéa Eau De Parfum 50ml & Travel Spray 10ml & Body Lotion 100ml Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": "3349668672813",
-     "scent": "olympea",
-     "signature": "1x100body|1x10travel|1x50fragrance",
-     "shops": [
-      "beautybase",
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-rabanne-olympea-eau-de-parfum-fragrance-gift-set",
-     "brand": "Rabanne",
-     "name": "Olympéa Eau de Parfum Fragrance Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "olympea",
-     "signature": "1x100body|1x10travel|1x50fragrance",
-     "shops": [
-      "john-lewis"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "price spread 3.97 is over 1.5"
    ],
    "members": [
@@ -16994,6 +17028,38 @@
      "shops": [
       "beaute-boulevard",
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
      ]
     }
    ]
