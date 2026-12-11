@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-10T18:15:33.551Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-11T19:37:06.057Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -3999,6 +3999,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "fugazzi|angeldust": ["","https://fugazzifragrances.com/products/angel-dust"],
   "fugazzi|angeldustextraitdeparfumunisex|extrait": ["","https://fugazzifragrances.com/products/angel-dust-extrait-de-parfum"],
   "fugazzi|angeldustextraitdeparfum|extrait": ["","https://fugazzifragrances.com/products/angel-dust-extrait-de-parfum"],
+  "fugazzi|angeldustextrait|extrait": ["","https://fugazzifragrances.com/products/angel-dust-extrait-de-parfum"],
   "fugazzi|angeldustunisex": ["","https://fugazzifragrances.com/products/angel-dust"],
   "fugazzi|angeldustunisex|edp": ["","https://fugazzifragrances.com/products/angel-dust"],
   "fugazzi|angeldust|edp": ["","https://fugazzifragrances.com/products/angel-dust"],
@@ -7544,6 +7545,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "rabanne|olympeablossom1oz": ["","https://www.rabanne.com/br/pt/fragrance/p/olympea-blossom--000000000065164668"],
   "rabanne|olympeablossom1oz|edp": ["","https://www.rabanne.com/br/pt/fragrance/p/olympea-blossom--000000000065164668"],
   "rabanne|olympeablossom|edp": ["","https://www.rabanne.com/br/pt/fragrance/p/olympea-blossom--000000000065164668"],
+  "rabanne|olympeaeaudeparfum80mlspraygiftset": ["","https://www.rabanne.com/be/nl/fragrance/p/olympea-giftset-50-ml--000000000065215405"],
+  "rabanne|olympeaeaudeparfum80mlspraygiftset|edp": ["","https://www.rabanne.com/be/nl/fragrance/p/olympea-giftset-50-ml--000000000065215405"],
   "rabanne|olympeaeaudeparfum80mltravelspray20mlgiftset|edp": ["","https://www.rabanne.com/uk/en_GB/fragrance/p/olympea-eau-de-parfum-50ml---travel-spray-10ml-gift-set--000000000065239952"],
   "rabanne|olympeaeaudeparfumfragrancegiftset": ["","https://www.rabanne.com/be/nl/fragrance/p/olympea-giftset-50-ml--000000000065215405"],
   "rabanne|olympeaeaudeparfumfragrancegiftset|edp": ["","https://www.rabanne.com/be/nl/fragrance/p/olympea-giftset-50-ml--000000000065215405"],
