@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-10T23:25:12.136Z",
-  "seenAt": "2026-12-10T23:25:12.136Z",
+  "updatedAt": "2026-12-11T03:19:44.645Z",
+  "seenAt": "2026-12-11T03:19:44.645Z",
   "source": "live",
   "listings": [
     {
@@ -1002,7 +1002,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "In Portuguese, cheirosa means to smell incredibly delicious. . . Swipe. Stack. Go. Meet Cheirosa 48 Jelly Perfume Balm, your new pocket-size fragrance sidekick. This alcohol-free, twist-up stick glides on smoothly with a translucent, non-sticky feel and leaves behind a concentrated sparkling & juicy scent that lasts all day, up to 10 hours.* Twist it up just a little, then swipe on. Keep it in your bag to touch up after the gym or before dinner—anytime and anywhere. Stay cheirosa with notes of guava nectar, sunlit orchid, and pink musk. .",
       "productType": "Fragrance",
@@ -16941,7 +16941,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Our new + improved shampoo addresses the concerns for fine to medium hair: damage repair, dryness, frizz, split ends, and hair weighed down by heavy formulas. Sulfate-free and color-safe. .",
       "productType": "Hair",
