@@ -1,7 +1,7 @@
 {
   "retailerId": "kayali",
-  "updatedAt": "2026-12-11T11:11:50.064Z",
-  "seenAt": "2026-12-11T11:11:50.064Z",
+  "updatedAt": "2026-12-11T15:22:00.122Z",
+  "seenAt": "2026-12-11T15:22:00.122Z",
   "source": "live",
   "listings": [
     {
@@ -313,7 +313,7 @@
       "priceGbp": 79,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": null,
       "productType": "Sets",

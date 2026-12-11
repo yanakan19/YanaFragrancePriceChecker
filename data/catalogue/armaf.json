@@ -1,7 +1,7 @@
 {
   "retailerId": "armaf",
-  "updatedAt": "2026-12-11T11:11:20.874Z",
-  "seenAt": "2026-12-11T11:11:20.874Z",
+  "updatedAt": "2026-12-11T15:22:04.771Z",
+  "seenAt": "2026-12-11T15:22:04.771Z",
   "source": "live",
   "listings": [
     {
@@ -1808,7 +1808,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": null,
       "productType": null,
@@ -4338,7 +4338,7 @@
       "priceGbp": 17.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "CLUB DE NUIT INTENSE MAN - EAU DE PARFUM 10ML . DESCRIPTION . The world’s most iconic smoky-citrus signature, distilled into a sophisticated 10ml travel spray. CLUB DE NUIT INTENSE MAN is an Eau de Parfum of extraordinary impact, now captured in a compact silhouette for the man who refuses to be without his signature scent. It is the definitive companion for the global traveler, a portable powerhouse that ensures a commanding presence is always within reach.. COMPOSITION . The composition remains uncompromising in its intensity. It opens with a brilliant, high-energy burst of Lemon, Bergamot, and Black Currant, sharpened by the tropical crispness of Pineapple and Apple. The heart reveals the collection’s legendary smoky depth, where the rugged character of Birch is refined by the floral poise of Jasmine and Rose. The trail is one of profound endurance, anchored by the earthy richness of Patchouli and the magnetic, mineral radiance of Ambergris and Musk.. INSPIRATION . A life without borders. This 10ml edition is inspired by the spirit of the modern pioneer, the man who moves through the world with agility, yet leaves a heavy, indelible mark. It embodies the courage to lead and the charisma to dominate every room, proving that true power isn't measured by size, but by the strength of the impression left behind.. ART OF PERFUMING . Designed for precision and immediate impact, this travel spray is ideal for refreshing your aura during high-stakes moments. Apply a fine mist to the pulse points, the wrists and the neck, to reactivate the citrus and smoky-birch notes. Its slim, discreet design makes it a grooming essential for the briefcase, the gym bag, or the carry-on, ensuring a legendary trail regardless of the destination..",
       "productType": "Men",

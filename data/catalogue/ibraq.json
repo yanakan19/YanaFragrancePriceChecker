@@ -1,7 +1,7 @@
 {
   "retailerId": "ibraq",
-  "updatedAt": "2026-12-11T11:11:50.064Z",
-  "seenAt": "2026-12-11T11:11:50.064Z",
+  "updatedAt": "2026-12-11T15:22:00.122Z",
+  "seenAt": "2026-12-11T15:22:00.122Z",
   "source": "live",
   "listings": [
     {
@@ -1394,7 +1394,7 @@
       "priceGbp": 49.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Bold Greek Tobacco Perfume . In the world of perfumes, Greek Tobacco perfume by IBRAQ (Ibrahim Al Qurashi) shines as a masterpiece that combines the fragrance of flowers with the mystery of luxurious Greek Tobacco. The delicate scent of peony flows like a sweet breeze, with deep musk tones that add a touch of mystery and elegance. It is a fragrance that embodies beauty and luxury at the same time, sparkling brilliantly and captivating hearts with its unique charm. This luxurious scent takes you on a journey of sensations. It is an exceptional experience that carries within it the beauty of nature and the elegance of art, making it an irresistible fragrance. . Notes: . Top notes: Narcissus, lychee, rose. . Heart notes: Apricot, orange flower, iris. . Base notes: Greek tobacco, musk, peony . . .",
       "productType": "Arabic Perfumes",

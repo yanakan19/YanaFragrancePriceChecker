@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-11T11:14:34.361Z",
-  "seenAt": "2026-12-11T11:14:34.361Z",
+  "updatedAt": "2026-12-11T15:26:33.914Z",
+  "seenAt": "2026-12-11T15:26:33.914Z",
   "source": "live",
   "listings": [
     {
@@ -404,7 +404,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "The rush of crossing the finish line. Heart-pumping thrill of the win. Celebration erupts in the street. . . Inspired by rising Brazilian race car driver Aurelia Nobels, this limited-edition signature scent feels like the exhilarating moment after the win. Lively & celebratory notes of Passionfruit Pulp, Red Poppy, & Fresh Coconut come together to capture the unstoppable confidence of blazing your own trail. .",
       "productType": "Fragrance",
@@ -1470,7 +1470,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Two steps to an airbrushed glow with the Glowmotions Body Oil & Brush Duo . S m ooth your favorite Glowmotions Body Oil over your skin with the blending body brush ’s soft bristles that move seamlessly over your contours for a n effortless application. .",
       "productType": "product-type-bundle",
@@ -18346,7 +18346,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Brazilian Bum Bum ® Cream is our iconic, visibly firming body cream designed to tighten, smooth, address the look of cellulite, and leave skin glowing––thanks to powerhouse ingredients like caffeine-rich guarana extract, cupuaçu butter, and plant squalane. . . The fast-absorbing formula soaks right in to hydrate skin, while also replenishing and locking in moisture. Plus, it’s scented with our best-selling Cheirosa 62™ fragrance which features irresistible & sunny notes of salted caramel and pistachio. Bring on the compliments. . . .bbc-callout { display: flex; flex-direction: row; align-items: center; } .left-side { transform: rotate(331deg); } .right-side { transform: rotate(139deg); } .accent { width: auto; height: 20px; } .sold-bbc { padding: 10px 0px; margin: 0; } .bbc-tooltip { position: relative; display: inline-block; vertical-align: center; margin-left: 2px; } .bbc-tooltip .bbc-tooltip-text { visibility: hidden; width: 150px; color: #4e4f4f; text-align: center; border-radius: 6px; padding: 5px; background-color: #fff; box-shadow: 0px 0px 5px #000; /* Position the tooltip */ position: absolute; top:25px; right: 20px; z-index: 1; } .bbc-tooltip:hover .bbc-tooltip-text { visibility: visible; }",
       "productType": "Body Cream",

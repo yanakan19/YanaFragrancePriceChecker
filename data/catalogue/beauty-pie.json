@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-11T11:11:50.064Z",
-  "seenAt": "2026-12-11T11:11:50.064Z",
+  "updatedAt": "2026-12-11T15:22:00.122Z",
+  "seenAt": "2026-12-11T15:22:00.122Z",
   "source": "live",
   "listings": [
     {
@@ -563,7 +563,7 @@
       "rawBrand": "Beauty Pie®",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/PROTEIN_POWDER_DUO_UK_85671_CARTONSTACK_-1_f4e4f700-4cc8-4f7a-848e-2b1da0074373.jpg?v=1793206871",
-      "priceGbp": 70.01,
+      "priceGbp": 70,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,

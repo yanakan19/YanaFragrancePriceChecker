@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-11T11:11:50.064Z",
-  "seenAt": "2026-12-11T11:11:50.064Z",
+  "updatedAt": "2026-12-11T15:22:00.122Z",
+  "seenAt": "2026-12-11T15:22:00.122Z",
   "source": "live",
   "listings": [
     {
@@ -290,7 +290,7 @@
       "priceGbp": 29.99,
       "wasPriceGbp": 34.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": null,
       "productType": null,
@@ -1417,7 +1417,7 @@
       "priceGbp": 21.99,
       "wasPriceGbp": 24.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Bidun Esam by Ahmed Al Maghribi is a Amber Floral fragrance for women and men.Top notes are Rose and Saffron; middle note is White Flowers; base notes are Cambodian Oud, Musk and Amber. .",
       "productType": null,
