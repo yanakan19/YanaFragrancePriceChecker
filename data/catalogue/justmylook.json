@@ -1,7 +1,7 @@
 {
   "retailerId": "justmylook",
-  "updatedAt": "2026-12-11T19:10:40.824Z",
-  "seenAt": "2026-12-11T19:10:40.824Z",
+  "updatedAt": "2026-12-11T23:16:16.710Z",
+  "seenAt": "2026-12-11T23:16:16.710Z",
   "source": "live",
   "listings": [
     {
@@ -219,7 +219,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.81,
-        "count": 99
+        "count": 100
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:32:03.579Z",
@@ -769,7 +769,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.78,
-        "count": 98
+        "count": 100
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:42:34.212Z",
@@ -2948,7 +2948,7 @@
       "ean": "8411061102053",
       "imageUrl": "https://www.justmylook.com/cdn/shop/files/CHERR0059.png?v=1741364768",
       "description": "Carolina Herrera Good Girl Blush Eau De Parfum Gift Set (80ml) is a beautifully-presented fragrance gift set comprising 80ml and 10ml bottles of Good Girl Blush by Carolina Herrera, accompanied by a 100ml body lotion in this captivating scent for women.Collection Contains: 1 x Carolina Herrera Good Girl Blush Eau De Parfum (80ml) - presents a captivating dance of contrast, where two unique extractions of lush Vanilla converge with the delicate floral notes of Peony, creating a fragrance rich ...",
-      "priceGbp": 104.99,
+      "priceGbp": 96.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,
@@ -4661,7 +4661,7 @@
       "priceGbp": 24.95,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": {
         "value": 4.67,
@@ -5618,7 +5618,7 @@
       "priceGbp": 38.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -18139,7 +18139,7 @@
       "priceGbp": 91.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",

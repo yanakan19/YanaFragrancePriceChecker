@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-11T19:17:27.968Z",
-  "seenAt": "2026-12-11T19:17:27.968Z",
+  "updatedAt": "2026-12-11T23:22:42.894Z",
+  "seenAt": "2026-12-11T23:22:42.894Z",
   "source": "live",
   "listings": [
     {
@@ -2452,7 +2452,7 @@
       "priceGbp": 100,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Experience the captivating scent of Fig Trees, a home diffuser that transports you to the sun-drenched streets of Italy. Inspired by Jo's cherished family holidays in Tuscany, this indulgent fragrance blends the fresh, green aroma of ripe figs with delicate cassis and warm amber, creating a memory of happy days filled with the scent of fresh bread and coffee. Designed as a stunning sculptural piece, the Fig Trees diffuser will elevate your living space while filling it with a captivating scent profile of citrus, cassis, rose, white flowers, fig, cedar, amber, and coumarin.",
       "productType": null,

@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-11T19:10:40.824Z",
-  "seenAt": "2026-12-11T19:10:40.824Z",
+  "updatedAt": "2026-12-11T23:16:16.710Z",
+  "seenAt": "2026-12-11T23:16:16.710Z",
   "source": "live",
   "listings": [
     {
@@ -4292,7 +4292,7 @@
       "priceGbp": 24.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Burberry London Women Eau De Parfum is a floral fragrance created for customers who enjoy a soft and elegant scent. It opens with a fresh blend of rose, honeysuckle, and tangerine, developing into a floral heart of jasmine, peony, and tiare flower. The base settles into a smooth mix of musk, sandalwood, and patchouli.. Suitable for everyday or special occasions, this fragrance feels refined and polished, perfectly capturing a cosmopolitan spirit.. Why customers choose it . Well-suited for spring and fall wear. A great option for daily wear and gifting. Designed for customers who prefer floral and soft scents.",
       "productType": "Eau de Parfum",
@@ -8524,7 +8524,7 @@
       "priceGbp": 124.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Chanel Bleu De Chanel Eau de Parfum is a woody fragrance created for customers who enjoy a modern scent. It opens with a distinctive fresh impression of grapefruit and lemon, develops into a balanced heart of dry cedar wood, and settles into a smooth lasting base of Caledonian sandalwood and vanilla. Suitable for day and evening wear, this fragrance is a strong choice for anyone looking for a scent that feels confident and refined.. Why customers choose it . Well-suited for various seasons and occasions. A great option for daily wear or evening events. Designed for customers who prefer fresh and woody scents.",
       "productType": "Eau de Parfum",

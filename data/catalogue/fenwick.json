@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-11T19:10:40.824Z",
-  "seenAt": "2026-12-11T19:10:40.824Z",
+  "updatedAt": "2026-12-11T23:16:16.710Z",
+  "seenAt": "2026-12-11T23:16:16.710Z",
   "source": "live",
   "listings": [
     {
@@ -313,7 +313,7 @@
       "priceGbp": 180,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Santal Calling Eau de Parfum from Maison Ex Nihilo offers a sophisticated expression of contemporary fragrance artistry. This distinctive unisex scent brings understated elegance to your fragrance collection..",
       "productType": "Unisex Fragrance",
@@ -2291,7 +2291,7 @@
       "priceGbp": 395,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "TOM FORD lost cherry is a full-bodied Journey into the once-forbidden; a contrasting scent that reveals a tempting dichotomy of playful, candy-like gleam on the outside and luscious flesh on the inside. Innocence intersects indulgence with an opening that captures the classic perfection of the exotic cherry fruit – black cherry’s ripe flesh dripping in cherry liqueur glistens with a teasing touch of bitter almond..",
       "productType": "Women's Fragrances",
@@ -28396,7 +28396,7 @@
       "priceGbp": 207.4,
       "wasPriceGbp": 244,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "THÉ NOIR 29 is an ode to the noble leaf and the craft that surrounds it. THÉ NOIR 29 combines depth and freshness, softness and strength through permanent oscillation between the light of bergamot, fig, and bay leaves and the depth of cedarwood, vetiver, and musk..",
       "productType": "Men's Fragrances",
