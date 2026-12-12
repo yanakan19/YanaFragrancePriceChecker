@@ -1,7 +1,7 @@
 {
   "retailerId": "beevora",
-  "updatedAt": "2026-12-12T11:09:52.586Z",
-  "seenAt": "2026-12-12T11:09:52.586Z",
+  "updatedAt": "2026-12-12T15:19:46.197Z",
+  "seenAt": "2026-12-12T15:19:46.197Z",
   "source": "live",
   "listings": [
     {
@@ -9648,7 +9648,7 @@
       "rawBrand": "French Avenue",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/french-avenue-crystal-oud-100ml-extrait-de-parfum.png?v=1791110403",
-      "priceGbp": 39.99,
+      "priceGbp": 42.4,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,
@@ -28600,7 +28600,7 @@
       "rawBrand": "French Avenue",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/eau-de-brun-perfume-100ml-edp-french-avenue.jpg?v=1783395970",
-      "priceGbp": 44.99,
+      "priceGbp": 46.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,

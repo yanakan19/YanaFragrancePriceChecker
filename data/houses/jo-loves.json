@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-12T11:16:37.931Z",
-  "seenAt": "2026-12-12T11:16:37.931Z",
+  "updatedAt": "2026-12-12T15:22:57.999Z",
+  "seenAt": "2026-12-12T15:22:57.999Z",
   "source": "live",
   "listings": [
     {
@@ -2245,7 +2245,7 @@
       "priceGbp": 64,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Enjoy the rich, textured Pomelo Body Crème, designed to scent, soften, and nourish your skin with the added benefits of Shea Butter. Discover Jo's first fragrance for Jo Loves, Pomelo, inspired by her walks on the beach in Parrot Cay Island, Turks and Caicos, where she regained her creative spark after a five-year hiatus. Embrace the sparkling water, rolled white beach towels, and lemongrass broth that ignited Jo's creativity, now captured in the Pomelo scent notes of vetiver, pomelo, patchouli, and pomelo zest. Cherish the scent of holidays, the beach, the sun, and the waters, a constant reminder that your creativity is always within reach.",
       "productType": null,
