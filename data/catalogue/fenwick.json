@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-12T03:14:50.171Z",
-  "seenAt": "2026-12-12T03:14:50.171Z",
+  "updatedAt": "2026-12-12T07:15:39.505Z",
+  "seenAt": "2026-12-12T07:15:39.505Z",
   "source": "live",
   "listings": [
     {
@@ -2751,7 +2751,7 @@
       "priceGbp": 370,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The Forbidden Plum Oud Extrait de Parfum 100ml from Fragrance Du Bois combines rich fruity character with the luxurious depth of oud. Featuring an expressive plum-inspired composition and sophisticated woody warmth, this captivating fragrance offers an opulent scent experience. Perfect for those who appreciate distinctive and memorable perfumes..",
       "productType": "Unisex Fragrance",
@@ -24946,7 +24946,7 @@
       "priceGbp": 36,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The L.12.12 Blanc Eau de Toilette 50ml by Lacoste captures the crisp freshness of citrus and aromatic notes layered over soft woods. Balanced and versatile, it delivers understated sophistication. A timeless everyday fragrance..",
       "productType": "Men's Fragrances",
@@ -29040,7 +29040,7 @@
       "priceGbp": 100,
       "wasPriceGbp": 125,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Molecule 01 consists of the molecule Iso E Super pure and singular. Iso E Super is a molecule that hovers close to the skin to create an indefinable aura round the wearer. It is characterised by a hyper-modern cedarwood note with a velvety sensation..",
       "productType": "Men's Fragrances",

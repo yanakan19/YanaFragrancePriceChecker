@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-12T03:14:50.171Z",
-  "seenAt": "2026-12-12T03:14:50.171Z",
+  "updatedAt": "2026-12-12T07:15:39.505Z",
+  "seenAt": "2026-12-12T07:15:39.505Z",
   "source": "live",
   "listings": [
     {
@@ -8156,7 +8156,7 @@
       "priceGbp": 25,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Infused with conditioning Wild Mango Butter and a blend of Elastic Waxes for a silky, hugs-your-lips feel, this jumbo twist-up matte lipstick is like a power suit for your mouth. A lip crayon that will drive you to matteness..",
       "productType": "Makeup",
