@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 414,
+ "folded": 415,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -2795,6 +2795,38 @@
    ]
   },
   {
+   "canonical": "set-ean-3346130025986",
+   "absorbed": [
+    "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3346130025986",
+     "brand": "Hermès",
+     "name": "Hermes Terre d'Hermes Men's Gift Set (100ml EDT + 40ml Shower Gel + 15ml EDT)",
+     "concentration": "Eau de Toilette",
+     "ean": "3346130025986",
+     "scent": "d hermes terre",
+     "signature": "1x100fragrance|1x15fragrance|1x40wash",
+     "shops": [
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set",
+     "brand": "Hermès",
+     "name": "Terre d’Hermès Eau de Toilette Fragrance Gift Set",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "d hermes terre",
+     "signature": "1x100fragrance|1x15fragrance|1x40wash",
+     "shops": [
+      "john-lewis"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3346130027942",
    "absorbed": [
     "set-hermes-barenia-pleine-fleur-gift-set-100ml-edp-spray-15ml-edp-spray-25g-perfumed-soap"
@@ -5162,13 +5194,12 @@
     {
      "id": "set-giorgio-armani-si-eau-de-parfum-intense-gift-set-100ml-edp-15ml-edp-50ml-body-lotion",
      "brand": "Giorgio Armani",
-     "name": "SÌ Eau De Parfum Intense Gift Set 100ml Edp + 15ml Edp + 50ml Body Lotion",
+     "name": "SÌ Eau De Parfum Intense Gift Set 100ml EDP + 15ml EDP + 50ml Body Lotion",
      "concentration": "Eau de Parfum",
      "ean": null,
      "scent": "si",
      "signature": "1x100fragrance|1x15fragrance|1x50body",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -14452,13 +14483,12 @@
     {
      "id": "set-police-to-be-camouflage-gift-set-75ml-edt-100ml-shower-gel",
      "brand": "Police",
-     "name": "To Be Camouflage Gift Set 75ml Edt + 100ml Shower Gel",
+     "name": "To Be Camouflage Gift Set 75ml EDT + 100ml Shower Gel",
      "concentration": "Eau de Toilette",
      "ean": null,
      "scent": "be camouflage to",
      "signature": "1x100wash|1x75fragrance",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique"
      ]
     }
@@ -17084,6 +17114,38 @@
      "shops": [
       "beaute-boulevard",
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
      ]
     }
    ]
