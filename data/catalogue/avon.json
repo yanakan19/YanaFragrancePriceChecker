@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-12T07:15:12.629Z",
-  "seenAt": "2026-12-12T07:15:12.629Z",
+  "updatedAt": "2026-12-12T11:09:51.144Z",
+  "seenAt": "2026-12-12T11:09:51.144Z",
   "source": "live",
   "listings": [
     {
@@ -7259,7 +7259,7 @@
       "priceGbp": 8,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The Dream Ease Ear Plugs use ultra-soft silicone to block out disturbances and help you get the rest you deserve, for a quiet, comfortable night’s sleep.. Reusable, washable and packaged in a compact carry case for home or travel use.. Why you'll love it. Soft silicone contoured for long-wear comfort.. Reusable and washable.. Compact carry case included for easy storage and travel.. . Place into your ear canal for a secure, comfortable fit.. The essentials:. Colour: Beige. Dimensions: Ear plugs 15mm (L) x 13mm (W). Carry case Dia. 240mm x 110mm (H). Materials: Silicone.",
       "productType": "ENTERTAINMENT & LEISURE",
@@ -22738,7 +22738,7 @@
       "priceGbp": 10,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Whether you’re holidaying somewhere hot or holi-staying at home (we’ll pray to sunshine Gods for you), we’ve got your favourite airport-approved travel-size skincare products waiting – minus the duty-free prices..",
       "productType": "FACE",

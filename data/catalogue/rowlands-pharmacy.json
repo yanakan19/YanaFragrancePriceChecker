@@ -1,7 +1,7 @@
 {
   "retailerId": "rowlands-pharmacy",
-  "updatedAt": "2026-12-12T07:15:12.629Z",
-  "seenAt": "2026-12-12T07:15:12.629Z",
+  "updatedAt": "2026-12-12T11:09:51.144Z",
+  "seenAt": "2026-12-12T11:09:51.144Z",
   "source": "live",
   "listings": [
     {
@@ -14,7 +14,7 @@
       "priceGbp": 29.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Calvin Klein Eternity for Men Eau de Toilette 100ml. Key Features. ##features##. Timeless men's Eau de Toilette fragrance.. Fresh aromatic fougère scent profile.. Features lavender, mandarin, sage and sandalwood.. Ideal for work, evenings and everyday wear.. Long-standing Calvin Klein best-seller.. 100ml bottle provides long-lasting value.. ##end-features##. ##accordion-start##. ##accordion-item-start##. Product Details. Calvin Klein Eternity for Men Eau de Toilette is a sophisticated fragrance that combines fresh citrus notes with aromatic herbs and warm woody accords. Lavender, mandarin and sage deliver freshness, while sandalwood, amber and musk provide a masculine and refined finish suitable for every occasion.. ##accordion-item-end##. ##accordion-item-start##. How To Use. Spray onto pulse points such as wrists, neck and behind the ears. Reapply as desired.. ##accordion-item-end##. ##accordion-item-start##. Safety Information. For external use only. Avoid contact with eyes. Keep away from heat, sparks and open flames. Do not spray onto irritated or broken skin. Keep out of reach of children.. ##accordion-item-end##. ##accordion-end##.",
       "productType": "Fragrance",
@@ -37,7 +37,7 @@
       "priceGbp": 7.99,
       "wasPriceGbp": 26,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Calvin Klein Eternity Aqua for Men Eau de Toilette 20ml. Key Features. ##features##. Fresh aquatic fragrance for men.. Crisp cucumber, citrus and lotus opening.. Aromatic heart with lavender and cedar.. Smooth base of sandalwood, patchouli and musk.. Compact 20ml travel size.. Ideal for spring, summer and everyday wear.. ##end-features##. ##accordion-start##. ##accordion-item-start##. Product Details. Calvin Klein Eternity Aqua for Men Eau de Toilette is a clean and refreshing fragrance inspired by the power of water. Combining aquatic freshness with aromatic herbs and warm woods, this versatile scent offers a modern interpretation of masculinity that is perfect for everyday wear and travel.. ##accordion-item-end##. ##accordion-item-start##. How To Use. Spray onto pulse points such as wrists and neck.. ##accordion-item-end##. ##accordion-item-start##. Safety Information. Flammable liquid and vapour; avoid contact with eyes and flames; external use only.. ##accordion-item-end##. ##accordion-end##.",
       "productType": "Fragrance",

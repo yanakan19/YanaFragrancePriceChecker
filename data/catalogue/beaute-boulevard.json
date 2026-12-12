@@ -1,7 +1,7 @@
 {
   "retailerId": "beaute-boulevard",
-  "updatedAt": "2026-12-12T07:15:12.629Z",
-  "seenAt": "2026-12-12T07:15:12.629Z",
+  "updatedAt": "2026-12-12T11:09:51.144Z",
+  "seenAt": "2026-12-12T11:09:51.144Z",
   "source": "live",
   "listings": [
     {
@@ -4453,7 +4453,7 @@
       "priceGbp": 36.99,
       "wasPriceGbp": 54,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Embrace the spirit of effortless elegance with Lacoste Touch of Pink Eau de Toilette , a vibrant and feminine fragrance that captures the essence of youthful sophistication. This exquisite 90ml spray unfolds like a breath of fresh air, revealing a radiant blend of crisp citrus and delicate floral notes that dance playfully on the skin.. The heart blooms with the gentle sweetness of rose and jasmine, evoking a mood of joyful confidence and charm, while subtle undertones of musk and woody accords add a refined depth that lingers gracefully throughout the day. Touch of Pink is a celebration of spirited femininity—bold yet tender, fresh yet irresistible.. Perfect for the modern woman who commands attention with her natural allure, this fragrance is a timeless invitation to indulge in moments of pure elegance and light-hearted adventure.. ```",
       "productType": "Cosmetics",

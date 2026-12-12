@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-12T07:15:39.505Z",
-  "seenAt": "2026-12-12T07:15:39.505Z",
+  "updatedAt": "2026-12-12T11:09:52.586Z",
+  "seenAt": "2026-12-12T11:09:52.586Z",
   "source": "live",
   "listings": [
     {
@@ -33387,7 +33387,7 @@
       "priceGbp": 14.99,
       "wasPriceGbp": 40,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Revitalise your skincare routine with the Nivea Feel Rejuvenated 3pc Gift Set. This nourishing trio includes a 200ml lotion, 50ml day cream, 50ml night cream and a 150ml face wash, designed to hydrate, smooth, and refresh your skin around the clock. Enriched with caring ingredients, it helps reduce signs of fatigue and aging, leaving skin feeling soft, firm, and radiant. Perfect for gifting or daily rejuvenation.. Gift Set Includes: - 50ml Day Cream - 50ml Night Cream - 150ml Face Wash - 200ml Lotion.",
       "productType": "Skin Care",

@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-12T07:15:12.629Z",
-  "seenAt": "2026-12-12T07:15:12.629Z",
+  "updatedAt": "2026-12-12T11:09:51.144Z",
+  "seenAt": "2026-12-12T11:09:51.144Z",
   "source": "live",
   "listings": [
     {
@@ -77156,7 +77156,7 @@
       "priceGbp": 19.83,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "MAC Powder Kiss 987 Mac Smash Liquid Lip Colour 5ml.",
       "productType": "Lip Colour",
