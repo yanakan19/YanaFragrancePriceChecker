@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-12T15:19:46.197Z",
-  "seenAt": "2026-12-12T15:19:46.197Z",
+  "updatedAt": "2026-12-12T19:10:12.097Z",
+  "seenAt": "2026-12-12T19:10:12.097Z",
   "source": "live",
   "listings": [
     {
@@ -658,7 +658,7 @@
       "priceGbp": 26.99,
       "wasPriceGbp": 34.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Riiffs Momento 100ml Extrait de Parfum features a complex blend of sugar, saffron, and mandarin top notes; tonka bean, damask rose, and agarwood middle notes; and caramel, amberwood, and cedar base notes, delivering a balanced and long-lasting fragrance profile. .",
       "productType": null,

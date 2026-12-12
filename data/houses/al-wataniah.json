@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-12T15:22:52.135Z",
-  "seenAt": "2026-12-12T15:22:52.135Z",
+  "updatedAt": "2026-12-12T19:13:57.990Z",
+  "seenAt": "2026-12-12T19:13:57.990Z",
   "source": "live",
   "listings": [
     {
@@ -2579,7 +2579,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Built around its fresh woody spicy character, Perfume Ameerati reveals a fresh, refined and bold signature designed to leave a lasting impression..",
       "productType": null,

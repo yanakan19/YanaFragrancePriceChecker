@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T15:22:58.562Z",
+  "checkedAt": "2026-12-12T19:14:04.861Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -57,17 +57,16 @@
       "houseId": "pairfum-london",
       "name": "Pairfum London",
       "origin": "https://www.pairfum.com",
-      "routeUsed": null,
+      "routeUsed": "sitemap-jsonld",
       "currency": "GBP",
-      "listings": 0,
+      "listings": 470,
       "pricedInGbp": 0,
-      "withPhoto": 0,
+      "withPhoto": 437,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
         "single-brand seller (InovAir Ltd, trading as Pairfum London), so this is a house rather than a retailers.ts entry despite already being UK-based and GBP-priced — no other shop stocks this brand to compare against",
-        "delivery threshold conflicts across sources (£50 free-over in one, £120 in another) — read pairfum.com directly before quoting either figure anywhere",
-        "no listings retrieved from the storefront on this run"
+        "delivery threshold conflicts across sources (£50 free-over in one, £120 in another) — read pairfum.com directly before quoting either figure anywhere"
       ]
     },
     {
@@ -76,9 +75,9 @@
       "origin": "https://assaf.ae",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 202,
+      "listings": 201,
       "pricedInGbp": 0,
-      "withPhoto": 202,
+      "withPhoto": 201,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -198,7 +197,10 @@
       "listings": 0,
       "pricedInGbp": 0,
       "withPhoto": 0,
-      "errors": [],
+      "errors": [
+        "https://pariscorner.ae/products.json?limit=250&page=1: HTTP 403",
+        "https://pariscorner.ae/sitemap_index.xml: HTTP 403"
+      ],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
         "their own site states delivery is offered exclusively within the UAE — a UK buyer very likely cannot check out here at all, so this entry may end up catalogue-only permanently rather than pending",
@@ -534,9 +536,9 @@
       "origin": "https://www.joloves.com",
       "routeUsed": "shopify-products-json",
       "currency": "GBP",
-      "listings": 152,
-      "pricedInGbp": 152,
-      "withPhoto": 152,
+      "listings": 153,
+      "pricedInGbp": 153,
+      "withPhoto": 153,
       "errors": [],
       "blockers": [
         "UK delivery terms not yet established (currency now is: confirmed 2026-08-12, joloves.com carts in GBP)",
