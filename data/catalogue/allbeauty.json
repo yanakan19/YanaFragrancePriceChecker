@@ -1,7 +1,7 @@
 {
   "retailerId": "allbeauty",
-  "updatedAt": "2026-12-11T23:16:16.710Z",
-  "seenAt": "2026-12-11T23:16:16.710Z",
+  "updatedAt": "2026-12-12T03:14:50.171Z",
+  "seenAt": "2026-12-12T03:14:50.171Z",
   "source": "live",
   "listings": [
     {
@@ -49977,7 +49977,7 @@
       "priceGbp": 135.8,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "allbeauty",
@@ -82405,7 +82405,7 @@
       "priceGbp": 304,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "allbeauty",
