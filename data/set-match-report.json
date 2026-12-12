@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 414,
+ "folded": 412,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -2082,38 +2082,6 @@
    ]
   },
   {
-   "canonical": "set-ean-0887167697232",
-   "absorbed": [
-    "set-estee-lauder-beautiful-gift-set-75ml-eau-de-parfum-10ml-eau-de-parfum-75ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0887167697232",
-     "brand": "Estée Lauder",
-     "name": "Beautiful Gift Set 75ml Eau de Parfum + 10ml Eau de Parfum + 75ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "0887167697232",
-     "scent": "beautiful",
-     "signature": "1x10fragrance|1x75body|1x75fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-estee-lauder-beautiful-gift-set-75ml-eau-de-parfum-10ml-eau-de-parfum-75ml-body-lotion",
-     "brand": "Estée Lauder",
-     "name": "Beautiful Gift Set 75ml Eau de Parfum + 10ml Eau de Parfum + 75ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "beautiful",
-     "signature": "1x10fragrance|1x75body|1x75fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-0887167846197",
    "absorbed": [
     "set-estee-lauder-glimmer-gift-set-50ml-edp-10ml-edp"
@@ -2965,6 +2933,51 @@
      "signature": "2x50fragrance",
      "shops": [
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3349668613380",
+   "absorbed": [
+    "set-paco-rabanne-phantom-gift-set-100ml-edt-10ml-edt",
+    "set-paco-rabanne-phantom-gift-set-100ml-edt-10ml-edt-100ml-edt"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668613380",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Phantom Gift Set 100ml EDT + 10ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "3349668613380",
+     "scent": "paco phantom rabanne",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-phantom-gift-set-100ml-edt-10ml-edt",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Phantom Gift Set 100ml EDT + 10ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "paco phantom rabanne",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-phantom-gift-set-100ml-edt-10ml-edt-100ml-edt",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Phantom Gift Set 100ml EDT + 10ml EDT 100ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "paco phantom rabanne",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "beaute-boulevard"
      ]
     }
    ]
@@ -5592,38 +5605,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3616303784980",
-   "absorbed": [
-    "set-gucci-the-alchemist-s-garden-gift-set-15ml-a-song-for-the-rose-edp-15ml-the-voice-of-the-snake-edp-15ml-fading-autumn-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3616303784980",
-     "brand": "Gucci",
-     "name": "The Alchemist's Garden Gift Set 15ml A Song For The Rose EDP + 15ml The Voice Of The Snake EDP + 15ml Fading Autumn EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "3616303784980",
-     "scent": "alchemist autumn fading garden rose snake song voice",
-     "signature": "3x15fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-gucci-the-alchemist-s-garden-gift-set-15ml-a-song-for-the-rose-edp-15ml-the-voice-of-the-snake-edp-15ml-fading-autumn-edp",
-     "brand": "Gucci",
-     "name": "The Alchemist's Garden Gift Set 15ml A Song For The Rose EDP + 15ml The Voice Of The Snake EDP + 15ml Fading Autumn EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "alchemist autumn fading garden rose snake song voice",
-     "signature": "3x15fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3616304197420",
    "absorbed": [
     "set-davidoff-cool-water-gift-set-75ml-edt-70g-deodorant-stick"
@@ -6034,38 +6015,6 @@
      "ean": null,
      "scent": "bottled",
      "signature": "1x200fragrance|1x75deo",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3616306127951",
-   "absorbed": [
-    "set-hugo-boss-the-scent-for-her-gift-set-50ml-edp-75ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3616306127951",
-     "brand": "Hugo Boss",
-     "name": "The Scent for Her Gift Set 50ml EDP + 75ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "3616306127951",
-     "scent": "scent",
-     "signature": "1x50fragrance|1x75body",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-hugo-boss-the-scent-for-her-gift-set-50ml-edp-75ml-body-lotion",
-     "brand": "Hugo Boss",
-     "name": "The Scent for Her Gift Set 50ml EDP + 75ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "scent",
-     "signature": "1x50fragrance|1x75body",
      "shops": [
       "p-eleven"
      ]
@@ -9933,38 +9882,6 @@
      "signature": "1x100body|1x50fragrance",
      "shops": [
       "the-beauty-store-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-8028713829468",
-   "absorbed": [
-    "set-acqua-di-parma-colonia-gift-set-100ml-edc-75ml-shower-gel-75ml-body-cream"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8028713829468",
-     "brand": "Acqua di Parma",
-     "name": "Colonia Gift Set 100ml EDC + 75ml Shower Gel + 75ml Body Cream",
-     "concentration": "Eau de Cologne",
-     "ean": "8028713829468",
-     "scent": "colonia",
-     "signature": "1x100fragrance|1x75body|1x75wash",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-acqua-di-parma-colonia-gift-set-100ml-edc-75ml-shower-gel-75ml-body-cream",
-     "brand": "Acqua di Parma",
-     "name": "Colonia Gift Set 100ml EDC + 75ml Shower Gel + 75ml Body Cream",
-     "concentration": "Eau de Cologne",
-     "ean": null,
-     "scent": "colonia",
-     "signature": "1x100fragrance|1x75body|1x75wash",
-     "shops": [
-      "p-eleven"
      ]
     }
    ]
@@ -15006,63 +14923,6 @@
      "signature": "1x100fragrance|1x10fragrance|1x?deo",
      "shops": [
       "perfume-direct"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "strengths differ: Eau de Parfum, Eau de Toilette",
-    "two different barcodes: 3349668613380, 3349668643134",
-    "a shop lists more than one: perfume-click"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668613380",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Phantom Gift Set 100ml EDT + 10ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "3349668613380",
-     "scent": "paco phantom rabanne",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-ean-3349668643134",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Phantom Parfum Gift Set 100ml EDP + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "3349668643134",
-     "scent": "paco phantom rabanne",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-phantom-gift-set-100ml-edt-10ml-edt",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Phantom Gift Set 100ml EDT + 10ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "paco phantom rabanne",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-phantom-gift-set-100ml-edt-10ml-edt-100ml-edt",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Phantom Gift Set 100ml EDT + 10ml EDT 100ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "paco phantom rabanne",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "beaute-boulevard"
      ]
     }
    ]
