@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 415,
+ "folded": 414,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -617,38 +617,6 @@
      "ean": null,
      "scent": "wave",
      "signature": "1x15fragrance|1x50fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-0085715676641",
-   "absorbed": [
-    "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0085715676641",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": "0085715676641",
-     "scent": "s",
-     "signature": "4x18travel",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "s",
-     "signature": "4x18travel",
      "shops": [
       "p-eleven"
      ]
@@ -4677,6 +4645,38 @@
      "signature": "1x100fragrance|1x75body|1x75wash",
      "shops": [
       "mybeauty-boutique",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3430750166003",
+   "absorbed": [
+    "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3430750166003",
+     "brand": "Jeanne Arthes",
+     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
+     "concentration": "Eau de Toilette",
+     "ean": "3430750166003",
+     "scent": "man rocky",
+     "signature": "1x100fragrance|1x200deo",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray",
+     "brand": "Jeanne Arthes",
+     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "man rocky",
+     "signature": "1x100fragrance|1x200deo",
+     "shops": [
       "p-eleven"
      ]
     }
@@ -8796,38 +8796,6 @@
      "ean": null,
      "scent": "club de discovery nuit",
      "signature": "10x5fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-6295199792339",
-   "absorbed": [
-    "set-ard-al-zaafaran-oud-24-hours-gift-set-100ml-edp-50ml-deodorant-spray"
-   ],
-   "members": [
-    {
-     "id": "set-ean-6295199792339",
-     "brand": "Ard Al Zaafaran",
-     "name": "Oud 24 Hours Gift Set 100ml EDP + 50ml Deodorant Spray",
-     "concentration": "Eau de Parfum",
-     "ean": "6295199792339",
-     "scent": "24 hours oud",
-     "signature": "1x100fragrance|1x50deo",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-ard-al-zaafaran-oud-24-hours-gift-set-100ml-edp-50ml-deodorant-spray",
-     "brand": "Ard Al Zaafaran",
-     "name": "Oud 24 Hours Gift Set 100ml EDP + 50ml Deodorant Spray",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "24 hours oud",
-     "signature": "1x100fragrance|1x50deo",
      "shops": [
       "p-eleven"
      ]
@@ -14169,8 +14137,40 @@
   },
   {
    "reasons": [
+    "price spread 1.63 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0085715676641",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": "0085715676641",
+     "scent": "s",
+     "signature": "4x18travel",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "s",
+     "signature": "4x18travel",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "two different barcodes: 85715676726, 85715676733",
-    "a shop lists more than one: p-eleven, perfume-click"
+    "a shop lists more than one: p-eleven, perfume-click",
+    "price spread 1.52 is over 1.5"
    ],
    "members": [
     {
@@ -15956,37 +15956,6 @@
      "signature": "1x50wash|1x75fragrance",
      "shops": [
       "the-beauty-store-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.70 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3430750166003",
-     "brand": "Jeanne Arthes",
-     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
-     "concentration": "Eau de Toilette",
-     "ean": "3430750166003",
-     "scent": "man rocky",
-     "signature": "1x100fragrance|1x200deo",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray",
-     "brand": "Jeanne Arthes",
-     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "man rocky",
-     "signature": "1x100fragrance|1x200deo",
-     "shops": [
-      "p-eleven"
      ]
     }
    ]
