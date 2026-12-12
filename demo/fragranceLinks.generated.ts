@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-11T19:37:06.057Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-12T18:16:26.382Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -4051,6 +4051,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "giardiniditoscana|borabora|edp": ["","https://www.giardiniditoscana.com/products/borabora-eau-de-parfum-100-ml"],
   "giardiniditoscana|celeste|edp": ["","https://www.giardiniditoscana.com/products/celeste-eau-de-parfum-100-ml"],
   "giardiniditoscana|christos|edp": ["","https://www.giardiniditoscana.com/products/christos-eau-de-parfum-100-ml"],
+  "giardiniditoscana|colonianobile|edp": ["","https://www.giardiniditoscana.com/products/colonia-nobile-eau-de-parfum-100-ml"],
   "giardiniditoscana|rossorubino|edp": ["","https://www.giardiniditoscana.com/products/rosso-rubino-eau-de-parfum-100-ml"],
   "giardiniditoscana|scintilla|edp": ["","https://www.giardiniditoscana.com/products/scintilla-eau-de-parfum-100-ml"],
   "giardiniditoscana|shabbychic|edp": ["","https://www.giardiniditoscana.com/products/shabby-chic-eau-de-parfum-100-ml"],
@@ -6154,6 +6155,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "maisonalhambra|thetux|edp": ["","https://maisonalhambra.co/product/maison-alhambra-the-tux/"],
   "maisonalhambra|thewhitecloud": ["","https://maisonalhambra.co/product/maison-alhambra-the-white-cloud/"],
   "maisonalhambra|thewhitecloud|edp": ["","https://maisonalhambra.co/product/maison-alhambra-the-white-cloud/"],
+  "maisonalhambra|tobaccotouch": ["","https://maisonalhambra.co/product/maison-alhambra-tobacco-touch/"],
+  "maisonalhambra|tobaccotouch|edp": ["","https://maisonalhambra.co/product/maison-alhambra-tobacco-touch/"],
   "maisonalhambra|toscanoleatherperfume": ["","https://maisonalhambra.co/product/maison-alhambra-toscano-leather/"],
   "maisonalhambra|toscanoleatherperfume|edp": ["","https://maisonalhambra.co/product/maison-alhambra-toscano-leather/"],
   "maisonalhambra|trueword": ["","https://maisonalhambra.co/product/maison-alhambra-true-word/"],
@@ -6576,6 +6579,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "miltonlloyd|colourmedarkred|edp": ["","https://milton-lloyd.com/products/colour-me-dark-red-100ml-edp"],
   "miltonlloyd|colourmegoldfemme": ["","https://uk.milton-lloyd.com/product/colour-me-gold-femme"],
   "miltonlloyd|colourmegoldfemme|edt": ["","https://uk.milton-lloyd.com/product/colour-me-gold-femme"],
+  "miltonlloyd|colourmehommegold|edp": ["","https://milton-lloyd.com/products/colour-me-homme-gold-100ml-edp"],
   "miltonlloyd|colourmeneonpink": ["","https://uk.milton-lloyd.com/fragrances/fragrances-for-her/colour-me-for-her/product/colour-me-neon-pink"],
   "miltonlloyd|colourmeneonpink|edp": ["","https://uk.milton-lloyd.com/fragrances/fragrances-for-her/colour-me-for-her/product/colour-me-neon-pink"],
   "miltonlloyd|colourmeoud": ["","https://uk.milton-lloyd.com/fragrances/fragrances-for-him/colour-me-for-him/product/colour-me-oud"],
@@ -7399,6 +7403,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "prada|lunarossablack": ["Prada/Luna-Rossa-Black-48682","https://www.prada.com/us/en/pradasphere/fragrances/prada-luna-rossa/prada-luna-rossa-black.html"],
   "prada|lunarossablack|edp": ["Prada/Luna-Rossa-Black-48682","https://www.prada.com/us/en/pradasphere/fragrances/prada-luna-rossa/prada-luna-rossa-black.html"],
   "prada|lunarossaocean": ["Prada/Luna-Rossa-Ocean-68753",""],
+  "prada|lunarossaoceanleparfumparfum|edp": ["Prada/Luna-Rossa-Ocean-Le-Parfum-91693",""],
   "prada|lunarossaoceanleparfum|aftershave": ["Prada/Luna-Rossa-Ocean-Le-Parfum-91693",""],
   "prada|lunarossaoceanleparfum|edp": ["Prada/Luna-Rossa-Ocean-Le-Parfum-91693",""],
   "prada|lunarossaoceanleparfum|unstated": ["Prada/Luna-Rossa-Ocean-Le-Parfum-91693",""],
