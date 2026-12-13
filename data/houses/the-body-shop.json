@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-12T23:20:15.821Z",
-  "seenAt": "2026-12-12T23:20:15.821Z",
+  "updatedAt": "2026-12-13T03:21:46.809Z",
+  "seenAt": "2026-12-13T03:21:46.809Z",
   "source": "live",
   "listings": [
     {
@@ -37,7 +37,7 @@
       "priceGbp": 21,
       "wasPriceGbp": 42,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Our NEW Full Magnolia Eau de Parfum captures the spectrum of the majestic magnolia tree in a bright, fruity and floral scent. Experience the fragrance now..",
       "productType": "Eau De Parfum",
