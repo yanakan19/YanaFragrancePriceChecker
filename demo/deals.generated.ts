@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-12T23:10:30.304Z";
+export const DEALS_GENERATED_AT = "2026-12-13T00:18:40.747Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -3553,11 +3553,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "beaute-boulevard-j0881",
-    "price": 36.99,
+    "price": 39.46,
     "delivered": true,
-    "wasPrice": 51.75,
-    "percentOff": 28,
-    "retailerId": "lloyds-pharmacy",
+    "wasPrice": 69,
+    "percentOff": 42,
+    "retailerId": "scent-warehouse",
     "kind": "retailer",
     "houseName": null
   },
@@ -10582,16 +10582,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3386460129824",
-    "price": 53.99,
-    "delivered": true,
-    "wasPrice": 84,
-    "percentOff": 35,
-    "retailerId": "perfume-direct",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3386460148726",
     "price": 44.2,
     "delivered": true,
@@ -13008,16 +12998,6 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 155,
     "percentOff": 50,
     "retailerId": "fragrance-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-3346470113541",
-    "price": 70.85,
-    "delivered": true,
-    "wasPrice": 109,
-    "percentOff": 35,
-    "retailerId": "escentual",
     "kind": "retailer",
     "houseName": null
   },
@@ -22022,16 +22002,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-8028713830082",
-    "price": 132.95,
-    "delivered": true,
-    "wasPrice": 327,
-    "percentOff": 59,
-    "retailerId": "fragrance-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3616303322021",
     "price": 9.83,
     "delivered": true,
@@ -27638,6 +27608,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 327,
     "percentOff": 64,
     "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-8028713830082",
+    "price": 132.95,
+    "delivered": true,
+    "wasPrice": 327,
+    "percentOff": 59,
+    "retailerId": "fragrance-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -36463,11 +36443,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3607349630539",
-    "price": 13.98,
+    "price": 11.49,
     "delivered": true,
-    "wasPrice": 23,
-    "percentOff": 39,
-    "retailerId": "perfume-direct",
+    "wasPrice": 26,
+    "percentOff": 55,
+    "retailerId": "rowlands-pharmacy",
     "kind": "retailer",
     "houseName": null
   },
