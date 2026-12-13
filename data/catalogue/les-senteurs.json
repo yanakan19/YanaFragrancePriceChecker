@@ -1,7 +1,7 @@
 {
   "retailerId": "les-senteurs",
-  "updatedAt": "2026-12-13T11:11:07.896Z",
-  "seenAt": "2026-12-13T11:11:07.896Z",
+  "updatedAt": "2026-12-13T15:21:40.334Z",
+  "seenAt": "2026-12-13T15:21:40.334Z",
   "source": "live",
   "listings": [
     {
@@ -6316,7 +6316,7 @@
       "priceGbp": 175,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "To celebrate 250 years of olfactory artistry, Maison Houbigant unveils a golden limited edition of its iconic fragrance. Quelques Fleurs L’Original is a radiant, multi-floral bouquet that pays tribute to the House’s enduring legacy since 1775 and its revolutionary 1912 creation. . The enchanting, radiant essence bombards the olfactory senses with soft, voluptuous flowers arranged in immaculately-nuanced, concordant tonalities. Sensual and charming, its heart speaks of pure emotion, underpinned by Jasmine, Tuberose, Lily of the Valley, Violet, Rose, Ylang Ylang, Carnation, Broom Flower, Orange Blossom and Clove. Its vivacious, alluring head of Bergamot, Galbanum, Tarragon, Lemon dries-down to a cultivated base of Oakmoss, Sandalwood, Civet, Cedarwood, Musk, Orris, and Tonka Bean. .",
       "productType": "Fragrance",
@@ -22692,7 +22692,7 @@
       "priceGbp": 265,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Another Ropion extravaganza – equally suitable for men and women.. Here the gifted Ropion uses the highest concentration of Haitian vetiver in any modern perfume and heightens the dark green, spicy effect with bergamot, pink pepper, nutmeg, oakmoss and myrrh.. An audacious, stylish masterpiece and without doubt a future classic of the perfumer’s art.. Notes: Bitter orange, vetiver, sandalwood, oakmoss, amber .",
       "productType": "Fragrance",

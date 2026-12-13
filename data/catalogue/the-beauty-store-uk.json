@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-13T11:11:07.896Z",
-  "seenAt": "2026-12-13T11:11:07.896Z",
+  "updatedAt": "2026-12-13T15:21:40.334Z",
+  "seenAt": "2026-12-13T15:21:40.334Z",
   "source": "live",
   "listings": [
     {
@@ -52592,7 +52592,7 @@
       "priceGbp": 7.89,
       "wasPriceGbp": 23,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Becca Liquid & Light Highlight Kit Shimmering Skin Perfector & Pressed Powder.",
       "productType": "Highlighters & Luminizers",
@@ -70877,7 +70877,7 @@
       "priceGbp": 30.26,
       "wasPriceGbp": 38,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Sol De Janeiro Cheirosa 76 Perfume Mist 240ml.",
       "productType": "Perfume Mist",

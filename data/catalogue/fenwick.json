@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-13T11:11:26.706Z",
-  "seenAt": "2026-12-13T11:11:26.706Z",
+  "updatedAt": "2026-12-13T15:22:06.771Z",
+  "seenAt": "2026-12-13T15:22:06.771Z",
   "source": "live",
   "listings": [
     {
@@ -8961,7 +8961,7 @@
       "priceGbp": 134.3,
       "wasPriceGbp": 158,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "BLEU DE CHANEL Exclusif 60ml is a refined woody fragrance from CHANEL, designed for those who appreciate timeless elegance. This intense scent blends rich woody notes with subtle spice, creating a sophisticated and lasting impression. Perfect for evening wear or special occasions, it offers a distinctive and memorable aroma that enhances your presence with understated confidence..",
       "productType": "Men's Fragrances",
@@ -25981,7 +25981,7 @@
       "priceGbp": 153,
       "wasPriceGbp": 180,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The No5 Eau de Toilette 150ml by Chanel reveals the timeless floral aldehyde fragrance that has defined modern perfumery for generations. The elegant composition balances delicate florals with warm, sophisticated notes. A legendary fragrance created to embody enduring elegance and iconic femininity..",
       "productType": "Women's Fragrances",

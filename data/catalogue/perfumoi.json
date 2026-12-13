@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-13T11:11:26.706Z",
-  "seenAt": "2026-12-13T11:11:26.706Z",
+  "updatedAt": "2026-12-13T15:22:06.771Z",
+  "seenAt": "2026-12-13T15:22:06.771Z",
   "source": "live",
   "listings": [
     {
@@ -8225,7 +8225,7 @@
       "priceGbp": 19.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Davidoff Cool Water Woman EDT Spray is a fresh fragrance created for customers who enjoy a clean and uplifting scent. It opens with a distinctive first impression of vibrant fruits and florals, develops into a balanced green heart, and settles into a smooth lasting base. Suitable for everyday and daytime wear, this fragrance is a strong choice for anyone looking for a scent that feels fresh and comfortable.. Why customers choose it . Well-suited for warmer seasons and daytime use. A great option for daily wear and casual occasions. Designed for customers who prefer fresh and aquatic scents.",
       "productType": "Eau de Toilette",

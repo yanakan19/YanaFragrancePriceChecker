@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-13T11:11:26.706Z",
-  "seenAt": "2026-12-13T11:11:26.706Z",
+  "updatedAt": "2026-12-13T15:22:06.771Z",
+  "seenAt": "2026-12-13T15:22:06.771Z",
   "source": "live",
   "listings": [
     {
@@ -12434,7 +12434,7 @@
       "priceGbp": 45,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "With a specially selected, super strong elastic interior and 100% pure silk exterior, these silk hair ties are beautifully crafted to glide against hair, eliminating the damaging friction, clawing and tugging of abrasive traditional elastics. No more snapping. No more kinks. No more damage..",
       "productType": "Accessories",

@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-13T11:16:11.967Z",
-  "seenAt": "2026-12-13T11:16:11.967Z",
+  "updatedAt": "2026-12-13T15:28:32.070Z",
+  "seenAt": "2026-12-13T15:28:32.070Z",
   "source": "live",
   "listings": [
     {
@@ -3308,7 +3308,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Built around its fruity woody amber character, Kayaan Gold reveals a fresh, vibrant and elegant signature designed to leave a lasting impression..",
       "productType": null,
