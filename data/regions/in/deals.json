@@ -2,10 +2,10 @@
  "region": "IN",
  "currency": "INR",
  "referencePriceName": "MRP",
- "builtAt": "2026-12-12T11:32:07.056Z",
+ "builtAt": "2026-12-13T09:37:43.772Z",
  "rule": "The UK's deal rules (src/services/dealCandidates.ts) on each shop's own stated reference price (compare at, list price or MRP, as published, never converted), kept only where the other shops corroborate it (src/catalogue/wasPriceCredibility.ts), and not against the shop's own recorded prices (src/catalogue/regionDeals.ts).",
- "listingsWithReference": 14830,
- "offersWithCorroboratedReference": 3051,
+ "listingsWithReference": 14834,
+ "offersWithCorroboratedReference": 3052,
  "deals": [
   {
    "fragranceId": "aar-fragrances-ibraheem-al-qurashi-blue-oud",
@@ -1068,16 +1068,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-7640163970029",
-   "price": 4999,
-   "delivered": true,
-   "wasPrice": 9100,
-   "percentOff": 45,
-   "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fridaycharm-amouroud-midnight-rose-edp-100ml",
    "price": 10800,
    "delivered": true,
@@ -1462,16 +1452,6 @@
    "price": 19900,
    "delivered": true,
    "wasPrice": 35000,
-   "percentOff": 43,
-   "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fridaycharm-mykonos-reflection-elixir-extrait-de-parfum-u-50ml",
-   "price": 2250,
-   "delivered": true,
-   "wasPrice": 3990,
    "percentOff": 43,
    "retailerId": "fridaycharm",
    "kind": "retailer",
@@ -2514,16 +2494,6 @@
    "wasPrice": 42900,
    "percentOff": 39,
    "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fridaycharm-sf-bright-leather-100ml",
-   "price": 4600,
-   "delivered": true,
-   "wasPrice": 7600,
-   "percentOff": 39,
-   "retailerId": "fridaycharm",
    "kind": "retailer",
    "houseName": null
   },
@@ -3774,16 +3744,6 @@
    "wasPrice": 5000,
    "percentOff": 35,
    "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-narciso-rodriguez-for-him-bleu-noir-parfum",
-   "price": 8190,
-   "delivered": false,
-   "wasPrice": 12600,
-   "percentOff": 35,
-   "retailerId": "perfume-network",
    "kind": "retailer",
    "houseName": null
   },
@@ -5088,16 +5048,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-8018365500037",
-   "price": 5550,
-   "delivered": true,
-   "wasPrice": 8100,
-   "percentOff": 31,
-   "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fridaycharm-ado-musccuir-sacre-edp-100ml",
    "price": 14490,
    "delivered": true,
@@ -5162,6 +5112,16 @@
    "price": 25500,
    "delivered": true,
    "wasPrice": 37300,
+   "percentOff": 31,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fridaycharm-versace-eau-fraiche-edt-perfume-100ml",
+   "price": 5550,
+   "delivered": true,
+   "wasPrice": 8100,
    "percentOff": 31,
    "retailerId": "fridaycharm",
    "kind": "retailer",
@@ -5244,6 +5204,16 @@
    "wasPrice": 5498.9,
    "percentOff": 30,
    "retailerId": "perfume-palace",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-french-avenue-irida-extrait",
+   "price": 2849,
+   "delivered": true,
+   "wasPrice": 4099,
+   "percentOff": 30,
+   "retailerId": "scentopia",
    "kind": "retailer",
    "houseName": null
   },
@@ -5754,6 +5724,16 @@
    "wasPrice": 2999,
    "percentOff": 29,
    "retailerId": "scentira",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-ahmed-al-maghribi-kaaf-3",
+   "price": 3298.9,
+   "delivered": true,
+   "wasPrice": 4620,
+   "percentOff": 28,
+   "retailerId": "perfume-palace",
    "kind": "retailer",
    "houseName": null
   },
@@ -6298,6 +6278,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "aar-fragrances-french-avenue-safari-breeze",
+   "price": 4838.9,
+   "delivered": true,
+   "wasPrice": 6600,
+   "percentOff": 26,
+   "retailerId": "perfume-palace",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "aar-fragrances-french-avenue-vulcan-feu",
    "price": 3299,
    "delivered": true,
@@ -6754,6 +6744,16 @@
    "wasPrice": 3000,
    "percentOff": 25,
    "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fridaycharm-mykonos-reflection-elixir-extrait-de-parfum-u-50ml",
+   "price": 2473.9,
+   "delivered": true,
+   "wasPrice": 3300,
+   "percentOff": 25,
+   "retailerId": "perfume-palace",
    "kind": "retailer",
    "houseName": null
   },
@@ -7362,16 +7362,6 @@
    "price": 19000,
    "delivered": true,
    "wasPrice": 24700,
-   "percentOff": 23,
-   "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fridaycharm-carolina-herrera-212-heroes-edt-m-90ml",
-   "price": 6250,
-   "delivered": true,
-   "wasPrice": 8190,
    "percentOff": 23,
    "retailerId": "fridaycharm",
    "kind": "retailer",
@@ -8018,6 +8008,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "aar-fragrances-narciso-rodriguez-for-him-bleu-noir-parfum",
+   "price": 9500,
+   "delivered": true,
+   "wasPrice": 11990,
+   "percentOff": 20,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "aar-fragrances-naseem-asmira-rouge",
    "price": 2399,
    "delivered": true,
@@ -8204,16 +8204,6 @@
    "wasPrice": 2999,
    "percentOff": 20,
    "retailerId": "scentopia",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "nykaa-calvi00000005",
-   "price": 4488,
-   "delivered": true,
-   "wasPrice": 5610,
-   "percentOff": 20,
-   "retailerId": "perfume-palace",
    "kind": "retailer",
    "houseName": null
   },
@@ -8868,12 +8858,42 @@
    "houseName": null
   },
   {
+   "fragranceId": "fridaycharm-maison-crivelli-oud-maracuja-extrait-de-parfum-u-50ml",
+   "price": 25500,
+   "delivered": true,
+   "wasPrice": 30600,
+   "percentOff": 16,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fridaycharm-valentino-uomo-born-in-roma-intense-edp-intense-m-100ml",
+   "price": 8350,
+   "delivered": true,
+   "wasPrice": 10000,
+   "percentOff": 16,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fridaycharm-xerjoff-zefiro-edp-unisex-100ml",
    "price": 18900,
    "delivered": true,
    "wasPrice": 22600,
    "percentOff": 16,
    "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "nykaa-azzar00000014",
+   "price": 8140,
+   "delivered": false,
+   "wasPrice": 9800,
+   "percentOff": 16,
+   "retailerId": "perfume-network",
    "kind": "retailer",
    "houseName": null
   },
@@ -9212,6 +9232,16 @@
    "price": 5490,
    "delivered": true,
    "wasPrice": 6500,
+   "percentOff": 15,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fridaycharm-jpg-le-male-elixir-edp-m-75ml",
+   "price": 7260,
+   "delivered": true,
+   "wasPrice": 8550,
    "percentOff": 15,
    "retailerId": "fridaycharm",
    "kind": "retailer",

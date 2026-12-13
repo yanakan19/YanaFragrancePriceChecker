@@ -1,13 +1,13 @@
 {
   "region": "IN",
   "currency": "INR",
-  "ranAt": "2026-12-12T10:36:46.314Z",
+  "ranAt": "2026-12-13T08:42:23.336Z",
   "minutes": 55.33,
   "dryRun": false,
   "shopsWired": 21,
   "shopsEnabled": 18,
   "shopsPriced": 18,
-  "listingsKept": 22848,
+  "listingsKept": 23029,
   "shops": [
     {
       "id": "nykaa",
@@ -15,11 +15,11 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1200,
-      "priced": 1200,
-      "kept": 1166,
-      "withBarcode": 203,
-      "pagesFetched": 1370,
+      "listingsRead": 1089,
+      "priced": 1089,
+      "kept": 1057,
+      "withBarcode": 107,
+      "pagesFetched": 1277,
       "seconds": 3301,
       "currency": "JSON-LD offers named: INR",
       "errors": [
@@ -36,7 +36,7 @@
         "https://www.nykaa.com/ulric-de-varens-flash-eau-de-toilette-natural-spray-for-men/p/9329009: HTTP 404",
         "https://www.nykaa.com/giorgio-armani-si-passione-eau-de-parfum-100ml/p/363622: HTTP 404",
         "https://www.nykaa.com/ajmal-india-amir-two-eau-de-perfume-gift/p/21243141: HTTP 404",
-        "sitemap: 3170 product address(es) found, first read https://www.nykaa.com/yves-saint-laurent-libre-eau-de-parfum/p/709516"
+        "sitemap: 3171 product address(es) found, first read https://www.nykaa.com/yves-saint-laurent-libre-eau-de-parfum/p/709516"
       ]
     },
     {
@@ -63,10 +63,10 @@
       "status": "priced",
       "listingsRead": 8186,
       "priced": 8186,
-      "kept": 6837,
+      "kept": 6836,
       "withBarcode": 0,
       "pagesFetched": 36,
-      "seconds": 64,
+      "seconds": 71,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -76,12 +76,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6909,
-      "priced": 6909,
-      "kept": 5737,
+      "listingsRead": 6904,
+      "priced": 6904,
+      "kept": 5732,
       "withBarcode": 0,
       "pagesFetched": 28,
-      "seconds": 50,
+      "seconds": 49,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -91,12 +91,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 2172,
-      "priced": 2172,
-      "kept": 1905,
+      "listingsRead": 2182,
+      "priced": 2182,
+      "kept": 1911,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 18,
+      "seconds": 17,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -106,11 +106,11 @@
       "route": "og-price",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 798,
-      "priced": 798,
-      "kept": 745,
+      "listingsRead": 1088,
+      "priced": 1088,
+      "kept": 1035,
       "withBarcode": 0,
-      "pagesFetched": 800,
+      "pagesFetched": 1090,
       "seconds": 3302,
       "currency": "og:price tags named: INR",
       "errors": [
@@ -119,7 +119,7 @@
       ],
       "diagnostics": [
         "https://www.aarfragrances.com/product/naseem-aura-3: HTTP 404",
-        "sitemap: 2387 product address(es)"
+        "sitemap: 2388 product address(es)"
       ]
     },
     {
@@ -163,7 +163,7 @@
       "kept": 102,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 6,
+      "seconds": 10,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -193,7 +193,7 @@
       "kept": 0,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 7,
+      "seconds": 6,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -223,7 +223,7 @@
       "kept": 2,
       "withBarcode": 0,
       "pagesFetched": 12,
-      "seconds": 35,
+      "seconds": 34,
       "currency": "JSON-LD offers named: INR",
       "errors": [],
       "diagnostics": [
@@ -302,7 +302,7 @@
       "kept": 2474,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 20,
+      "seconds": 23,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
