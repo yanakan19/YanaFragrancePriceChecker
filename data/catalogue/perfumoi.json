@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-13T15:22:06.771Z",
-  "seenAt": "2026-12-13T15:22:06.771Z",
+  "updatedAt": "2026-12-13T19:11:32.087Z",
+  "seenAt": "2026-12-13T19:11:32.087Z",
   "source": "live",
   "listings": [
     {
@@ -773,7 +773,7 @@
       "priceGbp": 37.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Narciso Rodriguez for Him Bleu Noir Eau de Parfum is an eau de parfum created for customers who enjoy a refined, woody musky scent. It opens with a fresh, spicy impression, develops into a smooth musky heart, and settles into a warm, woody base. Suitable for everyday wear or evening occasions, this fragrance is a great choice for anyone looking for a scent that feels modern, understated, and sophisticated. . Why customers choose it ● Well-suited for autumn and winter ● A great option for daily wear or evening wear ● Designed for customers who prefer woody, musky, and spicy scents .",
       "productType": "Eau de Parfum",
@@ -5048,7 +5048,7 @@
       "rawBrand": "Burberry",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0937/0035/8473/files/81q1SGr3eyL._AC_SL1500.png?v=1780077116",
-      "priceGbp": 34.99,
+      "priceGbp": 32.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,
@@ -7995,7 +7995,7 @@
       "priceGbp": 24.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Calvin Klein Ck IN2U Him Eau de Toilette is a fresh fragrance created for customers who enjoy a light and wearable scent. It opens with a distinctive first impression of lemon and tomato leaf, develops into a balanced heart with subtle cacao pod, and settles into a smooth base of cedar and vetiver. Suitable for everyday and casual occasions, this fragrance is a strong choice for anyone looking for a scent that feels modern and confident.. Why customers choose it . Well-suited for spring and summer wear. A great option for daily wear or as a thoughtful gift. Designed for customers who prefer fresh and clean scents.",
       "productType": "Eau de Toilette",

@@ -1,7 +1,7 @@
 {
   "retailerId": "les-senteurs",
-  "updatedAt": "2026-12-13T15:21:40.334Z",
-  "seenAt": "2026-12-13T15:21:40.334Z",
+  "updatedAt": "2026-12-13T19:11:43.443Z",
+  "seenAt": "2026-12-13T19:11:43.443Z",
   "source": "live",
   "listings": [
     {
@@ -19633,7 +19633,7 @@
       "priceGbp": 85,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A deep, intense, mysterious fragrance that radiates unique atmospheres: magical, spiritual, real and imaginary.. An enveloping scent of Leather, Tobacco and precious woods with light undertones of flowers and wild herbs, on a gentle, sensual background of fragrant resins, of Vanilla and Patchouli, of Amber and Musk.. Moisturising balm without alcohol, to be used for beard grooming or as an aftershave, to soothe and soften the skin.. Try the Atman Xaman Eau de Parfum ..",
       "productType": "Aftershave Balm",

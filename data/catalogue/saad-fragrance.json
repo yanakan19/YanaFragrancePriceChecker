@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-13T15:22:06.771Z",
-  "seenAt": "2026-12-13T15:22:06.771Z",
+  "updatedAt": "2026-12-13T19:11:32.087Z",
+  "seenAt": "2026-12-13T19:11:32.087Z",
   "source": "live",
   "listings": [
     {
@@ -750,7 +750,7 @@
       "priceGbp": 36.99,
       "wasPriceGbp": 39.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Le bonheur black cavalier VI Eau de Parfum (100ml) combines fresh ginger and bergamot with herbal sage and violet, resting on a base of sandalwood, cedarwood, and patchouli. Crafted by perfumer Jordi Fernández, this composition offers a balanced, long-lasting scent profile. .",
       "productType": null,
