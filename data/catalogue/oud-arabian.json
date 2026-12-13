@@ -1,7 +1,7 @@
 {
   "retailerId": "oud-arabian",
-  "updatedAt": "2026-12-13T07:16:24.611Z",
-  "seenAt": "2026-12-13T07:16:24.611Z",
+  "updatedAt": "2026-12-13T11:11:26.706Z",
+  "seenAt": "2026-12-13T11:11:26.706Z",
   "source": "live",
   "listings": [
     {
@@ -1362,9 +1362,9 @@
       "ean": "11534637564246",
       "imageUrl": "https://oudarabian.co.uk/cdn/shop/files/IMG_4765.webp?v=1796418100&width=455",
       "description": "PRE-ORDER ITEM: Orders will be dispatched between 9th and 11th November 2026.French Avenue Eau de Brun – Eau de Parfum 100mlDiscover a brighter, fresher interpretation of the iconic Liquid Brun with Eau de Brun by French Avenue. A sophisticated fragrance that effortlessly balances vibrant citrus, aromatic spices and sensual amber warmth, creating a refined and versatile scent.The fragrance opens with an invigorating blend of bergamot, lemon and blood orange, enriched by the warmth of cinnamon and cardamom. At its heart, aromatic lavender, delicate orange blossom and creamy tonka bean intertwine with elegant woody accords, adding depth and character.As the fragrance settles, a luxurious base of dry amber, smooth vanilla and soft musk creates an irresistibly warm and captivating finish.Retaining the signature DNA of Liquid Brun while introducing a fresher, more luminous character, Eau de Brun is an excellent choice for everyday wear, evening occasions and year-round enjoyment.Fragrance Notes* Top Notes: Bergamot, Lemon, Blood Orange, Cardamom, Cinnamon* Heart Notes: Orange Blossom, Lavender, Tonka Bean, Akigalawood, Rosyfolia* Base Notes: Dry Amber, Vanilla, Musk Fragrance Details* Brand: French Avenue* Size: 100ml* Concentration: Eau de Parfum (EDP)* Gender: Unisex* Fragrance Family: Citrus, Aromatic, Warm Spicy, Amber* Occasion: Everyday wear, evening wear and special occasions* Season: All year roundFreshness meets warmth. Elegance meets versatility. Eau de Brun is a modern expression of Arabian perfumery and understated luxury.",
-      "priceGbp": 44.99,
+      "priceGbp": 39.99,
       "wasPriceGbp": null,
-      "promoEndsAt": "2027-12-05T00:00:00.000Z",
+      "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {
@@ -5241,7 +5241,7 @@
       "priceGbp": 50,
       "wasPriceGbp": null,
       "promoEndsAt": "2027-10-02T00:00:00.000Z",
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": {
         "value": 0,

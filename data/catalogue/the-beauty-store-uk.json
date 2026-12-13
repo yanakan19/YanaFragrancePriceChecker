@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-13T07:16:02.977Z",
-  "seenAt": "2026-12-13T07:16:02.977Z",
+  "updatedAt": "2026-12-13T11:11:07.896Z",
+  "seenAt": "2026-12-13T11:11:07.896Z",
   "source": "live",
   "listings": [
     {
@@ -152,7 +152,7 @@
       "priceGbp": 12.99,
       "wasPriceGbp": 40.9,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Rituals Amsterdam Collection Tulip & Japanese Yuzu Scented Candle 400g .",
       "productType": "Candle",
@@ -96131,7 +96131,7 @@
       "priceGbp": 14.7,
       "wasPriceGbp": 47,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Paloma Picasso Eau de Toilette Spray 50ml.",
       "productType": "Eau de Toilette",
