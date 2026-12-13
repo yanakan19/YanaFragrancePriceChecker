@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-12T19:10:12.097Z",
-  "seenAt": "2026-12-12T19:10:12.097Z",
+  "updatedAt": "2026-12-12T23:13:43.922Z",
+  "seenAt": "2026-12-12T23:13:43.922Z",
   "source": "live",
   "listings": [
     {
@@ -4844,7 +4844,7 @@
       "priceGbp": 130,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "For a fresher, more radiant face, use this next-gen, actives-packed daily 'everything' moisturiser. Formulated by a Swiss genius, with 3% stable Vit-C Complex and 2% Niacinamide, Hyaluronic Acid, O-Lift Complex and Grape Stem Cells. Brightening. Firming. Visibly plumping and fine-line smoothing.. Clean and cruelty free (of course)..",
       "productType": "Skincare",

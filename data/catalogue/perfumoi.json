@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-12T19:10:12.097Z",
-  "seenAt": "2026-12-12T19:10:12.097Z",
+  "updatedAt": "2026-12-12T23:13:43.922Z",
+  "seenAt": "2026-12-12T23:13:43.922Z",
   "source": "live",
   "listings": [
     {
@@ -1325,7 +1325,7 @@
       "priceGbp": 29.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Marc Jacobs Honey Eau De Parfum Spray is a lively fragrance created for customers who enjoy a cheerful scent. It opens with a bright and playful first impression, develops into a balanced blend of floral and fruity notes, and settles into a smooth lasting base. Suitable for daytime and casual outings, this fragrance is a strong choice for anyone looking for a scent that feels youthful and approachable.. Why customers choose it Well-suited for spring and summer seasons. A great option for daily wear and gifting. Designed for customers who prefer fresh and fruity scents.",
       "productType": "Eau de Parfum",
