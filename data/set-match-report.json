@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 412,
+ "folded": 409,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -4796,39 +4796,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3430750901215",
-   "absorbed": [
-    "set-jeanne-arthes-cassandra-roses-blanches-gift-set-100ml-edp-100ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3430750901215",
-     "brand": "Jeanne Arthes",
-     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "3430750901215",
-     "scent": "blanches cassandra roses",
-     "signature": "1x100body|1x100fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-jeanne-arthes-cassandra-roses-blanches-gift-set-100ml-edp-100ml-body-lotion",
-     "brand": "Jeanne Arthes",
-     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "blanches cassandra roses",
-     "signature": "1x100body|1x100fragrance",
-     "shops": [
-      "mybeauty-boutique",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3432240505866",
    "absorbed": [
     "set-cartier-rivieres-de-cartier-discovery-set-100ml-insouciance-edt-10ml-allegresse-edt-10ml-luxuriance-edt"
@@ -9213,39 +9180,6 @@
    ]
   },
   {
-   "canonical": "set-ean-7640496672478",
-   "absorbed": [
-    "set-tommy-hilfiger-tommy-girl-2-piece-gift-set-eau-de-toilette-50ml-body-lotion-100ml"
-   ],
-   "members": [
-    {
-     "id": "set-ean-7640496672478",
-     "brand": "Tommy Hilfiger",
-     "name": "Tommy Girl Gift Set 50ml EDT + 100ml Body Lotion",
-     "concentration": "Eau de Toilette",
-     "ean": "7640496672478",
-     "scent": "girl tommy",
-     "signature": "1x100body|1x50fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-tommy-hilfiger-tommy-girl-2-piece-gift-set-eau-de-toilette-50ml-body-lotion-100ml",
-     "brand": "Tommy Hilfiger",
-     "name": "Tommy Girl 2 Piece Gift Set: Eau de Toilette 50ml - Body Lotion 100ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "girl tommy",
-     "signature": "1x100body|1x50fragrance",
-     "shops": [
-      "mybeauty-boutique",
-      "the-beauty-store-uk"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-7640496672485",
    "absorbed": [
     "set-tommy-hilfiger-tommy-forever-gift-set-100ml-edt-100ml-body-wash"
@@ -11421,38 +11355,6 @@
      "signature": "1x6fragrance|1x75body|1x80fragrance",
      "shops": [
       "beaute-boulevard",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-8435415116695",
-   "absorbed": [
-    "set-jean-paul-gaultier-scandal-gift-set-50ml-edp-75ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8435415116695",
-     "brand": "Jean Paul Gaultier",
-     "name": "Scandal Gift Set 50ml EDP + 75ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "8435415116695",
-     "scent": "scandal",
-     "signature": "1x50fragrance|1x75body",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-jean-paul-gaultier-scandal-gift-set-50ml-edp-75ml-body-lotion",
-     "brand": "Jean Paul Gaultier",
-     "name": "Scandal Gift Set 50ml EDP + 75ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "scandal",
-     "signature": "1x50fragrance|1x75body",
-     "shops": [
       "p-eleven"
      ]
     }
@@ -15847,6 +15749,38 @@
      "ean": null,
      "scent": "club night",
      "signature": "1x100fragrance|1x150wash",
+     "shops": [
+      "mybeauty-boutique",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.51 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3430750901215",
+     "brand": "Jeanne Arthes",
+     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "3430750901215",
+     "scent": "blanches cassandra roses",
+     "signature": "1x100body|1x100fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-jeanne-arthes-cassandra-roses-blanches-gift-set-100ml-edp-100ml-body-lotion",
+     "brand": "Jeanne Arthes",
+     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "blanches cassandra roses",
+     "signature": "1x100body|1x100fragrance",
      "shops": [
       "mybeauty-boutique",
       "p-eleven"
