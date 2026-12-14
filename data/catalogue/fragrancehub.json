@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-13T19:11:32.087Z",
-  "seenAt": "2026-12-13T19:11:32.087Z",
+  "updatedAt": "2026-12-13T23:17:17.599Z",
+  "seenAt": "2026-12-13T23:17:17.599Z",
   "source": "live",
   "listings": [
     {
@@ -8478,7 +8478,7 @@
       "priceGbp": 29.99,
       "wasPriceGbp": 44.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A captivating olfactory journey, reminiscent of a bygone era. This enchanting fragrance seamlessly weaves together timeless notes to create a scent that is both classic and modern. Historic Doria unveils a warm and sophisticated scent, leaving an enduring impression of elegance and charm.. PERFUME NOTES. Top Notes: Orange Blossom, Lemon Zest Bitter and Raspberry Middle Notes: Tuberose, Mandarin, Jasmine and Ambroxan Base Notes: Musk, Woody and Jasmine Sambac.",
       "productType": null,
