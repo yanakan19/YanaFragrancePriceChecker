@@ -2,9 +2,9 @@
  "region": "CA",
  "currency": "CAD",
  "referencePriceName": "MSRP",
- "builtAt": "2026-12-13T20:21:35.532Z",
+ "builtAt": "2026-12-14T23:16:34.744Z",
  "rule": "The UK's deal rules (src/services/dealCandidates.ts) on each shop's own stated reference price (compare at, list price or MRP, as published, never converted), kept only where the other shops corroborate it (src/catalogue/wasPriceCredibility.ts), and not against the shop's own recorded prices (src/catalogue/regionDeals.ts).",
- "listingsWithReference": 12725,
+ "listingsWithReference": 12732,
  "offersWithCorroboratedReference": 3884,
  "deals": [
   {
@@ -89,7 +89,7 @@
   },
   {
    "fragranceId": "ean-3360372017332",
-   "price": 29.25,
+   "price": 29.35,
    "delivered": false,
    "wasPrice": 105,
    "percentOff": 72,
@@ -99,7 +99,7 @@
   },
   {
    "fragranceId": "ean-7640111494133",
-   "price": 22.95,
+   "price": 22.75,
    "delivered": false,
    "wasPrice": 82,
    "percentOff": 72,
@@ -109,7 +109,7 @@
   },
   {
    "fragranceId": "fragrance-canada-4498170249353-100ml",
-   "price": 17.35,
+   "price": 17.15,
    "delivered": false,
    "wasPrice": 62,
    "percentOff": 72,
@@ -169,7 +169,7 @@
   },
   {
    "fragranceId": "fragrance-canada-5547793973413-100ml",
-   "price": 24.05,
+   "price": 23.85,
    "delivered": false,
    "wasPrice": 84,
    "percentOff": 71,
@@ -198,6 +198,26 @@
    "houseName": null
   },
   {
+   "fragranceId": "discount-fragrances-ca-slqugt0402",
+   "price": 8.95,
+   "delivered": false,
+   "wasPrice": 29,
+   "percentOff": 69,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "discount-fragrances-ca-slqugt1478",
+   "price": 14.85,
+   "delivered": false,
+   "wasPrice": 48,
+   "percentOff": 69,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fragrance-canada-4498366824585-100ml",
    "price": 21.95,
    "delivered": false,
@@ -219,30 +239,10 @@
   },
   {
    "fragranceId": "fragrance-canada-5821699195045-100ml--edp-spray-",
-   "price": 20.85,
+   "price": 20.65,
    "delivered": false,
    "wasPrice": 68,
    "percentOff": 69,
-   "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "discount-fragrances-ca-slqugt0402",
-   "price": 9.15,
-   "delivered": false,
-   "wasPrice": 29,
-   "percentOff": 68,
-   "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "discount-fragrances-ca-slqugt1478",
-   "price": 15.05,
-   "delivered": false,
-   "wasPrice": 48,
-   "percentOff": 68,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
@@ -258,20 +258,20 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-0719346450607",
-   "price": 19.45,
+   "fragranceId": "ean-0815985010018",
+   "price": 24.55,
    "delivered": false,
-   "wasPrice": 62,
+   "wasPrice": 78,
    "percentOff": 68,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
   {
-   "fragranceId": "ean-0815985010018",
-   "price": 24.75,
+   "fragranceId": "fragrance-canada-5070625243273-default-title",
+   "price": 13.25,
    "delivered": false,
-   "wasPrice": 78,
+   "wasPrice": 42,
    "percentOff": 68,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
@@ -288,16 +288,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-5070625243273-default-title",
-   "price": 13.45,
-   "delivered": false,
-   "wasPrice": 42,
-   "percentOff": 67,
-   "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-canada-5290728947877-100ml",
    "price": 26.95,
    "delivered": false,
@@ -309,7 +299,7 @@
   },
   {
    "fragranceId": "perfume-factory-ca-l100-100pf",
-   "price": 28.75,
+   "price": 28.45,
    "delivered": false,
    "wasPrice": 88,
    "percentOff": 67,
@@ -408,10 +398,30 @@
    "houseName": null
   },
   {
+   "fragranceId": "discount-fragrances-ca-slqugt0157",
+   "price": 24.95,
+   "delivered": false,
+   "wasPrice": 72,
+   "percentOff": 65,
+   "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "discount-fragrances-ca-slqugt0380",
    "price": 24.85,
    "delivered": false,
    "wasPrice": 72,
+   "percentOff": 65,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "discount-fragrances-ca-slqugt0508",
+   "price": 29.25,
+   "delivered": false,
+   "wasPrice": 84,
    "percentOff": 65,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
@@ -458,32 +468,22 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-8758048424163-default-title",
-   "price": 24.95,
-   "delivered": false,
-   "wasPrice": 72,
-   "percentOff": 65,
-   "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "discount-fragrances-ca-slqugt0508",
-   "price": 29.55,
-   "delivered": false,
-   "wasPrice": 84,
-   "percentOff": 64,
-   "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "discount-fragrances-ca-slqugt0886",
    "price": 39.95,
    "delivered": false,
    "wasPrice": 113,
    "percentOff": 64,
    "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "discount-fragrances-ca-slqugt1480",
+   "price": 33.05,
+   "delivered": false,
+   "wasPrice": 92,
+   "percentOff": 64,
+   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -508,16 +508,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-5472795197605-default-title",
-   "price": 26.95,
-   "delivered": false,
-   "wasPrice": 75,
-   "percentOff": 64,
-   "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-canada-8616316076259-default-title",
    "price": 22,
    "delivered": false,
@@ -538,16 +528,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "discount-fragrances-ca-slqugt1480",
-   "price": 33.35,
-   "delivered": false,
-   "wasPrice": 92,
-   "percentOff": 63,
-   "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "discount-fragrances-ca-slqugt1606",
    "price": 54.95,
    "delivered": false,
@@ -564,6 +544,16 @@
    "wasPrice": 68,
    "percentOff": 63,
    "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0719346450508",
+   "price": 19.15,
+   "delivered": false,
+   "wasPrice": 52,
+   "percentOff": 63,
+   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -604,6 +594,16 @@
    "wasPrice": 82,
    "percentOff": 63,
    "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fragrance-canada-5472795197605-default-title",
+   "price": 27.05,
+   "delivered": false,
+   "wasPrice": 75,
+   "percentOff": 63,
+   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -659,7 +659,7 @@
   },
   {
    "fragranceId": "discount-fragrances-ca-slqugt1818",
-   "price": 32.85,
+   "price": 32.55,
    "delivered": false,
    "wasPrice": 87,
    "percentOff": 62,
@@ -674,16 +674,6 @@
    "wasPrice": 92,
    "percentOff": 62,
    "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-0719346450508",
-   "price": 19.35,
-   "delivered": false,
-   "wasPrice": 52,
-   "percentOff": 62,
-   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -819,7 +809,7 @@
   },
   {
    "fragranceId": "ean-3607340213267",
-   "price": 40.85,
+   "price": 40.55,
    "delivered": false,
    "wasPrice": 105,
    "percentOff": 61,
@@ -834,16 +824,6 @@
    "wasPrice": 62,
    "percentOff": 61,
    "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fragrance-canada-5427356860581-100ml",
-   "price": 32.55,
-   "delivered": false,
-   "wasPrice": 84,
-   "percentOff": 61,
-   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -948,6 +928,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fragrance-canada-5366779936933-100ml",
+   "price": 30.55,
+   "delivered": false,
+   "wasPrice": 78,
+   "percentOff": 60,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fragrance-canada-8820706476259-50ml",
    "price": 29.95,
    "delivered": false,
@@ -974,6 +964,16 @@
    "wasPrice": 95,
    "percentOff": 60,
    "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "discount-fragrances-ca-slqugt0260",
+   "price": 24.95,
+   "delivered": false,
+   "wasPrice": 62,
+   "percentOff": 59,
+   "retailerId": "fragrance-canada",
    "kind": "retailer",
    "houseName": null
   },
@@ -1039,7 +1039,7 @@
   },
   {
    "fragranceId": "ean-3760260452144",
-   "price": 80.75,
+   "price": 79.95,
    "delivered": false,
    "wasPrice": 199,
    "percentOff": 59,
@@ -1059,7 +1059,7 @@
   },
   {
    "fragranceId": "fragrance-canada-5083943960713-default-title",
-   "price": 38.75,
+   "price": 38.45,
    "delivered": false,
    "wasPrice": 95,
    "percentOff": 59,
@@ -1092,16 +1092,6 @@
    "price": 39.95,
    "delivered": false,
    "wasPrice": 98,
-   "percentOff": 59,
-   "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fragrance-canada-8616951972067-default-title",
-   "price": 24.95,
-   "delivered": false,
-   "wasPrice": 62,
    "percentOff": 59,
    "retailerId": "fragrance-canada",
    "kind": "retailer",
@@ -1164,6 +1154,16 @@
    "wasPrice": 119,
    "percentOff": 58,
    "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0608940533369",
+   "price": 34.95,
+   "delivered": false,
+   "wasPrice": 84,
+   "percentOff": 58,
+   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -1288,6 +1288,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3607342306134",
+   "price": 39.55,
+   "delivered": false,
+   "wasPrice": 92,
+   "percentOff": 57,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3760265191659",
    "price": 96.85,
    "delivered": false,
@@ -1318,32 +1328,12 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-8057971180509",
-   "price": 69.95,
-   "delivered": false,
-   "wasPrice": 165,
-   "percentOff": 57,
-   "retailerId": "fragrance-online-co",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-canada-5418526539941-100ml",
    "price": 35.75,
    "delivered": false,
    "wasPrice": 84,
    "percentOff": 57,
    "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fragrance-canada-5427449200805-100ml",
-   "price": 124.95,
-   "delivered": false,
-   "wasPrice": 292,
-   "percentOff": 57,
-   "retailerId": "fragrance-canada",
    "kind": "retailer",
    "houseName": null
   },
@@ -1359,7 +1349,7 @@
   },
   {
    "fragranceId": "fragrance-canada-7676231319779-default-title",
-   "price": 43.65,
+   "price": 43.35,
    "delivered": false,
    "wasPrice": 102,
    "percentOff": 57,
@@ -1408,22 +1398,22 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3607342306134",
-   "price": 39.85,
-   "delivered": false,
-   "wasPrice": 92,
-   "percentOff": 56,
-   "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-3614229478693",
    "price": 39.95,
    "delivered": false,
    "wasPrice": 92,
    "percentOff": 56,
    "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3616301623311",
+   "price": 37.35,
+   "delivered": false,
+   "wasPrice": 85,
+   "percentOff": 56,
+   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -1452,16 +1442,6 @@
    "price": 55,
    "delivered": false,
    "wasPrice": 125,
-   "percentOff": 56,
-   "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-8033866164335",
-   "price": 31.95,
-   "delivered": false,
-   "wasPrice": 74,
    "percentOff": 56,
    "retailerId": "fragrance-canada",
    "kind": "retailer",
@@ -1508,11 +1488,41 @@
    "houseName": null
   },
   {
+   "fragranceId": "fragrance-online-co-11022791639207-100ml-edp",
+   "price": 54.45,
+   "delivered": false,
+   "wasPrice": 125,
+   "percentOff": 56,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "perfume-factory-ca-l129-100tf",
    "price": 36.65,
    "delivered": false,
    "wasPrice": 84,
    "percentOff": 56,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "discount-fragrances-ca-slqugt2018",
+   "price": 37.65,
+   "delivered": false,
+   "wasPrice": 84,
+   "percentOff": 55,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0614514555132",
+   "price": 56.25,
+   "delivered": false,
+   "wasPrice": 125,
+   "percentOff": 55,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
@@ -1534,16 +1544,6 @@
    "wasPrice": 224,
    "percentOff": 55,
    "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3616301623311",
-   "price": 37.65,
-   "delivered": false,
-   "wasPrice": 85,
-   "percentOff": 55,
-   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -1628,6 +1628,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "perfume-factory-ca-m283-100tf",
+   "price": 33.55,
+   "delivered": false,
+   "wasPrice": 75,
+   "percentOff": 55,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "discount-fragrances-ca-slqugt0032",
    "price": 34.05,
    "delivered": false,
@@ -1658,26 +1668,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "discount-fragrances-ca-slqugt2018",
-   "price": 37.95,
-   "delivered": false,
-   "wasPrice": 84,
-   "percentOff": 54,
-   "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-0614514555132",
-   "price": 56.8,
-   "delivered": false,
-   "wasPrice": 125,
-   "percentOff": 54,
-   "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-0719346646550",
    "price": 49.95,
    "delivered": false,
@@ -1689,7 +1679,7 @@
   },
   {
    "fragranceId": "ean-3351500980406",
-   "price": 38.65,
+   "price": 38.35,
    "delivered": false,
    "wasPrice": 85,
    "percentOff": 54,
@@ -1714,6 +1704,16 @@
    "wasPrice": 131,
    "percentOff": 54,
    "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3616301623335",
+   "price": 38.85,
+   "delivered": false,
+   "wasPrice": 86,
+   "percentOff": 54,
+   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -1898,16 +1898,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "discount-fragrances-ca-slqugt1233",
-   "price": 74.95,
-   "delivered": false,
-   "wasPrice": 160,
-   "percentOff": 53,
-   "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "discount-fragrances-ca-slqugt1600",
    "price": 69.95,
    "delivered": false,
@@ -1928,16 +1918,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "discount-fragrances-ca-slqugt2684",
-   "price": 84.95,
-   "delivered": false,
-   "wasPrice": 183,
-   "percentOff": 53,
-   "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-0022548221563",
    "price": 34.95,
    "delivered": false,
@@ -1948,20 +1928,20 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-0719346215756",
-   "price": 69.95,
+   "fragranceId": "ean-0088300104437",
+   "price": 36.45,
    "delivered": false,
-   "wasPrice": 150,
+   "wasPrice": 78,
    "percentOff": 53,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
   {
-   "fragranceId": "ean-3351500980086",
-   "price": 53.75,
+   "fragranceId": "ean-0719346215756",
+   "price": 69.95,
    "delivered": false,
-   "wasPrice": 115,
+   "wasPrice": 150,
    "percentOff": 53,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
@@ -2138,16 +2118,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "perfume-factory-ca-m283-100tf",
-   "price": 34.95,
-   "delivered": false,
-   "wasPrice": 75,
-   "percentOff": 53,
-   "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "discount-fragrances-ca-slqugt1298",
    "price": 44.95,
    "delivered": false,
@@ -2202,16 +2172,6 @@
    "price": 39.85,
    "delivered": false,
    "wasPrice": 84,
-   "percentOff": 52,
-   "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-0088300104437",
-   "price": 36.75,
-   "delivered": false,
-   "wasPrice": 78,
    "percentOff": 52,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
@@ -2298,12 +2258,12 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-5468943548581-default-title",
-   "price": 43.55,
+   "fragranceId": "fragrance-canada-5427356860581-100ml",
+   "price": 39.95,
    "delivered": false,
-   "wasPrice": 92,
+   "wasPrice": 84,
    "percentOff": 52,
-   "retailerId": "perfumeonline-ca",
+   "retailerId": "fragrance-canada",
    "kind": "retailer",
    "houseName": null
   },
@@ -2359,7 +2319,7 @@
   },
   {
    "fragranceId": "fragrance-canada-8949584855267-default-title",
-   "price": 29.65,
+   "price": 29.35,
    "delivered": false,
    "wasPrice": 62,
    "percentOff": 52,
@@ -2368,12 +2328,12 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-online-co-11022791639207-100ml-edp",
-   "price": 59.35,
+   "fragranceId": "fragrance-online-co-10338946810023-100ml-edp",
+   "price": 41.95,
    "delivered": false,
-   "wasPrice": 125,
+   "wasPrice": 89,
    "percentOff": 52,
-   "retailerId": "perfumeonline-ca",
+   "retailerId": "fragrance-online-co",
    "kind": "retailer",
    "houseName": null
   },
@@ -2414,6 +2374,26 @@
    "wasPrice": 123,
    "percentOff": 51,
    "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0031655095004",
+   "price": 17.55,
+   "delivered": false,
+   "wasPrice": 36,
+   "percentOff": 51,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0608940517482",
+   "price": 32.95,
+   "delivered": false,
+   "wasPrice": 68,
+   "percentOff": 51,
+   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -2649,7 +2629,7 @@
   },
   {
    "fragranceId": "ean-3360373016341",
-   "price": 33.65,
+   "price": 33.35,
    "delivered": false,
    "wasPrice": 68,
    "percentOff": 50,
@@ -2969,7 +2949,7 @@
   },
   {
    "fragranceId": "ean-0737052872056",
-   "price": 76.85,
+   "price": 76.45,
    "delivered": false,
    "wasPrice": 148,
    "percentOff": 48,
@@ -3062,16 +3042,6 @@
    "price": 34.95,
    "delivered": false,
    "wasPrice": 68,
-   "percentOff": 48,
-   "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fragrance-canada-5366779936933-100ml",
-   "price": 39.95,
-   "delivered": false,
-   "wasPrice": 78,
    "percentOff": 48,
    "retailerId": "fragrance-canada",
    "kind": "retailer",
@@ -3228,6 +3198,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3412241210204",
+   "price": 10.45,
+   "delivered": false,
+   "wasPrice": 20,
+   "percentOff": 47,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3423222055639",
    "price": 99.95,
    "delivered": false,
@@ -3274,6 +3254,16 @@
    "wasPrice": 70,
    "percentOff": 47,
    "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-8051277318598",
+   "price": 147.85,
+   "delivered": false,
+   "wasPrice": 280,
+   "percentOff": 47,
+   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -3338,16 +3328,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-8078720565475-105ml",
-   "price": 49.95,
-   "delivered": false,
-   "wasPrice": 95,
-   "percentOff": 47,
-   "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-canada-8158861230307-default-title",
    "price": 20.95,
    "delivered": false,
@@ -3359,7 +3339,7 @@
   },
   {
    "fragranceId": "discount-fragrances-ca-slqugt1545",
-   "price": 31.05,
+   "price": 30.75,
    "delivered": false,
    "wasPrice": 58,
    "percentOff": 46,
@@ -3384,16 +3364,6 @@
    "wasPrice": 92,
    "percentOff": 46,
    "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3412241210204",
-   "price": 10.65,
-   "delivered": false,
-   "wasPrice": 20,
-   "percentOff": 46,
-   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -3444,16 +3414,6 @@
    "wasPrice": 52,
    "percentOff": 46,
    "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-8051277318598",
-   "price": 148.95,
-   "delivered": false,
-   "wasPrice": 280,
-   "percentOff": 46,
-   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -3578,6 +3538,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "discount-fragrances-ca-slqugt1526",
+   "price": 89.95,
+   "delivered": false,
+   "wasPrice": 165,
+   "percentOff": 45,
+   "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "discount-fragrances-ca-slqugt1754",
    "price": 75.25,
    "delivered": false,
@@ -3589,7 +3559,7 @@
   },
   {
    "fragranceId": "discount-fragrances-ca-slqugt2458",
-   "price": 28.15,
+   "price": 28.35,
    "delivered": false,
    "wasPrice": 52,
    "percentOff": 45,
@@ -3619,7 +3589,7 @@
   },
   {
    "fragranceId": "ean-3139420008161",
-   "price": 42.65,
+   "price": 42.35,
    "delivered": false,
    "wasPrice": 78,
    "percentOff": 45,
@@ -3698,10 +3668,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-4506406715529-75ml--new-packaging-",
-   "price": 37.35,
+   "fragranceId": "fragrance-canada-5070643101833-90ml",
+   "price": 51.45,
    "delivered": false,
-   "wasPrice": 68,
+   "wasPrice": 95,
    "percentOff": 45,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
@@ -3798,6 +3768,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "discount-fragrances-ca-slqugt2392",
+   "price": 32.35,
+   "delivered": false,
+   "wasPrice": 58,
+   "percentOff": 44,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-0614514555125",
    "price": 54.95,
    "delivered": false,
@@ -3848,6 +3828,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3614274129281",
+   "price": 83.85,
+   "delivered": false,
+   "wasPrice": 150,
+   "percentOff": 44,
+   "retailerId": "discount-fragrances-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3700578509000",
    "price": 210,
    "delivered": true,
@@ -3859,7 +3849,7 @@
   },
   {
    "fragranceId": "ean-3760260453332",
-   "price": 83.85,
+   "price": 83.05,
    "delivered": false,
    "wasPrice": 150,
    "percentOff": 44,
@@ -3908,12 +3898,32 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-8057971180509",
+   "price": 84.92,
+   "delivered": false,
+   "wasPrice": 153,
+   "percentOff": 44,
+   "retailerId": "maximum-fragrance",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fragrance-canada-4491460870281-50ml--new-packaging-",
    "price": 38,
    "delivered": false,
    "wasPrice": 68,
    "percentOff": 44,
    "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fragrance-canada-5312546504869-100ml",
+   "price": 51.35,
+   "delivered": false,
+   "wasPrice": 92,
+   "percentOff": 44,
+   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -3988,10 +3998,20 @@
    "houseName": null
   },
   {
-   "fragranceId": "discount-fragrances-ca-slqugt2392",
-   "price": 32.65,
+   "fragranceId": "ean-0022548204610",
+   "price": 29.55,
    "delivered": false,
-   "wasPrice": 58,
+   "wasPrice": 52,
+   "percentOff": 43,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0737052074450",
+   "price": 59.65,
+   "delivered": false,
+   "wasPrice": 105,
    "percentOff": 43,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
@@ -4098,12 +4118,12 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-5312546504869-100ml",
-   "price": 51.95,
-   "delivered": false,
-   "wasPrice": 92,
+   "fragranceId": "fragrance-canada-5679820374181-default-title",
+   "price": 319,
+   "delivered": true,
+   "wasPrice": 565,
    "percentOff": 43,
-   "retailerId": "perfumeonline-ca",
+   "retailerId": "fragrance-canada",
    "kind": "retailer",
    "houseName": null
   },
@@ -4178,6 +4198,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "discount-fragrances-ca-slqugt1017",
+   "price": 35.95,
+   "delivered": false,
+   "wasPrice": 62,
+   "percentOff": 42,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "discount-fragrances-ca-slqugt1358",
    "price": 56.5,
    "delivered": false,
@@ -4192,6 +4222,16 @@
    "price": 78.15,
    "delivered": false,
    "wasPrice": 135,
+   "percentOff": 42,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "discount-fragrances-ca-slqugt1756",
+   "price": 143.95,
+   "delivered": false,
+   "wasPrice": 250,
    "percentOff": 42,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
@@ -4248,12 +4288,12 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-0737052074450",
-   "price": 59.95,
+   "fragranceId": "ean-0766124306335",
+   "price": 44.95,
    "delivered": false,
-   "wasPrice": 105,
+   "wasPrice": 78,
    "percentOff": 42,
-   "retailerId": "perfumeonline-ca",
+   "retailerId": "fragrance-canada",
    "kind": "retailer",
    "houseName": null
   },
@@ -4268,22 +4308,22 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3607342221208",
-   "price": 97.88,
-   "delivered": false,
-   "wasPrice": 169,
-   "percentOff": 42,
-   "retailerId": "discount-fragrances-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-3614273764926",
    "price": 119.95,
    "delivered": false,
    "wasPrice": 210,
    "percentOff": 42,
    "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-6290362342373",
+   "price": 42.95,
+   "delivered": false,
+   "wasPrice": 75,
+   "percentOff": 42,
+   "retailerId": "fragrance-online-co",
    "kind": "retailer",
    "houseName": null
   },
@@ -4368,16 +4408,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-5070643101833-90ml",
-   "price": 54.45,
-   "delivered": false,
-   "wasPrice": 95,
-   "percentOff": 42,
-   "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-canada-5253496045733-50ml",
    "price": 79.95,
    "delivered": false,
@@ -4444,16 +4474,6 @@
    "wasPrice": 120,
    "percentOff": 41,
    "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "discount-fragrances-ca-slqugt1017",
-   "price": 36.25,
-   "delivered": false,
-   "wasPrice": 62,
-   "percentOff": 41,
-   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -4618,16 +4638,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "discount-fragrances-ca-slqugt1756",
-   "price": 147.75,
-   "delivered": false,
-   "wasPrice": 250,
-   "percentOff": 40,
-   "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "discount-fragrances-ca-slqugt1832",
    "price": 37.19,
    "delivered": false,
@@ -4718,12 +4728,32 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3607349764241",
+   "price": 68.55,
+   "delivered": false,
+   "wasPrice": 115,
+   "percentOff": 40,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3614229828535",
    "price": 99.95,
    "delivered": false,
    "wasPrice": 167,
    "percentOff": 40,
    "retailerId": "perfume-factory-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3614273521307",
+   "price": 98.75,
+   "delivered": false,
+   "wasPrice": 165,
+   "percentOff": 40,
+   "retailerId": "discount-fragrances-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -4928,6 +4958,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "discount-fragrances-ca-slqugt0376",
+   "price": 83.65,
+   "delivered": false,
+   "wasPrice": 139,
+   "percentOff": 39,
+   "retailerId": "discount-fragrances-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "discount-fragrances-ca-slqugt0800",
    "price": 29.25,
    "delivered": false,
@@ -5048,16 +5088,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3616301623335",
-   "price": 36.85,
-   "delivered": false,
-   "wasPrice": 61,
-   "percentOff": 39,
-   "retailerId": "discount-fragrances-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-3616302020676",
    "price": 109.95,
    "delivered": false,
@@ -5094,6 +5124,16 @@
    "wasPrice": 183,
    "percentOff": 39,
    "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fragrance-canada-5427449200805-180ml",
+   "price": 155.75,
+   "delivered": true,
+   "wasPrice": 257,
+   "percentOff": 39,
+   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -5169,7 +5209,7 @@
   },
   {
    "fragranceId": "discount-fragrances-ca-slqugt0379",
-   "price": 70.85,
+   "price": 70.25,
    "delivered": false,
    "wasPrice": 115,
    "percentOff": 38,
@@ -5232,6 +5272,16 @@
    "price": 52.35,
    "delivered": false,
    "wasPrice": 85,
+   "percentOff": 38,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "discount-fragrances-ca-slqugt1782",
+   "price": 29.45,
+   "delivered": false,
+   "wasPrice": 48,
    "percentOff": 38,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
@@ -5348,26 +5398,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-6297001571378",
-   "price": 48.95,
-   "delivered": false,
-   "wasPrice": 80,
-   "percentOff": 38,
-   "retailerId": "fragrance-online-co",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-8011003809202",
-   "price": 69.92,
-   "delivered": false,
-   "wasPrice": 114,
-   "percentOff": 38,
-   "retailerId": "maximum-fragrance",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-8011003895755",
    "price": 109.95,
    "delivered": false,
@@ -5468,16 +5498,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-5427449200805-180ml",
-   "price": 157.35,
-   "delivered": true,
-   "wasPrice": 257,
-   "percentOff": 38,
-   "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-canada-5444695130277-default-title",
    "price": 59.95,
    "delivered": false,
@@ -5534,16 +5554,6 @@
    "wasPrice": 65,
    "percentOff": 38,
    "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "discount-fragrances-ca-slqugt0951",
-   "price": 49,
-   "delivered": false,
-   "wasPrice": 79,
-   "percentOff": 37,
-   "retailerId": "perfume-factory-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -5638,16 +5648,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-0766124306335",
-   "price": 39.15,
-   "delivered": false,
-   "wasPrice": 63,
-   "percentOff": 37,
-   "retailerId": "discount-fragrances-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-0778628090085",
    "price": 54.95,
    "delivered": false,
@@ -5662,16 +5662,6 @@
    "price": 45.95,
    "delivered": false,
    "wasPrice": 73,
-   "percentOff": 37,
-   "retailerId": "discount-fragrances-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-0888066035392",
-   "price": 196.25,
-   "delivered": true,
-   "wasPrice": 315,
    "percentOff": 37,
    "retailerId": "discount-fragrances-ca",
    "kind": "retailer",
@@ -5788,20 +5778,20 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-8057971188291",
-   "price": 109.95,
+   "fragranceId": "ean-8033866164335",
+   "price": 49,
    "delivered": false,
-   "wasPrice": 175,
+   "wasPrice": 79,
    "percentOff": 37,
-   "retailerId": "fragrance-online-co",
+   "retailerId": "perfume-factory-ca",
    "kind": "retailer",
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-4551853211785-75ml",
-   "price": 52.95,
+   "fragranceId": "ean-8057971188291",
+   "price": 109.95,
    "delivered": false,
-   "wasPrice": 85,
+   "wasPrice": 175,
    "percentOff": 37,
    "retailerId": "fragrance-online-co",
    "kind": "retailer",
@@ -6124,16 +6114,6 @@
    "wasPrice": 95,
    "percentOff": 36,
    "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3607349764241",
-   "price": 69.55,
-   "delivered": false,
-   "wasPrice": 109,
-   "percentOff": 36,
-   "retailerId": "discount-fragrances-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -6608,6 +6588,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3352818718002",
+   "price": 75.45,
+   "delivered": false,
+   "wasPrice": 115,
+   "percentOff": 34,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3386460025478",
    "price": 74.93,
    "delivered": false,
@@ -6668,6 +6658,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-6290360593661",
+   "price": 49,
+   "delivered": false,
+   "wasPrice": 75,
+   "percentOff": 34,
+   "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-6298043071215",
    "price": 49.5,
    "delivered": false,
@@ -6684,6 +6684,16 @@
    "wasPrice": 100,
    "percentOff": 34,
    "retailerId": "fragrance-online-co",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-8011003809202",
+   "price": 75.49,
+   "delivered": false,
+   "wasPrice": 116,
+   "percentOff": 34,
+   "retailerId": "discount-fragrances-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -6858,16 +6868,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3352818718002",
-   "price": 76.25,
-   "delivered": false,
-   "wasPrice": 115,
-   "percentOff": 33,
-   "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-3360374000011",
    "price": 96,
    "delivered": false,
@@ -6924,6 +6924,16 @@
    "wasPrice": 120,
    "percentOff": 33,
    "retailerId": "discount-fragrances-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-3616301975755",
+   "price": 115,
+   "delivered": false,
+   "wasPrice": 173,
+   "percentOff": 33,
+   "retailerId": "fragrance-canada",
    "kind": "retailer",
    "houseName": null
   },
@@ -6994,16 +7004,6 @@
    "wasPrice": 105,
    "percentOff": 33,
    "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-6290360593661",
-   "price": 42.95,
-   "delivered": false,
-   "wasPrice": 65,
-   "percentOff": 33,
-   "retailerId": "fragrance-online-co",
    "kind": "retailer",
    "houseName": null
   },
@@ -7118,16 +7118,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "discount-fragrances-ca-slqugt0376",
-   "price": 94.95,
-   "delivered": false,
-   "wasPrice": 140,
-   "percentOff": 32,
-   "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "discount-fragrances-ca-slqugt1094",
    "price": 69.6,
    "delivered": false,
@@ -7142,16 +7132,6 @@
    "price": 124.98,
    "delivered": false,
    "wasPrice": 185,
-   "percentOff": 32,
-   "retailerId": "discount-fragrances-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "discount-fragrances-ca-slqugt1526",
-   "price": 83.53,
-   "delivered": false,
-   "wasPrice": 124,
    "percentOff": 32,
    "retailerId": "discount-fragrances-ca",
    "kind": "retailer",
@@ -7548,6 +7528,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fragrance-canada-4508650733705-200ml",
+   "price": 68.05,
+   "delivered": false,
+   "wasPrice": 99,
+   "percentOff": 31,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fragrance-canada-4670549426313-100ml",
    "price": 109.95,
    "delivered": false,
@@ -7648,10 +7638,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "discount-fragrances-ca-slqugt0897",
-   "price": 71.98,
+   "fragranceId": "discount-fragrances-ca-slqugt0491",
+   "price": 114.95,
    "delivered": false,
-   "wasPrice": 103,
+   "wasPrice": 165,
    "percentOff": 30,
    "retailerId": "discount-fragrances-ca",
    "kind": "retailer",
@@ -7808,16 +7798,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3616301975755",
-   "price": 113.25,
-   "delivered": false,
-   "wasPrice": 164,
-   "percentOff": 30,
-   "retailerId": "discount-fragrances-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-3700578501981",
    "price": 409,
    "delivered": true,
@@ -7878,10 +7858,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-4508650733705-200ml",
-   "price": 68.65,
+   "fragranceId": "ean-8057971180349",
+   "price": 52.25,
    "delivered": false,
-   "wasPrice": 99,
+   "wasPrice": 75,
    "percentOff": 30,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
@@ -7894,6 +7874,16 @@
    "wasPrice": 130,
    "percentOff": 30,
    "retailerId": "perfume-factory-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fragrance-canada-5427449200805-100ml",
+   "price": 112.55,
+   "delivered": false,
+   "wasPrice": 163,
+   "percentOff": 30,
+   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -8018,16 +8008,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3348900801059",
-   "price": 109.95,
-   "delivered": false,
-   "wasPrice": 155,
-   "percentOff": 29,
-   "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-3349668536504",
    "price": 93.6,
    "delivered": false,
@@ -8098,6 +8078,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3700578519009",
+   "price": 317.95,
+   "delivered": true,
+   "wasPrice": 450,
+   "percentOff": 29,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-7640177360366",
    "price": 79.99,
    "delivered": true,
@@ -8158,10 +8148,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-5679820374181-default-title",
-   "price": 238.85,
-   "delivered": true,
-   "wasPrice": 340,
+   "fragranceId": "fragrance-canada-5402436239525-100ml",
+   "price": 74.25,
+   "delivered": false,
+   "wasPrice": 105,
    "percentOff": 29,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
@@ -8228,6 +8218,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "discount-fragrances-ca-slqugt1201",
+   "price": 103.95,
+   "delivered": false,
+   "wasPrice": 145,
+   "percentOff": 28,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "discount-fragrances-ca-slqugt1203",
    "price": 73.65,
    "delivered": false,
@@ -8269,7 +8269,7 @@
   },
   {
    "fragranceId": "ean-0737052074443",
-   "price": 51.55,
+   "price": 51.35,
    "delivered": false,
    "wasPrice": 72,
    "percentOff": 28,
@@ -8344,16 +8344,6 @@
    "wasPrice": 560,
    "percentOff": 28,
    "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3700578519009",
-   "price": 321.95,
-   "delivered": true,
-   "wasPrice": 450,
-   "percentOff": 28,
-   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -8518,12 +8508,12 @@
    "houseName": null
   },
   {
-   "fragranceId": "discount-fragrances-ca-slqugt1201",
-   "price": 104.55,
+   "fragranceId": "discount-fragrances-ca-slqugt1233",
+   "price": 73.95,
    "delivered": false,
-   "wasPrice": 145,
+   "wasPrice": 102,
    "percentOff": 27,
-   "retailerId": "perfumeonline-ca",
+   "retailerId": "discount-fragrances-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -8582,16 +8572,6 @@
    "price": 159.95,
    "delivered": false,
    "wasPrice": 220,
-   "percentOff": 27,
-   "retailerId": "perfume-factory-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3614273521307",
-   "price": 119.95,
-   "delivered": false,
-   "wasPrice": 165,
    "percentOff": 27,
    "retailerId": "perfume-factory-ca",
    "kind": "retailer",
@@ -8674,6 +8654,16 @@
    "wasPrice": 135,
    "percentOff": 27,
    "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-6297001571323",
+   "price": 46.95,
+   "delivered": false,
+   "wasPrice": 65,
+   "percentOff": 27,
+   "retailerId": "fragrance-online-co",
    "kind": "retailer",
    "houseName": null
   },
@@ -8778,16 +8768,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "discount-fragrances-ca-slqugt0998",
-   "price": 110.49,
-   "delivered": false,
-   "wasPrice": 150,
-   "percentOff": 26,
-   "retailerId": "discount-fragrances-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "discount-fragrances-ca-slqugt1787",
    "price": 165.6,
    "delivered": true,
@@ -8804,6 +8784,16 @@
    "wasPrice": 230,
    "percentOff": 26,
    "retailerId": "perfume-factory-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "discount-fragrances-ca-slqugt2684",
+   "price": 77.45,
+   "delivered": false,
+   "wasPrice": 105,
+   "percentOff": 26,
+   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -8854,6 +8844,16 @@
    "wasPrice": 123,
    "percentOff": 26,
    "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-8411061083659",
+   "price": 172.55,
+   "delivered": true,
+   "wasPrice": 234,
+   "percentOff": 26,
+   "retailerId": "discount-fragrances-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -8934,6 +8934,16 @@
    "wasPrice": 440,
    "percentOff": 26,
    "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fragrance-canada-8681545629923-100ml",
+   "price": 94.55,
+   "delivered": false,
+   "wasPrice": 128,
+   "percentOff": 26,
+   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -9029,7 +9039,7 @@
   },
   {
    "fragranceId": "ean-3346130011071",
-   "price": 133.95,
+   "price": 132.85,
    "delivered": false,
    "wasPrice": 179,
    "percentOff": 25,
@@ -9148,6 +9158,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-6297001571378",
+   "price": 59.98,
+   "delivered": true,
+   "wasPrice": 79.99,
+   "percentOff": 25,
+   "retailerId": "my-royal-musk",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-8411061056752",
    "price": 159.95,
    "delivered": false,
@@ -9218,16 +9238,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-7998515773667-100ml",
-   "price": 139.95,
-   "delivered": false,
-   "wasPrice": 188,
-   "percentOff": 25,
-   "retailerId": "perfume-factory-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-canada-8080848060643-100ml",
    "price": 325,
    "delivered": true,
@@ -9272,6 +9282,16 @@
    "price": 159,
    "delivered": false,
    "wasPrice": 210,
+   "percentOff": 24,
+   "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-0888066035392",
+   "price": 219.95,
+   "delivered": false,
+   "wasPrice": 290,
    "percentOff": 24,
    "retailerId": "fragrance-canada",
    "kind": "retailer",
@@ -9382,16 +9402,6 @@
    "price": 129.95,
    "delivered": false,
    "wasPrice": 172,
-   "percentOff": 24,
-   "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fragrance-canada-4537509216393-50ml",
-   "price": 190,
-   "delivered": false,
-   "wasPrice": 250,
    "percentOff": 24,
    "retailerId": "fragrance-canada",
    "kind": "retailer",
@@ -9538,16 +9548,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-6297001571323",
-   "price": 49.95,
-   "delivered": false,
-   "wasPrice": 65,
-   "percentOff": 23,
-   "retailerId": "fragrance-online-co",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-6297001571347",
    "price": 49.95,
    "delivered": false,
@@ -9598,22 +9598,22 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-5402436239525-100ml",
-   "price": 79.85,
-   "delivered": false,
-   "wasPrice": 105,
-   "percentOff": 23,
-   "retailerId": "perfumeonline-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-canada-7442124013795-50ml",
    "price": 299,
    "delivered": true,
    "wasPrice": 390,
    "percentOff": 23,
    "retailerId": "fragrance-canada",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fragrance-canada-7998515773667-100ml",
+   "price": 111.15,
+   "delivered": false,
+   "wasPrice": 145,
+   "percentOff": 23,
+   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -9739,7 +9739,7 @@
   },
   {
    "fragranceId": "ean-3346131402007",
-   "price": 139.55,
+   "price": 138.95,
    "delivered": false,
    "wasPrice": 180,
    "percentOff": 22,
@@ -9812,6 +9812,26 @@
    "price": 139.99,
    "delivered": true,
    "wasPrice": 180,
+   "percentOff": 22,
+   "retailerId": "my-royal-musk",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-8435137729180",
+   "price": 89.15,
+   "delivered": false,
+   "wasPrice": 115,
+   "percentOff": 22,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fragrance-canada-15490028142819-default-title",
+   "price": 69.98,
+   "delivered": true,
+   "wasPrice": 89.99,
    "percentOff": 22,
    "retailerId": "my-royal-musk",
    "kind": "retailer",
@@ -9988,22 +10008,22 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-online-co-10338946810023-100ml-edp",
-   "price": 54.98,
-   "delivered": true,
-   "wasPrice": 69.99,
-   "percentOff": 21,
-   "retailerId": "my-royal-musk",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "discount-fragrances-ca-slqugt0242",
    "price": 39.98,
    "delivered": true,
    "wasPrice": 49.99,
    "percentOff": 20,
    "retailerId": "my-royal-musk",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "discount-fragrances-ca-slqugt1108",
+   "price": 39.95,
+   "delivered": false,
+   "wasPrice": 50,
+   "percentOff": 20,
+   "retailerId": "fragrance-online-co",
    "kind": "retailer",
    "houseName": null
   },
@@ -10029,7 +10049,7 @@
   },
   {
    "fragranceId": "ean-3274870042362",
-   "price": 83.95,
+   "price": 83.45,
    "delivered": false,
    "wasPrice": 105,
    "percentOff": 20,
@@ -10078,32 +10098,12 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-6295199831090",
-   "price": 79.98,
-   "delivered": true,
-   "wasPrice": 100,
-   "percentOff": 20,
-   "retailerId": "my-royal-musk",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-8011003901647",
    "price": 149.95,
    "delivered": false,
    "wasPrice": 189,
    "percentOff": 20,
    "retailerId": "perfume-factory-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-8435137729180",
-   "price": 119.95,
-   "delivered": false,
-   "wasPrice": 150,
-   "percentOff": 20,
-   "retailerId": "fragrance-canada",
    "kind": "retailer",
    "houseName": null
   },
@@ -10158,22 +10158,22 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3348900378575",
-   "price": 115.25,
+   "fragranceId": "discount-fragrances-ca-slqugt1531",
+   "price": 62.25,
    "delivered": false,
-   "wasPrice": 143,
+   "wasPrice": 77,
    "percentOff": 19,
    "retailerId": "discount-fragrances-ca",
    "kind": "retailer",
    "houseName": null
   },
   {
-   "fragranceId": "ean-3348901250153",
-   "price": 116.95,
+   "fragranceId": "ean-3348900378575",
+   "price": 115.25,
    "delivered": false,
-   "wasPrice": 145,
+   "wasPrice": 143,
    "percentOff": 19,
-   "retailerId": "fragrance-online-co",
+   "retailerId": "discount-fragrances-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -10518,16 +10518,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-8411061083659",
-   "price": 189.95,
-   "delivered": false,
-   "wasPrice": 230,
-   "percentOff": 17,
-   "retailerId": "fragrance-canada",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-8411061757888",
    "price": 115,
    "delivered": false,
@@ -10718,16 +10708,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-5398969385125-125ml",
-   "price": 49,
-   "delivered": false,
-   "wasPrice": 59,
-   "percentOff": 16,
-   "retailerId": "perfume-factory-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-canada-7078592872613-80ml",
    "price": 104.95,
    "delivered": false,
@@ -10878,16 +10858,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fragrance-canada-15490028142819-default-title",
-   "price": 58.95,
-   "delivered": false,
-   "wasPrice": 70,
-   "percentOff": 15,
-   "retailerId": "fragrance-online-co",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fragrance-canada-5288404025509-100ml",
    "price": 79.95,
    "delivered": false,
@@ -10944,16 +10914,6 @@
    "wasPrice": 175,
    "percentOff": 14,
    "retailerId": "fragrance-online-co",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "ean-3348900236738",
-   "price": 158.97,
-   "delivered": true,
-   "wasPrice": 185,
-   "percentOff": 14,
-   "retailerId": "discount-fragrances-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -11042,6 +11002,16 @@
    "price": 84.55,
    "delivered": false,
    "wasPrice": 99,
+   "percentOff": 14,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-8011003993802",
+   "price": 49.45,
+   "delivered": false,
+   "wasPrice": 58,
    "percentOff": 14,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
@@ -11358,16 +11328,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "perfume-factory-ca-l1021-100p",
-   "price": 199.95,
-   "delivered": false,
-   "wasPrice": 225,
-   "percentOff": 11,
-   "retailerId": "perfume-factory-ca",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "discount-fragrances-ca-slqugt1021",
    "price": 165,
    "delivered": false,
@@ -11538,6 +11498,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-3607342221208",
+   "price": 97.45,
+   "delivered": false,
+   "wasPrice": 105,
+   "percentOff": 7,
+   "retailerId": "perfumeonline-ca",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-6291108738221",
    "price": 64.98,
    "delivered": true,
@@ -11578,12 +11548,12 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-3348901368254",
-   "price": 134.95,
-   "delivered": false,
-   "wasPrice": 145,
+   "fragranceId": "ean-3348901486392",
+   "price": 157.85,
+   "delivered": true,
+   "wasPrice": 168,
    "percentOff": 6,
-   "retailerId": "fragrance-online-co",
+   "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
   },
@@ -11659,10 +11629,10 @@
   },
   {
    "fragranceId": "discount-fragrances-ca-slqugt2470",
-   "price": 93.25,
+   "price": 92.45,
    "delivered": false,
    "wasPrice": 95,
-   "percentOff": 1,
+   "percentOff": 2,
    "retailerId": "perfumeonline-ca",
    "kind": "retailer",
    "houseName": null
