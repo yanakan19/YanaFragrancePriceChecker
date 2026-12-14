@@ -1,26 +1,26 @@
 {
   "region": "IN",
   "currency": "INR",
-  "builtAt": "2026-12-13T09:37:43.772Z",
+  "builtAt": "2026-12-14T09:56:26.373Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /in/ pages are built from these files at deploy time.",
   "shopsWired": 21,
   "shopsEnabled": 18,
   "shopsPriced": 18,
-  "crawlMinutes": 55.33,
-  "harvestRanAt": "2026-12-13T08:42:23.336Z",
-  "listingsPriced": 34365,
-  "listingsKept": 23029,
+  "crawlMinutes": 55.31,
+  "harvestRanAt": "2026-12-14T09:01:06.960Z",
+  "listingsPriced": 34448,
+  "listingsKept": 23113,
   "staleAfterDays": 7,
-  "products": 19226,
-  "productsWithTwoOrMoreShops": 3708,
+  "products": 19243,
+  "productsWithTwoOrMoreShops": 3711,
   "shareWithTwoOrMoreShops": 0.193,
-  "productsWithTwoOrMoreIndependentShops": 3708,
+  "productsWithTwoOrMoreIndependentShops": 3711,
   "shareWithTwoOrMoreIndependentShops": 0.193,
   "productsWithThreeOrMoreShops": 1317,
   "medianPriceGap": 0.225,
   "listingBarcodeShare": 0.011,
-  "productsMatchingUkByBarcode": 129,
+  "productsMatchingUkByBarcode": 131,
   "shops": [
     {
       "id": "aar-fragrances",
@@ -54,18 +54,18 @@
     },
     {
       "id": "nykaa",
-      "products": 2114,
-      "shared": 360
+      "products": 2136,
+      "shared": 364
     },
     {
       "id": "perfume-network",
       "products": 1904,
-      "shared": 857
+      "shared": 858
     },
     {
       "id": "perfume-palace",
       "products": 6779,
-      "shared": 2377
+      "shared": 2378
     },
     {
       "id": "scentido",
@@ -75,7 +75,7 @@
     {
       "id": "scentira",
       "products": 2473,
-      "shared": 807
+      "shared": 809
     },
     {
       "id": "scentopia",
@@ -98,14 +98,14 @@
       "shared": 5
     }
   ],
-  "productsShown": 18608,
+  "productsShown": 18625,
   "productsWithUkPhoto": 2896,
-  "productsWithUkPhotoByBarcode": 111,
-  "productsWithUkPhotoByName": 2785,
+  "productsWithUkPhotoByBarcode": 113,
+  "productsWithUkPhotoByName": 2783,
   "listingsWithReference": 14834,
-  "offersWithCorroboratedReference": 3052,
-  "deals": 1085,
-  "shareWithUkPhoto": 0.156,
+  "offersWithCorroboratedReference": 3053,
+  "deals": 1088,
+  "shareWithUkPhoto": 0.155,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
     "meetsBar": false,
