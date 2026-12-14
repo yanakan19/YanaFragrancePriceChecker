@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-13T17:46:03.892Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-14T19:17:18.621Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -1776,6 +1776,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "atralia|absolutenoir|edp": ["","https://atralia.com/products/absolute-noir-100ml-eau-de-parfum-spray"],
   "atralia|atraliaelixir": ["","https://atralia.com/products/atralia-elixir"],
   "atralia|atraliaelixir|edp": ["","https://atralia.com/products/atralia-elixir"],
+  "atralia|edenchic": ["","https://atralia.com/products/eden-chic"],
+  "atralia|edenchic|edp": ["","https://atralia.com/products/eden-chic"],
   "atralia|elixir": ["","https://atralia.com/products/atralia-elixir"],
   "atralia|elixirdao": ["","https://atralia.com/products/elixir-dao"],
   "atralia|elixirdao|edp": ["","https://atralia.com/products/elixir-dao"],
@@ -2019,6 +2021,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "bellavitauk|datewoman34flozbyob": ["","https://bellavitaluxury.uk/products/date-woman-perfume-3-4-fl-oz-byob"],
   "bellavitauk|datewoman34flozbyob|unstated": ["","https://bellavitaluxury.uk/products/date-woman-perfume-3-4-fl-oz-byob"],
   "bellavitauk|datewoman34floz|unstated": ["","https://bellavitaluxury.uk/products/date-woman-perfume-3-4-fl-oz"],
+  "bellavitauk|datewomanboxingday": ["","https://bellavitaluxury.uk/products/date-woman-perfume-20ml-boxing-day"],
+  "bellavitauk|datewomanboxingday|unstated": ["","https://bellavitaluxury.uk/products/date-woman-perfume-20ml-boxing-day"],
   "bellavitauk|datewoman|unstated": ["","https://bellavitaluxury.uk/products/date-woman-perfume"],
   "bellavitauk|devilunisex": ["","https://bellavitaluxury.uk/products/devil-unisex-perfume-100-ml"],
   "bellavitauk|devilunisexb2g1": ["","https://bellavitaluxury.uk/products/devil-unisex-perfume-100-ml-b2g1"],
@@ -3269,7 +3273,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "dolcegabbana|lightbluesummervibes": ["Dolce-Gabbana/Light-Blue-Summer-Vibes-80376",""],
   "dolcegabbana|lightbluesummervibes|edt": ["Dolce-Gabbana/Light-Blue-Summer-Vibes-80376","https://www.dolcegabbana.com/en-gb/beauty/perfumes-for-her/light-blue/light-blue-summer-vibes-eau-de-toilette/"],
   "dolcegabbana|lightblue|edp": ["Dolce-Gabbana/Light-Blue-485","https://www.dolcegabbana.com/en-gb/beauty/perfumes-for-her/light-blue/"],
-  "dolcegabbana|lightblue|edt": ["-","https://www.dolcegabbana.com/en-gb/beauty/perfumes-for-her/light-blue/light-blue-eau-de-toilette/"],
+  "dolcegabbana|lightblue|edt": ["Dolce-Gabbana/Light-Blue-Eau-de-Toilette-104985","https://www.dolcegabbana.com/en-gb/beauty/perfumes-for-her/light-blue/light-blue-eau-de-toilette/"],
   "dolcegabbana|limperatrice": ["","https://www.dolcegabbana.com/en-gb/beauty/perfumes-for-her/limperatrice/"],
   "dolcegabbana|limperatrice|edt": ["","https://www.dolcegabbana.com/en-gb/beauty/perfumes-for-her/limperatrice/"],
   "dolcegabbana|theone": ["","https://www.dolcegabbana.com/en-gb/beauty/perfumes-for-her/the-one/"],
