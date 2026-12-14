@@ -1,24 +1,24 @@
 {
   "region": "US",
   "currency": "USD",
-  "builtAt": "2026-12-13T00:23:07.673Z",
+  "builtAt": "2026-12-14T00:13:17.378Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /us/ pages are built from these files at deploy time.",
   "shopsWired": 29,
   "shopsEnabled": 26,
   "shopsPriced": 25,
-  "crawlMinutes": 57.2,
-  "harvestRanAt": "2026-12-12T23:25:54.873Z",
-  "listingsPriced": 107934,
-  "listingsKept": 60943,
+  "crawlMinutes": 57.06,
+  "harvestRanAt": "2026-12-13T23:16:12.600Z",
+  "listingsPriced": 108344,
+  "listingsKept": 61385,
   "staleAfterDays": 7,
-  "products": 39533,
-  "productsWithTwoOrMoreShops": 10698,
+  "products": 39551,
+  "productsWithTwoOrMoreShops": 10722,
   "shareWithTwoOrMoreShops": 0.271,
-  "productsWithTwoOrMoreIndependentShops": 7707,
+  "productsWithTwoOrMoreIndependentShops": 7731,
   "shareWithTwoOrMoreIndependentShops": 0.195,
-  "productsWithThreeOrMoreShops": 6186,
-  "medianPriceGap": 0.429,
+  "productsWithThreeOrMoreShops": 6184,
+  "medianPriceGap": 0.428,
   "listingBarcodeShare": 0.129,
   "productsMatchingUkByBarcode": 2682,
   "shops": [
@@ -30,7 +30,7 @@
     {
       "id": "beauty-encounter",
       "products": 5120,
-      "shared": 2131
+      "shared": 2132
     },
     {
       "id": "beautyhabit",
@@ -39,7 +39,7 @@
     },
     {
       "id": "bluemercury",
-      "products": 654,
+      "products": 651,
       "shared": 335
     },
     {
@@ -90,7 +90,7 @@
     {
       "id": "ministry-of-scent",
       "products": 1647,
-      "shared": 625
+      "shared": 628
     },
     {
       "id": "parfums-raffy",
@@ -109,8 +109,8 @@
     },
     {
       "id": "perfumes4all",
-      "products": 14688,
-      "shared": 4645
+      "products": 14734,
+      "shared": 4669
     },
     {
       "id": "sol-de-janeiro",
@@ -119,7 +119,7 @@
     },
     {
       "id": "the-perfume-spot",
-      "products": 814,
+      "products": 812,
       "shared": 727
     },
     {
@@ -134,17 +134,17 @@
     },
     {
       "id": "ulta",
-      "products": 1524,
-      "shared": 574
+      "products": 1523,
+      "shared": 592
     }
   ],
-  "productsShown": 39422,
-  "productsWithUkPhoto": 6885,
+  "productsShown": 39440,
+  "productsWithUkPhoto": 6888,
   "productsWithUkPhotoByBarcode": 2007,
-  "productsWithUkPhotoByName": 4878,
-  "listingsWithReference": 37245,
-  "offersWithCorroboratedReference": 15287,
-  "deals": 2655,
+  "productsWithUkPhotoByName": 4881,
+  "listingsWithReference": 37295,
+  "offersWithCorroboratedReference": 15280,
+  "deals": 2642,
   "shareWithUkPhoto": 0.175,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",

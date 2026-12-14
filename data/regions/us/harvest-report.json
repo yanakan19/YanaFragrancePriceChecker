@@ -1,13 +1,13 @@
 {
   "region": "US",
   "currency": "USD",
-  "ranAt": "2026-12-12T23:25:54.873Z",
-  "minutes": 57.2,
+  "ranAt": "2026-12-13T23:16:12.600Z",
+  "minutes": 57.06,
   "dryRun": false,
   "shopsWired": 29,
   "shopsEnabled": 26,
   "shopsPriced": 25,
-  "listingsKept": 60943,
+  "listingsKept": 61385,
   "shops": [
     {
       "id": "perfumania",
@@ -46,12 +46,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 2134,
-      "priced": 2134,
-      "kept": 2113,
-      "withBarcode": 816,
-      "pagesFetched": 1138,
-      "seconds": 2100,
+      "listingsRead": 2480,
+      "priced": 2480,
+      "kept": 2465,
+      "withBarcode": 1038,
+      "pagesFetched": 1315,
+      "seconds": 2101,
       "currency": "JSON-LD offers named: USD",
       "errors": [
         "https://www.luckyscent.com/products/black-dragon-by-byron-parfums: HTTP 404",
@@ -81,7 +81,7 @@
       "kept": 714,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 17,
+      "seconds": 16,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -96,7 +96,7 @@
       "kept": 139,
       "withBarcode": 0,
       "pagesFetched": 8,
-      "seconds": 13,
+      "seconds": 12,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -111,7 +111,7 @@
       "kept": 543,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 10,
+      "seconds": 11,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -121,9 +121,9 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 12154,
-      "priced": 12153,
-      "kept": 656,
+      "listingsRead": 12148,
+      "priced": 12147,
+      "kept": 653,
       "withBarcode": 0,
       "pagesFetched": 26,
       "seconds": 45,
@@ -136,12 +136,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6800,
-      "priced": 6800,
+      "listingsRead": 6778,
+      "priced": 6778,
       "kept": 841,
       "withBarcode": 0,
       "pagesFetched": 28,
-      "seconds": 53,
+      "seconds": 50,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -156,7 +156,7 @@
       "kept": 12,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 6,
+      "seconds": 5,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -216,7 +216,7 @@
       "kept": 0,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 6,
+      "seconds": 5,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -246,7 +246,7 @@
       "kept": 5149,
       "withBarcode": 4535,
       "pagesFetched": 26,
-      "seconds": 45,
+      "seconds": 43,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -261,7 +261,7 @@
       "kept": 4647,
       "withBarcode": 0,
       "pagesFetched": 23,
-      "seconds": 40,
+      "seconds": 39,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -276,7 +276,7 @@
       "kept": 4792,
       "withBarcode": 0,
       "pagesFetched": 22,
-      "seconds": 38,
+      "seconds": 37,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -291,7 +291,7 @@
       "kept": 520,
       "withBarcode": 0,
       "pagesFetched": 11,
-      "seconds": 18,
+      "seconds": 17,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -306,7 +306,7 @@
       "kept": 310,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 16,
+      "seconds": 15,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -321,7 +321,7 @@
       "kept": 1647,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 16,
+      "seconds": 15,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -346,12 +346,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1809,
-      "priced": 826,
-      "kept": 800,
-      "withBarcode": 797,
-      "pagesFetched": 869,
-      "seconds": 3306,
+      "listingsRead": 2109,
+      "priced": 916,
+      "kept": 884,
+      "withBarcode": 856,
+      "pagesFetched": 977,
+      "seconds": 3302,
       "currency": "JSON-LD offers named: USD, none",
       "errors": [
         "https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093: HTTP 404",
@@ -367,7 +367,7 @@
         "https://www.ulta.com/p/kimono-yui-eau-de-toilette-mkt77002726?sku=77004845: HTTP 404",
         "https://www.ulta.com/p/kimono-kihin-eau-de-toilette-mkt77002727?sku=77004846: HTTP 404",
         "https://www.ulta.com/p/kimono-urara-eau-de-toilette-mkt77002728?sku=77004847: HTTP 404",
-        "sitemap: 3107 product address(es) found, first read https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093"
+        "sitemap: 3109 product address(es) found, first read https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093"
       ]
     },
     {
@@ -376,12 +376,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 573,
-      "priced": 573,
-      "kept": 573,
-      "withBarcode": 555,
-      "pagesFetched": 939,
-      "seconds": 1501,
+      "listingsRead": 572,
+      "priced": 572,
+      "kept": 572,
+      "withBarcode": 544,
+      "pagesFetched": 943,
+      "seconds": 1500,
       "currency": "JSON-LD offers named: USD",
       "errors": [
         "https://theperfumespot.com/good-girl-midnight-by-carolina-herrera-2-7-oz-eau-de-parfum-spray-for-women-outlet/: HTTP 404",
@@ -397,7 +397,7 @@
         "https://theperfumespot.com/sweet-like-candy-by-ariana-grande-3-4-oz-eau-de-parfum-spray-for-women-outlet2/: HTTP 404",
         "https://theperfumespot.com/versace-bright-crystal-absolu-by-versace-3-oz-eau-de-parfum-spray-for-women-unboxed-outlet/: HTTP 404",
         "https://theperfumespot.com/baccarat-rouge-540-by-maison-francis-kurkdjian-2-4-oz-extrait-de-parfum-spray-for-unisex-outlet/: HTTP 404",
-        "sitemap: 7775 product address(es) found, first read https://theperfumespot.com/good-girl-midnight-by-carolina-herrera-2-7-oz-eau-de-parfum-spray-for-women-outlet/"
+        "sitemap: 7750 product address(es) found, first read https://theperfumespot.com/good-girl-midnight-by-carolina-herrera-2-7-oz-eau-de-parfum-spray-for-women-outlet/"
       ]
     },
     {
@@ -410,8 +410,8 @@
       "priced": 0,
       "kept": 0,
       "withBarcode": 0,
-      "pagesFetched": 1162,
-      "seconds": 2402,
+      "pagesFetched": 1165,
+      "seconds": 2400,
       "currency": "JSON-LD offers named: nothing read",
       "errors": [
         "stopped early: exceeded this shop's time budget"
@@ -458,12 +458,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 8632,
-      "priced": 8632,
+      "listingsRead": 8633,
+      "priced": 8633,
       "kept": 5607,
       "withBarcode": 0,
       "pagesFetched": 37,
-      "seconds": 81,
+      "seconds": 80,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -478,7 +478,7 @@
       "kept": 4719,
       "withBarcode": 0,
       "pagesFetched": 31,
-      "seconds": 76,
+      "seconds": 75,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -488,12 +488,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 24942,
-      "priced": 24942,
-      "kept": 17371,
+      "listingsRead": 24944,
+      "priced": 24944,
+      "kept": 17381,
       "withBarcode": 0,
       "pagesFetched": 102,
-      "seconds": 232,
+      "seconds": 228,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     }
