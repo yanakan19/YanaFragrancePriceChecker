@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-12-13T23:17:17.599Z",
-  "seenAt": "2026-12-13T23:17:17.599Z",
+  "updatedAt": "2026-12-14T03:16:09.680Z",
+  "seenAt": "2026-12-14T03:16:09.680Z",
   "source": "live",
   "listings": [
     {
@@ -428,7 +428,7 @@
       "priceGbp": 85,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "NOTES: Eucalyptus Absolute, Vetiver, Spruce Oil, Calone, Ambergris, Heather, Baltic Sea Mist. . Memories this Fragrance May Conjure: Misty mornings in faraway lands, laying in a hotel bed in a terry cloth robe, popping into luxury shops in a stylish European city.. . Memories this Fragrance May Create: Stormwatching on the coast, a walk in the rain without an umbrella, an indulgent day at the spa. .",
       "productType": "Perfume",

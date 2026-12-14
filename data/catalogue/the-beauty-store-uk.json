@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-13T23:17:22.302Z",
-  "seenAt": "2026-12-13T23:17:22.302Z",
+  "updatedAt": "2026-12-14T03:16:03.045Z",
+  "seenAt": "2026-12-14T03:16:03.045Z",
   "source": "live",
   "listings": [
     {
@@ -29132,7 +29132,7 @@
       "priceGbp": 2.39,
       "wasPriceGbp": 3,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Cutex Strong Nail Maize Nail Polish 14.7ml. Transform your nails with Cutex Strong Nail Maize Nail Polish 14.7ml , a vibrant and long-lasting nail polish designed to provide a salon-quality finish at home. This unique formula not only offers a stunning maize hue but also strengthens your nails, leaving them looking healthy and beautiful. With its chip-resistant technology, you can enjoy vibrant color that lasts for days.. Easy to apply and quick-drying, Cutex Strong Nail Maize Nail Polish 14.7ml is perfect for those who are always on the go. The precision brush ensures an even application, making it ideal for both beginners and nail art enthusiasts. Whether for a casual day out or a special occasion, this nail polish will elevate your look.. Available in a convenient 14.7ml bottle, Cutex Strong Nail Maize Nail Polish is a must-have in your beauty collection. Add a splash of color to your nails while caring for them at the same time. Shop today and experience the difference!.",
       "productType": "Nail Polish",
@@ -91140,7 +91140,7 @@
       "priceGbp": 6.74,
       "wasPriceGbp": 8.5,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Yardley English Rose Body Lotion 250ml.",
       "productType": "Body Lotion",
