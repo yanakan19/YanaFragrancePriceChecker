@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 407,
+ "folded": 411,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -855,38 +855,6 @@
    ]
   },
   {
-   "canonical": "set-ean-0085805377434",
-   "absorbed": [
-    "set-elizabeth-arden-red-door-gift-set-30ml-edt-50ml-perfumed-body-lotion-50ml-bath-shower-gel"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0085805377434",
-     "brand": "Elizabeth Arden",
-     "name": "Red Door Gift Set 30ml EDT + 50ml Perfumed Body Lotion + 50ml Bath & Shower Gel",
-     "concentration": "Eau de Toilette",
-     "ean": "0085805377434",
-     "scent": "door red",
-     "signature": "1x30fragrance|1x50?|1x50body|1x?wash",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-elizabeth-arden-red-door-gift-set-30ml-edt-50ml-perfumed-body-lotion-50ml-bath-shower-gel",
-     "brand": "Elizabeth Arden",
-     "name": "Red Door Gift Set 30ml EDT + 50ml Perfumed Body Lotion + 50ml Bath & Shower Gel",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "door red",
-     "signature": "1x30fragrance|1x50?|1x50body|1x?wash",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-0085805580902",
    "absorbed": [
     "set-elizabeth-arden-fifth-avenue-gift-set-125ml-edp-100ml-body-lotion"
@@ -1261,6 +1229,70 @@
      "shops": [
       "beaute-boulevard",
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0679602793643",
+   "absorbed": [
+    "set-police-to-be-camouflage-gift-set-75ml-edt-100ml-shower-gel"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0679602793643",
+     "brand": "Police",
+     "name": "To Be Camouflage Gift Set 75ml EDT + 100ml Shower Gel",
+     "concentration": "Eau de Toilette",
+     "ean": "0679602793643",
+     "scent": "be camouflage to",
+     "signature": "1x100wash|1x75fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-police-to-be-camouflage-gift-set-75ml-edt-100ml-shower-gel",
+     "brand": "Police",
+     "name": "To Be Camouflage Gift Set 75ml EDT + 100ml Shower Gel",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "be camouflage to",
+     "signature": "1x100wash|1x75fragrance",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0730870260234",
+   "absorbed": [
+    "set-dolce-gabbana-dolce-rosa-excelsa-gift-set-75ml-edp-2-x-7-4ml"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0730870260234",
+     "brand": "Dolce & Gabbana",
+     "name": "Dolce Rosa Excelsa Gift Set 75ml EDP + 2 x 7.4ml",
+     "concentration": "Eau de Parfum",
+     "ean": "0730870260234",
+     "scent": "dolce excelsa rosa",
+     "signature": "1x75fragrance|2x7.4fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-dolce-gabbana-dolce-rosa-excelsa-gift-set-75ml-edp-2-x-7-4ml",
+     "brand": "Dolce & Gabbana",
+     "name": "Dolce Rosa Excelsa Gift Set 75ml EDP + 2 x 7.4ml",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "dolce excelsa rosa",
+     "signature": "1x75fragrance|2x7.4fragrance",
+     "shops": [
+      "p-eleven"
      ]
     }
    ]
@@ -1734,6 +1766,166 @@
    ]
   },
   {
+   "canonical": "set-ean-0850016678317",
+   "absorbed": [
+    "set-tumi-awaken-gift-set-200ml-edp-30ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0850016678317",
+     "brand": "Tumi",
+     "name": "Awaken Gift Set 200ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "0850016678317",
+     "scent": "awaken",
+     "signature": "1x200fragrance|1x30fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-tumi-awaken-gift-set-200ml-edp-30ml-edp",
+     "brand": "Tumi",
+     "name": "Awaken Gift Set 200ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "awaken",
+     "signature": "1x200fragrance|1x30fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0850016678324",
+   "absorbed": [
+    "set-tumi-unwind-gift-set-200ml-edp-30ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0850016678324",
+     "brand": "Tumi",
+     "name": "Unwind Gift Set 200ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "0850016678324",
+     "scent": "unwind",
+     "signature": "1x200fragrance|1x30fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-tumi-unwind-gift-set-200ml-edp-30ml-edp",
+     "brand": "Tumi",
+     "name": "Unwind Gift Set 200ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "unwind",
+     "signature": "1x200fragrance|1x30fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0850016678348",
+   "absorbed": [
+    "set-tumi-kinetic-gift-set-200ml-edp-30ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0850016678348",
+     "brand": "Tumi",
+     "name": "Kinetic Gift Set 200ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "0850016678348",
+     "scent": "kinetic",
+     "signature": "1x200fragrance|1x30fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-tumi-kinetic-gift-set-200ml-edp-30ml-edp",
+     "brand": "Tumi",
+     "name": "Kinetic Gift Set 200ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "kinetic",
+     "signature": "1x200fragrance|1x30fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0850016678584",
+   "absorbed": [
+    "set-tumi-continuum-gift-set-200ml-edp-30ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0850016678584",
+     "brand": "Tumi",
+     "name": "Continuum Gift Set 200ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "0850016678584",
+     "scent": "continuum",
+     "signature": "1x200fragrance|1x30fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-tumi-continuum-gift-set-200ml-edp-30ml-edp",
+     "brand": "Tumi",
+     "name": "Continuum Gift Set 200ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "continuum",
+     "signature": "1x200fragrance|1x30fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0850016678591",
+   "absorbed": [
+    "set-tumi-atlas-gift-set-200ml-edp-30ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0850016678591",
+     "brand": "Tumi",
+     "name": "Atlas Gift Set 200ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "0850016678591",
+     "scent": "atlas",
+     "signature": "1x200fragrance|1x30fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-tumi-atlas-gift-set-200ml-edp-30ml-edp",
+     "brand": "Tumi",
+     "name": "Atlas Gift Set 200ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "atlas",
+     "signature": "1x200fragrance|1x30fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-0850016678614",
    "absorbed": [
     "set-tumi-continuum-3-piece-gift-set-100ml-edp-30ml-edp-200ml-body-wash"
@@ -1823,6 +2015,38 @@
      "ean": null,
      "scent": "unwind",
      "signature": "1x100fragrance|1x200wash|1x30fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-0850016678867",
+   "absorbed": [
+    "set-tumi-19-degrees-gift-set-100ml-edp-30ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0850016678867",
+     "brand": "Tumi",
+     "name": "19 Degrees Gift Set 100ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "0850016678867",
+     "scent": "19 degrees",
+     "signature": "1x100fragrance|1x30fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-tumi-19-degrees-gift-set-100ml-edp-30ml-edp",
+     "brand": "Tumi",
+     "name": "19 Degrees Gift Set 100ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "19 degrees",
+     "signature": "1x100fragrance|1x30fragrance",
      "shops": [
       "p-eleven"
      ]
@@ -2492,38 +2716,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3274872472891",
-   "absorbed": [
-    "set-kenzo-flower-ikebana-sakura-gift-set-75ml-edp-10ml-edp-75ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3274872472891",
-     "brand": "Kenzo",
-     "name": "Flower Ikebana Sakura Gift Set 75ml EDP + 10ml EDP + 75ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "3274872472891",
-     "scent": "flower ikebana sakura",
-     "signature": "1x10fragrance|1x75body|1x75fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-kenzo-flower-ikebana-sakura-gift-set-75ml-edp-10ml-edp-75ml-body-lotion",
-     "brand": "Kenzo",
-     "name": "Flower Ikebana Sakura Gift Set 75ml EDP + 10ml EDP + 75ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "flower ikebana sakura",
-     "signature": "1x10fragrance|1x75body|1x75fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3274872473232",
    "absorbed": [
     "set-givenchy-gentleman-society-gift-set-100ml-edp-12-5ml-edp",
@@ -2763,38 +2955,6 @@
      "signature": "1x100fragrance|1x12.5fragrance",
      "shops": [
       "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3346130422822",
-   "absorbed": [
-    "set-hermes-terre-d-hermes-gift-set-100ml-edt-12-5ml-edt-40ml-aftershave-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3346130422822",
-     "brand": "Hermès",
-     "name": "Hermes Terre D'Hermes Gift Set 100ml EDT + 12.5ml EDT + 40ml Aftershave Lotion",
-     "concentration": "Eau de Toilette",
-     "ean": "3346130422822",
-     "scent": "d hermes terre",
-     "signature": "1x100fragrance|1x12.5fragrance|1x40body",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-hermes-terre-d-hermes-gift-set-100ml-edt-12-5ml-edt-40ml-aftershave-lotion",
-     "brand": "Hermès",
-     "name": "Hermes Terre D'Hermes Gift Set 100ml EDT + 12.5ml EDT + 40ml Aftershave Lotion",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "d hermes terre",
-     "signature": "1x100fragrance|1x12.5fragrance|1x40body",
-     "shops": [
-      "p-eleven"
      ]
     }
    ]
@@ -4440,6 +4600,53 @@
    ]
   },
   {
+   "canonical": "set-ean-3423222119645",
+   "absorbed": [
+    "set-issey-miyake-l-eau-d-issey-gift-set-50ml-edt-50ml-body-lotion-50ml-shower-cream",
+    "set-issey-miyake-l-eau-d-issey-gift-set-edt-50ml-body-lotion-50ml-shower-cream-50ml"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3423222119645",
+     "brand": "Issey Miyake",
+     "name": "L'Eau D'Issey Eau de Toilette 50ml Spray Gift Set",
+     "concentration": "Eau de Toilette",
+     "ean": "3423222119645",
+     "scent": "d eau issey l",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "paco-perfumerias-uk",
+      "perfume-click",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-issey-miyake-l-eau-d-issey-gift-set-50ml-edt-50ml-body-lotion-50ml-shower-cream",
+     "brand": "Issey Miyake",
+     "name": "L'eau d'Issey Gift Set 50ml EDT + 50ml Body Lotion + 50ml Shower Cream",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "d eau issey l",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-issey-miyake-l-eau-d-issey-gift-set-edt-50ml-body-lotion-50ml-shower-cream-50ml",
+     "brand": "Issey Miyake",
+     "name": "L'Eau d'Issey Gift Set EDT 50ml + Body Lotion 50ml + Shower Cream 50ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "d eau issey l",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "the-beauty-store-uk"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3423222121860",
    "absorbed": [
     "set-narciso-rodriguez-all-of-me-gift-set-50ml-edp-50ml-body-lotion"
@@ -4597,38 +4804,6 @@
      "signature": "1x100fragrance|1x75body|1x75wash",
      "shops": [
       "mybeauty-boutique",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3430750166003",
-   "absorbed": [
-    "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3430750166003",
-     "brand": "Jeanne Arthes",
-     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
-     "concentration": "Eau de Toilette",
-     "ean": "3430750166003",
-     "scent": "man rocky",
-     "signature": "1x100fragrance|1x200deo",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray",
-     "brand": "Jeanne Arthes",
-     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "man rocky",
-     "signature": "1x100fragrance|1x200deo",
-     "shops": [
       "p-eleven"
      ]
     }
@@ -4963,39 +5138,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3614274093117",
-   "absorbed": [
-    "set-yves-saint-laurent-la-nuit-de-l-homme-gift-set-100ml-edt-50ml-shower-gel"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3614274093117",
-     "brand": "Yves Saint Laurent",
-     "name": "La Nuit de L'Homme Eau de Toilette 100ml Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": "3614274093117",
-     "scent": "de homme l la nuit",
-     "signature": "1x100fragrance|1x50wash",
-     "shops": [
-      "paco-perfumerias-uk",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-yves-saint-laurent-la-nuit-de-l-homme-gift-set-100ml-edt-50ml-shower-gel",
-     "brand": "Yves Saint Laurent",
-     "name": "La Nuit de L'Homme Gift Set 100ml EDT + 50ml Shower Gel",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "de homme l la nuit",
-     "signature": "1x100fragrance|1x50wash",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3614274102680",
    "absorbed": [
     "set-thierry-mugler-angel-gift-set-25ml-edp-50ml-body-lotion-50ml-shower-gel"
@@ -5185,38 +5327,6 @@
      "ean": null,
      "scent": "belle est la vie",
      "signature": "1x100fragrance|1x10fragrance|1x50body",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3614274652918",
-   "absorbed": [
-    "set-lancome-la-vie-est-belle-gift-set-50ml-edp-50ml-shower-gel-50ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3614274652918",
-     "brand": "Lancôme",
-     "name": "Lancome La Vie Est Belle Gift Set 50ml EDP + 50ml Shower Gel + 50ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "3614274652918",
-     "scent": "belle est la lancome vie",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-lancome-la-vie-est-belle-gift-set-50ml-edp-50ml-shower-gel-50ml-body-lotion",
-     "brand": "Lancôme",
-     "name": "Lancome La Vie Est Belle Gift Set 50ml EDP + 50ml Shower Gel + 50ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "belle est la lancome vie",
-     "signature": "1x50body|1x50fragrance|1x50wash",
      "shops": [
       "p-eleven"
      ]
@@ -10549,12 +10659,13 @@
     {
      "id": "set-ean-8411061092545",
      "brand": "Carolina Herrera",
-     "name": "Bad Boy Men's Gift Set (100ml EDT + 100ml Deodorant Spray + 10ml EDT)",
+     "name": "Bad Boy Gift Set 100ml EDT + 10ml EDT + 100ml Deodorant Spray",
      "concentration": "Eau de Toilette",
      "ean": "8411061092545",
      "scent": "bad boy",
      "signature": "1x100deo|1x100fragrance|1x10fragrance",
      "shops": [
+      "perfume-click",
       "perfume-direct"
      ]
     },
@@ -11521,6 +11632,38 @@
    ]
   },
   {
+   "canonical": "set-ean-85715962157",
+   "absorbed": [
+    "set-dkny-be-delicious-gift-set-100ml-edp-30ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-85715962157",
+     "brand": "DKNY",
+     "name": "BE Delicious 100ml + 30ml Eau de Parfum Gift Set",
+     "concentration": "Eau de Parfum",
+     "ean": "85715962157",
+     "scent": "be delicious",
+     "signature": "1x100fragrance|1x30fragrance",
+     "shops": [
+      "fragrance-click"
+     ]
+    },
+    {
+     "id": "set-dkny-be-delicious-gift-set-100ml-edp-30ml-edp",
+     "brand": "DKNY",
+     "name": "Be Delicious Gift set 100ml EDP + 30ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "be delicious",
+     "signature": "1x100fragrance|1x30fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-elizabeth-arden-red-door-eau-de-toilette-women-s-gift-set-perfume-spray-100ml-with-100ml-body-lotion-100ml-shower-gel",
    "absorbed": [
     "set-elizabeth-arden-red-door-gift-set-100ml-edt-100ml-shower-gel-100ml-body-lotion"
@@ -11626,38 +11769,6 @@
      "signature": "2x50fragrance",
      "shops": [
       "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-issey-miyake-l-eau-d-issey-gift-set-50ml-edt-50ml-body-lotion-50ml-shower-cream",
-   "absorbed": [
-    "set-issey-miyake-l-eau-d-issey-gift-set-edt-50ml-body-lotion-50ml-shower-cream-50ml"
-   ],
-   "members": [
-    {
-     "id": "set-issey-miyake-l-eau-d-issey-gift-set-50ml-edt-50ml-body-lotion-50ml-shower-cream",
-     "brand": "Issey Miyake",
-     "name": "L'eau d'Issey Gift Set 50ml EDT + 50ml Body Lotion + 50ml Shower Cream",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "d eau issey l",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-issey-miyake-l-eau-d-issey-gift-set-edt-50ml-body-lotion-50ml-shower-cream-50ml",
-     "brand": "Issey Miyake",
-     "name": "L'Eau d'Issey Gift Set EDT 50ml + Body Lotion 50ml + Shower Cream 50ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "d eau issey l",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "the-beauty-store-uk"
      ]
     }
    ]
@@ -13482,49 +13593,6 @@
   },
   {
    "reasons": [
-    "two different barcodes: 85715962157, 85715962560"
-   ],
-   "members": [
-    {
-     "id": "set-dkny-be-delicious-gift-set-100ml-edp-30ml-edp",
-     "brand": "DKNY",
-     "name": "Be Delicious Gift set 100ml EDP + 30ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "be delicious",
-     "signature": "1x100fragrance|1x30fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-ean-0085715962560",
-     "brand": "DKNY",
-     "name": "Be Delicious Gift set 100ml EDP + 30ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "0085715962560",
-     "scent": "be delicious",
-     "signature": "1x100fragrance|1x30fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-ean-85715962157",
-     "brand": "DKNY",
-     "name": "BE Delicious 100ml + 30ml Eau de Parfum Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": "85715962157",
-     "scent": "be delicious",
-     "signature": "1x100fragrance|1x30fragrance",
-     "shops": [
-      "fragrance-click"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "a shop lists more than one: perfume-direct"
    ],
    "members": [
@@ -14216,37 +14284,6 @@
      "signature": "1x100fragrance|1x125body",
      "shops": [
       "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.51 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0679602793643",
-     "brand": "Police",
-     "name": "To Be Camouflage Gift Set 75ml EDT + 100ml Shower Gel",
-     "concentration": "Eau de Toilette",
-     "ean": "0679602793643",
-     "scent": "be camouflage to",
-     "signature": "1x100wash|1x75fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-police-to-be-camouflage-gift-set-75ml-edt-100ml-shower-gel",
-     "brand": "Police",
-     "name": "To Be Camouflage Gift Set 75ml EDT + 100ml Shower Gel",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "be camouflage to",
-     "signature": "1x100wash|1x75fragrance",
-     "shops": [
-      "mybeauty-boutique"
      ]
     }
    ]
@@ -15663,6 +15700,37 @@
   },
   {
    "reasons": [
+    "price spread 1.70 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3430750166003",
+     "brand": "Jeanne Arthes",
+     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
+     "concentration": "Eau de Toilette",
+     "ean": "3430750166003",
+     "scent": "man rocky",
+     "signature": "1x100fragrance|1x200deo",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray",
+     "brand": "Jeanne Arthes",
+     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "man rocky",
+     "signature": "1x100fragrance|1x200deo",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "price spread 1.64 is over 1.5"
    ],
    "members": [
@@ -15753,6 +15821,53 @@
      "signature": "1x100fragrance|1x10fragrance",
      "shops": [
       "paco-perfumerias-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 3614274093117, 3660732601493",
+    "a shop lists more than one: paco-perfumerias-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3614274093117",
+     "brand": "Yves Saint Laurent",
+     "name": "La Nuit de L'Homme Eau de Toilette 100ml Gift Set",
+     "concentration": "Eau de Toilette",
+     "ean": "3614274093117",
+     "scent": "de homme l la nuit",
+     "signature": "1x100fragrance|1x50wash",
+     "shops": [
+      "paco-perfumerias-uk",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-ean-3660732601493",
+     "brand": "Yves Saint Laurent",
+     "name": "La Nuit de L'Homme Eau de Toilette 100ml Gift Set",
+     "concentration": "Eau de Toilette",
+     "ean": "3660732601493",
+     "scent": "de homme l la nuit",
+     "signature": "1x100fragrance|1x50wash",
+     "shops": [
+      "fragrance-click",
+      "paco-perfumerias-uk",
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-yves-saint-laurent-la-nuit-de-l-homme-gift-set-100ml-edt-50ml-shower-gel",
+     "brand": "Yves Saint Laurent",
+     "name": "La Nuit de L'Homme Gift Set 100ml EDT + 50ml Shower Gel",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "de homme l la nuit",
+     "signature": "1x100fragrance|1x50wash",
+     "shops": [
+      "mybeauty-boutique"
      ]
     }
    ]
@@ -16326,6 +16441,65 @@
   },
   {
    "reasons": [
+    "strengths differ: Eau de Parfum, Eau de Toilette",
+    "two different barcodes: 3616305443588, 3616306127869",
+    "a shop lists more than one: mybeauty-boutique, perfume-click"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3616305443588",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Eau de Parfum Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "3616305443588",
+     "scent": "boss bottled",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-ean-3616306127869",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Gift Set 100ml EDT + 100ml Shower Gel + 10ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "3616306127869",
+     "scent": "boss bottled",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-hugo-boss-boss-bottled-eau-de-parfum-gift-set-100ml-edp-100ml-shower-gel-10ml-edp",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Eau de Parfum Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "boss bottled",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    },
+    {
+     "id": "set-hugo-boss-boss-bottled-gift-set-100ml-edt-100ml-shower-gel-10ml-edt",
+     "brand": "Hugo Boss",
+     "name": "Boss Bottled Gift Set 100ml EDT - 100ml Shower Gel - 10ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "boss bottled",
+     "signature": "1x100fragrance|1x100wash|1x10fragrance",
+     "shops": [
+      "beaute-boulevard",
+      "mybeauty-boutique",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "price spread 1.62 is over 1.5"
    ],
    "members": [
@@ -16416,52 +16590,6 @@
      "signature": "1x30fragrance|1x50body",
      "shops": [
       "parfumdreams-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "strengths differ: Eau de Parfum, Eau de Toilette",
-    "a shop lists more than one: mybeauty-boutique"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3616306127869",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Gift Set 100ml EDT + 100ml Shower Gel + 10ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "3616306127869",
-     "scent": "boss bottled",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-hugo-boss-boss-bottled-eau-de-parfum-gift-set-100ml-edp-100ml-shower-gel-10ml-edp",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Eau de Parfum Gift Set 100ml EDP + 100ml Shower Gel + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "boss bottled",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    },
-    {
-     "id": "set-hugo-boss-boss-bottled-gift-set-100ml-edt-100ml-shower-gel-10ml-edt",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Gift Set 100ml EDT - 100ml Shower Gel - 10ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "boss bottled",
-     "signature": "1x100fragrance|1x100wash|1x10fragrance",
-     "shops": [
-      "beaute-boulevard",
-      "mybeauty-boutique",
-      "p-eleven"
      ]
     }
    ]
