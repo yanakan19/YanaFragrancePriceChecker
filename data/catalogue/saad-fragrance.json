@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-14T15:13:50.830Z",
-  "seenAt": "2026-12-14T15:13:50.830Z",
+  "updatedAt": "2026-12-14T19:15:08.886Z",
+  "seenAt": "2026-12-14T19:15:08.886Z",
   "source": "live",
   "listings": [
     {
@@ -129,7 +129,7 @@
       "priceGbp": 29.99,
       "wasPriceGbp": 34.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Blu Oud a striking fragrance that encapsulates the essence of deep sophistication and mystique. At the top, Bergamot, cypress and leather combine to create a bold and invigorating opening. The heart notes reveal incense, violet leaves and geranium, adding a mystical and floral depth to the composition. as the fragrance settles, the base notes of Patchoulli,musk, Agarwood and Guaic wood provide a captivating and rich foundation. .",
       "productType": null,

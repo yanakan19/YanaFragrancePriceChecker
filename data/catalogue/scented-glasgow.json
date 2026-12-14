@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-12-14T15:13:50.830Z",
-  "seenAt": "2026-12-14T15:13:50.830Z",
+  "updatedAt": "2026-12-14T19:15:08.886Z",
+  "seenAt": "2026-12-14T19:15:08.886Z",
   "source": "live",
   "listings": [
     {
@@ -3855,7 +3855,7 @@
       "priceGbp": 84,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Reality: Honey, Eucalyptus, Leather, Velvet, Amber, Beeswax. Materiality: Nutmeg, Benzoin Resinoid, Labdanum Absolute, Birch Tar, Musk.",
       "productType": "Perfume",

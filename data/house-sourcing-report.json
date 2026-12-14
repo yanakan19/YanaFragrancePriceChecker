@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T15:20:27.086Z",
+  "checkedAt": "2026-12-14T19:21:45.674Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -480,9 +480,9 @@
       "origin": "https://soldejaneiro.com",
       "routeUsed": "shopify-products-json",
       "currency": "USD",
-      "listings": 706,
+      "listings": 707,
       "pricedInGbp": 0,
-      "withPhoto": 706,
+      "withPhoto": 707,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",

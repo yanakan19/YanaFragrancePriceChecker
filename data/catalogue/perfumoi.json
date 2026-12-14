@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-14T15:13:50.830Z",
-  "seenAt": "2026-12-14T15:13:50.830Z",
+  "updatedAt": "2026-12-14T19:15:08.886Z",
+  "seenAt": "2026-12-14T19:15:08.886Z",
   "source": "live",
   "listings": [
     {
@@ -6132,7 +6132,7 @@
       "priceGbp": 27.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Davidoff Cool Water for Men Reborn is a fresh aquatic fragrance created for customers who enjoy a clean and uplifting scent. It opens with a distinctive first impression, develops into a balanced heart, and settles into a smooth lasting base. Suitable for daytime and everyday wear, this fragrance is a strong choice for anyone looking for a scent that feels modern and revitalizing.. Why customers choose it . Well-suited for warmer seasons and casual occasions. A great option for daily wear and daytime use. Designed for customers who prefer fresh and subtly spicy scents.",
       "productType": "Eau de Toilette",
@@ -10456,7 +10456,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Gucci Rush Eau de Toilette is a warm fragrance created for customers who enjoy a spicy floral scent. It opens with an expressive first impression, develops into a sophisticated heart, and settles into a smooth lasting base. Suitable for evening wear and cooler seasons, this fragrance is a strong choice for anyone looking for a confident and polished aroma.. Why customers choose it . Well-suited for cooler weather and formal occasions. A great option for evening wear. Designed for customers who prefer floral and spicy scents.",
       "productType": "Eau de Toilette",
