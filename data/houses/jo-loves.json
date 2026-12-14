@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-14T03:22:38.937Z",
-  "seenAt": "2026-12-14T03:22:38.937Z",
+  "updatedAt": "2026-12-14T07:17:53.342Z",
+  "seenAt": "2026-12-14T07:17:53.342Z",
   "source": "live",
   "listings": [
     {
@@ -152,7 +152,7 @@
       "priceGbp": 9.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Jo's autobiography \"My Story\" takes readers on an incredible journey through her life, from humble beginnings to becoming one of the most successful businesswomen in the world. In this candid and moving memoir, Jo shares her personal struggles and triumphs, offering inspiration and hope to anyone facing challenges.",
       "productType": null,
