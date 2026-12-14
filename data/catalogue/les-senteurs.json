@@ -1,7 +1,7 @@
 {
   "retailerId": "les-senteurs",
-  "updatedAt": "2026-12-14T07:11:44.578Z",
-  "seenAt": "2026-12-14T07:11:44.578Z",
+  "updatedAt": "2026-12-14T11:18:11.207Z",
+  "seenAt": "2026-12-14T11:18:11.207Z",
   "source": "live",
   "listings": [
     {
@@ -28695,7 +28695,7 @@
       "priceGbp": 45,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Scented to match Creed's Aventus fragrance , this bar of hand-milled soap lathers gloriously and rinses easily away, leaving skin clean and pleasantly fragrant before work, after the gym, on the go or for an evening out. Each and every soap is beautifully embossed. Perfect for the bold, spirited and confident, Aventus opens with tantalising top notes of blackcurrant and Italian bergamot, blended with Calville Blanc apples and sparkling pineapple.. Top Notes: Apple, Blackcurrant leaves, Pineapple, Bergamot Heart Notes: Juniper Berries, Birch, Patchouli, Jasmine Base Notes: Musk, Oakmoss, Ambergris, Vanilla .",
       "productType": "Soap",

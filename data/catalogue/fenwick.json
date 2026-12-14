@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-14T07:11:13.061Z",
-  "seenAt": "2026-12-14T07:11:13.061Z",
+  "updatedAt": "2026-12-14T11:18:11.679Z",
+  "seenAt": "2026-12-14T11:18:11.679Z",
   "source": "live",
   "listings": [
     {
@@ -3349,7 +3349,7 @@
       "priceGbp": 39.65,
       "wasPriceGbp": 78,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A vibrant floral fragrance, Very Irresistible Eau de Toilette brings together the delicate character of rose with bright, aromatic notes for a fresh, captivating scent. Presented in a 50ml bottle, it makes a distinctive addition to your fragrance collection..",
       "productType": "Women's Fragrances",
@@ -21634,7 +21634,7 @@
       "priceGbp": 93.5,
       "wasPriceGbp": 110,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The First Eau de Toilette by Van Cleef & Arpels is a timeless floral fragrance that blends elegance with soft sensuality. Delicately composed yet enduring, it reflects classic perfumery with a refined finish. A sophisticated choice for everyday wear and traditional fragrance collections..",
       "productType": "Women's Fragrances",
@@ -28787,7 +28787,7 @@
       "priceGbp": 95.2,
       "wasPriceGbp": 112,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A Limited Edition Gift Box for your fragrance.An ode to masculine freedom expressed in an aromatic-woody fragrance with a captivating trail. A timeless scent housed in a bottle of deep and mysterious blue. BLEU DE CHANEL Eau de Toilette encapsulates simple and passionate elegance..",
       "productType": "Men's Fragrances",

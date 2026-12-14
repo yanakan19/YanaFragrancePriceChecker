@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T07:17:54.055Z",
+  "checkedAt": "2026-12-14T11:22:35.655Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -76,9 +76,9 @@
       "origin": "https://assaf.ae",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 201,
+      "listings": 199,
       "pricedInGbp": 0,
-      "withPhoto": 201,
+      "withPhoto": 199,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -245,9 +245,9 @@
       "origin": "https://bujairami.ae",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 150,
+      "listings": 162,
       "pricedInGbp": 0,
-      "withPhoto": 150,
+      "withPhoto": 162,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -259,18 +259,21 @@
       "houseId": "maison-alhambra",
       "name": "Maison Alhambra",
       "origin": "https://maisonalhambra.co",
-      "routeUsed": "sitemap-jsonld",
+      "routeUsed": null,
       "currency": null,
-      "listings": 57,
+      "listings": 0,
       "pricedInGbp": 0,
-      "withPhoto": 57,
+      "withPhoto": 0,
       "errors": [
-        "storefront currency could not be established — no sterling price recorded"
+        "storefront currency could not be established — no sterling price recorded",
+        "https://maisonalhambra.co/products.json?limit=250&page=1: HTTP 403",
+        "https://maisonalhambra.co/sitemap.xml: HTTP 403"
       ],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
         "a Lattafa Perfumes Industries brand, so it shares a manufacturer with the Lattafa entry above but is sold separately",
-        "several near-identical domains exist (themaison-alhambra.com, maisonalhambraperfume.com, maisonalhambras.com) — only maisonalhambra.co presents itself as the official one, confirm before trusting listings from any other"
+        "several near-identical domains exist (themaison-alhambra.com, maisonalhambraperfume.com, maisonalhambras.com) — only maisonalhambra.co presents itself as the official one, confirm before trusting listings from any other",
+        "no listings retrieved from the storefront on this run"
       ]
     },
     {
@@ -534,9 +537,9 @@
       "origin": "https://www.joloves.com",
       "routeUsed": "shopify-products-json",
       "currency": "GBP",
-      "listings": 153,
-      "pricedInGbp": 153,
-      "withPhoto": 153,
+      "listings": 154,
+      "pricedInGbp": 154,
+      "withPhoto": 154,
       "errors": [],
       "blockers": [
         "UK delivery terms not yet established (currency now is: confirmed 2026-08-12, joloves.com carts in GBP)",
