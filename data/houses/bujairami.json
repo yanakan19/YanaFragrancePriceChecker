@@ -1,9 +1,35 @@
 {
   "retailerId": "bujairami",
-  "updatedAt": "2026-12-14T11:21:08.067Z",
-  "seenAt": "2026-12-14T11:21:08.067Z",
+  "updatedAt": "2026-12-14T15:17:10.591Z",
+  "seenAt": "2026-12-14T15:17:10.591Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "11172996579639-Default Title",
+      "url": "https://bujairami.ae/products/endless-road-inspired-by-town-country-clive-christian-extrait",
+      "rawTitle": "Endless Road Inspired By Town & Country Clive Christian - Extrait",
+      "rawBrand": "Bujairami UAE",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1005/1957/5863/files/Black_03eabd9e-1fb2-4937-a625-eae71c5a6998.webp?v=1797248499",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "A refined and sophisticated fragrance that opens with a crisp blend of juniperberry, zesty lemon, sparkling bergamot, and aromatic clary sage. The heart unfolds with the calming elegance of white tea, creamy sandalwood, rich olibanum, and warm cardamom, creating a beautifully balanced aromatic character. Kashmir fusion, grey amber, patchouli, and cedarwood bring depth and warmth, leaving a smooth, woody, and distinctive finish. . Fragrance Notes . Top: Juniperberry, Lemon, Bergamot, Clary Sage . . Heart: White Tea, Sandalwood, Olibanum, Cardamom . . Base: Kashmir Fusion, Grey Amber, Patchouli, Cedarwood . . Profile: Fresh • Citrus • Aromatic • Spicy • Woody • Ambery • Sophisticated .",
+      "productType": "Perfume",
+      "nativePrice": {
+        "amount": 170,
+        "currency": "AED"
+      },
+      "retailerId": "bujairami",
+      "firstSeenAt": "2026-12-14T15:17:10.591Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "11172880122167-Default Title",
       "url": "https://bujairami.ae/products/soft-skin-inspired-by-peach-skin-phlur",
