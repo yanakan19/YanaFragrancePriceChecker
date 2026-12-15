@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-14T19:17:18.621Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-15T23:09:13.179Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -2031,10 +2031,14 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "bellavitauk|devilunisexbyob|unstated": ["","https://bellavitaluxury.uk/products/devil-unisex-perfume-100-ml-byob"],
   "bellavitauk|devilunisex|unstated": ["","https://bellavitaluxury.uk/products/devil-unisex-perfume-100-ml"],
   "bellavitauk|glamwoman": ["","https://bellavitaluxury.uk/products/glam-woman-perfume"],
+  "bellavitauk|glamwomanboxingday": ["","https://bellavitaluxury.uk/products/glam-woman-perfume-boxing-day"],
+  "bellavitauk|glamwomanboxingday|unstated": ["","https://bellavitaluxury.uk/products/glam-woman-perfume-boxing-day"],
   "bellavitauk|glamwoman|unstated": ["","https://bellavitaluxury.uk/products/glam-woman-perfume"],
   "bellavitauk|goatman": ["","https://bellavitaluxury.uk/products/g-o-a-t-man-perfume"],
   "bellavitauk|goatman34floz": ["","https://bellavitaluxury.uk/products/g-o-a-t-man-perfume-3-4-fl-oz"],
   "bellavitauk|goatman34floz|unstated": ["","https://bellavitaluxury.uk/products/g-o-a-t-man-perfume-3-4-fl-oz"],
+  "bellavitauk|goatmanboxingday": ["","https://bellavitaluxury.uk/products/g-o-a-t-man-perfume-20ml-boxing-day"],
+  "bellavitauk|goatmanboxingday|unstated": ["","https://bellavitaluxury.uk/products/g-o-a-t-man-perfume-20ml-boxing-day"],
   "bellavitauk|goatmant1": ["","https://bellavitaluxury.uk/products/g-o-a-t-man-perfume-20ml-t1"],
   "bellavitauk|goatmant1|unstated": ["","https://bellavitaluxury.uk/products/g-o-a-t-man-perfume-20ml-t1"],
   "bellavitauk|goatmant2": ["","https://bellavitaluxury.uk/products/g-o-a-t-man-perfume-20ml-t2"],
@@ -2053,6 +2057,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "bellavitauk|mensperfumegiftsetb160": ["","https://bellavitaluxury.uk/products/mens-perfume-gift-set-b160"],
   "bellavitauk|mensperfumegiftsetb160|unstated": ["","https://bellavitaluxury.uk/products/mens-perfume-gift-set-b160"],
   "bellavitauk|nightfeverunisex": ["","https://bellavitaluxury.uk/products/night-fever-unisex-perfume-100ml"],
+  "bellavitauk|nightfeverunisexboxingday": ["","https://bellavitaluxury.uk/products/night-fever-unisex-perfume-100ml-boxing-day"],
+  "bellavitauk|nightfeverunisexboxingday|unstated": ["","https://bellavitaluxury.uk/products/night-fever-unisex-perfume-100ml-boxing-day"],
   "bellavitauk|nightfeverunisex|unstated": ["","https://bellavitaluxury.uk/products/night-fever-unisex-perfume-100ml"],
   "bellavitauk|oceanman34flozdeal": ["","https://bellavitaluxury.uk/products/ocean-man-perfume-3-4-fl-oz-deal"],
   "bellavitauk|oceanman34flozdeal|unstated": ["","https://bellavitaluxury.uk/products/ocean-man-perfume-3-4-fl-oz-deal"],
@@ -2063,6 +2069,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "bellavitauk|rosewoman34flozbyob": ["","https://bellavitaluxury.uk/products/rose-woman-perfume-3-4-fl-oz-byob"],
   "bellavitauk|rosewoman34flozbyob|unstated": ["","https://bellavitaluxury.uk/products/rose-woman-perfume-3-4-fl-oz-byob"],
   "bellavitauk|rosewoman34floz|unstated": ["","https://bellavitaluxury.uk/products/rose-woman-perfume-3-4-fl-oz"],
+  "bellavitauk|rosewomanboxingday": ["","https://bellavitaluxury.uk/products/rose-woman-perfume-20ml-boxing-day"],
+  "bellavitauk|rosewomanboxingday|unstated": ["","https://bellavitaluxury.uk/products/rose-woman-perfume-20ml-boxing-day"],
   "bellavitauk|rosewoman|unstated": ["","https://bellavitaluxury.uk/products/rose-woman-perfume"],
   "bellavitauk|senoritawoman34floz": ["","https://bellavitaluxury.uk/products/senorita-woman-perfume-3-4-fl-oz"],
   "bellavitauk|senoritawoman34flozb2g1": ["","https://bellavitaluxury.uk/products/senorita-woman-perfume-3-4-fl-oz-b2g1"],
@@ -4050,6 +4058,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "fugazzi|workaholic": ["","https://fugazzifragrances.com/products/workaholic"],
   "fugazzi|workaholic|extrait": ["","https://fugazzifragrances.com/products/workaholic"],
   "giardiniditoscana|biancolatte|edp": ["","https://www.giardiniditoscana.com/products/bianco-latte-eau-de-parfum-100-ml"],
+  "giardiniditoscana|biancooro|edp": ["","https://www.giardiniditoscana.com/products/bianco-oro-eau-de-parfum-100-ml"],
   "giardiniditoscana|bluindaco|edp": ["","https://www.giardiniditoscana.com/products/blu-indaco-eau-de-parfum-100-ml"],
   "giardiniditoscana|blumare|edp": ["","https://www.giardiniditoscana.com/products/blu-mare-eau-de-parfum-100-ml"],
   "giardiniditoscana|borabora|edp": ["","https://www.giardiniditoscana.com/products/borabora-eau-de-parfum-100-ml"],
@@ -7536,6 +7545,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "rabanne|ladymillion|edt": ["Rabanne/Lady-Million-Eau-de-Toilette-14917","https://www.rabanne.com/uk/en_GB/fragrance/p/lady-million--000000000065051781"],
   "rabanne|milliongold": ["","https://www.rabanne.com/uk/en_GB/fragrance/p/million-gold--000000000065200312"],
   "rabanne|milliongoldforher": ["","https://www.rabanne.com/uk/en_GB/fragrance/p/million-gold-for-her--000000000065200303"],
+  "rabanne|milliongoldforhereaudeparfum90mlfragrancegiftset": ["","https://www.rabanne.com/be/nl/promotions/p/million-gold-for-her-giftset-90-ml--000000000065215399"],
+  "rabanne|milliongoldforhereaudeparfum90mlfragrancegiftset|edp": ["","https://www.rabanne.com/be/nl/promotions/p/million-gold-for-her-giftset-90-ml--000000000065215399"],
   "rabanne|milliongoldforherpurediamonds": ["","https://www.rabanne.com/uk/en_GB/fragrance/p/million-gold-for-her-pure-diamonds--000000000065242102"],
   "rabanne|milliongoldforherpurediamonds|edp": ["","https://www.rabanne.com/uk/en_GB/fragrance/p/million-gold-for-her-pure-diamonds--000000000065242102"],
   "rabanne|milliongoldforherpurejasmine": ["","https://www.rabanne.com/br/pt/fragrance/p/million-gold-for-her-pure-jasmine--000000000065224635"],
