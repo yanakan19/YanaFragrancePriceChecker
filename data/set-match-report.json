@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 417,
+ "folded": 420,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -1331,38 +1331,6 @@
    ]
   },
   {
-   "canonical": "set-ean-0730870260234",
-   "absorbed": [
-    "set-dolce-gabbana-dolce-rosa-excelsa-gift-set-75ml-edp-2-x-7-4ml"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0730870260234",
-     "brand": "Dolce & Gabbana",
-     "name": "Dolce Rosa Excelsa Gift Set 75ml EDP + 2 x 7.4ml",
-     "concentration": "Eau de Parfum",
-     "ean": "0730870260234",
-     "scent": "dolce excelsa rosa",
-     "signature": "1x75fragrance|2x7.4fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-dolce-gabbana-dolce-rosa-excelsa-gift-set-75ml-edp-2-x-7-4ml",
-     "brand": "Dolce & Gabbana",
-     "name": "Dolce Rosa Excelsa Gift Set 75ml EDP + 2 x 7.4ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "dolce excelsa rosa",
-     "signature": "1x75fragrance|2x7.4fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-0783320422447",
    "absorbed": [
     "set-bvlgari-miniatures-gift-set-5ml-rose-goldea-blossom-delight-edp-5ml-rose-goldea-blossom-delight-edt-5ml-omnia-crystalline-edt-5ml-omnia-amethyste-edt"
@@ -1703,38 +1671,6 @@
    ]
   },
   {
-   "canonical": "set-ean-0849017015566",
-   "absorbed": [
-    "set-ford-legacy-gift-set-20ml-cougar-edt-20ml-gran-torino-edt-20ml-falcon-edt-20ml-thunderbird-edt"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0849017015566",
-     "brand": "Mustang",
-     "name": "Ford Legacy Gift Set 20ml Cougar EDT + 20ml Gran Torino EDT + 20ml Falcon EDT + 20ml Thunderbird EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "0849017015566",
-     "scent": "cougar falcon ford gran legacy thunderbird torino",
-     "signature": "4x20fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-ford-legacy-gift-set-20ml-cougar-edt-20ml-gran-torino-edt-20ml-falcon-edt-20ml-thunderbird-edt",
-     "brand": "Mustang",
-     "name": "Ford Legacy Gift Set 20ml Cougar Edt + 20ml Gran Torino Edt + 20ml Falcon Edt + 20ml Thunderbird Edt",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "cougar falcon ford gran legacy thunderbird torino",
-     "signature": "4x20fragrance",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-0849017016037",
    "absorbed": [
     "set-mustang-gift-set-50ml-black-edt-50ml-white-edt"
@@ -1760,38 +1696,6 @@
      "ean": null,
      "scent": "black white",
      "signature": "2x50fragrance",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-0849017016242",
-   "absorbed": [
-    "set-dodge-legacy-fever-gift-set-20ml-demon-edt-20ml-charger-edt-20ml-super-bee-edt-20ml-hellcat-edt"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0849017016242",
-     "brand": "Dodge",
-     "name": "Legacy Fever Gift Set 20ml Demon EDT + 20ml Charger EDT + 20ml Super Bee EDT + 20ml Hellcat EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "0849017016242",
-     "scent": "bee charger demon fever hellcat legacy super",
-     "signature": "4x20fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-dodge-legacy-fever-gift-set-20ml-demon-edt-20ml-charger-edt-20ml-super-bee-edt-20ml-hellcat-edt",
-     "brand": "Dodge",
-     "name": "Legacy Fever Gift Set 20ml Demon Edt + 20ml Charger Edt + 20ml Super Bee Edt + 20ml Hellcat Edt",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "bee charger demon fever hellcat legacy super",
-     "signature": "4x20fragrance",
      "shops": [
       "beaute-boulevard"
      ]
@@ -4795,6 +4699,38 @@
    ]
   },
   {
+   "canonical": "set-ean-3430750166003",
+   "absorbed": [
+    "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3430750166003",
+     "brand": "Jeanne Arthes",
+     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
+     "concentration": "Eau de Toilette",
+     "ean": "3430750166003",
+     "scent": "man rocky",
+     "signature": "1x100fragrance|1x200deo",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray",
+     "brand": "Jeanne Arthes",
+     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "man rocky",
+     "signature": "1x100fragrance|1x200deo",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3430750368605",
    "absorbed": [
     "set-jeanne-arthes-amore-mio-gift-set-100ml-edp-200ml-body-lotion"
@@ -5670,6 +5606,38 @@
    ]
   },
   {
+   "canonical": "set-ean-3616304254437",
+   "absorbed": [
+    "set-burberry-burberry-her-gift-set-100ml-edp-10ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3616304254437",
+     "brand": "Burberry",
+     "name": "Burberry Her Gift Set 100ml EDP + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "3616304254437",
+     "scent": "burberry",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-burberry-burberry-her-gift-set-100ml-edp-10ml-edp",
+     "brand": "Burberry",
+     "name": "Burberry Her Gift Set 100ml EDP + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "burberry",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3616304957529",
    "absorbed": [
     "set-davidoff-cool-water-gift-set-125ml-edt-75ml-aftershave-balm-75ml-shower-gel"
@@ -6529,7 +6497,6 @@
      "signature": "1x100fragrance|1x20fragrance",
      "shops": [
       "paco-perfumerias-uk",
-      "perfume-click",
       "perfume-direct"
      ]
     },
@@ -6876,6 +6843,38 @@
      "concentration": "Eau de Toilette",
      "ean": null,
      "scent": "girafe la my oh sophie",
+     "signature": "1x50fragrance|1x?other",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3701392055476",
+   "absorbed": [
+    "set-sophie-la-giraffe-ma-petite-cologne-2-piece-gift-set-eau-de-toilette-50ml-toiletry-bag"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3701392055476",
+     "brand": "Sophie La Giraffe",
+     "name": "Ma Petite Cologne 2 Piece Gift Set: Eau de Toilette 50ml + Toiletry Bag",
+     "concentration": "Eau de Toilette",
+     "ean": "3701392055476",
+     "scent": "ma petite",
+     "signature": "1x50fragrance|1x?other",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-sophie-la-giraffe-ma-petite-cologne-2-piece-gift-set-eau-de-toilette-50ml-toiletry-bag",
+     "brand": "Sophie La Giraffe",
+     "name": "Ma Petite Cologne 2 Piece Gift Set: Eau de Toilette 50ml + Toiletry Bag",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "ma petite",
      "signature": "1x50fragrance|1x?other",
      "shops": [
       "p-eleven"
@@ -10400,6 +10399,39 @@
    ]
   },
   {
+   "canonical": "set-ean-8057971187416",
+   "absorbed": [
+    "set-dolce-gabbana-q-gift-set-50ml-edp-5ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8057971187416",
+     "brand": "Dolce & Gabbana",
+     "name": "Q Gift Set 50ml EDP + 5ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "8057971187416",
+     "scent": "q",
+     "signature": "1x50fragrance|1x5fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-dolce-gabbana-q-gift-set-50ml-edp-5ml-edp",
+     "brand": "Dolce & Gabbana",
+     "name": "Q Gift Set 50ml EDP + 5ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "q",
+     "signature": "1x50fragrance|1x5fragrance",
+     "shops": [
+      "beaute-boulevard",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-8057971187539",
    "absorbed": [
     "set-dolce-gabbana-the-only-one-gift-set-100ml-edp-5ml-edp"
@@ -10857,38 +10889,6 @@
    ]
   },
   {
-   "canonical": "set-ean-8411061101865",
-   "absorbed": [
-    "set-carolina-herrera-212-heroes-forever-young-gift-set-80ml-edp-100ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8411061101865",
-     "brand": "Carolina Herrera",
-     "name": "212 Heroes Forever Young Gift Set 80ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "8411061101865",
-     "scent": "212 forever heroes young",
-     "signature": "1x100body|1x80fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-carolina-herrera-212-heroes-forever-young-gift-set-80ml-edp-100ml-body-lotion",
-     "brand": "Carolina Herrera",
-     "name": "212 Heroes Forever Young Gift Set 80ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "212 forever heroes young",
-     "signature": "1x100body|1x80fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-8411061110041",
    "absorbed": [
     "set-carolina-herrera-212-vip-rose-gift-set-80ml-edp-100ml-body-lotion-10ml-edp"
@@ -10949,6 +10949,39 @@
      "shops": [
       "beaute-boulevard",
       "mybeauty-boutique",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-8411061111321",
+   "absorbed": [
+    "set-carolina-herrera-la-bomba-gift-set-80ml-edp-10ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8411061111321",
+     "brand": "Carolina Herrera",
+     "name": "La Bomba 80ml +10ml Eau de Parfum Gift Set",
+     "concentration": "Eau de Parfum",
+     "ean": "8411061111321",
+     "scent": "bomba la",
+     "signature": "1x10fragrance|1x80fragrance",
+     "shops": [
+      "fragrance-click",
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-carolina-herrera-la-bomba-gift-set-80ml-edp-10ml-edp",
+     "brand": "Carolina Herrera",
+     "name": "La Bomba Gift Set 80ml EDP + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "bomba la",
+     "signature": "1x10fragrance|1x80fragrance",
+     "shops": [
       "p-eleven"
      ]
     }
@@ -11384,6 +11417,38 @@
    ]
   },
   {
+   "canonical": "set-ean-8435415098823",
+   "absorbed": [
+    "set-jean-paul-gaultier-le-male-elixir-gift-set-75ml-edp-75ml-shower-gel"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8435415098823",
+     "brand": "Jean Paul Gaultier",
+     "name": "Le Male Elixir Gift Set 75ml EDP + 75ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": "8435415098823",
+     "scent": "elixir le male",
+     "signature": "1x75fragrance|1x75wash",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-jean-paul-gaultier-le-male-elixir-gift-set-75ml-edp-75ml-shower-gel",
+     "brand": "Jean Paul Gaultier",
+     "name": "Le Male Elixir Gift Set 75ml EDP + 75ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "elixir le male",
+     "signature": "1x75fragrance|1x75wash",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-8435415113076",
    "absorbed": [
     "set-jean-paul-gaultier-le-male-gift-set-125ml-edt-50ml-aftershave-balm-75g-deodorant-stick"
@@ -11512,6 +11577,38 @@
      "signature": "1x6fragrance|1x75body|1x80fragrance",
      "shops": [
       "beaute-boulevard",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-8435415116695",
+   "absorbed": [
+    "set-jean-paul-gaultier-scandal-gift-set-50ml-edp-75ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8435415116695",
+     "brand": "Jean Paul Gaultier",
+     "name": "Scandal Gift Set 50ml EDP + 75ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "8435415116695",
+     "scent": "scandal",
+     "signature": "1x50fragrance|1x75body",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-jean-paul-gaultier-scandal-gift-set-50ml-edp-75ml-body-lotion",
+     "brand": "Jean Paul Gaultier",
+     "name": "Scandal Gift Set 50ml EDP + 75ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "scandal",
+     "signature": "1x50fragrance|1x75body",
+     "shops": [
       "p-eleven"
      ]
     }
@@ -12607,7 +12704,7 @@
  "refused": [
   {
    "reasons": [
-    "price spread 1.90 is over 1.5"
+    "price spread 1.66 is over 1.5"
    ],
    "members": [
     {
@@ -12662,7 +12759,7 @@
   },
   {
    "reasons": [
-    "price spread 2.01 is over 1.5"
+    "price spread 2.04 is over 1.5"
    ],
    "members": [
     {
@@ -12693,7 +12790,7 @@
   },
   {
    "reasons": [
-    "price spread 1.91 is over 1.5"
+    "price spread 1.95 is over 1.5"
    ],
    "members": [
     {
@@ -13134,8 +13231,7 @@
   {
    "reasons": [
     "two different barcodes: 783320423413, 783320424243",
-    "a shop lists more than one: perfume-click",
-    "price spread 1.59 is over 1.5"
+    "a shop lists more than one: perfume-click"
    ],
    "members": [
     {
@@ -13253,7 +13349,38 @@
   },
   {
    "reasons": [
-    "price spread 1.63 is over 1.5"
+    "price spread 1.52 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-carolina-herrera-212-heroes-forever-young-gift-set-80ml-edp-100ml-body-lotion",
+     "brand": "Carolina Herrera",
+     "name": "212 Heroes Forever Young Gift Set 80ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "212 forever heroes young",
+     "signature": "1x100body|1x80fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-ean-8411061101865",
+     "brand": "Carolina Herrera",
+     "name": "212 Heroes Forever Young Gift Set 80ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "8411061101865",
+     "scent": "212 forever heroes young",
+     "signature": "1x100body|1x80fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.66 is over 1.5"
    ],
    "members": [
     {
@@ -13347,38 +13474,6 @@
      "scent": "girl good",
      "signature": "1x10fragrance|1x80fragrance",
      "shops": [
-      "perfume-click"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.53 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-carolina-herrera-la-bomba-gift-set-80ml-edp-10ml-edp",
-     "brand": "Carolina Herrera",
-     "name": "La Bomba Gift Set 80ml EDP + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "bomba la",
-     "signature": "1x10fragrance|1x80fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-ean-8411061111321",
-     "brand": "Carolina Herrera",
-     "name": "La Bomba 80ml +10ml Eau de Parfum Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": "8411061111321",
-     "scent": "bomba la",
-     "signature": "1x10fragrance|1x80fragrance",
-     "shops": [
-      "fragrance-click",
       "perfume-click"
      ]
     }
@@ -13793,7 +13888,38 @@
   },
   {
    "reasons": [
-    "price spread 1.54 is over 1.5"
+    "price spread 1.50 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-dodge-legacy-fever-gift-set-20ml-demon-edt-20ml-charger-edt-20ml-super-bee-edt-20ml-hellcat-edt",
+     "brand": "Dodge",
+     "name": "Legacy Fever Gift Set 20ml Demon Edt + 20ml Charger Edt + 20ml Super Bee Edt + 20ml Hellcat Edt",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "bee charger demon fever hellcat legacy super",
+     "signature": "4x20fragrance",
+     "shops": [
+      "beaute-boulevard"
+     ]
+    },
+    {
+     "id": "set-ean-0849017016242",
+     "brand": "Dodge",
+     "name": "Legacy Fever Gift Set 20ml Demon EDT + 20ml Charger EDT + 20ml Super Bee EDT + 20ml Hellcat EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "0849017016242",
+     "scent": "bee charger demon fever hellcat legacy super",
+     "signature": "4x20fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.57 is over 1.5"
    ],
    "members": [
     {
@@ -13826,8 +13952,7 @@
    "reasons": [
     "strengths differ: Eau de Parfum, Eau de Toilette",
     "two different barcodes: 3423222066185, 8057971185498",
-    "a shop lists more than one: beaute-boulevard",
-    "price spread 1.51 is over 1.5"
+    "a shop lists more than one: beaute-boulevard"
    ],
    "members": [
     {
@@ -13887,38 +14012,6 @@
      "ean": "8057971185498",
      "scent": "k",
      "signature": "1x100fragrance|1x50body|1x50wash",
-     "shops": [
-      "perfume-click"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.67 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-dolce-gabbana-q-gift-set-50ml-edp-5ml-edp",
-     "brand": "Dolce & Gabbana",
-     "name": "Q Gift Set 50ml EDP + 5ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "q",
-     "signature": "1x50fragrance|1x5fragrance",
-     "shops": [
-      "beaute-boulevard",
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-ean-8057971187416",
-     "brand": "Dolce & Gabbana",
-     "name": "Q Gift Set 50ml EDP + 5ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "8057971187416",
-     "scent": "q",
-     "signature": "1x50fragrance|1x5fragrance",
      "shops": [
       "perfume-click"
      ]
@@ -14002,7 +14095,7 @@
   },
   {
    "reasons": [
-    "price spread 1.87 is over 1.5"
+    "price spread 1.80 is over 1.5"
    ],
    "members": [
     {
@@ -14120,8 +14213,7 @@
   {
    "reasons": [
     "two different barcodes: 85715676726, 85715676733",
-    "a shop lists more than one: p-eleven, perfume-click",
-    "price spread 1.52 is over 1.5"
+    "a shop lists more than one: p-eleven, perfume-click"
    ],
    "members": [
     {
@@ -14234,7 +14326,7 @@
   },
   {
    "reasons": [
-    "price spread 2.10 is over 1.5"
+    "price spread 2.14 is over 1.5"
    ],
    "members": [
     {
@@ -14298,7 +14390,7 @@
   },
   {
    "reasons": [
-    "price spread 2.53 is over 1.5"
+    "price spread 2.57 is over 1.5"
    ],
    "members": [
     {
@@ -14372,7 +14464,7 @@
   },
   {
    "reasons": [
-    "price spread 2.12 is over 1.5"
+    "price spread 2.16 is over 1.5"
    ],
    "members": [
     {
@@ -14489,7 +14581,7 @@
   },
   {
    "reasons": [
-    "price spread 1.50 is over 1.5"
+    "price spread 1.53 is over 1.5"
    ],
    "members": [
     {
@@ -14563,7 +14655,7 @@
   },
   {
    "reasons": [
-    "price spread 1.54 is over 1.5"
+    "price spread 1.57 is over 1.5"
    ],
    "members": [
     {
@@ -14606,7 +14698,7 @@
   },
   {
    "reasons": [
-    "price spread 1.54 is over 1.5"
+    "price spread 1.57 is over 1.5"
    ],
    "members": [
     {
@@ -14637,7 +14729,38 @@
   },
   {
    "reasons": [
-    "price spread 1.54 is over 1.5"
+    "price spread 1.50 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0849017015566",
+     "brand": "Mustang",
+     "name": "Ford Legacy Gift Set 20ml Cougar EDT + 20ml Gran Torino EDT + 20ml Falcon EDT + 20ml Thunderbird EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "0849017015566",
+     "scent": "cougar falcon ford gran legacy thunderbird torino",
+     "signature": "4x20fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-ford-legacy-gift-set-20ml-cougar-edt-20ml-gran-torino-edt-20ml-falcon-edt-20ml-thunderbird-edt",
+     "brand": "Mustang",
+     "name": "Ford Legacy Gift Set 20ml Cougar Edt + 20ml Gran Torino Edt + 20ml Falcon Edt + 20ml Thunderbird Edt",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "cougar falcon ford gran legacy thunderbird torino",
+     "signature": "4x20fragrance",
+     "shops": [
+      "beaute-boulevard"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.57 is over 1.5"
    ],
    "members": [
     {
@@ -15019,7 +15142,7 @@
   },
   {
    "reasons": [
-    "price spread 1.78 is over 1.5"
+    "price spread 1.60 is over 1.5"
    ],
    "members": [
     {
@@ -15113,7 +15236,7 @@
   },
   {
    "reasons": [
-    "price spread 1.83 is over 1.5"
+    "price spread 1.55 is over 1.5"
    ],
    "members": [
     {
@@ -15189,7 +15312,7 @@
   },
   {
    "reasons": [
-    "price spread 2.27 is over 1.5"
+    "price spread 2.31 is over 1.5"
    ],
    "members": [
     {
@@ -15770,38 +15893,7 @@
   },
   {
    "reasons": [
-    "price spread 1.70 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3430750166003",
-     "brand": "Jeanne Arthes",
-     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
-     "concentration": "Eau de Toilette",
-     "ean": "3430750166003",
-     "scent": "man rocky",
-     "signature": "1x100fragrance|1x200deo",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-jeanne-arthes-rocky-man-gift-set-100ml-edt-200ml-deodorant-spray",
-     "brand": "Jeanne Arthes",
-     "name": "Rocky Man Gift Set 100ml EDT + 200ml Deodorant Spray",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "man rocky",
-     "signature": "1x100fragrance|1x200deo",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.64 is over 1.5"
+    "price spread 1.66 is over 1.5"
    ],
    "members": [
     {
@@ -16703,37 +16795,6 @@
    ],
    "members": [
     {
-     "id": "set-ean-3701392055476",
-     "brand": "Sophie La Giraffe",
-     "name": "Ma Petite Cologne 2 Piece Gift Set: Eau de Toilette 50ml + Toiletry Bag",
-     "concentration": "Eau de Toilette",
-     "ean": "3701392055476",
-     "scent": "ma petite",
-     "signature": "1x50fragrance|1x?other",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-sophie-la-giraffe-ma-petite-cologne-2-piece-gift-set-eau-de-toilette-50ml-toiletry-bag",
-     "brand": "Sophie La Giraffe",
-     "name": "Ma Petite Cologne 2 Piece Gift Set: Eau de Toilette 50ml + Toiletry Bag",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "ma petite",
-     "signature": "1x50fragrance|1x?other",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.72 is over 1.5"
-   ],
-   "members": [
-    {
      "id": "set-ean-3760269842038",
      "brand": "Lolita Lempicka",
      "name": "Mon Premier Gift Set 50ml EDP + 75ml Body Lotion",
@@ -16761,7 +16822,7 @@
   },
   {
    "reasons": [
-    "price spread 1.97 is over 1.5"
+    "price spread 2.01 is over 1.5"
    ],
    "members": [
     {
@@ -16792,7 +16853,7 @@
   },
   {
    "reasons": [
-    "price spread 4.27 is over 1.5"
+    "price spread 4.35 is over 1.5"
    ],
    "members": [
     {
@@ -16912,7 +16973,7 @@
   },
   {
    "reasons": [
-    "price spread 1.61 is over 1.5"
+    "price spread 1.64 is over 1.5"
    ],
    "members": [
     {
@@ -17404,7 +17465,7 @@
   {
    "reasons": [
     "two different barcodes: 8435415081269, 8435415092630",
-    "price spread 1.52 is over 1.5"
+    "price spread 1.55 is over 1.5"
    ],
    "members": [
     {
