@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-14T19:15:08.886Z",
-  "seenAt": "2026-12-14T19:15:08.886Z",
+  "updatedAt": "2026-12-14T23:10:17.627Z",
+  "seenAt": "2026-12-14T23:10:17.627Z",
   "source": "live",
   "listings": [
     {
@@ -2774,7 +2774,7 @@
       "priceGbp": 370,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "The Forbidden Plum Oud Extrait de Parfum 100ml from Fragrance Du Bois combines rich fruity character with the luxurious depth of oud. Featuring an expressive plum-inspired composition and sophisticated woody warmth, this captivating fragrance offers an opulent scent experience. Perfect for those who appreciate distinctive and memorable perfumes..",
       "productType": "Unisex Fragrance",
@@ -15723,7 +15723,7 @@
       "priceGbp": 320,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "0",
       "productType": "Men's Fragrances",
@@ -28902,7 +28902,7 @@
       "priceGbp": 100,
       "wasPriceGbp": 125,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Molecule 02 consists of the molecule Ambroxan pure and singular. Ambroxan has a subtle sensual quality with a radiant, long-lasting dry down. It is a crystal with a chemical structure identical to the ambrox derived from ambergris..",
       "productType": "Men's Fragrances",

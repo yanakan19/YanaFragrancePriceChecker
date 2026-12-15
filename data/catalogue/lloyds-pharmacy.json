@@ -1,7 +1,7 @@
 {
   "retailerId": "lloyds-pharmacy",
-  "updatedAt": "2026-12-14T19:15:08.886Z",
-  "seenAt": "2026-12-14T19:15:08.886Z",
+  "updatedAt": "2026-12-14T23:10:17.627Z",
+  "seenAt": "2026-12-14T23:10:17.627Z",
   "source": "live",
   "listings": [
     {
@@ -4844,7 +4844,7 @@
       "priceGbp": 8.05,
       "wasPriceGbp": 14.64,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Product features. ##features##. Exquisite men's EDT by David Beckham. 75ml of rich, aromatic scent. Packaging is sleek and sophisticated. ##end-features##. Product description. Envelop yourself in a world of elegance and sophistication with Beckham Intimately Beckham EDT Spray 75ml. Infused with a strong, masculine aroma, this spray is perfect for all occasions. . Whether you're headed to a business meeting or a night out with friends, Beckham Intimately is sure to make an impact. Its alluring scent exudes confidence and charisma. . The 75ml size makes it convenient for travel or keeping in your gym bag for a fresh spray any time of the day. . Features of Beckham Intimately Beckham EDT Spray 75ml. Oriental fragrance with a modern flair. Long-lasting scent suitable for all-day wear. Presented in a contemporary, sleek bottle. Perfect gift for a man who appreciates style and sophistication . ##accordion-start##. Specifications. Size: 75ml. ##accordion-item-end##. Suitable for. Mature adults. ##accordion-item-end##. Warnings and cautions. For external use only. Avoid contact with eyes. Do not apply to broken or inflamed skin. Store in a cool, dry place, away from direct sunlight. ##accordion-item-end##. How to use. Spray onto pulse points such as wrists and neck. Do not rub the skin after application. ##accordion-item-end##. Ingredients. Please see the packaging for a full list of ingredients. ##accordion-item-end##. ##delivery-accordion##. ##accordion-end##.",
       "productType": "Fragrance",

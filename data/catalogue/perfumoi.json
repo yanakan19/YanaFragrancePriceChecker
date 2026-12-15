@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-14T19:15:08.886Z",
-  "seenAt": "2026-12-14T19:15:08.886Z",
+  "updatedAt": "2026-12-14T23:10:17.627Z",
+  "seenAt": "2026-12-14T23:10:17.627Z",
   "source": "live",
   "listings": [
     {
@@ -451,7 +451,7 @@
       "priceGbp": 33.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Calvin Klein Women Eau de Parfum is a modern woody floral fragrance created for customers who enjoy a fresh, feminine scent with a natural elegance. It opens with bright citrus and eucalyptus, developing into a floral heart of magnolia and jasmine. Cedarwood, musk, and ambrox add warmth and depth, creating a balanced fragrance suitable for everyday wear, work, and relaxed occasions. . Why customers choose it . - Well-suited for spring and autumn . - A great option for daily wear or gifting . - Designed for customers who prefer fresh, woody floral scents .",
       "productType": "Eau de Parfum",
