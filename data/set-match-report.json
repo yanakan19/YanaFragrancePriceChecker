@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 418,
+ "folded": 417,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -4314,39 +4314,6 @@
      "shops": [
       "beaute-boulevard",
       "mybeauty-boutique",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3386460167420",
-   "absorbed": [
-    "set-jimmy-choo-man-gift-set-100ml-edt-100ml-shower-gel-7-5ml-edt"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3386460167420",
-     "brand": "Jimmy Choo",
-     "name": "Man Gift Set 100ml EDT + 100ml Shower Gel + 7.5ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": "3386460167420",
-     "scent": "man",
-     "signature": "1x100fragrance|1x100wash|1x7.5fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-jimmy-choo-man-gift-set-100ml-edt-100ml-shower-gel-7-5ml-edt",
-     "brand": "Jimmy Choo",
-     "name": "Man Gift Set 100ml EDT - 100ml Shower Gel - 7.5ml EDT",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "man",
-     "signature": "1x100fragrance|1x100wash|1x7.5fragrance",
-     "shops": [
-      "beaute-boulevard",
       "p-eleven"
      ]
     }
@@ -13694,7 +13661,8 @@
   },
   {
    "reasons": [
-    "strengths differ: Eau de Parfum, Extrait de Parfum"
+    "strengths differ: Eau de Parfum, Extrait de Parfum",
+    "a shop lists more than one: niche-beauty-uk"
    ],
    "members": [
     {
@@ -13702,6 +13670,18 @@
      "brand": "Matière Première",
      "name": "DISCOVERY SET EDP 3X6ML Fragrance Discovery Set 18 ml",
      "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "discovery",
+     "signature": "3x6fragrance",
+     "shops": [
+      "niche-beauty-uk"
+     ]
+    },
+    {
+     "id": "set-discovery-set-extrait-3x6ml-fragrance-discovery-set-18-ml",
+     "brand": "Matière Première",
+     "name": "DISCOVERY SET EXTRAIT 3X6ML Fragrance Discovery Set 18 ml",
+     "concentration": "Extrait de Parfum",
      "ean": null,
      "scent": "discovery",
      "signature": "3x6fragrance",
@@ -17002,6 +16982,38 @@
      "shops": [
       "beaute-boulevard",
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
      ]
     }
    ]
