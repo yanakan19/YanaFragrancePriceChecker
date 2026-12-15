@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-14T23:10:17.627Z",
-  "seenAt": "2026-12-14T23:10:17.627Z",
+  "updatedAt": "2026-12-15T03:19:20.160Z",
+  "seenAt": "2026-12-15T03:19:20.160Z",
   "source": "live",
   "listings": [
     {
@@ -94,29 +94,6 @@
       "delistedAt": null,
       "relistedAt": "2026-11-26T16:46:50.958Z",
       "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
-      "retailerSku": "15492926406979-Default Title",
-      "url": "https://saadfragrance.com/products/fragrance-collection-for-him-beat-of-4-x-15ml",
-      "rawTitle": "Fragrance Collection for Him - Beat Of (4 x 15ml)",
-      "rawBrand": "Ahmed Al Maghribi",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0820/7997/3699/files/IMG_6861.jpg?v=1795098375",
-      "priceGbp": 24.99,
-      "wasPriceGbp": 29.99,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "shopify-products-json",
-      "description": null,
-      "productType": null,
-      "nativePrice": null,
-      "retailerId": "saad-fragrance",
-      "firstSeenAt": "2026-11-19T16:21:41.435Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": true,
       "variantId": null
     },
     {
@@ -3636,6 +3613,30 @@
       "delistedAt": null,
       "relistedAt": null,
       "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
+      "retailerSku": "15492926406979-Default Title",
+      "url": "https://saadfragrance.com/products/fragrance-collection-for-him-beat-of-4-x-15ml",
+      "rawTitle": "Fragrance Collection for Him - Beat Of (4 x 15ml)",
+      "rawBrand": "Ahmed Al Maghribi",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0820/7997/3699/files/IMG_6861.jpg?v=1795098375",
+      "priceGbp": 24.99,
+      "wasPriceGbp": 29.99,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "shopify-products-json",
+      "description": null,
+      "productType": null,
+      "nativePrice": null,
+      "retailerId": "saad-fragrance",
+      "firstSeenAt": "2026-11-19T16:21:41.435Z",
+      "lastSeenAt": "2026-12-14T23:10:17.627Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-15T03:19:20.160Z",
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
       "variantId": null
     },
     {

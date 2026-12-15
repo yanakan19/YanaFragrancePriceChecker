@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-14T23:10:00.796Z",
-  "seenAt": "2026-12-14T23:10:00.796Z",
+  "updatedAt": "2026-12-15T03:18:43.122Z",
+  "seenAt": "2026-12-15T03:18:43.122Z",
   "source": "live",
   "listings": [
     {
@@ -38769,7 +38769,7 @@
       "priceGbp": 43.64,
       "wasPriceGbp": 81,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Bvlgari MAN Wood Neroli Eau de Parfum Spray 60ml. Discover the elegance of Bvlgari MAN Wood Neroli Eau de Parfum Spray 60ml , a sophisticated fragrance that captures the essence of modern masculinity. This exquisite parfum features a captivating blend of fresh neroli and warm woody notes, creating a unique olfactory experience that lasts throughout the day.. Opening with vibrant neroli and sparkling citrus, Bvlgari MAN Wood Neroli Eau de Parfum Spray 60ml transitions into a heart of refined jasmine and spicy hints, balanced perfectly with the earthy base of cedarwood and amber. This harmonious composition makes it suitable for both day and night wear.. Whether you're dressing up for a special occasion or seeking a daily signature scent, Bvlgari MAN Wood Neroli Eau de Parfum Spray 60ml envelops you in an aura of sophistication and allure. Elevate your fragrance collection with this remarkable scent that embodies luxury and style..",
       "productType": "Eau de Parfum",
@@ -51028,7 +51028,7 @@
       "priceGbp": 28.76,
       "wasPriceGbp": 53,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Experience a timeless masculine fragrance with Paco Rabanne Pour Homme Aftershave 100ml . First introduced in 1973, this classic aftershave lotion combines aromatic herbs, floral notes and warm woody accords. Designed to refresh the skin after shaving, it leaves behind the distinctive scent of Paco Rabanne Pour Homme, making it a sophisticated addition to your daily grooming routine.. Paco Rabanne Pour Homme Aftershave 100ml. This traditional men's aftershave delivers a refreshing finishing touch after shaving. Its aromatic fougère fragrance balances herbal freshness with subtle sweetness and earthy depth, creating a classic scent that remains recognisable decades after its original launch.. Fragrance Notes: . Top Notes: Rosemary, clary sage and Brazilian rosewood create a fresh, aromatic opening.. Heart Notes: Lavender, geranium and tonka bean introduce floral character and gentle warmth.. Base Notes: Oakmoss, musk, amber and honey provide an earthy, subtly sweet finish.. Why Choose Paco Rabanne Pour Homme?. Classic Masculine Scent: A distinctive aromatic, woody fragrance with spicy nuances.. Post-Shave Freshness: Refreshes and lightly fragrances the skin after shaving.. Iconic Fragrance: Part of the original Paco Rabanne Pour Homme collection launched in 1973.. 100ml Bottle: A generous size for everyday grooming or gifting.. How to Use. After shaving, rinse and gently dry your face. Apply a small amount of aftershave to your palms and gently pat onto the shaved areas, avoiding the eyes and broken or irritated skin.. Product Details: Paco Rabanne Pour Homme Aftershave Lotion, 100ml. Men's aftershave, not Eau de Toilette..",
       "productType": "Aftershave",
@@ -79870,7 +79870,7 @@
       "priceGbp": 16.19,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Lattafa Raed Gold Eau de Parfum 100ml.",
       "productType": "Eau de Parfum",

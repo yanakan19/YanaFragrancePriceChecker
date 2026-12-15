@@ -1,7 +1,7 @@
 {
   "retailerId": "justmylook",
-  "updatedAt": "2026-12-14T23:10:17.627Z",
-  "seenAt": "2026-12-14T23:10:17.627Z",
+  "updatedAt": "2026-12-15T03:19:20.160Z",
+  "seenAt": "2026-12-15T03:19:20.160Z",
   "source": "live",
   "listings": [
     {
@@ -42049,7 +42049,7 @@
       "priceGbp": 80.95,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -42753,7 +42753,7 @@
       "priceGbp": 47.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
