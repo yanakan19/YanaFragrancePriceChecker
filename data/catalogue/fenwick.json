@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-15T07:11:00.176Z",
-  "seenAt": "2026-12-15T07:11:00.176Z",
+  "updatedAt": "2026-12-15T11:16:16.686Z",
+  "seenAt": "2026-12-15T11:16:16.686Z",
   "source": "live",
   "listings": [
     {
@@ -4752,7 +4752,7 @@
       "priceGbp": 72,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Rich spices and rare blossoms take on an absolute magnetism with hints of fruit and the sensual of Vanilla..",
       "productType": "Women's Fragrances",
@@ -12365,7 +12365,7 @@
       "priceGbp": 80,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The Cypress & Grapevine Cologne Intense 30ml by Jo Malone London combines woody cypress notes with rich grapevine accords for a warm and sophisticated fragrance. Designed with a refined scent profile and long-lasting intensity, this cologne delivers modern elegance for day-to-evening wear. A timeless fragrance addition for curated perfume collections..",
       "productType": "Men's Fragrances",
