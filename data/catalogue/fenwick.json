@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-15T15:14:34.470Z",
-  "seenAt": "2026-12-15T15:14:34.470Z",
+  "updatedAt": "2026-12-15T19:15:46.163Z",
+  "seenAt": "2026-12-15T19:15:46.163Z",
   "source": "live",
   "listings": [
     {
@@ -3395,7 +3395,7 @@
       "priceGbp": 39.65,
       "wasPriceGbp": 78,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "A vibrant floral fragrance, Very Irresistible Eau de Toilette brings together the delicate character of rose with bright, aromatic notes for a fresh, captivating scent. Presented in a 50ml bottle, it makes a distinctive addition to your fragrance collection..",
       "productType": "Women's Fragrances",
@@ -28465,7 +28465,7 @@
       "priceGbp": 149.6,
       "wasPriceGbp": 176,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "In 2010, Le Labo was commissioned by AnOther Magazine to work on an exclusive scent. This project was born thanks to Sarah of colette who initiated the creative collaboration between Le Labo and Jefferson Hack, editor-in-chief of AnOther Magazine. The result of this collaboration is ANOTHER 13, a hypnotizing and unique scent..",
       "productType": "Women's Fragrances",

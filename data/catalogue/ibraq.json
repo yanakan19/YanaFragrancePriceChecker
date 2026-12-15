@@ -1,7 +1,7 @@
 {
   "retailerId": "ibraq",
-  "updatedAt": "2026-12-15T15:14:34.470Z",
-  "seenAt": "2026-12-15T15:14:34.470Z",
+  "updatedAt": "2026-12-15T19:15:46.163Z",
+  "seenAt": "2026-12-15T19:15:46.163Z",
   "source": "live",
   "listings": [
     {
@@ -497,7 +497,7 @@
       "priceGbp": 69.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "The luxurious shades of gray come together in a blend of elegance and tranquility. . The collection includes White Regent with its refined purity, Emerald with its captivating warmth, and Gray with its enchanting mystery. A complete experience that embodies serenity of the senses and offers a presence of refined grace that never fades with time.. Grey Box 2 (75 mL):. · White Regent. · Emerald Soul. · Nude Coral.",
       "productType": "Arabic Perfumes",
@@ -888,7 +888,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": 49.99,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Take your dose of happiness, vitality and luxury with a distinctive blend that combines the boldness of tobacco and the calmness of flowers, oscillating with notes of rose and incense, which are then combined with saffron and cloves to create an alluring blend. The leather scent appears mysteriously immersed in a sweet mixture of amber and caramel, balanced by the strength of vanilla mixed with the softness of musk and luxurious tobacco to give an aromatic scent that lasts for a long time.. Notes: . Top Notes: Rose, Incense, Saffron, Clove. Heart Notes: Sandalwood, Caramel, Amber, Leather. Base Notes: Musk, Tonka, Vanilla, Oakmoss, Tobacco. . .",
       "productType": "Arabic Perfumes",
@@ -1233,7 +1233,7 @@
       "priceGbp": 49.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Al Wafia Blue Oud Eau De Parfum - 100ml - Unisex . Silence descended before the tones began to dance, the notes of the oud began with boldness and stability, and the lily entered with delicate blue notes with a fragrant aroma and a breath-taking freshness. The place calms down and the mystery dissolves with a charming piece of patchouli and the scent of luxurious leather permeates and suddenly the notes meet on one tone mixed with amber and tobacco to reveal a wonderful fragrance with a perfect blend. Notes . Top notes: Blue Lilies, Oud. Heart notes: Patchouli, Leather. Base notes: Tobacco and Amber. . .",
       "productType": "Arabic Perfumes",

@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-15T15:22:11.764Z",
-  "seenAt": "2026-12-15T15:22:11.764Z",
+  "updatedAt": "2026-12-15T19:18:43.551Z",
+  "seenAt": "2026-12-15T19:18:43.551Z",
   "source": "live",
   "listings": [
     {
@@ -474,7 +474,7 @@
       "priceGbp": 40,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "A festive gift set featuring our bestselling Christmas Trees fragrance, featuring 1 x 70g Christmas Trees Candle and 1 x 15ml Christmas Trees Lifestyle Fragrance, capturing the warm, woody scent of a magical Christmas tree.",
       "productType": null,
