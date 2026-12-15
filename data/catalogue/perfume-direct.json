@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-15T03:19:20.160Z",
-  "seenAt": "2026-12-15T03:19:20.160Z",
+  "updatedAt": "2026-12-15T07:11:00.176Z",
+  "seenAt": "2026-12-15T07:11:00.176Z",
   "source": "live",
   "listings": [
     {
@@ -21292,7 +21292,7 @@
       "priceGbp": 38.99,
       "wasPriceGbp": 67,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: . Diesel Only The Brave Eau de Parfum is a bold and powerful fragrance created for confident, determined men. This intense scent blends fresh citrus notes with warm amber, spicy accords, and rich woods, creating a masculine fragrance that is both energetic and long-lasting. Perfect for day or night, it leaves a strong, memorable impression and embodies courage, strength, and modern masculine style. . . Fragrance Type: . Aromatic, Lavender . . Fragrance Notes: . Top Notes: Coriander, Mandarin, Lemon . Middle Notes: Lavender, Clary Sage . Base Notes: Sage, Gourmand Accord . . Launched: . 2025 .",
       "productType": "Men's Aftershave",
@@ -28211,7 +28211,7 @@
       "priceGbp": 27.99,
       "wasPriceGbp": 75,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Step into a world of enchantment with Roberto Cavalli Give Me Magic For Her Eau de Parfum, a captivating fragrance for women who embrace charm and confidence. This mesmerising scent blends sparkling fruits, delicate florals, and warm, sensual notes for a long-lasting, magical aroma. Perfect for day or evening wear, it’s designed for women who want their fragrance to leave an unforgettable, enchanting impression.. Fragrance Type: Warm Spicy, Citrus. Fragrance Notes: Top notes: Orange, Jasmine, Nutmeg Middle notes: Saffron, Incense, Oud Base notes: Patchouli, Oakmoss, Vetiver. Launched: 2025.",
       "productType": "Women's Perfume",

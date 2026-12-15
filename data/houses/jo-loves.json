@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-15T03:25:11.729Z",
-  "seenAt": "2026-12-15T03:25:11.729Z",
+  "updatedAt": "2026-12-15T07:17:06.285Z",
+  "seenAt": "2026-12-15T07:17:06.285Z",
   "source": "live",
   "listings": [
     {
@@ -658,7 +658,7 @@
       "priceGbp": 135,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Warm, atmospheric and effortlessly elegant, Nutmeg & Incense captures the comforting glow of spice wrapped in soft, drifting smoke. A fragrance for slow evenings, soft light and moments of stillness.",
       "productType": null,

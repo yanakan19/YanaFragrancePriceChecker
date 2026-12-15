@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-15T03:25:10.386Z",
-  "seenAt": "2026-12-15T03:25:10.386Z",
+  "updatedAt": "2026-12-15T07:17:05.312Z",
+  "seenAt": "2026-12-15T07:17:05.312Z",
   "source": "live",
   "listings": [
     {
@@ -888,7 +888,7 @@
       "priceGbp": 12.5,
       "wasPriceGbp": 15,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Treat yourself from top to toe with a bundle of hair-loving essentials and feel-good body care favourites. Limited stock available..",
       "productType": "Bath and Body gifts",

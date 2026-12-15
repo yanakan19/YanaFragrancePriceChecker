@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-15T03:25:06.294Z",
-  "seenAt": "2026-12-15T03:25:06.294Z",
+  "updatedAt": "2026-12-15T07:16:59.927Z",
+  "seenAt": "2026-12-15T07:16:59.927Z",
   "source": "live",
   "listings": [
     {
@@ -662,7 +662,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "A luscious blend of ripe fruits and delicate florals, Crème delivers a velvety and addictive gourmand signature..",
       "productType": null,
