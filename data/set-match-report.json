@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 415,
+ "folded": 416,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -3102,6 +3102,38 @@
    ]
   },
   {
+   "canonical": "set-ean-3349668611942",
+   "absorbed": [
+    "set-paco-rabanne-phantom-gift-set-150ml-edt-10ml-edt"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668611942",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Phantom Gift Set 150ml EDT + 10ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": "3349668611942",
+     "scent": "paco phantom rabanne",
+     "signature": "1x10fragrance|1x150fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-phantom-gift-set-150ml-edt-10ml-edt",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Phantom Gift Set 150ml EDT + 10ml EDT",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "paco phantom rabanne",
+     "signature": "1x10fragrance|1x150fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3349668613380",
    "absorbed": [
     "set-paco-rabanne-phantom-gift-set-100ml-edt-10ml-edt",
@@ -4601,54 +4633,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3423222119645",
-   "absorbed": [
-    "set-issey-miyake-l-eau-d-issey-gift-set-50ml-edt-50ml-body-lotion-50ml-shower-cream",
-    "set-issey-miyake-l-eau-d-issey-gift-set-edt-50ml-body-lotion-50ml-shower-cream-50ml"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3423222119645",
-     "brand": "Issey Miyake",
-     "name": "L'Eau D'Issey Eau de Toilette 50ml Spray Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": "3423222119645",
-     "scent": "d eau issey l",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "paco-perfumerias-uk",
-      "perfume-click",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-issey-miyake-l-eau-d-issey-gift-set-50ml-edt-50ml-body-lotion-50ml-shower-cream",
-     "brand": "Issey Miyake",
-     "name": "L'eau d'Issey Gift Set 50ml EDT + 50ml Body Lotion + 50ml Shower Cream",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "d eau issey l",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "beaute-boulevard",
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-issey-miyake-l-eau-d-issey-gift-set-edt-50ml-body-lotion-50ml-shower-cream-50ml",
-     "brand": "Issey Miyake",
-     "name": "L'Eau d'Issey Gift Set EDT 50ml + Body Lotion 50ml + Shower Cream 50ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "d eau issey l",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "the-beauty-store-uk"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3423222121860",
    "absorbed": [
     "set-narciso-rodriguez-all-of-me-gift-set-50ml-edp-50ml-body-lotion"
@@ -4903,6 +4887,39 @@
      "ean": null,
      "scent": "club private",
      "signature": "1x100fragrance|1x150wash",
+     "shops": [
+      "mybeauty-boutique",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3430750901215",
+   "absorbed": [
+    "set-jeanne-arthes-cassandra-roses-blanches-gift-set-100ml-edp-100ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3430750901215",
+     "brand": "Jeanne Arthes",
+     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "3430750901215",
+     "scent": "blanches cassandra roses",
+     "signature": "1x100body|1x100fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-jeanne-arthes-cassandra-roses-blanches-gift-set-100ml-edp-100ml-body-lotion",
+     "brand": "Jeanne Arthes",
+     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "blanches cassandra roses",
+     "signature": "1x100body|1x100fragrance",
      "shops": [
       "mybeauty-boutique",
       "p-eleven"
@@ -8054,7 +8071,8 @@
      "scent": "cr7 game on",
      "signature": "1x150wash|1x50fragrance",
      "shops": [
-      "beautybase"
+      "beautybase",
+      "perfume-click"
      ]
     },
     {
@@ -11862,6 +11880,39 @@
      "signature": "2x50fragrance",
      "shops": [
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-issey-miyake-l-eau-d-issey-gift-set-50ml-edt-50ml-body-lotion-50ml-shower-cream",
+   "absorbed": [
+    "set-issey-miyake-l-eau-d-issey-gift-set-edt-50ml-body-lotion-50ml-shower-cream-50ml"
+   ],
+   "members": [
+    {
+     "id": "set-issey-miyake-l-eau-d-issey-gift-set-50ml-edt-50ml-body-lotion-50ml-shower-cream",
+     "brand": "Issey Miyake",
+     "name": "L'eau d'Issey Gift Set 50ml EDT + 50ml Body Lotion + 50ml Shower Cream",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "d eau issey l",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "beaute-boulevard",
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-issey-miyake-l-eau-d-issey-gift-set-edt-50ml-body-lotion-50ml-shower-cream-50ml",
+     "brand": "Issey Miyake",
+     "name": "L'Eau d'Issey Gift Set EDT 50ml + Body Lotion 50ml + Shower Cream 50ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "d eau issey l",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "the-beauty-store-uk"
      ]
     }
    ]
@@ -15773,38 +15824,6 @@
      "ean": null,
      "scent": "club night",
      "signature": "1x100fragrance|1x150wash",
-     "shops": [
-      "mybeauty-boutique",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.51 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3430750901215",
-     "brand": "Jeanne Arthes",
-     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "3430750901215",
-     "scent": "blanches cassandra roses",
-     "signature": "1x100body|1x100fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-jeanne-arthes-cassandra-roses-blanches-gift-set-100ml-edp-100ml-body-lotion",
-     "brand": "Jeanne Arthes",
-     "name": "Cassandra Roses Blanches Gift Set 100ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "blanches cassandra roses",
-     "signature": "1x100body|1x100fragrance",
      "shops": [
       "mybeauty-boutique",
       "p-eleven"
