@@ -2,10 +2,10 @@
  "region": "IN",
  "currency": "INR",
  "referencePriceName": "MRP",
- "builtAt": "2026-12-14T09:56:26.373Z",
+ "builtAt": "2026-12-15T15:57:18.185Z",
  "rule": "The UK's deal rules (src/services/dealCandidates.ts) on each shop's own stated reference price (compare at, list price or MRP, as published, never converted), kept only where the other shops corroborate it (src/catalogue/wasPriceCredibility.ts), and not against the shop's own recorded prices (src/catalogue/regionDeals.ts).",
- "listingsWithReference": 14834,
- "offersWithCorroboratedReference": 3053,
+ "listingsWithReference": 14843,
+ "offersWithCorroboratedReference": 3058,
  "deals": [
   {
    "fragranceId": "aar-fragrances-ibraheem-al-qurashi-blue-oud",
@@ -188,6 +188,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "aar-fragrances-rasasi-hawas-la-mer",
+   "price": 3150,
+   "delivered": true,
+   "wasPrice": 6500,
+   "percentOff": 51,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fridaycharm-lalique-white-in-black-edp-for-men-125ml",
    "price": 4850,
    "delivered": true,
@@ -292,16 +302,6 @@
    "price": 2750,
    "delivered": false,
    "wasPrice": 5500,
-   "percentOff": 50,
-   "retailerId": "perfume-network",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-rasasi-hawas-fire",
-   "price": 3500,
-   "delivered": false,
-   "wasPrice": 7000,
    "percentOff": 50,
    "retailerId": "perfume-network",
    "kind": "retailer",
@@ -484,16 +484,6 @@
    "wasPrice": 6000,
    "percentOff": 48,
    "retailerId": "scentopia",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-rasasi-hawas-la-mer",
-   "price": 3350,
-   "delivered": true,
-   "wasPrice": 6500,
-   "percentOff": 48,
-   "retailerId": "fridaycharm",
    "kind": "retailer",
    "houseName": null
   },
@@ -728,16 +718,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "aar-fragrances-rasasi-al-wisam-day",
-   "price": 2950,
-   "delivered": false,
-   "wasPrice": 5500,
-   "percentOff": 46,
-   "retailerId": "perfume-network",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "aar-fragrances-rasasi-hawas-black",
    "price": 3750,
    "delivered": true,
@@ -804,6 +784,16 @@
    "wasPrice": 7950,
    "percentOff": 46,
    "retailerId": "scentira",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-afnan-rare-carbon",
+   "price": 3298.9,
+   "delivered": true,
+   "wasPrice": 6050,
+   "percentOff": 45,
+   "retailerId": "perfume-palace",
    "kind": "retailer",
    "houseName": null
   },
@@ -888,6 +878,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "aar-fragrances-armaf-scentasy-noir-de-peche",
+   "price": 2359.5,
+   "delivered": true,
+   "wasPrice": 4290,
+   "percentOff": 45,
+   "retailerId": "perfume-palace",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "aar-fragrances-jaguar-classic-gold",
    "price": 2480.5,
    "delivered": true,
@@ -944,16 +944,6 @@
    "wasPrice": 4500,
    "percentOff": 45,
    "retailerId": "perfume-network",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-lattafa-haya-4",
-   "price": 2693.9,
-   "delivered": true,
-   "wasPrice": 4950,
-   "percentOff": 45,
-   "retailerId": "perfume-palace",
    "kind": "retailer",
    "houseName": null
   },
@@ -1088,6 +1078,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-7640163970029",
+   "price": 4999,
+   "delivered": true,
+   "wasPrice": 9100,
+   "percentOff": 45,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fridaycharm-amouroud-midnight-rose-edp-100ml",
    "price": 10800,
    "delivered": true,
@@ -1144,6 +1144,16 @@
    "wasPrice": 9000,
    "percentOff": 44,
    "retailerId": "scentopia",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-armaf-club-de-nuit-intense-man-limited-edition",
+   "price": 8248.9,
+   "delivered": true,
+   "wasPrice": 14850,
+   "percentOff": 44,
+   "retailerId": "perfume-palace",
    "kind": "retailer",
    "houseName": null
   },
@@ -1254,6 +1264,16 @@
    "wasPrice": 35100,
    "percentOff": 44,
    "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-rasasi-hawas-fire",
+   "price": 3899,
+   "delivered": false,
+   "wasPrice": 7000,
+   "percentOff": 44,
+   "retailerId": "all-arabic",
    "kind": "retailer",
    "houseName": null
   },
@@ -1628,6 +1648,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "aar-fragrances-paris-corner-khair-fusion",
+   "price": 1648.9,
+   "delivered": true,
+   "wasPrice": 2858.9,
+   "percentOff": 42,
+   "retailerId": "perfume-palace",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "aar-fragrances-rasasi-hawas-pink",
    "price": 3449,
    "delivered": true,
@@ -1764,6 +1794,16 @@
    "wasPrice": 5000,
    "percentOff": 41,
    "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-lattafa-habik",
+   "price": 3243.9,
+   "delivered": true,
+   "wasPrice": 5500,
+   "percentOff": 41,
+   "retailerId": "perfume-palace",
    "kind": "retailer",
    "houseName": null
   },
@@ -1938,10 +1978,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "aar-fragrances-armaf-club-de-nuit-intense-man-limited-edition",
-   "price": 8248.9,
+   "fragranceId": "aar-fragrances-armaf-club-de-nuit-bling-3",
+   "price": 4455,
    "delivered": true,
-   "wasPrice": 13750,
+   "wasPrice": 7425,
    "percentOff": 40,
    "retailerId": "perfume-palace",
    "kind": "retailer",
@@ -2118,16 +2158,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "aar-fragrances-lattafa-pride-affection",
-   "price": 3298.9,
-   "delivered": true,
-   "wasPrice": 5500,
-   "percentOff": 40,
-   "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "aar-fragrances-lattafa-yara-2",
    "price": 2500,
    "delivered": false,
@@ -2252,16 +2282,6 @@
    "price": 2308.9,
    "delivered": true,
    "wasPrice": 3850,
-   "percentOff": 40,
-   "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-riiffs-la-femme-bloom",
-   "price": 1435.5,
-   "delivered": true,
-   "wasPrice": 2418.9,
    "percentOff": 40,
    "retailerId": "perfume-palace",
    "kind": "retailer",
@@ -2598,16 +2618,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "aar-fragrances-caneza-uomo-bold",
-   "price": 3990,
-   "delivered": true,
-   "wasPrice": 6500,
-   "percentOff": 38,
-   "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "aar-fragrances-french-avenue-veneno-scarlet",
    "price": 3079,
    "delivered": false,
@@ -2669,16 +2679,6 @@
   },
   {
    "fragranceId": "aar-fragrances-khadlaj-karus-secret-musk",
-   "price": 3023.9,
-   "delivered": true,
-   "wasPrice": 4950,
-   "percentOff": 38,
-   "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-khadlaj-titan",
    "price": 3023.9,
    "delivered": true,
    "wasPrice": 4950,
@@ -2802,16 +2802,6 @@
    "price": 3249,
    "delivered": true,
    "wasPrice": 5250,
-   "percentOff": 38,
-   "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-rayhaan-divine",
-   "price": 2750,
-   "delivered": true,
-   "wasPrice": 4500,
    "percentOff": 38,
    "retailerId": "fridaycharm",
    "kind": "retailer",
@@ -3024,56 +3014,6 @@
    "wasPrice": 2200,
    "percentOff": 37,
    "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-caneza-hypnotic",
-   "price": 4399,
-   "delivered": true,
-   "wasPrice": 7000,
-   "percentOff": 37,
-   "retailerId": "scentopia",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-caneza-mortal",
-   "price": 4399,
-   "delivered": true,
-   "wasPrice": 7000,
-   "percentOff": 37,
-   "retailerId": "scentopia",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-caneza-prisca",
-   "price": 4399,
-   "delivered": true,
-   "wasPrice": 7000,
-   "percentOff": 37,
-   "retailerId": "scentopia",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-caneza-sultan",
-   "price": 4399,
-   "delivered": true,
-   "wasPrice": 7000,
-   "percentOff": 37,
-   "retailerId": "scentopia",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-caneza-veleno",
-   "price": 4399,
-   "delivered": true,
-   "wasPrice": 7000,
-   "percentOff": 37,
-   "retailerId": "scentopia",
    "kind": "retailer",
    "houseName": null
   },
@@ -3308,16 +3248,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "aar-fragrances-caneza-uomo-3",
-   "price": 4099,
-   "delivered": true,
-   "wasPrice": 6500,
-   "percentOff": 36,
-   "retailerId": "scentopia",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "aar-fragrances-french-avenue-chaos",
    "price": 3189,
    "delivered": false,
@@ -3334,6 +3264,16 @@
    "wasPrice": 3999,
    "percentOff": 36,
    "retailerId": "scentira",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-khadlaj-titan",
+   "price": 2850,
+   "delivered": true,
+   "wasPrice": 4500,
+   "percentOff": 36,
+   "retailerId": "fridaycharm",
    "kind": "retailer",
    "houseName": null
   },
@@ -3649,51 +3589,61 @@
   },
   {
    "fragranceId": "aar-fragrances-caneza-mezmar-4",
-   "price": 3899,
+   "price": 3249,
    "delivered": true,
-   "wasPrice": 6000,
+   "wasPrice": 5000,
    "percentOff": 35,
-   "retailerId": "scentopia",
+   "retailerId": "fridaycharm",
    "kind": "retailer",
    "houseName": null
   },
   {
    "fragranceId": "aar-fragrances-caneza-mezmar-cafe-vanilla",
-   "price": 3899,
+   "price": 3249,
    "delivered": true,
-   "wasPrice": 6000,
+   "wasPrice": 5000,
    "percentOff": 35,
-   "retailerId": "scentopia",
+   "retailerId": "fridaycharm",
    "kind": "retailer",
    "houseName": null
   },
   {
    "fragranceId": "aar-fragrances-caneza-mezmar-men",
-   "price": 3899,
+   "price": 3249,
    "delivered": true,
-   "wasPrice": 6000,
+   "wasPrice": 5000,
    "percentOff": 35,
-   "retailerId": "scentopia",
+   "retailerId": "fridaycharm",
    "kind": "retailer",
    "houseName": null
   },
   {
    "fragranceId": "aar-fragrances-caneza-mezmar-mocha-blend",
-   "price": 3899,
+   "price": 3249,
    "delivered": true,
-   "wasPrice": 6000,
+   "wasPrice": 5000,
    "percentOff": 35,
-   "retailerId": "scentopia",
+   "retailerId": "fridaycharm",
    "kind": "retailer",
    "houseName": null
   },
   {
-   "fragranceId": "aar-fragrances-caneza-oud-essence",
-   "price": 4948.9,
+   "fragranceId": "aar-fragrances-caneza-uomo-3",
+   "price": 3390,
    "delivered": true,
-   "wasPrice": 7700,
+   "wasPrice": 5250,
    "percentOff": 35,
-   "retailerId": "perfume-palace",
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-caneza-uomo-bold",
+   "price": 3390,
+   "delivered": true,
+   "wasPrice": 5250,
+   "percentOff": 35,
+   "retailerId": "fridaycharm",
    "kind": "retailer",
    "houseName": null
   },
@@ -3724,6 +3674,16 @@
    "wasPrice": 9200,
    "percentOff": 35,
    "retailerId": "perfume-network",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-jacques-bogart-silver-scent-infinite-silver",
+   "price": 4719,
+   "delivered": true,
+   "wasPrice": 7260,
+   "percentOff": 35,
+   "retailerId": "perfume-palace",
    "kind": "retailer",
    "houseName": null
   },
@@ -3784,16 +3744,6 @@
    "wasPrice": 5000,
    "percentOff": 35,
    "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-paco-rabanne-invictus-2",
-   "price": 5980,
-   "delivered": false,
-   "wasPrice": 9200,
-   "percentOff": 35,
-   "retailerId": "perfume-network",
    "kind": "retailer",
    "houseName": null
   },
@@ -4058,6 +4008,66 @@
    "houseName": null
   },
   {
+   "fragranceId": "aar-fragrances-caneza-hypnotic",
+   "price": 3590,
+   "delivered": true,
+   "wasPrice": 5500,
+   "percentOff": 34,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-caneza-mortal",
+   "price": 3590,
+   "delivered": true,
+   "wasPrice": 5500,
+   "percentOff": 34,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-caneza-oud-essence",
+   "price": 3590,
+   "delivered": true,
+   "wasPrice": 5500,
+   "percentOff": 34,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-caneza-prisca",
+   "price": 3590,
+   "delivered": true,
+   "wasPrice": 5500,
+   "percentOff": 34,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-caneza-sultan",
+   "price": 3590,
+   "delivered": true,
+   "wasPrice": 5500,
+   "percentOff": 34,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-caneza-veleno",
+   "price": 3590,
+   "delivered": true,
+   "wasPrice": 5500,
+   "percentOff": 34,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "aar-fragrances-fragrance-world-mocha-wood",
    "price": 1650,
    "delivered": false,
@@ -4104,16 +4114,6 @@
    "wasPrice": 5000,
    "percentOff": 34,
    "retailerId": "perfume-network",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-lattafa-habik",
-   "price": 3243.9,
-   "delivered": true,
-   "wasPrice": 4950,
-   "percentOff": 34,
-   "retailerId": "perfume-palace",
    "kind": "retailer",
    "houseName": null
   },
@@ -4248,16 +4248,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fridaycharm-lattafa-mazaaji-edp-w-100ml",
-   "price": 1648.9,
-   "delivered": true,
-   "wasPrice": 2530,
-   "percentOff": 34,
-   "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fridaycharm-nishane-nanshe-edp-unisex-100ml",
    "price": 17499,
    "delivered": true,
@@ -4344,16 +4334,6 @@
    "wasPrice": 3298.9,
    "percentOff": 33,
    "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-armaf-club-de-nuit-bling-3",
-   "price": 4490,
-   "delivered": true,
-   "wasPrice": 6750,
-   "percentOff": 33,
-   "retailerId": "fridaycharm",
    "kind": "retailer",
    "houseName": null
   },
@@ -4458,12 +4438,12 @@
    "houseName": null
   },
   {
-   "fragranceId": "aar-fragrances-lattafa-hayaati-gold-elixir",
-   "price": 1978.9,
+   "fragranceId": "aar-fragrances-mykonos-glitch-3",
+   "price": 2000,
    "delivered": true,
-   "wasPrice": 2970,
+   "wasPrice": 3000,
    "percentOff": 33,
-   "retailerId": "perfume-palace",
+   "retailerId": "fridaycharm",
    "kind": "retailer",
    "houseName": null
   },
@@ -5348,16 +5328,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "aar-fragrances-mykonos-glitch-3",
-   "price": 2099,
-   "delivered": true,
-   "wasPrice": 3000,
-   "percentOff": 30,
-   "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "aar-fragrances-mykonos-reflection-50ml",
    "price": 2099,
    "delivered": true,
@@ -5394,16 +5364,6 @@
    "wasPrice": 2748.9,
    "percentOff": 30,
    "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-paris-corner-khair-fusion",
-   "price": 2099,
-   "delivered": false,
-   "wasPrice": 3000,
-   "percentOff": 30,
-   "retailerId": "all-arabic",
    "kind": "retailer",
    "houseName": null
   },
@@ -5838,16 +5798,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "aar-fragrances-lattafa-ejaazi-1",
-   "price": 1813.9,
-   "delivered": true,
-   "wasPrice": 2530,
-   "percentOff": 28,
-   "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "aar-fragrances-parfums-de-marly-layton-exclusif",
    "price": 31348.9,
    "delivered": true,
@@ -6138,16 +6088,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "all-arabic-aalhb009",
-   "price": 2143.9,
-   "delivered": true,
-   "wasPrice": 2970,
-   "percentOff": 27,
-   "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "ean-0783320461002",
    "price": 9800,
    "delivered": true,
@@ -6374,6 +6314,16 @@
    "wasPrice": 5000,
    "percentOff": 26,
    "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-paco-rabanne-invictus-2",
+   "price": 7478.9,
+   "delivered": true,
+   "wasPrice": 10120,
+   "percentOff": 26,
+   "retailerId": "perfume-palace",
    "kind": "retailer",
    "houseName": null
   },
@@ -6898,6 +6848,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "nykaa-gucci00000037",
+   "price": 9900,
+   "delivered": true,
+   "wasPrice": 13255,
+   "percentOff": 25,
+   "retailerId": "perfume-palace",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "aar-fragrances-ajmal-shiro",
    "price": 2069,
    "delivered": false,
@@ -6932,6 +6892,16 @@
    "price": 9800,
    "delivered": true,
    "wasPrice": 12900,
+   "percentOff": 24,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-bvlgari-man-rain-essence",
+   "price": 8900,
+   "delivered": true,
+   "wasPrice": 11750,
    "percentOff": 24,
    "retailerId": "fridaycharm",
    "kind": "retailer",
@@ -7078,16 +7048,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "all-arabic-aalflw002",
-   "price": 2649,
-   "delivered": false,
-   "wasPrice": 3500,
-   "percentOff": 24,
-   "retailerId": "all-arabic",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fridaycharm-adp-leather-edp-100ml",
    "price": 16498.9,
    "delivered": true,
@@ -7203,16 +7163,6 @@
    "delivered": true,
    "wasPrice": 2748.9,
    "percentOff": 24,
-   "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-afnan-rare-carbon",
-   "price": 3298.9,
-   "delivered": true,
-   "wasPrice": 4312,
-   "percentOff": 23,
    "retailerId": "perfume-palace",
    "kind": "retailer",
    "houseName": null
@@ -7408,6 +7358,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fridaycharm-carolina-herrera-212-heroes-edt-m-90ml",
+   "price": 6250,
+   "delivered": true,
+   "wasPrice": 8190,
+   "percentOff": 23,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fridaycharm-mykonos-california-blue-extrait-de-parfum-u-50ml",
    "price": 2299,
    "delivered": true,
@@ -7454,6 +7414,16 @@
    "wasPrice": 5399,
    "percentOff": 23,
    "retailerId": "scentira",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-afnan-portrait-abstract",
+   "price": 4508.9,
+   "delivered": true,
+   "wasPrice": 5808,
+   "percentOff": 22,
+   "retailerId": "perfume-palace",
    "kind": "retailer",
    "houseName": null
   },
@@ -8024,6 +7994,16 @@
    "wasPrice": 3150,
    "percentOff": 20,
    "retailerId": "scentira",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-lattafa-hayaati-gold-elixir",
+   "price": 2000,
+   "delivered": false,
+   "wasPrice": 2500,
+   "percentOff": 20,
+   "retailerId": "perfume-network",
    "kind": "retailer",
    "houseName": null
   },
@@ -9348,16 +9328,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "aar-fragrances-afnan-portrait-abstract",
-   "price": 4948.9,
-   "delivered": true,
-   "wasPrice": 5808,
-   "percentOff": 14,
-   "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "aar-fragrances-afnan-turathi-electric",
    "price": 2990,
    "delivered": false,
@@ -9548,6 +9518,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "aar-fragrances-armaf-odyssey-mega-3",
+   "price": 3450,
+   "delivered": true,
+   "wasPrice": 4000,
+   "percentOff": 13,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "aar-fragrances-davidoff-cool-water-3",
    "price": 5350,
    "delivered": true,
@@ -9604,6 +9584,16 @@
    "wasPrice": 2499,
    "percentOff": 13,
    "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-rasasi-al-wisam-day",
+   "price": 3793.9,
+   "delivered": true,
+   "wasPrice": 4398.9,
+   "percentOff": 13,
+   "retailerId": "perfume-palace",
    "kind": "retailer",
    "houseName": null
   },
@@ -9928,6 +9918,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "all-arabic-aalflw002",
+   "price": 2650,
+   "delivered": true,
+   "wasPrice": 3000,
+   "percentOff": 11,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-0783320911521",
    "price": 8650,
    "delivered": true,
@@ -10138,6 +10138,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "aar-fragrances-riiffs-la-femme-bloom",
+   "price": 1979,
+   "delivered": false,
+   "wasPrice": 2199,
+   "percentOff": 10,
+   "retailerId": "scentira",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "aar-fragrances-riiffs-portofino-noir",
    "price": 1979,
    "delivered": false,
@@ -10152,16 +10162,6 @@
    "price": 10395,
    "delivered": true,
    "wasPrice": 11550,
-   "percentOff": 10,
-   "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "all-arabic-aaolm26",
-   "price": 1978.9,
-   "delivered": true,
-   "wasPrice": 2198.9,
    "percentOff": 10,
    "retailerId": "perfume-palace",
    "kind": "retailer",
@@ -10338,16 +10338,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "aar-fragrances-maison-alhambra-blue-de-chance",
-   "price": 1999,
-   "delivered": true,
-   "wasPrice": 2200,
-   "percentOff": 9,
-   "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fridaycharm-ahmed-al-maghribi-ighraa-edp-m-100ml",
    "price": 2499,
    "delivered": true,
@@ -10513,16 +10503,6 @@
    "delivered": true,
    "wasPrice": 8099,
    "percentOff": 8,
-   "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-armaf-scentasy-noir-de-peche",
-   "price": 3250,
-   "delivered": true,
-   "wasPrice": 3500,
-   "percentOff": 7,
    "retailerId": "fridaycharm",
    "kind": "retailer",
    "houseName": null
@@ -10822,6 +10802,16 @@
    "price": 2450,
    "delivered": true,
    "wasPrice": 2500,
+   "percentOff": 2,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "all-arabic-aalhb009",
+   "price": 2250,
+   "delivered": true,
+   "wasPrice": 2300,
    "percentOff": 2,
    "retailerId": "fridaycharm",
    "kind": "retailer",
