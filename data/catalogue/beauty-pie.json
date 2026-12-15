@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-15T11:16:16.686Z",
-  "seenAt": "2026-12-15T11:16:16.686Z",
+  "updatedAt": "2026-12-15T15:14:34.470Z",
+  "seenAt": "2026-12-15T15:14:34.470Z",
   "source": "live",
   "listings": [
     {
@@ -1295,7 +1295,7 @@
     {
       "retailerSku": "61575",
       "url": "https://beautypie.com/products/super-healthy-skin-ultimate-anti-aging-vitamin-cream-v-2-0-15ml",
-      "rawTitle": "Super Healthy Skin The Next-Gen Vitamin Enriched Ultimate Anti-Aging Cream Mini 15ml",
+      "rawTitle": "Super Healthy Skin The Next-Gen Vitamin Enriched Ultimate Anti-Aging Cream Travel Size 15ml",
       "rawBrand": "Beauty Pie®",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/V2_SuperHealthySkin_UltimateAnti-AgingVitaminCreamV2.0_67119_PDP_Packshot_1x1_2025_Web_21446755-1e2e-4ed4-85a5-3e87d92d932c.jpg?v=1782391406",
@@ -1318,7 +1318,7 @@
     {
       "retailerSku": "68888",
       "url": "https://beautypie.com/products/happy-face-no-stress-jelly-cleanser-travel-size",
-      "rawTitle": "Happy Face No-Stress Jelly Cleanser Mini",
+      "rawTitle": "Happy Face No-Stress Jelly Cleanser Travel Size",
       "rawBrand": "Beauty Pie®",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/68888_HAPPY_FACE_CLEANSER_PDP_ECOM_PACKSHOT_1X1_01.jpg?v=1795093278",
@@ -1341,7 +1341,7 @@
     {
       "retailerSku": "61582",
       "url": "https://beautypie.com/products/superdrops-brightening-niacinamide-10-10ml",
-      "rawTitle": "Superdrops Brightening Niacinamide 10% Mini 10ml",
+      "rawTitle": "Superdrops Brightening Niacinamide 10% Travel Size 10ml",
       "rawBrand": "Beauty Pie®",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/SUPERDROPS_NIACINAMIDE_TRAVEL_61582_1X1_PACKSHOT_2026_WEB.jpg?v=1782387896",
@@ -1364,7 +1364,7 @@
     {
       "retailerSku": "65504",
       "url": "https://beautypie.com/products/mini-acidenzyme-face-and-body-cleanser",
-      "rawTitle": "AcidEnzyme Exfoliating Face & Body Cleanser Mini",
+      "rawTitle": "AcidEnzyme Exfoliating Face & Body Cleanser Travel Size",
       "rawBrand": "Beauty Pie",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/OTF_BETA-65504_ACIDENZYME_CLEANSER_PDP_ECOM_PACKSHOT_1X1_01.jpg?v=1795446886",
@@ -1387,7 +1387,7 @@
     {
       "retailerSku": "69809",
       "url": "https://beautypie.com/products/super-healthy-skin-nourishing-gel-body-wash",
-      "rawTitle": "Super Healthy Skin Nourishing Gel Body Wash Mini",
+      "rawTitle": "Super Healthy Skin Nourishing Gel Body Wash Travel Size",
       "rawBrand": "Beauty Pie®",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/OTFBETA-SHS_BODY_WASH_MINI_PDP_ECOM_1X1_PACKSHOT_2026_WEB.jpg?v=1789393855",
@@ -2215,7 +2215,7 @@
     {
       "retailerSku": "61568",
       "url": "https://beautypie.com/products/youthbomb-concentrate-mini",
-      "rawTitle": "Youthbomb Youthbomb 360 Concentrate Mini 10ml",
+      "rawTitle": "Youthbomb Youthbomb 360 Concentrate Travel Size 10ml",
       "rawBrand": "Beauty Pie",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/YBMINI_PDP_ECOM_1X1_PACKSHOT_2026_WEB.jpg?v=1783341819",
@@ -11942,7 +11942,7 @@
       "variantId": null
     },
     {
-      "retailerSku": "190019",
+      "retailerSku": "81321",
       "url": "https://beautypie.com/products/collagen-lip-oil",
       "rawTitle": "Wondergloss Collagen Lip Oil + Nude Nectar (Warm Light Brown Nude)",
       "rawBrand": "Beauty Pie",
@@ -11957,11 +11957,11 @@
       "productType": "Makeup",
       "nativePrice": null,
       "retailerId": "beauty-pie",
-      "firstSeenAt": "2026-11-10T18:43:44.504Z",
+      "firstSeenAt": "2026-10-03T06:48:32.122Z",
       "status": "active",
       "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": true,
+      "relistedAt": "2026-12-15T15:14:34.470Z",
+      "eligibleForNewBadge": false,
       "variantId": null
     },
     {
@@ -12609,6 +12609,30 @@
       "variantId": null
     },
     {
+      "retailerSku": "190019",
+      "url": "https://beautypie.com/products/collagen-lip-oil",
+      "rawTitle": "Wondergloss Collagen Lip Oil + Nude Nectar (Warm Light Brown Nude)",
+      "rawBrand": "Beauty Pie",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/195786_10th_BIRTHDAY_PDP_ECOM_ECOM__1X1_01.jpg?v=1796823920",
+      "priceGbp": 28,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "shopify-products-json",
+      "description": "This supercharged Korean lip oil gives a sheer kiss of colour, with a shiny, balmy, hydrating finish. Not-at-all-sticky, it’s infused with Collagen AC Micro-Vectors, antioxidant Cherry and Hibiscus oils & a hint of shimmer. In just one swipe, lips look visibly plumped, moisturised and irresistibly dewy.. Clean and cruelty free (of course)..",
+      "productType": "Makeup",
+      "nativePrice": null,
+      "retailerId": "beauty-pie",
+      "firstSeenAt": "2026-11-10T18:43:44.504Z",
+      "lastSeenAt": "2026-12-15T11:16:16.686Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-15T15:14:34.470Z",
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
       "retailerSku": "67119",
       "url": "https://beautypie.com/products/super-healthy-skin-ultimate-anti-aging-vitamin-cream-v2",
       "rawTitle": "Super Healthy Skin The Next-Gen Vitamin Enriched Ultimate Anti-Aging Cream",
@@ -12822,30 +12846,6 @@
       "delistedAt": "2026-11-18T19:47:56.400Z",
       "relistedAt": null,
       "eligibleForNewBadge": true,
-      "variantId": null
-    },
-    {
-      "retailerSku": "81321",
-      "url": "https://beautypie.com/products/collagen-lip-oil",
-      "rawTitle": "Wondergloss Collagen Lip Oil + Nude Nectar (Warm Light Brown Nude)",
-      "rawBrand": "Beauty Pie",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/V2_WonderglossCollagenLipOil_NudeNector__190019_PDP_Packshot_1x1_2025_Web.jpg?v=1783337175",
-      "priceGbp": 25,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "shopify-products-json",
-      "description": "Imported from Italy, this supercharged lip oil gives a sheer kiss of colour, with a shiny, balmy, hydrating finish. Not-at-all-sticky, it’s infused with Collagen AC Micro-Vectors, antioxidant Cherry and Hibiscus oils & a hint of shimmer. In just one swipe, lips look visibly plumped, moisturised and irresistibly dewy.. Clean and cruelty free (of course)..",
-      "productType": "Makeup",
-      "nativePrice": null,
-      "retailerId": "beauty-pie",
-      "firstSeenAt": "2026-10-03T06:48:32.122Z",
-      "lastSeenAt": "2026-11-10T15:10:34.018Z",
-      "status": "delisted",
-      "delistedAt": "2026-11-10T18:43:44.504Z",
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
       "variantId": null
     },
     {

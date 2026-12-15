@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-15T11:22:46.030Z",
-  "seenAt": "2026-12-15T11:22:46.030Z",
+  "updatedAt": "2026-12-15T15:22:11.764Z",
+  "seenAt": "2026-12-15T15:22:11.764Z",
   "source": "live",
   "listings": [
     {
@@ -3096,7 +3096,7 @@
       "priceGbp": 64,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Indulge in Jo Loves' \"Jo by Jo Loves\" fragrance, a captivating blend of sparkling citrus, rich woods, and spicy notes that encapsulates Jo's love affair with grapefruit - her olfactory signature and love letter to herself. Immerse yourself in this nourishing body crème that scents, softens, and moisturises your skin with an indulgent touch of shea butter. Jo's everyday go-to fragrance, which she affectionately refers to it as 'Parfum Jo.' Her olfactory signature, it's as synonymous with her as the iconic Red Dot.",
       "productType": null,

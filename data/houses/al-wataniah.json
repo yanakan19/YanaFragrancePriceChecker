@@ -1,9 +1,36 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-15T11:22:39.726Z",
-  "seenAt": "2026-12-15T11:22:39.726Z",
+  "updatedAt": "2026-12-15T15:22:06.474Z",
+  "seenAt": "2026-12-15T15:22:06.474Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "8536782110789-Default Title",
+      "url": "https://www.alwataniah.com/products/sabah-al-ward-collection-gift-set-3-30ml",
+      "rawTitle": "Sabah Al Ward Collection – Gift Set (3 × 30ml)",
+      "rawBrand": "Alwataniah",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0679/9871/1877/files/gift-box.jpg?v=1797338362",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "Three distinctive fragrances. One exquisite collection.. Discover the art of elegant gifting with the Sabah Al Ward Collection by Al Wataniah. Beautifully presented in a delicate pink gift box with intricate golden detailing, this luxurious fragrance trio brings together three distinctive scents to complement different moods, moments and occasions.. Whether chosen as a thoughtful gift for someone special or a luxurious addition to your personal fragrance collection, this beautifully curated set celebrates individuality and timeless elegance.. What's Inside . Sabah Al Ward Sugar – 30ml Sabah Al Ward Garden of Eden – 30ml Sabah Al Ward – 30ml. Key Features . - Three distinctive fragrances in one collection - Elegantly designed bottles with luxurious golden accents - Compact 30ml bottles, ideal for everyday use and travel - Beautifully presented in premium gift-ready packaging - Perfect for birthdays, anniversaries and special occasions.",
+      "productType": null,
+      "nativePrice": {
+        "amount": 82.5,
+        "currency": "AED"
+      },
+      "nativeWasPrice": 110,
+      "retailerId": "al-wataniah",
+      "firstSeenAt": "2026-12-15T15:22:06.474Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "8449075314757-Default Title",
       "url": "https://www.alwataniah.com/products/amnia-bloom",

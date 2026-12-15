@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-12-15T11:16:16.686Z",
-  "seenAt": "2026-12-15T11:16:16.686Z",
+  "updatedAt": "2026-12-15T15:14:34.470Z",
+  "seenAt": "2026-12-15T15:14:34.470Z",
   "source": "live",
   "listings": [
     {
@@ -911,7 +911,7 @@
       "priceGbp": 158,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Eau De Parfum. . Rose Shiso is an elegant, fresh creation that combines the sweetness of Rose with the green notes of Shiso leaf. This composition invites you to take a stroll through a Japanese garden. A powerful opening of floral notes, followed by a bouquet of aromatic notes enveloped by woody notes.. . \"Rose Shiso is an explosion of color that offers singular gaiety!\". . Top: Shiso (Japan), Rose Bio (Bulgaria), Magnolia. Heart: Rose Centifolia (Grasse), Iris (Morocco), Cedar (Virginia). Base: Rose (Turkey), Organic Sandalwood (Nepal), Cedar (Texas). . Perfumer: Alexis Dadier .",
       "productType": "Perfume",
@@ -1509,7 +1509,7 @@
       "priceGbp": 119,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "An ethereal yet grounded fragrance. Inspired by Prague and the earliest references to oxygen, then described as “Aereo Nitro.” Aereo is a return to one’s own rhythm — a fragrance built around focus, calm, and inner integrity. It comes from the understanding that our value does not lie in the eyes of others, but within ourselves. . The composition is crafted in a highly contemporary, almost linear way, evolving only subtly over time. Its central motif is soft, almost tactile cashmeran, whose mineral depth evokes warm soil after rain. An airy accord of pink pepper brings clarity and lightness, while soothing myrrh anchors the fragrance in a clean, almost meditative dimension. . COMPOSITION: cashmeran, pink pepper, myrrh .",
       "productType": "Perfume",
