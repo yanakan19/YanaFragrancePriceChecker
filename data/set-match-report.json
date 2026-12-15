@@ -624,6 +624,38 @@
    ]
   },
   {
+   "canonical": "set-ean-0085715676641",
+   "absorbed": [
+    "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0085715676641",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": "0085715676641",
+     "scent": "s",
+     "signature": "4x18travel",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
+     "brand": "Fcuk",
+     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "s",
+     "signature": "4x18travel",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-0085715809964",
    "absorbed": [
     "set-dunhill-driven-blue-gift-set-100ml-edt-15ml-edt-90ml-shower-gel"
@@ -3720,38 +3752,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3349668666553",
-   "absorbed": [
-    "set-paco-rabanne-men-s-mini-fragrance-gift-set-4-x-5ml"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668666553",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Men's Miniatures Aftershave Gift Set (4 x 5ml)",
-     "concentration": "Aftershave",
-     "ean": "3349668666553",
-     "scent": "paco rabanne",
-     "signature": "4x5fragrance",
-     "shops": [
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-men-s-mini-fragrance-gift-set-4-x-5ml",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Men's Mini Fragrance Gift Set 4 x 5ml",
-     "concentration": "Not stated",
-     "ean": null,
-     "scent": "paco rabanne",
-     "signature": "4x5fragrance",
-     "shops": [
-      "justmylook"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3349668666911",
    "absorbed": [
     "set-paco-rabanne-phantom-parfum-gift-set-100ml-edp-150ml-deodorant-spray-10ml-edp"
@@ -5733,6 +5733,7 @@
      "signature": "1x100fragrance|1x75deo",
      "shops": [
       "beautybase",
+      "perfume-click",
       "perfume-direct"
      ]
     },
@@ -6762,38 +6763,6 @@
      "ean": null,
      "scent": "bamboo by discovery harmony heaven holiday in kilian kologne moonlight on rocks vodka",
      "signature": "4x7.5fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3700573894026",
-   "absorbed": [
-    "set-montana-parfum-de-peau-gift-set-100ml-edt-150ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3700573894026",
-     "brand": "Montana",
-     "name": "Parfum de Peau Gift Set 100ml EDT + 150ml Body Lotion",
-     "concentration": "Eau de Toilette",
-     "ean": "3700573894026",
-     "scent": "de peau",
-     "signature": "1x100fragrance|1x150body",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-montana-parfum-de-peau-gift-set-100ml-edt-150ml-body-lotion",
-     "brand": "Montana",
-     "name": "Parfum de Peau Gift Set 100ml EDT + 150ml Body Lotion",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "de peau",
-     "signature": "1x100fragrance|1x150body",
      "shops": [
       "p-eleven"
      ]
@@ -10284,6 +10253,38 @@
      "signature": "1x100body|1x125fragrance",
      "shops": [
       "mybeauty-boutique",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-8057714450425",
+   "absorbed": [
+    "set-iceberg-twice-pour-homme-gift-set-125ml-edt-100ml-shower-gel"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8057714450425",
+     "brand": "Iceberg",
+     "name": "Twice Pour Homme Gift Set 125ml EDT + 100ml Shower Gel",
+     "concentration": "Eau de Toilette",
+     "ean": "8057714450425",
+     "scent": "homme pour twice",
+     "signature": "1x100wash|1x125fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-iceberg-twice-pour-homme-gift-set-125ml-edt-100ml-shower-gel",
+     "brand": "Iceberg",
+     "name": "Twice Pour Homme Gift Set 125ml EDT + 100ml Shower Gel",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "homme pour twice",
+     "signature": "1x100wash|1x125fragrance",
+     "shops": [
       "p-eleven"
      ]
     }
@@ -13994,37 +13995,6 @@
   },
   {
    "reasons": [
-    "price spread 1.63 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0085715676641",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": "0085715676641",
-     "scent": "s",
-     "signature": "4x18travel",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-fcuk-gift-set-eau-de-toilette-pocket-sprays-for-him-4x18ml",
-     "brand": "Fcuk",
-     "name": "Gift Set Eau De Toilette Pocket Sprays For Him 4x18ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "s",
-     "signature": "4x18travel",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "two different barcodes: 85715676726, 85715676733",
     "a shop lists more than one: p-eleven, perfume-click",
     "price spread 1.52 is over 1.5"
@@ -15057,6 +15027,38 @@
      "signature": "1x100fragrance|1x150deo",
      "shops": [
       "scentsational"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.83 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668666553",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Miniatures Gift Set 5ml 1 Million EDT + 5ml Million Gold EDP Intense + 5ml Invictus EDT + 5ml Phantom Parfum",
+     "concentration": "Eau de Parfum",
+     "ean": "3349668666553",
+     "scent": "1 gold intense invictus million paco phantom rabanne",
+     "signature": "1x5fragrance|1x5fragrance|1x5fragrance|1x5fragrance",
+     "shops": [
+      "perfume-click",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-miniatures-gift-set-5ml-1-million-edt-5ml-million-gold-edp-intense-5ml-invictus-edt-5ml-phantom-parfum",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Miniatures Gift Set 5ml 1 Million EDT + 5ml Million Gold EDP Intense + 5ml Invictus EDT + 5ml Phantom Parfum",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "1 gold intense invictus million paco phantom rabanne",
+     "signature": "1x5fragrance|1x5fragrance|1x5fragrance|1x5fragrance",
+     "shops": [
+      "p-eleven"
      ]
     }
    ]
