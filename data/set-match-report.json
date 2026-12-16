@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 410,
+ "folded": 412,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -2831,6 +2831,38 @@
    ]
   },
   {
+   "canonical": "set-ean-3346130025986",
+   "absorbed": [
+    "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3346130025986",
+     "brand": "Hermès",
+     "name": "Hermes Terre d'Hermes Men's Gift Set (100ml EDT + 40ml Shower Gel + 15ml EDT)",
+     "concentration": "Eau de Toilette",
+     "ean": "3346130025986",
+     "scent": "d hermes terre",
+     "signature": "1x100fragrance|1x15fragrance|1x40wash",
+     "shops": [
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set",
+     "brand": "Hermès",
+     "name": "Terre d’Hermès Eau de Toilette Fragrance Gift Set",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "d hermes terre",
+     "signature": "1x100fragrance|1x15fragrance|1x40wash",
+     "shops": [
+      "john-lewis"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3346130027942",
    "absorbed": [
     "set-hermes-barenia-pleine-fleur-gift-set-100ml-edp-spray-15ml-edp-spray-25g-perfumed-soap"
@@ -3587,6 +3619,38 @@
      "signature": "1x100body|1x50fragrance",
      "shops": [
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3349668656219",
+   "absorbed": [
+    "set-rabanne-fame-eau-de-parfum-fragrance-gift-set"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668656219",
+     "brand": "Rabanne",
+     "name": "Fame Eau De Parfum 50ml & Travel Spray 10ml & Body Lotion 100ml Gift Set",
+     "concentration": "Eau de Parfum",
+     "ean": "3349668656219",
+     "scent": "fame",
+     "signature": "1x100body|1x10travel|1x50fragrance",
+     "shops": [
+      "beautybase"
+     ]
+    },
+    {
+     "id": "set-rabanne-fame-eau-de-parfum-fragrance-gift-set",
+     "brand": "Rabanne",
+     "name": "Fame Eau de Parfum Fragrance Gift Set",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "fame",
+     "signature": "1x100body|1x10travel|1x50fragrance",
+     "shops": [
+      "john-lewis"
      ]
     }
    ]
@@ -5864,6 +5928,7 @@
      "scent": "daisy eau fresh perfect so wild",
      "signature": "1x4fragrance|1x5fragrance|2x4fragrance",
      "shops": [
+      "beaute-boulevard",
       "mybeauty-boutique"
      ]
     }
@@ -8153,6 +8218,7 @@
      "scent": "britologne collection discovery",
      "signature": "3x10fragrance",
      "shops": [
+      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -9203,13 +9269,12 @@
     {
      "id": "set-versace-gift-set-30ml-yellow-diamond-edt-30ml-bright-crystal-edt",
      "brand": "Versace",
-     "name": "Gift Set 30ml Yellow Diamond EDT - 30ml Bright Crystal EDT",
+     "name": "Gift Set 30ml Yellow Diamond EDT + 30ml Bright Crystal EDT",
      "concentration": "Eau de Toilette",
      "ean": null,
      "scent": "bright crystal diamond yellow",
      "signature": "2x30fragrance",
      "shops": [
-      "beaute-boulevard",
       "p-eleven"
      ]
     }
@@ -11691,7 +11756,6 @@
      "scent": "d eau issey l",
      "signature": "1x50body|1x50fragrance|1x50wash",
      "shops": [
-      "beaute-boulevard",
       "p-eleven"
      ]
     },
@@ -15092,6 +15156,18 @@
      "shops": [
       "mybeauty-boutique"
      ]
+    },
+    {
+     "id": "set-paco-rabanne-fame-gift-set-50ml-edp-10ml-edp-50ml-edp",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Fame Gift Set 50ml EDP + 10ml EDP 50ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "fame paco rabanne",
+     "signature": "1x10fragrance|1x50fragrance",
+     "shops": [
+      "beaute-boulevard"
+     ]
     }
    ]
   },
@@ -15123,37 +15199,6 @@
      "signature": "3x10fragrance",
      "shops": [
       "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.60 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668656219",
-     "brand": "Rabanne",
-     "name": "Fame Eau De Parfum 50ml & Travel Spray 10ml & Body Lotion 100ml Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": "3349668656219",
-     "scent": "fame",
-     "signature": "1x100body|1x10travel|1x50fragrance",
-     "shops": [
-      "beautybase"
-     ]
-    },
-    {
-     "id": "set-rabanne-fame-eau-de-parfum-fragrance-gift-set",
-     "brand": "Rabanne",
-     "name": "Fame Eau de Parfum Fragrance Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "fame",
-     "signature": "1x100body|1x10travel|1x50fragrance",
-     "shops": [
-      "john-lewis"
      ]
     }
    ]
@@ -15816,7 +15861,6 @@
      "scent": "d eau homme issey l pour",
      "signature": "1x50wash|1x75fragrance",
      "shops": [
-      "beaute-boulevard",
       "p-eleven"
      ]
     },
@@ -17029,38 +17073,6 @@
      "shops": [
       "beaute-boulevard",
       "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "two different barcodes: 66667150, 66667151",
-    "a shop lists more than one: parfumdreams-uk"
-   ],
-   "members": [
-    {
-     "id": "set-ean-66667150",
-     "brand": "Giorgio Armani",
-     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
-     "concentration": "Eau de Parfum",
-     "ean": "66667150",
-     "scent": "1 armani emporio stk you",
-     "signature": "1x30fragrance|2x50fragrance",
-     "shops": [
-      "parfumdreams-uk"
-     ]
-    },
-    {
-     "id": "set-ean-66667151",
-     "brand": "Giorgio Armani",
-     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
-     "concentration": "Eau de Parfum",
-     "ean": "66667151",
-     "scent": "1 armani emporio stk you",
-     "signature": "1x30fragrance|2x50fragrance",
-     "shops": [
-      "parfumdreams-uk"
      ]
     }
    ]
