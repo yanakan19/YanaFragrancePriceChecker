@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 410,
+ "folded": 411,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -4053,6 +4053,38 @@
      "signature": "1x100wash|1x50fragrance",
      "shops": [
       "beaute-boulevard",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3386460148993",
+   "absorbed": [
+    "set-moncler-les-sommets-moncler-gift-set-15ml-le-bois-glace-edp-15ml-les-roches-noires-edp-15ml-haute-montagne-edp-15ml-le-solstice-edp-15ml-la-cordee-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3386460148993",
+     "brand": "Moncler",
+     "name": "Les Sommets Moncler Gift Set 15ml Le Bois Glacé EDP + 15ml Les Roches Noires EDP + 15ml Haute Montagne EDP + 15ml Le Solstice EDP + 15ml La Cordée EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "3386460148993",
+     "scent": "bois cordee glace haute la le les moncler montagne noires roches solstice sommets",
+     "signature": "5x15fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-moncler-les-sommets-moncler-gift-set-15ml-le-bois-glace-edp-15ml-les-roches-noires-edp-15ml-haute-montagne-edp-15ml-le-solstice-edp-15ml-la-cordee-edp",
+     "brand": "Moncler",
+     "name": "Les Sommets Moncler Gift Set 15ml Le Bois Glacé EDP + 15ml Les Roches Noires EDP + 15ml Haute Montagne EDP + 15ml Le Solstice EDP + 15ml La Cordée EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "bois cordee glace haute la le les moncler montagne noires roches solstice sommets",
+     "signature": "5x15fragrance",
+     "shops": [
       "p-eleven"
      ]
     }
@@ -17083,6 +17115,38 @@
      "shops": [
       "beaute-boulevard",
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
      ]
     }
    ]
