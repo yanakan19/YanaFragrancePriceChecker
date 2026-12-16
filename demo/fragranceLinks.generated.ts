@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-15T23:09:13.179Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-16T14:27:16.772Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -7580,6 +7580,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "rabanne|olympea|edp": ["","https://www.rabanne.com/uk/en_GB/fragrance/p/olympea--000000000065137847"],
   "rabanne|olympea|edt": ["","https://www.rabanne.com/uk/en_GB/fragrance/p/olympea--000000000065187140"],
   "rabanne|olympea|parfum": ["","https://www.rabanne.com/uk/en_GB/fragrance/p/olympea-parfum--000000000065199564"],
+  "rabanne|pacorabannemilliongoldforhergiftset50mledp10mledp": ["","https://www.rabanne.com/be/nl/promotions/p/million-gold-for-her-giftset-90-ml--000000000065215399"],
+  "rabanne|pacorabannemilliongoldforhergiftset50mledp10mledp|edp": ["","https://www.rabanne.com/be/nl/promotions/p/million-gold-for-her-giftset-90-ml--000000000065215399"],
   "rabanne|pacorabanneolympea50mledpbodylotion75mlgiftset": ["","https://www.rabanne.com/mx/es/fragrance/p/olympea-80ml---body-lotion-100ml-giftset--000000000065240029"],
   "rabanne|pacorabanneolympea50mledpbodylotion75mlgiftset|edp": ["","https://www.rabanne.com/mx/es/fragrance/p/olympea-80ml---body-lotion-100ml-giftset--000000000065240029"],
   "rabanne|pacorabanneolympeaeaudeparfumgiftset50ml": ["","https://www.rabanne.com/uk/en_GB/fragrance/p/olympea-80ml-giftset--000000000065215406"],
