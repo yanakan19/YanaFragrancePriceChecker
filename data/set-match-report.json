@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 420,
+ "folded": 410,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -1202,38 +1202,6 @@
    ]
   },
   {
-   "canonical": "set-ean-0679602250962",
-   "absorbed": [
-    "set-genny-black-gold-gift-set-100ml-edt-100ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0679602250962",
-     "brand": "Genny",
-     "name": "Black Gold Gift Set 100ml EDT + 100ml Body Lotion",
-     "concentration": "Eau de Toilette",
-     "ean": "0679602250962",
-     "scent": "black gold",
-     "signature": "1x100body|1x100fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-genny-black-gold-gift-set-100ml-edt-100ml-body-lotion",
-     "brand": "Genny",
-     "name": "Black Gold Gift Set 100ml EDT + 100ml Body Lotion",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "black gold",
-     "signature": "1x100body|1x100fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-0679602596190",
    "absorbed": [
     "set-police-original-gift-set-100ml-edt-100ml-shower-gel"
@@ -1602,38 +1570,6 @@
       "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-0849017013883",
-   "absorbed": [
-    "set-ellen-tracy-sparkling-gift-set-100ml-edp-100ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0849017013883",
-     "brand": "Ellen Tracy",
-     "name": "Sparkling Gift Set 100ml EDP + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "0849017013883",
-     "scent": "sparkling",
-     "signature": "1x100body|1x100fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-ellen-tracy-sparkling-gift-set-100ml-edp-100ml-body-lotion",
-     "brand": "Ellen Tracy",
-     "name": "Sparkling Gift Set 100ml Edp + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "sparkling",
-     "signature": "1x100body|1x100fragrance",
-     "shops": [
-      "beaute-boulevard"
      ]
     }
    ]
@@ -3579,38 +3515,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3349668643165",
-   "absorbed": [
-    "set-paco-rabanne-fame-gift-set-50ml-edp-10ml-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668643165",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Fame Eau de Parfum Women's Gift Set (50ml + 10ml)",
-     "concentration": "Eau de Parfum",
-     "ean": "3349668643165",
-     "scent": "fame paco rabanne",
-     "signature": "1x10fragrance|1x50fragrance",
-     "shops": [
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-fame-gift-set-50ml-edp-10ml-edp",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Fame Gift Set 50ml EDP + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "fame paco rabanne",
-     "signature": "1x10fragrance|1x50fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3349668645602",
    "absorbed": [
     "set-paco-rabanne-gift-set-10ml-phantom-edt-10ml-invictus-edt-10ml-1-million-edt",
@@ -5483,51 +5387,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3616303455309",
-   "absorbed": [
-    "set-calvin-klein-obsession-for-men-3-piece-gift-set-eau-de-toilette-125ml-aftershave-balm-75ml-deodorant-stick-75g",
-    "set-calvin-klein-obsession-gift-set-125ml-edt-75ml-aftershave-balm-75g-deodorant-stick"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3616303455309",
-     "brand": "Calvin Klein",
-     "name": "Obsession Gift Set 125ml EDT + 75ml Aftershave Balm + 75g Deodorant Stick",
-     "concentration": "Eau de Toilette",
-     "ean": "3616303455309",
-     "scent": "obsession",
-     "signature": "1x125fragrance|1x75body|1x?deo",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-calvin-klein-obsession-for-men-3-piece-gift-set-eau-de-toilette-125ml-aftershave-balm-75ml-deodorant-stick-75g",
-     "brand": "Calvin Klein",
-     "name": "Obsession For Men 3 Piece Gift Set: Eau De Toilette 125ml - Aftershave Balm 75ml - Deodorant Stick 75g",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "obsession",
-     "signature": "1x125fragrance|1x75body|1x?deo",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    },
-    {
-     "id": "set-calvin-klein-obsession-gift-set-125ml-edt-75ml-aftershave-balm-75g-deodorant-stick",
-     "brand": "Calvin Klein",
-     "name": "Obsession Gift Set 125ml EDT + 75ml Aftershave Balm + 75g Deodorant Stick",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "obsession",
-     "signature": "1x125fragrance|1x75body|1x?deo",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3616303784898",
    "absorbed": [
     "set-gucci-guilty-pour-homme-2-piece-gift-set-eau-de-parfum-90ml-eau-de-parfum-15ml",
@@ -6843,38 +6702,6 @@
      "concentration": "Eau de Toilette",
      "ean": null,
      "scent": "girafe la my oh sophie",
-     "signature": "1x50fragrance|1x?other",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3701392055476",
-   "absorbed": [
-    "set-sophie-la-giraffe-ma-petite-cologne-2-piece-gift-set-eau-de-toilette-50ml-toiletry-bag"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3701392055476",
-     "brand": "Sophie La Giraffe",
-     "name": "Ma Petite Cologne 2 Piece Gift Set: Eau de Toilette 50ml + Toiletry Bag",
-     "concentration": "Eau de Toilette",
-     "ean": "3701392055476",
-     "scent": "ma petite",
-     "signature": "1x50fragrance|1x?other",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-sophie-la-giraffe-ma-petite-cologne-2-piece-gift-set-eau-de-toilette-50ml-toiletry-bag",
-     "brand": "Sophie La Giraffe",
-     "name": "Ma Petite Cologne 2 Piece Gift Set: Eau de Toilette 50ml + Toiletry Bag",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "ma petite",
      "signature": "1x50fragrance|1x?other",
      "shops": [
       "p-eleven"
@@ -10366,72 +10193,6 @@
    ]
   },
   {
-   "canonical": "set-ean-8057971185481",
-   "absorbed": [
-    "set-dolce-gabbana-q-gift-set-100ml-edp-10ml-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8057971185481",
-     "brand": "Dolce & Gabbana",
-     "name": "Q Eau de Parfum 100ml Spray + 10ml Set",
-     "concentration": "Eau de Parfum",
-     "ean": "8057971185481",
-     "scent": "q",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "paco-perfumerias-uk",
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-dolce-gabbana-q-gift-set-100ml-edp-10ml-edp",
-     "brand": "Dolce & Gabbana",
-     "name": "Q Gift Set 100ml EDP + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "q",
-     "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-8057971187416",
-   "absorbed": [
-    "set-dolce-gabbana-q-gift-set-50ml-edp-5ml-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8057971187416",
-     "brand": "Dolce & Gabbana",
-     "name": "Q Gift Set 50ml EDP + 5ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "8057971187416",
-     "scent": "q",
-     "signature": "1x50fragrance|1x5fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-dolce-gabbana-q-gift-set-50ml-edp-5ml-edp",
-     "brand": "Dolce & Gabbana",
-     "name": "Q Gift Set 50ml EDP + 5ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "q",
-     "signature": "1x50fragrance|1x5fragrance",
-     "shops": [
-      "beaute-boulevard",
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-8057971187539",
    "absorbed": [
     "set-dolce-gabbana-the-only-one-gift-set-100ml-edp-5ml-edp"
@@ -10955,39 +10716,6 @@
    ]
   },
   {
-   "canonical": "set-ean-8411061111321",
-   "absorbed": [
-    "set-carolina-herrera-la-bomba-gift-set-80ml-edp-10ml-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8411061111321",
-     "brand": "Carolina Herrera",
-     "name": "La Bomba 80ml +10ml Eau de Parfum Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": "8411061111321",
-     "scent": "bomba la",
-     "signature": "1x10fragrance|1x80fragrance",
-     "shops": [
-      "fragrance-click",
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-carolina-herrera-la-bomba-gift-set-80ml-edp-10ml-edp",
-     "brand": "Carolina Herrera",
-     "name": "La Bomba Gift Set 80ml EDP + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "bomba la",
-     "signature": "1x10fragrance|1x80fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-8411061122471",
    "absorbed": [
     "set-carolina-herrera-212-men-nyc-gift-set-edt-100ml-aftershave-balm-100ml",
@@ -11442,38 +11170,6 @@
      "ean": null,
      "scent": "elixir le male",
      "signature": "1x75fragrance|1x75wash",
-     "shops": [
-      "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-8435415113076",
-   "absorbed": [
-    "set-jean-paul-gaultier-le-male-gift-set-125ml-edt-50ml-aftershave-balm-75g-deodorant-stick"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8435415113076",
-     "brand": "Jean Paul Gaultier",
-     "name": "Le Male Gift Set 125ml EDT + 50ml Aftershave Balm + 75g Deodorant Stick",
-     "concentration": "Eau de Toilette",
-     "ean": "8435415113076",
-     "scent": "le male",
-     "signature": "1x125fragrance|1x50body|1x?deo",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-jean-paul-gaultier-le-male-gift-set-125ml-edt-50ml-aftershave-balm-75g-deodorant-stick",
-     "brand": "Jean Paul Gaultier",
-     "name": "Le Male Gift Set 125ml EDT + 50ml Aftershave Balm + 75g Deodorant Stick",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "le male",
-     "signature": "1x125fragrance|1x50body|1x?deo",
      "shops": [
       "p-eleven"
      ]
@@ -12704,7 +12400,7 @@
  "refused": [
   {
    "reasons": [
-    "price spread 1.66 is over 1.5"
+    "price spread 1.90 is over 1.5"
    ],
    "members": [
     {
@@ -13186,7 +12882,8 @@
   {
    "reasons": [
     "two different barcodes: 783320427039, 783320427749",
-    "a shop lists more than one: perfume-direct"
+    "a shop lists more than one: perfume-direct",
+    "price spread 1.52 is over 1.5"
    ],
    "members": [
     {
@@ -13353,6 +13050,49 @@
    ],
    "members": [
     {
+     "id": "set-calvin-klein-obsession-for-men-3-piece-gift-set-eau-de-toilette-125ml-aftershave-balm-75ml-deodorant-stick-75g",
+     "brand": "Calvin Klein",
+     "name": "Obsession For Men 3 Piece Gift Set: Eau De Toilette 125ml - Aftershave Balm 75ml - Deodorant Stick 75g",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "obsession",
+     "signature": "1x125fragrance|1x75body|1x?deo",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    },
+    {
+     "id": "set-calvin-klein-obsession-gift-set-125ml-edt-75ml-aftershave-balm-75g-deodorant-stick",
+     "brand": "Calvin Klein",
+     "name": "Obsession Gift Set 125ml EDT + 75ml Aftershave Balm + 75g Deodorant Stick",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "obsession",
+     "signature": "1x125fragrance|1x75body|1x?deo",
+     "shops": [
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-ean-3616303455309",
+     "brand": "Calvin Klein",
+     "name": "Obsession Gift Set 125ml EDT + 75ml Aftershave Balm + 75g Deodorant Stick",
+     "concentration": "Eau de Toilette",
+     "ean": "3616303455309",
+     "scent": "obsession",
+     "signature": "1x125fragrance|1x75body|1x?deo",
+     "shops": [
+      "perfume-click"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.52 is over 1.5"
+   ],
+   "members": [
+    {
      "id": "set-carolina-herrera-212-heroes-forever-young-gift-set-80ml-edp-100ml-body-lotion",
      "brand": "Carolina Herrera",
      "name": "212 Heroes Forever Young Gift Set 80ml EDP + 100ml Body Lotion",
@@ -13474,6 +13214,38 @@
      "scent": "girl good",
      "signature": "1x10fragrance|1x80fragrance",
      "shops": [
+      "perfume-click"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.53 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-carolina-herrera-la-bomba-gift-set-80ml-edp-10ml-edp",
+     "brand": "Carolina Herrera",
+     "name": "La Bomba Gift Set 80ml EDP + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "bomba la",
+     "signature": "1x10fragrance|1x80fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-ean-8411061111321",
+     "brand": "Carolina Herrera",
+     "name": "La Bomba 80ml +10ml Eau de Parfum Gift Set",
+     "concentration": "Eau de Parfum",
+     "ean": "8411061111321",
+     "scent": "bomba la",
+     "signature": "1x10fragrance|1x80fragrance",
+     "shops": [
+      "fragrance-click",
       "perfume-click"
      ]
     }
@@ -13952,7 +13724,8 @@
    "reasons": [
     "strengths differ: Eau de Parfum, Eau de Toilette",
     "two different barcodes: 3423222066185, 8057971185498",
-    "a shop lists more than one: beaute-boulevard"
+    "a shop lists more than one: beaute-boulevard",
+    "price spread 1.51 is over 1.5"
    ],
    "members": [
     {
@@ -14012,6 +13785,82 @@
      "ean": "8057971185498",
      "scent": "k",
      "signature": "1x100fragrance|1x50body|1x50wash",
+     "shops": [
+      "perfume-click"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 8056669922315, 8057971185481"
+   ],
+   "members": [
+    {
+     "id": "set-dolce-gabbana-q-gift-set-100ml-edp-10ml-edp",
+     "brand": "Dolce & Gabbana",
+     "name": "Q Gift Set 100ml EDP + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "q",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-ean-8056669922315",
+     "brand": "Dolce & Gabbana",
+     "name": "Q 100ml Parfum + 10ml Eau de Parfum Set",
+     "concentration": "Eau de Parfum",
+     "ean": "8056669922315",
+     "scent": "q",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "fragrance-click"
+     ]
+    },
+    {
+     "id": "set-ean-8057971185481",
+     "brand": "Dolce & Gabbana",
+     "name": "Q Eau de Parfum 100ml Spray + 10ml Set",
+     "concentration": "Eau de Parfum",
+     "ean": "8057971185481",
+     "scent": "q",
+     "signature": "1x100fragrance|1x10fragrance",
+     "shops": [
+      "paco-perfumerias-uk",
+      "perfume-click"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.67 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-dolce-gabbana-q-gift-set-50ml-edp-5ml-edp",
+     "brand": "Dolce & Gabbana",
+     "name": "Q Gift Set 50ml EDP + 5ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "q",
+     "signature": "1x50fragrance|1x5fragrance",
+     "shops": [
+      "beaute-boulevard",
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-ean-8057971187416",
+     "brand": "Dolce & Gabbana",
+     "name": "Q Gift Set 50ml EDP + 5ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "8057971187416",
+     "scent": "q",
+     "signature": "1x50fragrance|1x5fragrance",
      "shops": [
       "perfume-click"
      ]
@@ -14095,7 +13944,7 @@
   },
   {
    "reasons": [
-    "price spread 1.80 is over 1.5"
+    "price spread 1.87 is over 1.5"
    ],
    "members": [
     {
@@ -14421,6 +14270,37 @@
   },
   {
    "reasons": [
+    "price spread 1.66 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0679602250962",
+     "brand": "Genny",
+     "name": "Black Gold Gift Set 100ml EDT + 100ml Body Lotion",
+     "concentration": "Eau de Toilette",
+     "ean": "0679602250962",
+     "scent": "black gold",
+     "signature": "1x100body|1x100fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-genny-black-gold-gift-set-100ml-edt-100ml-body-lotion",
+     "brand": "Genny",
+     "name": "Black Gold Gift Set 100ml EDT + 100ml Body Lotion",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "black gold",
+     "signature": "1x100body|1x100fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "price spread 1.70 is over 1.5"
    ],
    "members": [
@@ -14729,7 +14609,38 @@
   },
   {
    "reasons": [
-    "price spread 1.50 is over 1.5"
+    "price spread 1.53 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0849017013883",
+     "brand": "Ellen Tracy",
+     "name": "Sparkling Gift Set 100ml EDP + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "0849017013883",
+     "scent": "sparkling",
+     "signature": "1x100body|1x100fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-ellen-tracy-sparkling-gift-set-100ml-edp-100ml-body-lotion",
+     "brand": "Ellen Tracy",
+     "name": "Sparkling Gift Set 100ml Edp + 100ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "sparkling",
+     "signature": "1x100body|1x100fragrance",
+     "shops": [
+      "beaute-boulevard"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.57 is over 1.5"
    ],
    "members": [
     {
@@ -15136,6 +15047,50 @@
      "signature": "1x10fragrance|1x50fragrance",
      "shops": [
       "perfume-direct"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 3349668643165, 3349668656233"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668643165",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Fame Eau de Parfum Women's Gift Set (50ml + 10ml)",
+     "concentration": "Eau de Parfum",
+     "ean": "3349668643165",
+     "scent": "fame paco rabanne",
+     "signature": "1x10fragrance|1x50fragrance",
+     "shops": [
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-ean-3349668656233",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Fame Gift Set 50ml EDP + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": "3349668656233",
+     "scent": "fame paco rabanne",
+     "signature": "1x10fragrance|1x50fragrance",
+     "shops": [
+      "perfume-click",
+      "scentstore"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-fame-gift-set-50ml-edp-10ml-edp",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Fame Gift Set 50ml EDP + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "fame paco rabanne",
+     "signature": "1x10fragrance|1x50fragrance",
+     "shops": [
+      "mybeauty-boutique"
      ]
     }
    ]
@@ -15893,7 +15848,7 @@
   },
   {
    "reasons": [
-    "price spread 1.66 is over 1.5"
+    "price spread 1.74 is over 1.5"
    ],
    "members": [
     {
@@ -16795,6 +16750,37 @@
    ],
    "members": [
     {
+     "id": "set-ean-3701392055476",
+     "brand": "Sophie La Giraffe",
+     "name": "Ma Petite Cologne 2 Piece Gift Set: Eau de Toilette 50ml + Toiletry Bag",
+     "concentration": "Eau de Toilette",
+     "ean": "3701392055476",
+     "scent": "ma petite",
+     "signature": "1x50fragrance|1x?other",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-sophie-la-giraffe-ma-petite-cologne-2-piece-gift-set-eau-de-toilette-50ml-toiletry-bag",
+     "brand": "Sophie La Giraffe",
+     "name": "Ma Petite Cologne 2 Piece Gift Set: Eau de Toilette 50ml + Toiletry Bag",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "ma petite",
+     "signature": "1x50fragrance|1x?other",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.72 is over 1.5"
+   ],
+   "members": [
+    {
      "id": "set-ean-3760269842038",
      "brand": "Lolita Lempicka",
      "name": "Mon Premier Gift Set 50ml EDP + 75ml Body Lotion",
@@ -16822,7 +16808,7 @@
   },
   {
    "reasons": [
-    "price spread 2.01 is over 1.5"
+    "price spread 2.10 is over 1.5"
    ],
    "members": [
     {
@@ -17221,18 +17207,19 @@
   },
   {
    "reasons": [
-    "strengths differ: Eau de Parfum, Parfum"
+    "price spread 1.51 is over 1.5"
    ],
    "members": [
     {
      "id": "set-ean-8410225599418",
      "brand": "Jean Paul Gaultier",
-     "name": "Le Male Elixir Eau de Parfum 125ml Spray Set",
-     "concentration": "Eau de Parfum",
+     "name": "Le Male Elixir 125ml Parfum Gift Set",
+     "concentration": "Parfum",
      "ean": "8410225599418",
      "scent": "elixir le male",
      "signature": "1x10travel|1x125fragrance|1x75wash",
      "shops": [
+      "fragrance-click",
       "paco-perfumerias-uk",
       "perfume-click",
       "perfume-direct"
