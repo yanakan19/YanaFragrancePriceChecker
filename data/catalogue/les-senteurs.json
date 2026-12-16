@@ -1,7 +1,7 @@
 {
   "retailerId": "les-senteurs",
-  "updatedAt": "2026-12-16T10:45:31.690Z",
-  "seenAt": "2026-12-16T10:45:31.690Z",
+  "updatedAt": "2026-12-16T14:45:11.015Z",
+  "seenAt": "2026-12-16T14:45:11.015Z",
   "source": "live",
   "listings": [
     {
@@ -4985,7 +4985,7 @@
       "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Featuring Kingdom Scotland’s collection of evocative and modern perfumes, the beautifully packaged Travel Gift Set contains four 7.5ml Eau de Parfums for an exceptional olfactory experience. Inside this timeless gift set you’ll discover Kingdom Scotland’s signature scents: Albaura, Portal, Metamorphic and Kingdom Botanica. . The Set Contents:. Albaura, 7.5ml. Portal, 7.5ml. Metamorphic, 7.5ml. Kingdom Botanica, 7.5ml.",
-      "productType": null,
+      "productType": "Gift Set",
       "nativePrice": null,
       "retailerId": "les-senteurs",
       "firstSeenAt": "2026-10-03T06:48:32.122Z",
@@ -19245,7 +19245,7 @@
       "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "This gift case contains three 'must-haves' from the Atman Xaman collection: - Eau de Toilette 100ml - Bath & Shower Gel 250ml - Moisturising Beard & Aftershave Balm 100ml. Atman Xaman is a deep, intense, mysterious fragrance that radiates unique atmospheres: magical, spiritual, real and imaginary.. An enveloping scent of Leather, Tobacco and precious woods with light undertones of flowers and wild herbs, on a gentle, sensual background of fragrant resins, of Vanilla and Patchouli, of Amber and Musk..",
-      "productType": "Fragrance",
+      "productType": "Gift Set",
       "nativePrice": null,
       "retailerId": "les-senteurs",
       "firstSeenAt": "2026-10-03T06:48:32.122Z",

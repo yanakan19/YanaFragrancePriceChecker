@@ -1,7 +1,7 @@
 {
   "retailerId": "maison-alhambra",
-  "updatedAt": "2026-12-16T10:50:28.084Z",
-  "seenAt": "2026-12-16T10:50:28.084Z",
+  "updatedAt": "2026-12-16T14:50:52.778Z",
+  "seenAt": "2026-12-16T14:50:52.778Z",
   "source": "live",
   "listings": [
     {
@@ -324,6 +324,32 @@
       "delistedAt": null,
       "relistedAt": null,
       "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "jean-lowe-vibe-maison-alhambra",
+      "url": "https://maisonalhambra.co/product/jean-lowe-vibe-maison-alhambra/",
+      "rawTitle": "Jean Lowe Vibe - Maison Alhambra - Maison Alhambra Perfume Website",
+      "rawBrand": "Maison Alhambra",
+      "ean": null,
+      "imageUrl": "https://maisonalhambra.co/wp-content/uploads/2026/01/edited_2-3-min.webp",
+      "description": "Jean Lowe Vibe by Maison Alhambra — vibrant, aromatic, and woody unisex fragrance for confident, all-day irresistible presence. 🌿 Citrus and aromatic herbs wake up your senses 🔥 Subtle spices add boldness and character 🌲 Sandalwood and musk ensure lasting depth ⏱️ Long-Lasting – 8–10 hours of reliable wear 💎 Perfect for work, evening, or casual adventures",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": "2027-12-31T00:00:00.000Z",
+      "inStock": true,
+      "sectionId": "house-direct",
+      "rating": null,
+      "nativePrice": {
+        "amount": 25.95,
+        "currency": "USD"
+      },
+      "retailerId": "maison-alhambra",
+      "firstSeenAt": "2026-09-06T07:06:36.886Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": false,
       "variantId": null
     },
     {
@@ -1442,33 +1468,6 @@
       "delistedAt": null,
       "relistedAt": null,
       "eligibleForNewBadge": true,
-      "variantId": null
-    },
-    {
-      "retailerSku": "jean-lowe-vibe-maison-alhambra",
-      "url": "https://maisonalhambra.co/product/jean-lowe-vibe-maison-alhambra/",
-      "rawTitle": "Jean Lowe Vibe - Maison Alhambra - Maison Alhambra Perfume Website",
-      "rawBrand": "Maison Alhambra",
-      "ean": null,
-      "imageUrl": "https://maisonalhambra.co/wp-content/uploads/2026/01/edited_2-3-min.webp",
-      "description": "Jean Lowe Vibe by Maison Alhambra — vibrant, aromatic, and woody unisex fragrance for confident, all-day irresistible presence. 🌿 Citrus and aromatic herbs wake up your senses 🔥 Subtle spices add boldness and character 🌲 Sandalwood and musk ensure lasting depth ⏱️ Long-Lasting – 8–10 hours of reliable wear 💎 Perfect for work, evening, or casual adventures",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": "2027-12-31T00:00:00.000Z",
-      "inStock": true,
-      "sectionId": "house-direct",
-      "rating": null,
-      "nativePrice": {
-        "amount": 25.95,
-        "currency": "USD"
-      },
-      "retailerId": "maison-alhambra",
-      "firstSeenAt": "2026-09-06T07:06:36.886Z",
-      "lastSeenAt": "2026-12-15T23:20:18.480Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
       "variantId": null
     },
     {

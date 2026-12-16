@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T10:52:02.503Z",
+  "checkedAt": "2026-12-16T14:52:18.835Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -76,9 +76,9 @@
       "origin": "https://assaf.ae",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 201,
+      "listings": 206,
       "pricedInGbp": 0,
-      "withPhoto": 201,
+      "withPhoto": 206,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -194,15 +194,16 @@
       "name": "Paris Corner",
       "origin": "https://pariscorner.ae",
       "routeUsed": null,
-      "currency": "AED",
+      "currency": null,
       "listings": 0,
       "pricedInGbp": 0,
       "withPhoto": 0,
-      "errors": [],
+      "errors": [
+        "storefront currency could not be established — no sterling price recorded"
+      ],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
         "their own site states delivery is offered exclusively within the UAE — a UK buyer very likely cannot check out here at all, so this entry may end up catalogue-only permanently rather than pending",
-        "prices are in AED, not GBP — needs a UK price source before these are comparable",
         "no listings retrieved from the storefront on this run"
       ]
     },
@@ -261,9 +262,9 @@
       "origin": "https://maisonalhambra.co",
       "routeUsed": "sitemap-jsonld",
       "currency": null,
-      "listings": 56,
+      "listings": 57,
       "pricedInGbp": 0,
-      "withPhoto": 56,
+      "withPhoto": 57,
       "errors": [
         "storefront currency could not be established — no sterling price recorded"
       ],
@@ -534,9 +535,9 @@
       "origin": "https://www.joloves.com",
       "routeUsed": "shopify-products-json",
       "currency": "GBP",
-      "listings": 153,
-      "pricedInGbp": 153,
-      "withPhoto": 153,
+      "listings": 152,
+      "pricedInGbp": 152,
+      "withPhoto": 152,
       "errors": [],
       "blockers": [
         "UK delivery terms not yet established (currency now is: confirmed 2026-08-12, joloves.com carts in GBP)",

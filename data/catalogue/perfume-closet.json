@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-closet",
-  "updatedAt": "2026-12-16T10:45:31.690Z",
-  "seenAt": "2026-12-16T10:45:31.690Z",
+  "updatedAt": "2026-12-16T14:45:11.015Z",
+  "seenAt": "2026-12-16T14:45:11.015Z",
   "source": "live",
   "listings": [
     {
@@ -2015,7 +2015,7 @@
       "priceGbp": 17.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Khalis Pure Musk features sweet and soft white musk scents. This non offensive fragrance is ideal for every occasion.. Main accords: clean, sweet, white musk. Top Note: White Musk. Hear Note: White Musk. Base Note: White Musk.",
       "productType": null,

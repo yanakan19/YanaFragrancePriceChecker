@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-12-16T10:45:33.717Z",
-  "seenAt": "2026-12-16T10:45:33.717Z",
+  "updatedAt": "2026-12-16T14:45:09.693Z",
+  "seenAt": "2026-12-16T14:45:09.693Z",
   "source": "live",
   "listings": [
     {
@@ -125,7 +125,7 @@
       "rawTitle": "Filigrane 50ml",
       "rawBrand": "Notes De Bas De Paje",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0960/9458/5161/files/tantd_avenir_04.webp?v=1796299338",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0960/9458/5161/files/NBP_Filigrane-2.jpg?v=1797422139",
       "priceGbp": 200,
       "wasPriceGbp": null,
       "promoEndsAt": null,
@@ -1532,7 +1532,7 @@
       "priceGbp": 50,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A study of tea – the perfumer’s favourite beverage. Drinking tea is a ritual that reveals all of life’s secrets and truths. Twists of steam. Infusions of citrus, green plum, and pale jasmine petals. Brews of dried jade and smoked black leaves, peace and calm steeped in emerald.. Earl Grey, hot. – Jean-Luc Picard. The formula for THÉ TEA blends extractions of black tea, green tea, maté and a captive jasmine infusion exclusive to our partners Accords & Parfums.. NOTES / SCENT IMPRESSIONS. Bergamot, Green mandarin, Earl Grey, Rosewood, Maesil-cha. White tea, Black tea, Jasmine tea, Green tea. Maté, Matcha, Cedarwood, Boxwood. FRAGRANCE GENRE / FAMILY. Tea, Citrus, Floral, Green.",
       "productType": "Perfume",
