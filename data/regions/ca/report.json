@@ -1,21 +1,21 @@
 {
   "region": "CA",
   "currency": "CAD",
-  "builtAt": "2026-12-16T01:36:29.253Z",
+  "builtAt": "2026-12-16T16:21:37.115Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /ca/ pages are built from these files at deploy time.",
   "shopsWired": 20,
   "shopsEnabled": 11,
   "shopsPriced": 11,
-  "crawlMinutes": 7.05,
-  "harvestRanAt": "2026-12-16T01:29:25.532Z",
-  "listingsPriced": 49610,
-  "listingsKept": 39003,
+  "crawlMinutes": 6.88,
+  "harvestRanAt": "2026-12-16T16:14:43.389Z",
+  "listingsPriced": 49606,
+  "listingsKept": 38999,
   "staleAfterDays": 7,
-  "products": 28174,
-  "productsWithTwoOrMoreShops": 6607,
+  "products": 28170,
+  "productsWithTwoOrMoreShops": 6606,
   "shareWithTwoOrMoreShops": 0.235,
-  "productsWithTwoOrMoreIndependentShops": 6607,
+  "productsWithTwoOrMoreIndependentShops": 6606,
   "shareWithTwoOrMoreIndependentShops": 0.235,
   "productsWithThreeOrMoreShops": 2441,
   "medianPriceGap": 0.237,
@@ -30,7 +30,7 @@
     {
       "id": "fragrance-canada",
       "products": 6000,
-      "shared": 3590
+      "shared": 3589
     },
     {
       "id": "fragrance-online-co",
@@ -54,8 +54,8 @@
     },
     {
       "id": "niche-essence",
-      "products": 1227,
-      "shared": 420
+      "products": 1223,
+      "shared": 419
     },
     {
       "id": "parfum-exquis",
@@ -64,7 +64,7 @@
     },
     {
       "id": "perfume-factory-ca",
-      "products": 674,
+      "products": 673,
       "shared": 524
     },
     {
@@ -78,13 +78,13 @@
       "shared": 5488
     }
   ],
-  "productsShown": 28174,
-  "productsWithUkPhoto": 6309,
-  "productsWithUkPhotoByBarcode": 1662,
-  "productsWithUkPhotoByName": 4647,
-  "listingsWithReference": 12732,
-  "offersWithCorroboratedReference": 3885,
-  "deals": 1157,
+  "productsShown": 28170,
+  "productsWithUkPhoto": 6312,
+  "productsWithUkPhotoByBarcode": 1660,
+  "productsWithUkPhotoByName": 4652,
+  "listingsWithReference": 12733,
+  "offersWithCorroboratedReference": 3886,
+  "deals": 1154,
   "shareWithUkPhoto": 0.224,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",

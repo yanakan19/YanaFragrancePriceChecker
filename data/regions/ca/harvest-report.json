@@ -1,13 +1,13 @@
 {
   "region": "CA",
   "currency": "CAD",
-  "ranAt": "2026-12-16T01:29:25.532Z",
-  "minutes": 7.05,
+  "ranAt": "2026-12-16T16:14:43.389Z",
+  "minutes": 6.88,
   "dryRun": false,
   "shopsWired": 20,
   "shopsEnabled": 11,
   "shopsPriced": 11,
-  "listingsKept": 39003,
+  "listingsKept": 38999,
   "shops": [
     {
       "id": "discount-fragrances-ca",
@@ -20,7 +20,7 @@
       "kept": 1103,
       "withBarcode": 0,
       "pagesFetched": 8,
-      "seconds": 15,
+      "seconds": 14,
       "currency": "the storefront publishes CAD at rate 1, settles in CAD",
       "errors": []
     },
@@ -35,7 +35,7 @@
       "kept": 13752,
       "withBarcode": 0,
       "pagesFetched": 45,
-      "seconds": 79,
+      "seconds": 78,
       "currency": "the storefront publishes CAD at rate 1, settles in CAD",
       "errors": []
     },
@@ -50,7 +50,7 @@
       "kept": 6192,
       "withBarcode": 0,
       "pagesFetched": 23,
-      "seconds": 45,
+      "seconds": 43,
       "currency": "the storefront publishes CAD at rate 1, settles in CAD",
       "errors": []
     },
@@ -65,7 +65,7 @@
       "kept": 926,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 12,
+      "seconds": 11,
       "currency": "the storefront publishes CAD at rate 1, settles in CAD",
       "errors": []
     },
@@ -80,7 +80,7 @@
       "kept": 9719,
       "withBarcode": 9393,
       "pagesFetched": 34,
-      "seconds": 62,
+      "seconds": 60,
       "currency": "the storefront publishes CAD at rate 1, settles in CAD",
       "errors": []
     },
@@ -95,7 +95,7 @@
       "kept": 687,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 13,
+      "seconds": 10,
       "currency": "the storefront publishes CAD at rate 1, settles in CAD",
       "errors": []
     },
@@ -110,7 +110,7 @@
       "kept": 731,
       "withBarcode": 0,
       "pagesFetched": 5,
-      "seconds": 7,
+      "seconds": 8,
       "currency": "the storefront publishes CAD at rate 1, settles in CAD",
       "errors": []
     },
@@ -125,7 +125,7 @@
       "kept": 3098,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 17,
+      "seconds": 16,
       "currency": "the storefront publishes CAD at rate 1, settles in CAD",
       "errors": []
     },
@@ -135,12 +135,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 2188,
-      "priced": 1454,
-      "kept": 1235,
+      "listingsRead": 2183,
+      "priced": 1450,
+      "kept": 1231,
       "withBarcode": 0,
       "pagesFetched": 11,
-      "seconds": 22,
+      "seconds": 23,
       "currency": "the storefront publishes CAD at rate 1, settles in CAD",
       "errors": []
     },
@@ -155,11 +155,11 @@
       "kept": 2,
       "withBarcode": 0,
       "pagesFetched": 176,
-      "seconds": 370,
+      "seconds": 364,
       "currency": "JSON-LD offers named: CAD",
       "errors": [],
       "diagnostics": [
-        "sitemap: 176 product address(es) found, first read https://www.perfumeplus.ca/product-page/house-of-viva-la-juicy-3-piece-travel-spray-set"
+        "sitemap: 176 product address(es) found, first read https://www.perfumeplus.ca/product-page/juliette-has-a-gun-not-a-perfume"
       ]
     },
     {
@@ -173,7 +173,7 @@
       "kept": 1558,
       "withBarcode": 209,
       "pagesFetched": 12,
-      "seconds": 22,
+      "seconds": 21,
       "currency": "the storefront publishes CAD at rate 1, settles in CAD",
       "errors": []
     },
