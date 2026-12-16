@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-15T19:18:41.676Z",
-  "seenAt": "2026-12-15T19:18:41.676Z",
+  "updatedAt": "2026-12-15T23:21:43.496Z",
+  "seenAt": "2026-12-15T23:21:43.496Z",
   "source": "live",
   "listings": [
     {
@@ -3027,7 +3027,7 @@
       "priceGbp": 15,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Go-all-in on zing with our Cranberry Favourites Gift Set; fresh, fruity, and full of festive joy..",
       "productType": "Bath and Body gifts",

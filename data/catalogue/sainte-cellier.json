@@ -1,7 +1,7 @@
 {
   "retailerId": "sainte-cellier",
-  "updatedAt": "2026-12-15T19:15:52.242Z",
-  "seenAt": "2026-12-15T19:15:52.242Z",
+  "updatedAt": "2026-12-15T23:15:14.677Z",
+  "seenAt": "2026-12-15T23:15:14.677Z",
   "source": "live",
   "listings": [
     {
@@ -221,7 +221,7 @@
       "priceGbp": 139,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Eau de Parfum. . FIGURE ME OUT , a study of what we show and what we withhold.. Fig leaf is the obvious starting point, green and familiar. Then cardamom arrives with a good dose of spice and warmth and changes the whole thing, opening the door to a much softer, creamier base: the olfactory equivalent of a long hug from someone you love. It is one of those scents that takes a while to figure out. That is rather the point.. . Composition: . Fig Leaf. Cardamom, Jasmine. Woods, Warm Skin Notes. Perfumer: Alina Miron, 2024. . Dor Olfactory is a small, independent, perfumer-owned brand. Every fragrance is made in small batches in a North London studio. Because of the high concentration of natural materials, which can vary in colour and odour profile from one harvest to the next, batches differ slightly. The caps are 3d printed locally in London, so small variations occur there too.. . inci list: Alcohol Denat., Parfum, Tetramethyl acetyloctahydronaphthalenes*, Juniperus Virginiana Oil*, alpha isomethylionone*, Linalool*, Coumarin*, Hydroxycitronellal*, Jasmine Oil/Extract*, Limonene*, Linalyl Acetate*, Benzyl benzoate*, Pinene*, Terpineol*, Geraniol*, Citral*, Benzyl alcohol*, Eugenol*, Terpinolene*. *Present as part of parfum. .",
       "productType": "EAU DE PARFUM",

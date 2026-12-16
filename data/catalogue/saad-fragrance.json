@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-15T19:15:46.163Z",
-  "seenAt": "2026-12-15T19:15:46.163Z",
+  "updatedAt": "2026-12-15T23:15:32.301Z",
+  "seenAt": "2026-12-15T23:15:32.301Z",
   "source": "live",
   "listings": [
     {
@@ -1233,7 +1233,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": 49.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Oud & Roses 60ml Eau De Parfum by Ahmed Al Maghribi offers a sophisticated blend that unfolds from sweet florals to rich musk. The top notes of Turkish rose, tangy lemon, and peony evoke a vibrant spring garden, while the heart melds serene white flowers with musky agarwood, capturing the delicate allure of a lily on damp moss. Encased in a flask that shifts from pastel lavender to midnight black, this fragrance harmonizes contrasting elements to create an elegant, unisex scent experience..",
       "productType": "Eau De Parfum",
