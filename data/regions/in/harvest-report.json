@@ -1,13 +1,13 @@
 {
   "region": "IN",
   "currency": "INR",
-  "ranAt": "2026-12-15T15:01:57.871Z",
-  "minutes": 55.33,
+  "ranAt": "2026-12-16T09:14:32.932Z",
+  "minutes": 55.29,
   "dryRun": false,
   "shopsWired": 21,
   "shopsEnabled": 18,
   "shopsPriced": 18,
-  "listingsKept": 23093,
+  "listingsKept": 23063,
   "shops": [
     {
       "id": "nykaa",
@@ -15,12 +15,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1166,
-      "priced": 1166,
-      "kept": 1142,
-      "withBarcode": 115,
-      "pagesFetched": 1307,
-      "seconds": 3302,
+      "listingsRead": 1171,
+      "priced": 1171,
+      "kept": 1149,
+      "withBarcode": 205,
+      "pagesFetched": 1311,
+      "seconds": 3300,
       "currency": "JSON-LD offers named: INR",
       "errors": [
         "https://www.nykaa.com/calvin-klein-eternity-for-men-eau-de-parfum/p/697987: HTTP 404",
@@ -36,7 +36,7 @@
         "https://www.nykaa.com/ulric-de-varens-flash-eau-de-toilette-natural-spray-for-men/p/9329009: HTTP 404",
         "https://www.nykaa.com/giorgio-armani-si-passione-eau-de-parfum-100ml/p/363622: HTTP 404",
         "https://www.nykaa.com/ajmal-india-amir-two-eau-de-perfume-gift/p/21243141: HTTP 404",
-        "sitemap: 3204 product address(es) found, first read https://www.nykaa.com/yves-saint-laurent-libre-eau-de-parfum/p/709516"
+        "sitemap: 3216 product address(es) found, first read https://www.nykaa.com/yves-saint-laurent-libre-eau-de-parfum/p/709516"
       ]
     },
     {
@@ -66,7 +66,7 @@
       "kept": 6835,
       "withBarcode": 0,
       "pagesFetched": 36,
-      "seconds": 72,
+      "seconds": 66,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -76,12 +76,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6915,
-      "priced": 6915,
-      "kept": 5741,
+      "listingsRead": 6925,
+      "priced": 6925,
+      "kept": 5751,
       "withBarcode": 0,
       "pagesFetched": 28,
-      "seconds": 53,
+      "seconds": 49,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -91,12 +91,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 2182,
-      "priced": 2182,
-      "kept": 1911,
+      "listingsRead": 2195,
+      "priced": 2195,
+      "kept": 1913,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 19,
+      "seconds": 17,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -106,19 +106,27 @@
       "route": "og-price",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1059,
-      "priced": 1059,
-      "kept": 1006,
+      "listingsRead": 1010,
+      "priced": 1010,
+      "kept": 957,
       "withBarcode": 0,
-      "pagesFetched": 1061,
-      "seconds": 3301,
+      "pagesFetched": 1017,
+      "seconds": 3300,
       "currency": "og:price tags named: INR",
       "errors": [
         "https://www.aarfragrances.com/product/naseem-aura-3: HTTP 404",
-        "stopped early: exceeded this shop's time budget"
+        "https://www.aarfragrances.com/product/paco-rabanne-1-million-for-men-edt-200ml: HTTP 0",
+        "https://www.aarfragrances.com/product/ahmed-al-maghribi-laathani: HTTP 0",
+        "https://www.aarfragrances.com/product/paco-rabanne-invictus-parfum-miniature: HTTP 0",
+        "https://www.aarfragrances.com/product/christian-dior-ambre-nuit: HTTP 0"
       ],
       "diagnostics": [
         "https://www.aarfragrances.com/product/naseem-aura-3: HTTP 404",
+        "https://www.aarfragrances.com/product/paco-rabanne-1-million-for-men-edt-200ml: HTTP 0 (TypeError: fetch failed (ConnectTimeoutError: Connect Timeout Error (attempted address: www.aarfragrances))",
+        "https://www.aarfragrances.com/product/ahmed-al-maghribi-laathani: HTTP 0 (AbortError: This operation was aborted)",
+        "https://www.aarfragrances.com/product/paco-rabanne-invictus-parfum-miniature: HTTP 0 (TypeError: fetch failed (ConnectTimeoutError: Connect Timeout Error (attempted address: www.aarfragrances))",
+        "https://www.aarfragrances.com/product/christian-dior-ambre-nuit: HTTP 0 (TypeError: fetch failed (ConnectTimeoutError: Connect Timeout Error (attempted address: www.aarfragrances))",
+        "https://www.aarfragrances.com/product/yves-saint-laurent-ysl-myslf-le-parfum-miniature: HTTP 0 (TypeError: fetch failed (ConnectTimeoutError: Connect Timeout Error (attempted address: www.aarfragrances))",
         "sitemap: 2388 product address(es)"
       ]
     },
@@ -178,7 +186,7 @@
       "kept": 26,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 6,
+      "seconds": 5,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -208,7 +216,7 @@
       "kept": 86,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 10,
+      "seconds": 9,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -218,16 +226,16 @@
       "route": "sitemap",
       "singleBrand": true,
       "status": "priced",
-      "listingsRead": 5,
-      "priced": 5,
+      "listingsRead": 3,
+      "priced": 3,
       "kept": 2,
       "withBarcode": 0,
-      "pagesFetched": 12,
-      "seconds": 37,
+      "pagesFetched": 10,
+      "seconds": 30,
       "currency": "JSON-LD offers named: INR",
       "errors": [],
       "diagnostics": [
-        "sitemap: 10 product address(es) found, first read https://www.ustraa.com/cologne-for-men-base-camp/p"
+        "sitemap: 10 product address(es) found, first read https://www.ustraa.com/cologne-spray-ammunition-125ml/p"
       ]
     },
     {
@@ -257,7 +265,7 @@
       "kept": 0,
       "withBarcode": 0,
       "pagesFetched": 7,
-      "seconds": 11,
+      "seconds": 10,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -272,7 +280,7 @@
       "kept": 173,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 12,
+      "seconds": 11,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -302,7 +310,7 @@
       "kept": 2474,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 24,
+      "seconds": 21,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -333,7 +341,7 @@
       "kept": 1260,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 15,
+      "seconds": 14,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -348,7 +356,7 @@
       "kept": 504,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 12,
+      "seconds": 10,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     }
