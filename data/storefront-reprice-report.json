@@ -1,12 +1,12 @@
 {
-  "repricedAt": "2026-12-16T10:40:41.015Z",
+  "repricedAt": "2026-12-16T18:40:55.586Z",
   "dryRun": false,
   "outcomes": [
     {
       "retailerId": "mybeauty-boutique",
       "ok": true,
       "reason": "repriced from the storefront",
-      "products": 12503,
+      "products": 12504,
       "storefrontCurrency": "GBP",
       "active": 8896,
       "keyed": 8894,
