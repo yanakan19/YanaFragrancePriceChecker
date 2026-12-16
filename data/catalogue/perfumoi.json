@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-16T07:10:17.899Z",
-  "seenAt": "2026-12-16T07:10:17.899Z",
+  "updatedAt": "2026-12-16T10:45:33.717Z",
+  "seenAt": "2026-12-16T10:45:33.717Z",
   "source": "live",
   "listings": [
     {
@@ -7463,7 +7463,7 @@
       "rawBrand": "Issey Miyake",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0937/0035/8473/files/3031-3031c-78594.png?v=1791875640",
-      "priceGbp": 29.99,
+      "priceGbp": 32.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,

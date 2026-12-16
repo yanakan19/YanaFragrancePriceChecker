@@ -1,7 +1,7 @@
 {
   "retailerId": "rowlands-pharmacy",
-  "updatedAt": "2026-12-16T07:10:21.358Z",
-  "seenAt": "2026-12-16T07:10:21.358Z",
+  "updatedAt": "2026-12-16T10:45:31.690Z",
+  "seenAt": "2026-12-16T10:45:31.690Z",
   "source": "live",
   "listings": [
     {
@@ -152,7 +152,7 @@
       "priceGbp": 27.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Hugo Boss Boss Selection Eau de Toilette 100ml. Key Features. ##features##. Sophisticated aromatic fougère fragrance for men.. Fresh citrus opening with mandarin, grapefruit and pink pepper.. Refined heart of cedar leaves and star anise.. Warm woody base featuring patchouli, vetiver and musk.. Ideal for office wear, formal occasions and everyday use.. Elegant masculine fragrance with a timeless appeal.. ##end-features##. ##accordion-start##. ##accordion-item-start##. Product Details. Hugo Boss Boss Selection Eau de Toilette is a refined men's fragrance that blends fresh citrus notes with aromatic spices and elegant woody accords. Mandarin, grapefruit and pink pepper create an energising opening, while cedar, star anise and vetiver deliver a sophisticated finish. Perfect for the modern gentleman seeking an effortlessly polished signature scent.. ##accordion-item-end##. ##accordion-item-start##. How To Use. Spray onto pulse points such as wrists, neck and behind the ears. Reapply as desired.. ##accordion-item-end##. ##accordion-item-start##. Safety Information. For external use only. Avoid contact with eyes. Keep away from heat, sparks and open flames. Do not spray onto irritated or broken skin. Keep out of reach of children.. ##accordion-item-end##. ##accordion-end##.",
       "productType": "Fragrance",
