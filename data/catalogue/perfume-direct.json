@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-16T03:19:18.446Z",
-  "seenAt": "2026-12-16T03:19:18.446Z",
+  "updatedAt": "2026-12-16T07:10:17.899Z",
+  "seenAt": "2026-12-16T07:10:17.899Z",
   "source": "live",
   "listings": [
     {
@@ -3327,7 +3327,7 @@
       "priceGbp": 11.99,
       "wasPriceGbp": 36,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: . . a { text-decoration: none; color: #464feb;\n}\ntr th, tr td { border: 1px solid #e6e6e6;\n}\ntr th { background-color: #f5f5f5;\n} Bold, passionate and irresistibly feminine, Gloria Vanderbilt Vanderbilt In Red Eau de Toilette is a captivating fragrance created for women who embrace their confidence and individuality. This elegant scent combines vibrant fruity notes with sensual florals and warm woods, creating a fragrance that is both sophisticated and memorable.. The fragrance opens with a lively burst of juicy fruits that instantly captivate the senses. At its heart, a rich bouquet of floral notes adds elegance and femininity, while the warm, sensual base leaves a lasting impression with its comforting depth and allure.. Perfect for both everyday wear and special occasions, Vanderbilt In Red is a timeless fragrance that celebrates glamour, confidence and effortless style. . . . Fragrance Type: . Floral, Fruity, Oriental,. . Fragrance Notes: . - Top notes: Pink Pepper, Pear and Bergamot . - Middle notes: Rose, Blackcurrant Blossom and Jasmine . - Base notes: Vanilla, Cashmeran and Vetiver . . Launched: . 2023.",
       "productType": "Women's Perfume",
