@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-15T23:21:40.935Z",
-  "seenAt": "2026-12-15T23:21:40.935Z",
+  "updatedAt": "2026-12-16T03:24:17.795Z",
+  "seenAt": "2026-12-16T03:24:17.795Z",
   "source": "live",
   "listings": [
     {
@@ -14,7 +14,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": ". You asked. We vanilla maxxed.. . . Just when you thought Cheirosa 62™ couldn't get any more delicious, new limited-edition Cheirosa 62™ Vanillamaxxing is sweetening the season with a total vanilla takeover. Savor an addictive swirl of Vanilla Sugar, Vanilla Bean, and Vanilla Soft Serve notes.. . . Decadent, creamy, and here to satisfy the obsession. Get ready to vanilla all the way..",
       "productType": "Fragrance",

@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-15T23:15:32.301Z",
-  "seenAt": "2026-12-15T23:15:32.301Z",
+  "updatedAt": "2026-12-16T03:19:18.446Z",
+  "seenAt": "2026-12-16T03:19:18.446Z",
   "source": "live",
   "listings": [
     {
@@ -9697,7 +9697,7 @@
       "priceGbp": 69.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Yves Saint Laurent Black Opium Illicit Green Eau de Parfum is a fresh fragrance created for customers who enjoy a light and wearable scent. It opens with a bright, energetic first impression of green mandarin and creamy fig, develops into a balanced heart with its signature coffee accord, and settles into a smooth, lasting base. Suitable for daytime and everyday wear, this fragrance is a strong choice for anyone looking for a scent that feels modern and approachable.. Why customers choose it . Well-suited for warmer seasons and casual occasions. A great option for daily wear or work environments. Designed for customers who prefer fresh and fruity scents.",
       "productType": "Eau de Parfum",
