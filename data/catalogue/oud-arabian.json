@@ -1,7 +1,7 @@
 {
   "retailerId": "oud-arabian",
-  "updatedAt": "2026-12-16T14:45:09.693Z",
-  "seenAt": "2026-12-16T14:45:09.693Z",
+  "updatedAt": "2026-12-16T18:45:46.272Z",
+  "seenAt": "2026-12-16T18:45:46.272Z",
   "source": "live",
   "listings": [
     {
@@ -1065,7 +1065,7 @@
       "priceGbp": 49.99,
       "wasPriceGbp": null,
       "promoEndsAt": "2027-12-13T00:00:00.000Z",
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": {
         "value": 0,
@@ -1115,7 +1115,7 @@
       "priceGbp": 49.99,
       "wasPriceGbp": null,
       "promoEndsAt": "2027-12-13T00:00:00.000Z",
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": {
         "value": 0,
@@ -2666,7 +2666,7 @@
       "priceGbp": 79.99,
       "wasPriceGbp": null,
       "promoEndsAt": "2027-10-03T00:00:00.000Z",
-      "inStock": false,
+      "inStock": true,
       "sectionId": "sitemap",
       "rating": {
         "value": 0,

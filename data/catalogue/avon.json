@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-16T14:45:11.015Z",
-  "seenAt": "2026-12-16T14:45:11.015Z",
+  "updatedAt": "2026-12-16T18:46:01.098Z",
+  "seenAt": "2026-12-16T18:46:01.098Z",
   "source": "live",
   "listings": [
     {
@@ -7535,7 +7535,7 @@
       "priceGbp": 14.5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Bring a festive vibe to your home and get excited for the celebrations as you fill your rooms with the scent of orange, clove and tonka bean.. Set includes: • 2 x 45g votive candles, each burns for up to 18 hours, • 1 x 30ml reed diffuser, lasts up to 3 weeks..",
       "productType": "HOME DECOR",
@@ -35365,7 +35365,7 @@
       "priceGbp": 4,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "All you need to know: . Give blemish-prone skin a deep clean with our Clearskin Blemish Clearing Pink Clay Triple Exfoliator. . Formulated with Blemish Clearing Technology, including salicylic acid and wheatgerm extract, this face scrub helps tackle pore-clogging impurities and excess oil that can lead to breakouts.. Its natural granules buff away dead skin cells, resurfacing skin and leaving it feeling balanced, smooth and looking radiant. . 75ml. Why you’ll love it: . • It has a refreshing, cooling sensation to purify oily skin.. • It can stop future blemishes from appearing.. • It leaves your skin feeling softer and looking mattified and smooth.. What’s in:. Radiant skin.. What’s out:. Congested skin.. How to use it: . Splash. Splash your face with warm water to dampen it, then squeeze a small amount of this exfoliant onto wet fingertips.. Apply. Massage it all over your face, paying particular attention to any congested areas.. Rinse. Rinse your face thoroughly with water, then pat dry. Use 1-2 times a week when a deeper cleanse is required..",
       "productType": "FACE",
@@ -35595,7 +35595,7 @@
       "priceGbp": 11,
       "wasPriceGbp": 15,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About me: . Dare to live by your own rules with the fougère fragrance of Wild Country Eau de Toilette. Be authentically and wild with fresh lavender, adventurous geranium and warm sandalwood.. Product specification: . • Top note: lavender. • Middle note: geranium. • Base note: sandalwood. • 75ml.. How to use me: . Spray the fougère aftershave onto your pulse points. Take your adventurous side to another level by pairing with the matching, scented hair and body wash..",
       "productType": "FRAGRANCE",

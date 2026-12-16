@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-12-16T14:45:09.693Z",
-  "seenAt": "2026-12-16T14:45:09.693Z",
+  "updatedAt": "2026-12-16T18:45:46.272Z",
+  "seenAt": "2026-12-16T18:45:46.272Z",
   "source": "live",
   "listings": [
     {
@@ -1716,7 +1716,7 @@
       "priceGbp": 105,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Evoking the traditional smoking of tea leaves in ancient China, Indigo Smoke is an aromatic landscape of narrow serpentine rivers, blue mountains and incense-filled temples condensed into a complex formula of black tea, woody notes and incense. Rich, realistic and long-lasting. With notes of lapsang souchong tea, mandarin orange, apricot, guaiac wood, incense and pine tar. . . May 1646, Wuyi Mountains, Fujian. . For centuries, diligent monks in the Wuyi Mountains have grown tea and indigo plants in neatly terraced plantations. In 1646, their monasteries were attacked by Qing soldiers from the north. As the monks were forced to flee, they smoked batches of tea leaves over pinewood fire to preserve their crops. This would become the smoky lapsang souchong tea. Mixing with the fresh mountain air and the incense from nearby shrines, the intoxicating plumes of indigo smoke captured the colors of the Wuyi Mountains and their dramatic river narrows. . Developed with Calice Becker. . . Top Notes. Bergamot . Bigarade orange oil . Lapsang souchong accord . Vetiver . . . Heart Notes. Apricot accord . Cassia oil. Carrot seed oil. Gaiac wood. Vanilla absolute. . . Base Notes. Maté tea absolute. Cedar leaf oil. Pine tar. Incense. .",
       "productType": "Perfume",
@@ -3855,7 +3855,7 @@
       "priceGbp": 84,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Reality: Honey, Eucalyptus, Leather, Velvet, Amber, Beeswax. Materiality: Nutmeg, Benzoin Resinoid, Labdanum Absolute, Birch Tar, Musk.",
       "productType": "Perfume",
