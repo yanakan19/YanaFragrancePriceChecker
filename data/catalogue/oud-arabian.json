@@ -1,7 +1,7 @@
 {
   "retailerId": "oud-arabian",
-  "updatedAt": "2026-12-16T18:45:46.272Z",
-  "seenAt": "2026-12-16T18:45:46.272Z",
+  "updatedAt": "2026-12-16T22:42:49.366Z",
+  "seenAt": "2026-12-16T22:42:49.366Z",
   "source": "live",
   "listings": [
     {
@@ -5016,7 +5016,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": null,
       "promoEndsAt": "2027-10-02T00:00:00.000Z",
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": {
         "value": 5,

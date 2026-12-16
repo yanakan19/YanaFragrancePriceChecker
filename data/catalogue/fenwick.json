@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-16T18:45:46.272Z",
-  "seenAt": "2026-12-16T18:45:46.272Z",
+  "updatedAt": "2026-12-16T22:42:49.366Z",
+  "seenAt": "2026-12-16T22:42:49.366Z",
   "source": "live",
   "listings": [
     {
@@ -26993,7 +26993,7 @@
       "priceGbp": 128,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The Eau de Grey Vetiver Eau de Toilette by Tom Ford is a fresh citrus woody fragrance inspired by the effortless elegance of a perfectly tailored grey suit. Blending crisp citrus notes with refined vetiver accords, this men’s eau de toilette offers a clean, modern scent with a lightweight yet sophisticated character. Available in 10ml, 50ml and 100ml sizes, it is a refined addition to contemporary fragrance collections..",
       "productType": "Men's Fragrances",
