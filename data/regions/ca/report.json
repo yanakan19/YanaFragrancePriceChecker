@@ -1,26 +1,26 @@
 {
   "region": "CA",
   "currency": "CAD",
-  "builtAt": "2026-12-16T16:21:37.115Z",
+  "builtAt": "2026-12-17T11:59:39.448Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /ca/ pages are built from these files at deploy time.",
   "shopsWired": 20,
   "shopsEnabled": 11,
   "shopsPriced": 11,
-  "crawlMinutes": 6.88,
-  "harvestRanAt": "2026-12-16T16:14:43.389Z",
-  "listingsPriced": 49606,
-  "listingsKept": 38999,
+  "crawlMinutes": 6.94,
+  "harvestRanAt": "2026-12-17T11:52:42.611Z",
+  "listingsPriced": 49676,
+  "listingsKept": 39032,
   "staleAfterDays": 7,
-  "products": 28170,
-  "productsWithTwoOrMoreShops": 6606,
-  "shareWithTwoOrMoreShops": 0.235,
-  "productsWithTwoOrMoreIndependentShops": 6606,
-  "shareWithTwoOrMoreIndependentShops": 0.235,
-  "productsWithThreeOrMoreShops": 2441,
+  "products": 28188,
+  "productsWithTwoOrMoreShops": 6610,
+  "shareWithTwoOrMoreShops": 0.234,
+  "productsWithTwoOrMoreIndependentShops": 6610,
+  "shareWithTwoOrMoreIndependentShops": 0.234,
+  "productsWithThreeOrMoreShops": 2447,
   "medianPriceGap": 0.237,
   "listingBarcodeShare": 0.246,
-  "productsMatchingUkByBarcode": 2804,
+  "productsMatchingUkByBarcode": 2808,
   "shops": [
     {
       "id": "discount-fragrances-ca",
@@ -44,28 +44,28 @@
     },
     {
       "id": "maximum-fragrance",
-      "products": 9701,
+      "products": 9702,
       "shared": 4564
     },
     {
       "id": "my-royal-musk",
-      "products": 1558,
-      "shared": 534
+      "products": 1580,
+      "shared": 542
     },
     {
       "id": "niche-essence",
-      "products": 1223,
-      "shared": 419
+      "products": 1225,
+      "shared": 420
     },
     {
       "id": "parfum-exquis",
-      "products": 3093,
+      "products": 3092,
       "shared": 352
     },
     {
       "id": "perfume-factory-ca",
-      "products": 673,
-      "shared": 524
+      "products": 680,
+      "shared": 528
     },
     {
       "id": "perfume-plus-ca",
@@ -75,16 +75,16 @@
     {
       "id": "perfumeonline-ca",
       "products": 13508,
-      "shared": 5488
+      "shared": 5492
     }
   ],
-  "productsShown": 28170,
-  "productsWithUkPhoto": 6312,
-  "productsWithUkPhotoByBarcode": 1660,
-  "productsWithUkPhotoByName": 4652,
-  "listingsWithReference": 12733,
-  "offersWithCorroboratedReference": 3886,
-  "deals": 1154,
+  "productsShown": 28188,
+  "productsWithUkPhoto": 6318,
+  "productsWithUkPhotoByBarcode": 1662,
+  "productsWithUkPhotoByName": 4656,
+  "listingsWithReference": 12731,
+  "offersWithCorroboratedReference": 3895,
+  "deals": 1168,
   "shareWithUkPhoto": 0.224,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
