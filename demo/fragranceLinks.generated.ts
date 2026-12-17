@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-16T14:27:16.772Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-17T09:52:47.437Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -203,6 +203,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "ahmedalmaghribi|blueoud": ["","https://ahmedalmaghribi.uk/products/blue-oud-100ml"],
   "ahmedalmaghribi|blueoud|edp": ["","https://ahmedalmaghribi.uk/products/blue-oud-100ml"],
   "ahmedalmaghribi|blushnoire": ["","https://ahmedalmaghribi.uk/products/blush-noire"],
+  "ahmedalmaghribi|blushnoire|disputed": ["","https://ahmedalmaghribi.uk/products/blush-noire"],
   "ahmedalmaghribi|blushnoire|extrait": ["","https://ahmedalmaghribi.uk/products/blush-noire"],
   "ahmedalmaghribi|bombayoud": ["","https://ahmedalmaghribi.uk/products/bombay-oud"],
   "ahmedalmaghribi|bombayoud|edp": ["","https://ahmedalmaghribi.uk/products/bombay-oud"],
@@ -2008,6 +2009,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "beautypie|shebroughtpeonies|edp": ["","https://beautypie.com/products/she-brought-peonie-edp"],
   "beautypie|stolethemorning|edp": ["","https://beautypie.com/products/stole-the-morning-parfum"],
   "beautypie|unebaladeenforet|edp": ["","https://beautypie.com/products/une-balade-edp"],
+  "bellavitauk|ceomanboxingday": ["","https://bellavitaluxury.uk/products/ceo-man-perfume-20ml-boxing-day"],
+  "bellavitauk|ceomanboxingday|unstated": ["","https://bellavitaluxury.uk/products/ceo-man-perfume-20ml-boxing-day"],
   "bellavitauk|ceomanintenseluxury34flozb2g1": ["","https://bellavitaluxury.uk/products/ceo-man-intense-luxury-perfume-3-4-fl-oz-b2g1"],
   "bellavitauk|ceomanintenseluxury34flozb2g1|unstated": ["","https://bellavitaluxury.uk/products/ceo-man-intense-luxury-perfume-3-4-fl-oz-b2g1"],
   "bellavitauk|ceomanluxury": ["","https://bellavitaluxury.uk/products/ceo-man-luxury-perfume"],
@@ -2056,6 +2059,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "bellavitauk|klubman34flozbogo|unstated": ["","https://bellavitaluxury.uk/products/klub-man-perfume-3-4-fl-oz-bogo"],
   "bellavitauk|mensperfumegiftsetb160": ["","https://bellavitaluxury.uk/products/mens-perfume-gift-set-b160"],
   "bellavitauk|mensperfumegiftsetb160|unstated": ["","https://bellavitaluxury.uk/products/mens-perfume-gift-set-b160"],
+  "bellavitauk|mensperfumegiftsetboxingday": ["","https://bellavitaluxury.uk/products/mens-perfume-gift-set-boxing-day"],
+  "bellavitauk|mensperfumegiftsetboxingday|unstated": ["","https://bellavitaluxury.uk/products/mens-perfume-gift-set-boxing-day"],
   "bellavitauk|nightfeverunisex": ["","https://bellavitaluxury.uk/products/night-fever-unisex-perfume-100ml"],
   "bellavitauk|nightfeverunisexboxingday": ["","https://bellavitaluxury.uk/products/night-fever-unisex-perfume-100ml-boxing-day"],
   "bellavitauk|nightfeverunisexboxingday|unstated": ["","https://bellavitaluxury.uk/products/night-fever-unisex-perfume-100ml-boxing-day"],
@@ -2076,6 +2081,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "bellavitauk|senoritawoman34flozb2g1": ["","https://bellavitaluxury.uk/products/senorita-woman-perfume-3-4-fl-oz-b2g1"],
   "bellavitauk|senoritawoman34flozb2g1|unstated": ["","https://bellavitaluxury.uk/products/senorita-woman-perfume-3-4-fl-oz-b2g1"],
   "bellavitauk|senoritawoman34floz|unstated": ["","https://bellavitaluxury.uk/products/senorita-woman-perfume-3-4-fl-oz"],
+  "bellavitauk|unisexperfumegiftsetboxingday": ["","https://bellavitaluxury.uk/products/unisex-perfume-gift-set-boxing-day"],
+  "bellavitauk|unisexperfumegiftsetboxingday|unstated": ["","https://bellavitaluxury.uk/products/unisex-perfume-gift-set-boxing-day"],
   "bellavitauk|unisexperfumegiftsett1": ["","https://bellavitaluxury.uk/products/unisex-perfume-gift-set-t1"],
   "bellavitauk|unisexperfumegiftsett1|unstated": ["","https://bellavitaluxury.uk/products/unisex-perfume-gift-set-t1"],
   "bellavitauk|unisexperfumegiftsettrick": ["","https://bellavitaluxury.uk/products/unisex-perfume-gift-set-trick"],
@@ -2083,6 +2090,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "bellavitauk|whiteoudunisex": ["","https://bellavitaluxury.uk/products/white-oud-unisex-perfume"],
   "bellavitauk|whiteoudunisex34floz": ["","https://bellavitaluxury.uk/products/white-oud-unisex-perfume-3-4-fl-oz"],
   "bellavitauk|whiteoudunisex34floz|unstated": ["","https://bellavitaluxury.uk/products/white-oud-unisex-perfume-3-4-fl-oz"],
+  "bellavitauk|whiteoudunisexboxingday": ["","https://bellavitaluxury.uk/products/white-oud-unisex-perfume-20-ml-boxing-day"],
+  "bellavitauk|whiteoudunisexboxingday|unstated": ["","https://bellavitaluxury.uk/products/white-oud-unisex-perfume-20-ml-boxing-day"],
   "bellavitauk|whiteoudunisext1": ["","https://bellavitaluxury.uk/products/white-oud-unisex-perfume-20-ml-t1"],
   "bellavitauk|whiteoudunisext1|unstated": ["","https://bellavitaluxury.uk/products/white-oud-unisex-perfume-20-ml-t1"],
   "bellavitauk|whiteoudunisext2": ["","https://bellavitaluxury.uk/products/white-oud-unisex-perfume-20-ml-t2"],
@@ -2092,6 +2101,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "bellavitauk|whiteoudunisex|unstated": ["","https://bellavitaluxury.uk/products/white-oud-unisex-perfume"],
   "bellavitauk|womensperfumegiftsetb160": ["","https://bellavitaluxury.uk/products/womens-perfume-gift-set-b160"],
   "bellavitauk|womensperfumegiftsetb160|unstated": ["","https://bellavitaluxury.uk/products/womens-perfume-gift-set-b160"],
+  "bellavitauk|womensperfumegiftsetboxingday": ["","https://bellavitaluxury.uk/products/womens-perfume-gift-set-boxing-day"],
+  "bellavitauk|womensperfumegiftsetboxingday|unstated": ["","https://bellavitaluxury.uk/products/womens-perfume-gift-set-boxing-day"],
   "bentley|infiniteintense": ["Bentley/Infinite-Intense-29805",""],
   "bentley|infiniteintense|edp": ["Bentley/Infinite-Intense-29805",""],
   "bentley|infinite|edt": ["Bentley/Infinite-Eau-de-Toilette-31051",""],
@@ -7145,6 +7156,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "pariscorner|tiramisuspeculoos|edp": ["","https://pariscorner.ae/product/tiramisu-speculoos-100ml/"],
   "pariscorner|virilis": ["","https://pariscorner.ae/product/virilis-100ml/"],
   "pariscorner|virilis|edp": ["","https://pariscorner.ae/product/virilis-100ml/"],
+  "pariscorner|vouxturquoise": ["","https://pariscorner.ae/product/voux-turquoise-100ml/"],
+  "pariscorner|vouxturquoise|edp": ["","https://pariscorner.ae/product/voux-turquoise-100ml/"],
   "pariscorner|vouxviolette": ["","https://pariscorner.ae/product/voux-violette-100ml/"],
   "pariscorner|vouxviolette|edp": ["","https://pariscorner.ae/product/voux-violette-100ml/"],
   "pariscorner|vouxzeste": ["","https://pariscorner.ae/product/voux-zeste-100ml/"],
@@ -8889,6 +8902,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "zimaya|amberisgreat|edp": ["","https://uk.zimayaperfumes.com/products/amber-is-great-100ml"],
   "zimaya|amberisgreat|extrait": ["","https://uk.zimayaperfumes.com/products/amber-is-great-100ml"],
   "zimaya|amberisgreat|unstated": ["","https://uk.zimayaperfumes.com/products/amber-is-great-100ml"],
+  "zimaya|anhaardune|edp": ["","https://uk.zimayaperfumes.com/products/anhaar-dune-100ml-edp"],
   "zimaya|anhaardune|unstated": ["","https://uk.zimayaperfumes.com/products/anhaar-dune-100ml-edp"],
   "zimaya|anhaarvalley|edp": ["","https://uk.zimayaperfumes.com/products/anhaar-valley-100ml-edp"],
   "zimaya|awatifpourfemme|edp": ["","https://uk.zimayaperfumes.com/products/awatif-pour-femme-edp-100ml"],
