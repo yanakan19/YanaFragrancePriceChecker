@@ -1,7 +1,7 @@
 {
   "retailerId": "the-fragrance-counter",
-  "updatedAt": "2026-12-17T06:00:35.585Z",
-  "seenAt": "2026-12-17T06:00:35.585Z",
+  "updatedAt": "2026-12-17T21:33:09.075Z",
+  "seenAt": "2026-12-17T21:33:09.075Z",
   "source": "live",
   "listings": [
     {
@@ -1390,7 +1390,7 @@
       "priceGbp": 59.95,
       "wasPriceGbp": null,
       "promoEndsAt": "2027-12-17T00:00:00.000Z",
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": {
         "value": 5,
@@ -3730,7 +3730,7 @@
       "priceGbp": 59.95,
       "wasPriceGbp": null,
       "promoEndsAt": "2027-12-17T00:00:00.000Z",
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": {
         "value": 5,
@@ -4339,7 +4339,7 @@
       "priceGbp": 59.95,
       "wasPriceGbp": null,
       "promoEndsAt": "2027-12-17T00:00:00.000Z",
-      "inStock": false,
+      "inStock": true,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "the-fragrance-counter",
@@ -5695,7 +5695,7 @@
       "priceGbp": 48.45,
       "wasPriceGbp": null,
       "promoEndsAt": "2027-12-17T00:00:00.000Z",
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": {
         "value": 5,

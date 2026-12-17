@@ -1,7 +1,7 @@
 {
   "retailerId": "kayali",
-  "updatedAt": "2026-12-17T17:48:01.354Z",
-  "seenAt": "2026-12-17T17:48:01.354Z",
+  "updatedAt": "2026-12-17T21:33:17.591Z",
+  "seenAt": "2026-12-17T21:33:17.591Z",
   "source": "live",
   "listings": [
     {
@@ -2038,7 +2038,7 @@
       "priceGbp": 15,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover the beauty of oud with this limited-edition fragrance sampler set featuring 4 Oudgasm fragrances. Inspired by the Middle Eastern ritual of fragrance layering, these rich and luxurious scents can be worn alone or mixed and matched to create your own unique scent mood!. This Set Contains:. • Oudgasm Rose Oud | 16 Eau de Parfum Intense 1,5 ml. • Oudgasm Vanilla Oud | 36 20 Eau de Parfum Intense 1,5 ml. • Oudgasm Chocolate Oud | 11 Eau de Parfum Intense 1,5 ml. • Oudgasm Milky Musk Oud | 30 Eau de Parfum Intense 1,5 ml.",
       "productType": "Sets",

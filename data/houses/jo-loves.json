@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-17T17:48:22.826Z",
-  "seenAt": "2026-12-17T17:48:22.826Z",
+  "updatedAt": "2026-12-17T21:39:47.375Z",
+  "seenAt": "2026-12-17T21:39:47.375Z",
   "source": "live",
   "listings": [
     {
@@ -1026,7 +1026,7 @@
       "priceGbp": 40,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Transport yourself to a realm of nostalgia and elegance with Jo Loves A Fragrance Paintbrush Amber Lime & Bergamot, a unique gel fragrance formula designed to envelop the skin in a rich scent. With notes of lime, bergamot, and suede, this fragrance exudes a vibrant citrus aroma complemented by velvety hints of amber and patchouli. Its refillable perfume cartridge allows for convenient top-ups of any fragrance. Jo Loves' A Fragrance Paintbrush swiftly absorbs into the skin, making on-the-go application seamless and hassle-free. Contents: Amber, Lime & Bergamot A Fragrance Paintbrush™ (7ml).",
       "productType": "Fragrance",
@@ -3050,7 +3050,7 @@
       "priceGbp": 100,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Experience the vibrant fusion of tropical mango and zesty lime in Jo Loves's Mango Thai Lime Fragrance Diffuser, a stunning sculptural piece that brings Jo's artistic vision to life and fills your space with a captivating scent journey.",
       "productType": null,

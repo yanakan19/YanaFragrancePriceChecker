@@ -1,9 +1,36 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2026-12-17T17:47:36.557Z",
-  "seenAt": "2026-12-17T17:47:36.557Z",
+  "updatedAt": "2026-12-17T21:34:42.629Z",
+  "seenAt": "2026-12-17T21:34:42.629Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "PKG-SPRG-SF-00092",
+      "url": "https://assaf.ae/products/arrogate-summer-pink-collection",
+      "rawTitle": "Arrogate Summer Pink Collection Perfect for gifting 🎁",
+      "rawBrand": "Assaf Trading LLC",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/99671439-84b3-45a1-b01c-5fa28e93bd42-1000x1000-nKuXDbboRmO8e9ofd84TD3jt6UPRiVDypdFrmnrl.jpg?v=1797538372",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "This set includes:. Arrogate Pink (75 ml); Arrogate Pink Diva (75 ml); Pink Queen (75 ml).. . Arrogate Summer Pink Collection . The Arrogate Summer Pink Collection brings together three of Assaf's best-loved women's perfumes in one summer set. Each one has its own personality: the confident glow of Arrogate Pink, the bold femininity of Arrogate Pink Diva, and the queenly charm of Pink Queen. Three perfumes for every mood, every outfit and every occasion of the season.. . Arrogate Pink – 75 ml . A Perfume That Walks In With Confidence . Created by perfumer Guillaume Villani with three things in mind: projection, staying power and elegance. It opens bright and soft, blooms into a rich floral heart, then settles into a warm, smooth base that stays on your skin for hours.. Top Notes: Neroli | Orange Blossom | Almond. Heart Notes: Jasmine | Apricot | Violet. Base Notes: Musk | Jasmine | Sandalwood. . Arrogate Pink Diva – 75 ml . Don't Copy, Get Copied . \"Diva\" isn't just a word here. It's a way of walking into a room. Designed by perfumer Dominique Robion, Arrogate Pink Diva is a creamy white-floral perfume wrapped in sweet peach and a soft rosy glow, for the woman who sets her own terms and gets noticed without chasing it.. Top Notes: Orange | Peach | Berries. Heart Notes: Rose | Iris | Gardenia. Base Notes: Sandalwood | Musk | Patchouli. . Pink Queen – 75 ml . When You Rule the Room . Pink Queen tells the story of a confident woman who glows with her charm and her femininity, a queen wherever she goes. A fresh, vibrant opening leads to a warm, sweet heart of caramel, then a soft patchouli and tonka trail that lasts on the skin.. Top Notes: Bergamot | Mint | Raspberry | Saffron. Heart Notes: Egyptian Geranium | Caramel | Lavender. Base Notes: Indonesian Patchouli | Alaska Cedarwood | Coumarin | Tonka Beans. . A Distinctive Summer Presentation . The Arrogate Summer Pink Collection comes in a box inspired by a travel bag, with summery pink and cream stripes, a bamboo-style top handle and a zip closure. Inside, the three perfumes are neatly arranged, making the presentation part of the experience itself and turning the set into a fitting choice for personal use or gifting throughout the season.. . How to Apply . Spray right after your shower, while your skin is still a bit damp.. One spray on each wrist and one behind the ear. Don't rub, so the scent opens up naturally.. Moisturize first. It helps the perfume hold longer.. Frequently Asked Questions . What's inside the Arrogate Summer Pink Collection? Three women's perfumes, 75 ml each: Arrogate Pink, Arrogate Pink Diva and Pink Queen.. Is it a good gift? Yes. Three distinct perfumes in a travel-bag style box make it an easy, memorable gift.. What is Assaf's Golden Guarantee? At Assaf, we trust that our perfume will stay in your memory, and we put your taste first, so we offer our strongest promise:. \"Enjoy the fragrance however you like. If it doesn't live up to what you hoped for, send it back and get back what you paid within 7 days of receiving it.\". No questions. No hassle. Because our confidence in our quality knows no limits..",
+      "productType": "Gift Set",
+      "nativePrice": {
+        "amount": 199,
+        "currency": "AED"
+      },
+      "nativeWasPrice": 499,
+      "retailerId": "assaf",
+      "firstSeenAt": "2026-12-17T21:34:42.629Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "WLO-125-SF-00090",
       "url": "https://assaf.ae/products/wild-colt-outlast",
@@ -4153,7 +4180,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Pegasus 10 Sunglasses are made in Italy and feature lenses with UV protection.. . . . . . .",
       "productType": "Sunglasses",

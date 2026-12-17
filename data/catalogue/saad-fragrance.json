@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-17T17:48:01.354Z",
-  "seenAt": "2026-12-17T17:48:01.354Z",
+  "updatedAt": "2026-12-17T21:33:17.591Z",
+  "seenAt": "2026-12-17T21:33:17.591Z",
   "source": "live",
   "listings": [
     {
@@ -175,7 +175,7 @@
       "priceGbp": 56.99,
       "wasPriceGbp": 64.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Spiced . Indulge in the intoxicating warmth of Azhrance Spiced, a 100ml EDP perfume. This unique blend of cinnamon, nutmeg, and cognac is perfectly complemented by notes of plum, vanilla, and patchouli. Add a touch of richness to any occasion with this inviting fragrance.. Tempt . Unleash your senses with Tempt 100 ml Parfum by Azhrance. Experience a burst of freshness with Bergamot, Black Currant, Apple, Lemon, and a touch of Pink Pepper. From its invigorating top notes to its enchanting finish, this fragrance will captivate and leave a lasting impression..",
       "productType": "Eau De Parfum",
