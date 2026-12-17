@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-16T22:42:49.366Z",
-  "seenAt": "2026-12-16T22:42:49.366Z",
+  "updatedAt": "2026-12-17T02:20:34.954Z",
+  "seenAt": "2026-12-17T02:20:34.954Z",
   "source": "live",
   "listings": [
     {
@@ -11,7 +11,7 @@
       "rawBrand": "Mykonos",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/Nautilus-EDP-100ml-Mykonos-1.jpg?v=1797440836",
-      "priceGbp": 54.99,
+      "priceGbp": 49.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
       "inStock": true,
