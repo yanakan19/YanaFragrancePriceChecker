@@ -1,7 +1,7 @@
 {
   "retailerId": "beaute-boulevard",
-  "updatedAt": "2026-12-17T02:20:15.246Z",
-  "seenAt": "2026-12-17T02:20:15.246Z",
+  "updatedAt": "2026-12-17T06:00:35.585Z",
+  "seenAt": "2026-12-17T06:00:35.585Z",
   "source": "live",
   "listings": [
     {
@@ -241,8 +241,8 @@
       "rawBrand": "Police",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/p1512.jpg?v=1791367044",
-      "priceGbp": 40.99,
-      "wasPriceGbp": 49.5,
+      "priceGbp": 10.99,
+      "wasPriceGbp": 12,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",
@@ -34649,8 +34649,8 @@
       "rawBrand": "Philipp Plein",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/14930219368780image.jpg?v=1756982357",
-      "priceGbp": 739.99,
-      "wasPriceGbp": 1000,
+      "priceGbp": 73.99,
+      "wasPriceGbp": 100,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",

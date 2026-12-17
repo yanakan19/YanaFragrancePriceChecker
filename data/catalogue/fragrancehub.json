@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-17T02:20:34.954Z",
-  "seenAt": "2026-12-17T02:20:34.954Z",
+  "updatedAt": "2026-12-17T06:00:27.635Z",
+  "seenAt": "2026-12-17T06:00:27.635Z",
   "source": "live",
   "listings": [
     {
@@ -6454,7 +6454,7 @@
       "priceGbp": 39.95,
       "wasPriceGbp": 49.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "French Avenue Aromatix Forbidden Fruit. A seductive, mouth-watering fragrance that opens with a vibrant burst of bergamot and blood orange, spiced with warm cardamom. The heart is juicy and playful, blending red apple, peach, and a boozy margarita accord, softened by a touch of rose. As it dries down, creamy vanilla, amber, sandalwood, and musk wrap the skin in a smooth, addictive trail that feels bold, sweet, and irresistibly tempting.. Fragrance Notes . Top Notes: Bergamot, Blood Orange, Cardamom. Middle Notes: Red Apple, Margarita, Peach, Rose. Base Notes: Benzoin, Amber, Cedarwood, Sandalwood, Vanilla, Musk.",
       "productType": null,
