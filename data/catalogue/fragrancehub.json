@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-17T06:00:27.635Z",
-  "seenAt": "2026-12-17T06:00:27.635Z",
+  "updatedAt": "2026-12-17T09:45:19.438Z",
+  "seenAt": "2026-12-17T09:45:19.438Z",
   "source": "live",
   "listings": [
     {
@@ -10065,7 +10065,7 @@
       "priceGbp": 74.99,
       "wasPriceGbp": 79.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Lattafa Khamrah 3 Piece Bundle Set offers a masterfully curated trio of fragrances, designed to elevate your scent experience. Khamrah captivates with its warm, spicy, and gourmand notes, Khamrah Qahwa enchants with rich coffee and spice-infused aromas, while Khamrah Dukhan exudes depth with its woody, smoky, and fruity essence. Perfect for those who appreciate luxury and sophistication, this set is an ultimate indulgence for the senses. .",
       "productType": null,
