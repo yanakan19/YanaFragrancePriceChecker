@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-17T13:52:13.321Z",
-  "seenAt": "2026-12-17T13:52:13.321Z",
+  "updatedAt": "2026-12-17T17:48:21.909Z",
+  "seenAt": "2026-12-17T17:48:21.909Z",
   "source": "live",
   "listings": [
     {
@@ -30,7 +30,7 @@
     {
       "retailerSku": "1056596",
       "url": "https://www.thebodyshop.com/products/tropical-treats",
-      "rawTitle": "Tropical Treats",
+      "rawTitle": "Festive Feel-Good Treats",
       "rawBrand": "The Body Shop",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0840/6679/5785/files/BUNDLE_TROPICAL-TREATS.jpg?v=1796983879",
@@ -39,7 +39,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": "Indulge in a tropical-inspired self-care routine from head to toe..",
+      "description": ". a { text-decoration: none; color: #464feb;\n}\ntr th, tr td { border: 1px solid #e6e6e6;\n}\ntr th { background-color: #f5f5f5;\n} Treat yourself or someone special to a little head-to-toe indulgence this festive season..",
       "productType": "Bath and Body gifts",
       "nativePrice": null,
       "retailerId": "the-body-shop",
@@ -6201,7 +6201,7 @@
       "priceGbp": 1.2,
       "wasPriceGbp": 4,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Your gift box is handcrafted using recycled paper and upcycled cotton offcuts by our Community Fair Trade partner, Get Paper Industry (GPI). .",
       "productType": "Gift Bags and Boxes",

@@ -1,7 +1,7 @@
 {
   "retailerId": "al-haramain",
-  "updatedAt": "2026-12-17T13:45:15.509Z",
-  "seenAt": "2026-12-17T13:45:15.509Z",
+  "updatedAt": "2026-12-17T17:48:22.668Z",
+  "seenAt": "2026-12-17T17:48:22.668Z",
   "source": "live",
   "listings": [
     {
@@ -9490,7 +9490,7 @@
       "priceGbp": 5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A sumptuous Oudh fragrance that will tickle everyone's fancy. You don't need to be an Oudh lover to like this perfume. A fresh and citric oil with Oudh notes flowing throughout - a truly unique creation. This perfume comes in a beautiful, patterned bottle. .",
       "productType": null,
@@ -14159,7 +14159,7 @@
       "priceGbp": 100,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The finest Agarwood sourced straight from Cambodia. We ensure that only the highest quality wood chips are selected for you. . Fragrance notes: Agarwood.",
       "productType": "BUKHOOR",

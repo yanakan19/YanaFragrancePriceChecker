@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-17T13:45:15.509Z",
-  "seenAt": "2026-12-17T13:45:15.509Z",
+  "updatedAt": "2026-12-17T17:48:22.668Z",
+  "seenAt": "2026-12-17T17:48:22.668Z",
   "source": "live",
   "listings": [
     {
@@ -36906,7 +36906,7 @@
       "priceGbp": 4,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About me: Fill your home with the delicious musk fragrance thanks to our Vanilla and Tonka Bean Fragrance Oil. Pair with the matching diffuser, candle or wax melts for the perfect treat for you or a loved one.. Product specification: • Vanilla, almond & tonka bean scent. • Perfect for using with diffusers or oil burners. • Part of the Vanilla and Tonka Bean collection.. How to use me: It’s perfect for topping up your diffuser or with the ceramic burner.. Additional info: 10ml..",
       "productType": "HOME DECOR",

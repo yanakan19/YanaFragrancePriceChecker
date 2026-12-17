@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-17T13:45:15.762Z",
-  "seenAt": "2026-12-17T13:45:15.762Z",
+  "updatedAt": "2026-12-17T17:48:01.354Z",
+  "seenAt": "2026-12-17T17:48:01.354Z",
   "source": "live",
   "listings": [
     {
@@ -1302,7 +1302,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Calvin Klein Obsession for Men Eau de Toilette is a warm, aromatic fragrance created for customers who enjoy rich spicy and woody scents. It opens with a fresh citrus impression, develops into a warm herbal heart, and settles into a smooth, ambery base. Suitable for everyday wear or evening occasions, this fragrance is a versatile choice for anyone looking for a scent that feels classic, warm, and confident. . This set includes: . Obsession EDT 125ml . Aftershave balm . Deodorant stick . Why customers choose it ● Well-suited for autumn and winter ● A great option for daily wear, evening wear, or gifting ● Designed for customers who prefer warm spicy, woody, and amber scents .",
       "productType": "Eau de Toilette",
@@ -1808,7 +1808,7 @@
       "priceGbp": 48.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Clinique Aromatics Elixir Parfum Spray is a floral fragrance created for customers who enjoy a soft, elegant scent. It opens with a fresh impression, develops into a balanced floral heart, and settles into a smooth, aromatic lasting base. Suitable for everyday wear, this scent feels confident and timeless.. Why customers choose it . Well-suited for everyday use and special occasions. A great option for gifting or daily wear. Designed for customers who prefer floral and aromatic scents.",
       "productType": "Elixir Parfum",
