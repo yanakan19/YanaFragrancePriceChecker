@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-17T09:45:19.438Z",
-  "seenAt": "2026-12-17T09:45:19.438Z",
+  "updatedAt": "2026-12-17T13:45:15.762Z",
+  "seenAt": "2026-12-17T13:45:15.762Z",
   "source": "live",
   "listings": [
     {
@@ -1854,7 +1854,7 @@
       "priceGbp": 29.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Cacharel Lou Lou is a warm, amber floral fragrance created for customers who enjoy a bold and expressive scent. It opens with a rich first impression, develops into a refined heart, and settles into a smooth, lasting base. Suitable for evenings and cooler weather, this scent offers an elegant and intense presence.. Why customers choose it Well-suited for evenings and cooler seasons. A great option for special occasions and evening wear. Designed for customers who prefer floral and warm amber scents.",
       "productType": "Eau de Parfum",
@@ -10847,7 +10847,7 @@
       "priceGbp": 34.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Calvin Klein Obsession for Men Eau De Toilette Spray is a warm oriental fragrance created for customers who enjoy a bold and lasting scent. It opens with aromatic notes of lavender and mandarin, develops into spicy accords of clove and nutmeg, and settles into a smooth amber base. Suitable for evenings and dressier occasions, this fragrance exudes a confident and timeless warmth.. Why customers choose it Well-suited for cooler weather and evening wear. A great option for special occasions and dressier settings. Designed for customers who prefer warm, oriental scents.",
       "productType": "Eau de Toilette",
