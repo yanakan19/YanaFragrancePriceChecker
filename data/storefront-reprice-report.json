@@ -1,21 +1,21 @@
 {
-  "repricedAt": "2026-12-17T09:40:46.978Z",
+  "repricedAt": "2026-12-17T17:42:00.943Z",
   "dryRun": false,
   "outcomes": [
     {
       "retailerId": "mybeauty-boutique",
       "ok": true,
       "reason": "repriced from the storefront",
-      "products": 12504,
+      "products": 12503,
       "storefrontCurrency": "GBP",
       "active": 8896,
-      "keyed": 8894,
-      "agreed": 8894,
-      "corrected": 0,
-      "wasOverstated": 0,
-      "wasUnderstated": 0,
-      "overstatementRemovedGbp": 0,
-      "cleared": 0
+      "keyed": 8893,
+      "agreed": 8343,
+      "corrected": 550,
+      "wasOverstated": 160,
+      "wasUnderstated": 390,
+      "overstatementRemovedGbp": 459.7,
+      "cleared": 1
     }
   ]
 }
