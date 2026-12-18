@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-18T09:21:44.997Z",
-  "seenAt": "2026-12-18T09:21:44.997Z",
+  "updatedAt": "2026-12-18T13:15:20.181Z",
+  "seenAt": "2026-12-18T13:15:20.181Z",
   "source": "live",
   "listings": [
     {
@@ -3281,7 +3281,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Built around its floral woody leather character, Kayaan Classic reveals a fresh, elegant and refined signature designed to leave a lasting impression..",
       "productType": null,
@@ -3308,7 +3308,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Built around its fruity woody amber character, Kayaan Gold reveals a fresh, vibrant and elegant signature designed to leave a lasting impression..",
       "productType": null,

@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-18T09:15:18.320Z",
-  "seenAt": "2026-12-18T09:15:18.320Z",
+  "updatedAt": "2026-12-18T13:13:27.797Z",
+  "seenAt": "2026-12-18T13:13:27.797Z",
   "source": "live",
   "listings": [
     {
@@ -1233,7 +1233,7 @@
       "priceGbp": 69.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Acqua di Parma Blu Mediterraneo Mandarino di Sicilia Eau de Toilette is a fragrance created for customers who enjoy a fresh, citrus aromatic scent. It opens with bright Mediterranean citrus, develops into a soft aromatic heart, and settles into a clean, musky base. Suitable for everyday wear and warm-weather occasions, this fragrance is a great choice for anyone looking for a scent that feels fresh, relaxed, and elegant. . Why customers choose it ● Well-suited for spring and summer ● A great option for daily wear, holidays, or gifting ● Designed for customers who prefer fresh citrus and aromatic scents .",
       "productType": "Eau de Toilette",
@@ -2636,7 +2636,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Narciso Rodriguez Musc Noir Rose Eau de Parfum is an eau de parfum created for customers who enjoy a soft, fruity musky scent. It opens with a juicy plum impression, develops into a delicate floral heart, and settles into a warm, creamy base. Suitable for everyday wear or evening occasions, this fragrance is a strong choice for anyone looking for a scent that feels sensual and elegant. . Why customers choose it ● Well-suited for autumn and spring ● A great option for daily wear or evening wear ● Designed for customers who prefer fruity musky scents.",
       "productType": "Eau de Parfum",

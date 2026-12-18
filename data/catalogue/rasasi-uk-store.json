@@ -1,9 +1,53 @@
 {
   "retailerId": "rasasi-uk-store",
-  "updatedAt": "2026-12-18T09:15:14.523Z",
-  "seenAt": "2026-12-18T09:15:14.523Z",
+  "updatedAt": "2026-12-18T13:13:22.517Z",
+  "seenAt": "2026-12-18T13:13:22.517Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "hawas-viper",
+      "url": "https://www.rasasistore.co.uk/product/hawas-viper",
+      "rawTitle": "Hawas Viper EDP 100ml",
+      "rawBrand": "Rasasi",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/hawas-viper-1.jpg?v=1796732634",
+      "description": "Hawas Viper is the warm, spicy side of the Hawas family, wrapped in a gold textured bottle. Smoky tobacco and coffee meet cinnamon and a sweet raspberry edge for a rich evening scent.",
+      "priceGbp": 29.99,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "sitemap",
+      "rating": null,
+      "retailerId": "rasasi-uk-store",
+      "firstSeenAt": "2026-12-10T15:23:46.989Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": "2026-12-18T13:13:22.517Z",
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "hawas-viper-gift-set",
+      "url": "https://www.rasasistore.co.uk/product/hawas-viper-gift-set",
+      "rawTitle": "Hawas Viper Gift Set EDP 100ml",
+      "rawBrand": "Rasasi",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/hawas-viper-gift-set-1.jpg?v=1796732637",
+      "description": "Three full-size pieces in a presentation box: Hawas Viper Eau de Parfum 100ml, Perfumed Shower Gel 100ml and Face & Beard Wash 100ml. A ready-to-give present for anyone who likes warm, spicy fragrances.",
+      "priceGbp": 34.99,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "sitemap",
+      "rating": null,
+      "retailerId": "rasasi-uk-store",
+      "firstSeenAt": "2026-12-10T15:23:46.989Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": "2026-12-18T13:13:22.517Z",
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "hawas-atlantis-gift-set",
       "url": "https://www.rasasistore.co.uk/product/hawas-atlantis-gift-set",
@@ -171,7 +215,10 @@
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 2,
+        "count": 1
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-12-02T19:22:18.078Z",
       "status": "active",
@@ -193,7 +240,10 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 4.3,
+        "count": 39
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -215,7 +265,10 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 4.9,
+        "count": 10
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -237,7 +290,10 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 4.7,
+        "count": 93
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -259,7 +315,10 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 4.4,
+        "count": 19
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -281,7 +340,10 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 5,
+        "count": 1
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -303,7 +365,10 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 4.7,
+        "count": 10
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -347,7 +412,10 @@
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 5,
+        "count": 1
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -457,7 +525,10 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 5,
+        "count": 1
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -479,7 +550,10 @@
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 5,
+        "count": 3
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -501,7 +575,10 @@
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 3.7,
+        "count": 3
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -523,7 +600,10 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 3.8,
+        "count": 4
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -567,7 +647,10 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 4.5,
+        "count": 2
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -611,7 +694,10 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 4.8,
+        "count": 5
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -633,7 +719,10 @@
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 5,
+        "count": 2
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -699,7 +788,10 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 5,
+        "count": 1
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -772,52 +864,6 @@
       "delistedAt": null,
       "relistedAt": null,
       "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
-      "retailerSku": "hawas-viper",
-      "url": "https://www.rasasistore.co.uk/product/hawas-viper",
-      "rawTitle": "Hawas Viper EDP 100ml",
-      "rawBrand": "Rasasi",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/hawas-viper-1.jpg?v=1796732634",
-      "description": "Hawas Viper is the warm, spicy side of the Hawas family, wrapped in a gold textured bottle. Smoky tobacco and coffee meet cinnamon and a sweet raspberry edge for a rich evening scent.",
-      "priceGbp": 29.99,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "sitemap",
-      "rating": null,
-      "retailerId": "rasasi-uk-store",
-      "firstSeenAt": "2026-12-10T15:23:46.989Z",
-      "lastSeenAt": "2026-12-18T05:10:24.322Z",
-      "status": "delisted",
-      "delistedAt": "2026-12-18T09:15:14.523Z",
-      "relistedAt": null,
-      "eligibleForNewBadge": true,
-      "variantId": null
-    },
-    {
-      "retailerSku": "hawas-viper-gift-set",
-      "url": "https://www.rasasistore.co.uk/product/hawas-viper-gift-set",
-      "rawTitle": "Hawas Viper Gift Set EDP 100ml",
-      "rawBrand": "Rasasi",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/hawas-viper-gift-set-1.jpg?v=1796732637",
-      "description": "Three full-size pieces in a presentation box: Hawas Viper Eau de Parfum 100ml, Perfumed Shower Gel 100ml and Face & Beard Wash 100ml. A ready-to-give present for anyone who likes warm, spicy fragrances.",
-      "priceGbp": 34.99,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "sitemap",
-      "rating": null,
-      "retailerId": "rasasi-uk-store",
-      "firstSeenAt": "2026-12-10T15:23:46.989Z",
-      "lastSeenAt": "2026-12-18T05:10:24.322Z",
-      "status": "delisted",
-      "delistedAt": "2026-12-18T09:15:14.523Z",
-      "relistedAt": null,
-      "eligibleForNewBadge": true,
       "variantId": null
     }
   ],
