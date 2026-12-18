@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-18T01:22:21.176Z",
-  "seenAt": "2026-12-18T01:22:21.176Z",
+  "updatedAt": "2026-12-18T05:10:13.913Z",
+  "seenAt": "2026-12-18T05:10:13.913Z",
   "source": "live",
   "listings": [
     {
@@ -10272,7 +10272,7 @@
       "priceGbp": 22.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Cristiano Ronaldo Cr7 Fearless Eau de Toilette is a warm fragrance created for customers who enjoy a confident scent. It opens with a distinctive first impression, develops into a balanced heart, and settles into a smooth lasting base. Suitable for evening wear and cooler weather, this fragrance is a strong choice for anyone looking for an elegant, polished aroma.. Why customers choose it . Well-suited for evening occasions and cooler seasons. A great option for formal wear and special events. Designed for customers who prefer warm and expressive scents.",
       "productType": "Eau de Toilette",
