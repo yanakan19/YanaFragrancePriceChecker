@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 419,
+ "folded": 418,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -1284,7 +1284,6 @@
      "scent": "zagara",
      "signature": "1x100fragrance|1x100wash",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique"
      ]
     }
@@ -2558,6 +2557,7 @@
      "scent": "interdit l",
      "signature": "1x12.5fragrance|1x80fragrance",
      "shops": [
+      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -8296,7 +8296,6 @@
      "scent": "riviere",
      "signature": "1x100body|1x50fragrance",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique"
      ]
     }
@@ -9173,8 +9172,7 @@
   {
    "canonical": "set-ean-7640496671396",
    "absorbed": [
-    "set-tommy-hilfiger-tommy-2-piece-gift-set-eau-de-toilette-50ml-body-wash-100ml",
-    "set-tommy-hilfiger-tommy-gift-set-50ml-edt-100ml-body-wash"
+    "set-tommy-hilfiger-tommy-2-piece-gift-set-eau-de-toilette-50ml-body-wash-100ml"
    ],
    "members": [
     {
@@ -9200,18 +9198,6 @@
      "shops": [
       "mybeauty-boutique",
       "the-beauty-store-uk"
-     ]
-    },
-    {
-     "id": "set-tommy-hilfiger-tommy-gift-set-50ml-edt-100ml-body-wash",
-     "brand": "Tommy Hilfiger",
-     "name": "Tommy Gift Set 50ml EDT + 100ml Body Wash",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "tommy",
-     "signature": "1x100wash|1x50fragrance",
-     "shops": [
-      "beaute-boulevard"
      ]
     }
    ]
@@ -9685,13 +9671,12 @@
     {
      "id": "set-versace-pour-homme-gift-set-50ml-edt-50ml-shower-gel-50ml-aftershave-balm",
      "brand": "Versace",
-     "name": "pour Homme Gift Set 50ml EDT - 50ml Shower Gel - 50ml Aftershave Balm",
+     "name": "pour Homme Gift Set 50ml EDT + 50ml Shower Gel + 50ml Aftershave Balm",
      "concentration": "Eau de Toilette",
      "ean": null,
      "scent": "homme pour",
      "signature": "1x50body|1x50fragrance|1x50wash",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique"
      ]
     }
@@ -10659,13 +10644,12 @@
     {
      "id": "set-antonio-banderas-the-icon-gift-set-100ml-edt-150ml-deodorant-spray",
      "brand": "Antonio Banderas",
-     "name": "The Icon Gift Set 100ml EDT - 150ml Deodorant Spray",
+     "name": "The Icon Gift Set 100ml EDT + 150ml Deodorant Spray",
      "concentration": "Eau de Toilette",
      "ean": null,
      "scent": "icon",
      "signature": "1x100fragrance|1x150deo",
      "shops": [
-      "beaute-boulevard",
       "p-eleven"
      ]
     }
@@ -11468,7 +11452,6 @@
      "scent": "scandal",
      "signature": "1x6fragrance|1x75body|1x80fragrance",
      "shops": [
-      "beaute-boulevard",
       "p-eleven"
      ]
     }
@@ -17308,6 +17291,38 @@
      "shops": [
       "beaute-boulevard",
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
      ]
     }
    ]
