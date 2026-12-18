@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 415,
+ "folded": 416,
  "groups": [
   {
    "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
@@ -94,40 +94,6 @@
      "signature": "3x10fragrance",
      "shops": [
       "liberty-london"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-bruno-banani-magnetic-woman-gift-set-30ml-edp-50ml-shower-gel",
-   "absorbed": [
-    "set-bruno-banani-magnetic-woman-gift-set-edp-spray-30ml-shower-gel-50ml"
-   ],
-   "members": [
-    {
-     "id": "set-bruno-banani-magnetic-woman-gift-set-30ml-edp-50ml-shower-gel",
-     "brand": "Bruno Banani",
-     "name": "Magnetic Woman Gift Set 30ml EDP + 50ml Shower Gel",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "magnetic woman",
-     "signature": "1x30fragrance|1x50wash",
-     "shops": [
-      "beaute-boulevard",
-      "mybeauty-boutique",
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-bruno-banani-magnetic-woman-gift-set-edp-spray-30ml-shower-gel-50ml",
-     "brand": "Bruno Banani",
-     "name": "Magnetic Woman Gift Set EDP Spray 30ml + Shower Gel 50ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "magnetic woman",
-     "signature": "1x30fragrance|1x50wash",
-     "shops": [
-      "the-beauty-store-uk"
      ]
     }
    ]
@@ -3457,54 +3423,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3349668628759",
-   "absorbed": [
-    "set-paco-rabanne-fame-gift-set-80ml-edp-20ml-edp",
-    "set-paco-rabanne-fame-gift-set-edp-spray-80ml-edp-spray-20ml"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3349668628759",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Fame 80ml Eau de Parfum + 20ml Set",
-     "concentration": "Eau de Parfum",
-     "ean": "3349668628759",
-     "scent": "fame paco rabanne",
-     "signature": "1x20fragrance|1x80fragrance",
-     "shops": [
-      "fragrance-click",
-      "paco-perfumerias-uk",
-      "perfume-click",
-      "scentsational"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-fame-gift-set-80ml-edp-20ml-edp",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Fame Gift Set – 80ml EDP + 20ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "fame paco rabanne",
-     "signature": "1x20fragrance|1x80fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    },
-    {
-     "id": "set-paco-rabanne-fame-gift-set-edp-spray-80ml-edp-spray-20ml",
-     "brand": "Rabanne",
-     "name": "Paco Rabanne Fame Gift Set EDP Spray 80ml + EDP Spray 20ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "fame paco rabanne",
-     "signature": "1x20fragrance|1x80fragrance",
-     "shops": [
-      "the-beauty-store-uk"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3349668643158",
    "absorbed": [
     "set-paco-rabanne-olympea-2-piece-gift-set-eau-de-parfum-50ml-eau-de-parfum-10ml"
@@ -4011,6 +3929,38 @@
      "signature": "1x100fragrance|1x100wash|1x7.5fragrance",
      "shops": [
       "beaute-boulevard",
+      "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3386460139069",
+   "absorbed": [
+    "set-mont-blanc-legend-red-gift-set-50ml-edp-100ml-shower-gel"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3386460139069",
+     "brand": "Montblanc",
+     "name": "Mont Blanc Legend Red Gift Set 50ml EDP + 100ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": "3386460139069",
+     "scent": "blanc legend mont red",
+     "signature": "1x100wash|1x50fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-mont-blanc-legend-red-gift-set-50ml-edp-100ml-shower-gel",
+     "brand": "Montblanc",
+     "name": "Mont Blanc Legend Red Gift Set 50ml EDP + 100ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "blanc legend mont red",
+     "signature": "1x100wash|1x50fragrance",
+     "shops": [
       "mybeauty-boutique"
      ]
     }
@@ -5452,6 +5402,51 @@
      "signature": "1x100fragrance|1x10fragrance",
      "shops": [
       "perfume-closet"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3616303455309",
+   "absorbed": [
+    "set-calvin-klein-obsession-for-men-3-piece-gift-set-eau-de-toilette-125ml-aftershave-balm-75ml-deodorant-stick-75g",
+    "set-calvin-klein-obsession-gift-set-125ml-edt-75ml-aftershave-balm-75g-deodorant-stick"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3616303455309",
+     "brand": "Calvin Klein",
+     "name": "Obsession Gift Set 125ml EDT + 75ml Aftershave Balm + 75g Deodorant Stick",
+     "concentration": "Eau de Toilette",
+     "ean": "3616303455309",
+     "scent": "obsession",
+     "signature": "1x125fragrance|1x75body|1x?deo",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-calvin-klein-obsession-for-men-3-piece-gift-set-eau-de-toilette-125ml-aftershave-balm-75ml-deodorant-stick-75g",
+     "brand": "Calvin Klein",
+     "name": "Obsession For Men 3 Piece Gift Set: Eau De Toilette 125ml - Aftershave Balm 75ml - Deodorant Stick 75g",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "obsession",
+     "signature": "1x125fragrance|1x75body|1x?deo",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    },
+    {
+     "id": "set-calvin-klein-obsession-gift-set-125ml-edt-75ml-aftershave-balm-75g-deodorant-stick",
+     "brand": "Calvin Klein",
+     "name": "Obsession Gift Set 125ml EDT + 75ml Aftershave Balm + 75g Deodorant Stick",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "obsession",
+     "signature": "1x125fragrance|1x75body|1x?deo",
+     "shops": [
+      "p-eleven"
      ]
     }
    ]
@@ -8230,6 +8225,52 @@
    ]
   },
   {
+   "canonical": "set-ean-5060905833412",
+   "absorbed": [
+    "set-thameen-riviere-2-piece-gift-set-extrait-de-parfum-50ml-body-lotion-100ml",
+    "set-thameen-riviere-gift-set-extrait-de-parfum-50ml-body-lotion-100ml"
+   ],
+   "members": [
+    {
+     "id": "set-ean-5060905833412",
+     "brand": "Thameen",
+     "name": "Riviere Gift Set: Extrait de Parfum 50ml - Body Lotion 100ml",
+     "concentration": "Extrait de Parfum",
+     "ean": "5060905833412",
+     "scent": "riviere",
+     "signature": "1x100body|1x50fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-thameen-riviere-2-piece-gift-set-extrait-de-parfum-50ml-body-lotion-100ml",
+     "brand": "Thameen",
+     "name": "Riviere 2 Piece Gift Set: Extrait de Parfum 50ml - Body Lotion 100ml",
+     "concentration": "Extrait de Parfum",
+     "ean": null,
+     "scent": "riviere",
+     "signature": "1x100body|1x50fragrance",
+     "shops": [
+      "the-beauty-store-uk"
+     ]
+    },
+    {
+     "id": "set-thameen-riviere-gift-set-extrait-de-parfum-50ml-body-lotion-100ml",
+     "brand": "Thameen",
+     "name": "Riviere Gift Set: Extrait de Parfum 50ml - Body Lotion 100ml",
+     "concentration": "Extrait de Parfum",
+     "ean": null,
+     "scent": "riviere",
+     "signature": "1x100body|1x50fragrance",
+     "shops": [
+      "beaute-boulevard",
+      "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-5060905833986",
    "absorbed": [
     "set-thameen-britologne-collection-discovery-set-eau-de-cologne-3x10ml"
@@ -8986,51 +9027,6 @@
    ]
   },
   {
-   "canonical": "set-ean-7640171199214",
-   "absorbed": [
-    "set-lalique-soleil-2-piece-gift-set-eau-de-parfum-50ml-body-lotion-150ml",
-    "set-lalique-soleil-gift-set-50ml-edp-150ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-7640171199214",
-     "brand": "Lalique",
-     "name": "Soleil Gift Set 50ml EDP + 150ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": "7640171199214",
-     "scent": "soleil",
-     "signature": "1x150body|1x50fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-lalique-soleil-2-piece-gift-set-eau-de-parfum-50ml-body-lotion-150ml",
-     "brand": "Lalique",
-     "name": "Soleil 2 Piece Gift Set: Eau de Parfum 50ml - Body Lotion 150ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "soleil",
-     "signature": "1x150body|1x50fragrance",
-     "shops": [
-      "the-beauty-store-uk"
-     ]
-    },
-    {
-     "id": "set-lalique-soleil-gift-set-50ml-edp-150ml-body-lotion",
-     "brand": "Lalique",
-     "name": "Soleil Gift Set 50ml EDP + 150ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "soleil",
-     "signature": "1x150body|1x50fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-7640171199238",
    "absorbed": [
     "set-lalique-l-amour-gift-set-edp-50ml-body-lotion-150ml"
@@ -9747,6 +9743,38 @@
      "signature": "5x5fragrance",
      "shops": [
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-8011003919253",
+   "absorbed": [
+    "set-moschino-toy-2-gift-set-50ml-edp-50ml-body-lotion-50ml-shower-gel"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8011003919253",
+     "brand": "Moschino",
+     "name": "Toy 2 Eau De Parfum 50ml & Shower Gel 50ml & Body Lotion 50ml Gift Set",
+     "concentration": "Eau de Parfum",
+     "ean": "8011003919253",
+     "scent": "2 toy",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "beautybase"
+     ]
+    },
+    {
+     "id": "set-moschino-toy-2-gift-set-50ml-edp-50ml-body-lotion-50ml-shower-gel",
+     "brand": "Moschino",
+     "name": "Toy 2 Gift Set 50ml EDP + 50ml Body Lotion + 50ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "2 toy",
+     "signature": "1x50body|1x50fragrance|1x50wash",
+     "shops": [
+      "mybeauty-boutique"
      ]
     }
    ]
@@ -12639,7 +12667,8 @@
   {
    "reasons": [
     "strengths differ: Eau de Parfum, Extrait de Parfum",
-    "a shop lists more than one: niche-beauty-uk"
+    "a shop lists more than one: niche-beauty-uk",
+    "price spread 1.56 is over 1.5"
    ],
    "members": [
     {
@@ -12744,6 +12773,39 @@
      "signature": "5x11travel",
      "shops": [
       "cult-beauty-global"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.52 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-bruno-banani-magnetic-woman-gift-set-30ml-edp-50ml-shower-gel",
+     "brand": "Bruno Banani",
+     "name": "Magnetic Woman Gift Set 30ml EDP + 50ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "magnetic woman",
+     "signature": "1x30fragrance|1x50wash",
+     "shops": [
+      "beaute-boulevard",
+      "mybeauty-boutique",
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-bruno-banani-magnetic-woman-gift-set-edp-spray-30ml-shower-gel-50ml",
+     "brand": "Bruno Banani",
+     "name": "Magnetic Woman Gift Set EDP Spray 30ml + Shower Gel 50ml",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "magnetic woman",
+     "signature": "1x30fragrance|1x50wash",
+     "shops": [
+      "the-beauty-store-uk"
      ]
     }
    ]
@@ -12912,8 +12974,7 @@
   },
   {
    "reasons": [
-    "two different barcodes: 783320407277, 783320423444",
-    "price spread 1.68 is over 1.5"
+    "two different barcodes: 783320407277, 783320423444"
    ],
    "members": [
     {
@@ -13171,49 +13232,6 @@
    ],
    "members": [
     {
-     "id": "set-calvin-klein-obsession-for-men-3-piece-gift-set-eau-de-toilette-125ml-aftershave-balm-75ml-deodorant-stick-75g",
-     "brand": "Calvin Klein",
-     "name": "Obsession For Men 3 Piece Gift Set: Eau De Toilette 125ml - Aftershave Balm 75ml - Deodorant Stick 75g",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "obsession",
-     "signature": "1x125fragrance|1x75body|1x?deo",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    },
-    {
-     "id": "set-calvin-klein-obsession-gift-set-125ml-edt-75ml-aftershave-balm-75g-deodorant-stick",
-     "brand": "Calvin Klein",
-     "name": "Obsession Gift Set 125ml EDT + 75ml Aftershave Balm + 75g Deodorant Stick",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "obsession",
-     "signature": "1x125fragrance|1x75body|1x?deo",
-     "shops": [
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-ean-3616303455309",
-     "brand": "Calvin Klein",
-     "name": "Obsession Gift Set 125ml EDT + 75ml Aftershave Balm + 75g Deodorant Stick",
-     "concentration": "Eau de Toilette",
-     "ean": "3616303455309",
-     "scent": "obsession",
-     "signature": "1x125fragrance|1x75body|1x?deo",
-     "shops": [
-      "perfume-click"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.52 is over 1.5"
-   ],
-   "members": [
-    {
      "id": "set-carolina-herrera-212-heroes-forever-young-gift-set-80ml-edp-100ml-body-lotion",
      "brand": "Carolina Herrera",
      "name": "212 Heroes Forever Young Gift Set 80ml EDP + 100ml Body Lotion",
@@ -13376,7 +13394,7 @@
    "reasons": [
     "two different barcodes: 5050456005697, 5050456009404, 5050456013074",
     "a shop lists more than one: perfume-click",
-    "price spread 1.63 is over 1.5"
+    "price spread 1.77 is over 1.5"
    ],
    "members": [
     {
@@ -15088,6 +15106,52 @@
   },
   {
    "reasons": [
+    "price spread 1.53 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3349668628759",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Fame 80ml Eau de Parfum + 20ml Set",
+     "concentration": "Eau de Parfum",
+     "ean": "3349668628759",
+     "scent": "fame paco rabanne",
+     "signature": "1x20fragrance|1x80fragrance",
+     "shops": [
+      "fragrance-click",
+      "paco-perfumerias-uk",
+      "perfume-click",
+      "scentsational"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-fame-gift-set-80ml-edp-20ml-edp",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Fame Gift Set – 80ml EDP + 20ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "fame paco rabanne",
+     "signature": "1x20fragrance|1x80fragrance",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    },
+    {
+     "id": "set-paco-rabanne-fame-gift-set-edp-spray-80ml-edp-spray-20ml",
+     "brand": "Rabanne",
+     "name": "Paco Rabanne Fame Gift Set EDP Spray 80ml + EDP Spray 20ml",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "fame paco rabanne",
+     "signature": "1x20fragrance|1x80fragrance",
+     "shops": [
+      "the-beauty-store-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "two different barcodes: 3349668643141, 3349668656158",
     "a shop lists more than one: perfume-direct"
    ],
@@ -15315,37 +15379,6 @@
   },
   {
    "reasons": [
-    "price spread 2.31 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3386460139069",
-     "brand": "Montblanc",
-     "name": "Mont Blanc Legend Red Gift Set 50ml EDP + 100ml Shower Gel",
-     "concentration": "Eau de Parfum",
-     "ean": "3386460139069",
-     "scent": "blanc legend mont red",
-     "signature": "1x100wash|1x50fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-mont-blanc-legend-red-gift-set-50ml-edp-100ml-shower-gel",
-     "brand": "Montblanc",
-     "name": "Mont Blanc Legend Red Gift Set 50ml EDP + 100ml Shower Gel",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "blanc legend mont red",
-     "signature": "1x100wash|1x50fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "two different barcodes: 3386460139175, 3386460154949"
    ],
    "members": [
@@ -15496,7 +15529,7 @@
   {
    "reasons": [
     "two different barcodes: 3423222089337, 3423222134655",
-    "price spread 1.77 is over 1.5"
+    "price spread 1.67 is over 1.5"
    ],
    "members": [
     {
@@ -15542,7 +15575,7 @@
   {
    "reasons": [
     "two different barcodes: 3423222092528, 3423222110857",
-    "price spread 1.79 is over 1.5"
+    "price spread 1.78 is over 1.5"
    ],
    "members": [
     {
@@ -15992,7 +16025,8 @@
   {
    "reasons": [
     "two different barcodes: 3614274093117, 3660732601493",
-    "a shop lists more than one: paco-perfumerias-uk"
+    "a shop lists more than one: paco-perfumerias-uk",
+    "price spread 1.57 is over 1.5"
    ],
    "members": [
     {
@@ -17159,50 +17193,6 @@
   },
   {
    "reasons": [
-    "price spread 1.50 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-5060905833412",
-     "brand": "Thameen",
-     "name": "Riviere Gift Set: Extrait de Parfum 50ml - Body Lotion 100ml",
-     "concentration": "Extrait de Parfum",
-     "ean": "5060905833412",
-     "scent": "riviere",
-     "signature": "1x100body|1x50fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-thameen-riviere-2-piece-gift-set-extrait-de-parfum-50ml-body-lotion-100ml",
-     "brand": "Thameen",
-     "name": "Riviere 2 Piece Gift Set: Extrait de Parfum 50ml - Body Lotion 100ml",
-     "concentration": "Extrait de Parfum",
-     "ean": null,
-     "scent": "riviere",
-     "signature": "1x100body|1x50fragrance",
-     "shops": [
-      "the-beauty-store-uk"
-     ]
-    },
-    {
-     "id": "set-thameen-riviere-gift-set-extrait-de-parfum-50ml-body-lotion-100ml",
-     "brand": "Thameen",
-     "name": "Riviere Gift Set: Extrait de Parfum 50ml - Body Lotion 100ml",
-     "concentration": "Extrait de Parfum",
-     "ean": null,
-     "scent": "riviere",
-     "signature": "1x100body|1x50fragrance",
-     "shops": [
-      "beaute-boulevard",
-      "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "two different barcodes: 66667150, 66667151",
     "a shop lists more than one: parfumdreams-uk"
    ],
@@ -17229,6 +17219,49 @@
      "signature": "1x30fragrance|2x50fragrance",
      "shops": [
       "parfumdreams-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.62 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-7640171199214",
+     "brand": "Lalique",
+     "name": "Soleil Gift Set 50ml EDP + 150ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": "7640171199214",
+     "scent": "soleil",
+     "signature": "1x150body|1x50fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-lalique-soleil-2-piece-gift-set-eau-de-parfum-50ml-body-lotion-150ml",
+     "brand": "Lalique",
+     "name": "Soleil 2 Piece Gift Set: Eau de Parfum 50ml - Body Lotion 150ml",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "soleil",
+     "signature": "1x150body|1x50fragrance",
+     "shops": [
+      "the-beauty-store-uk"
+     ]
+    },
+    {
+     "id": "set-lalique-soleil-gift-set-50ml-edp-150ml-body-lotion",
+     "brand": "Lalique",
+     "name": "Soleil Gift Set 50ml EDP + 150ml Body Lotion",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "soleil",
+     "signature": "1x150body|1x50fragrance",
+     "shops": [
+      "mybeauty-boutique"
      ]
     }
    ]
@@ -17317,37 +17350,6 @@
      "signature": "1x100wash|1x50fragrance",
      "shops": [
       "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.56 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-8011003919253",
-     "brand": "Moschino",
-     "name": "Toy 2 Eau De Parfum 50ml & Shower Gel 50ml & Body Lotion 50ml Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": "8011003919253",
-     "scent": "2 toy",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "beautybase"
-     ]
-    },
-    {
-     "id": "set-moschino-toy-2-gift-set-50ml-edp-50ml-body-lotion-50ml-shower-gel",
-     "brand": "Moschino",
-     "name": "Toy 2 Gift Set 50ml EDP + 50ml Body Lotion + 50ml Shower Gel",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "2 toy",
-     "signature": "1x50body|1x50fragrance|1x50wash",
-     "shops": [
-      "mybeauty-boutique"
      ]
     }
    ]
