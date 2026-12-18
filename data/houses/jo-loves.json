@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-18T17:22:04.923Z",
-  "seenAt": "2026-12-18T17:22:04.923Z",
+  "updatedAt": "2026-12-18T21:17:19.474Z",
+  "seenAt": "2026-12-18T21:17:19.474Z",
   "source": "live",
   "listings": [
     {
@@ -2153,7 +2153,7 @@
       "priceGbp": 130,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Embark on a fragrant journey inspired by Jo's time living in New York City, where she loved exploring the neighbourhoods of Manhattan and felt at home. Savour the zesty notes of Bitter Green Orange and Black Pepper, followed by the earthy aromas of Coriander Seed and Leaf. Discover the grounding presence of Green Oak Moss and Tonka Bean, evoking a cosy winter moment in the city when Jo, Josh, and Gary ventured out into Central Park and sought refuge in a local brasserie. Immerse yourself in this scent and relive the warmth of cherished memories with loved ones.",
       "productType": "Fragrance",

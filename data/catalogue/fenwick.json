@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-18T17:15:37.264Z",
-  "seenAt": "2026-12-18T17:15:37.264Z",
+  "updatedAt": "2026-12-18T21:10:56.210Z",
+  "seenAt": "2026-12-18T21:10:56.210Z",
   "source": "live",
   "listings": [
     {
@@ -2889,7 +2889,7 @@
       "priceGbp": 69.6,
       "wasPriceGbp": 87,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The I Will Eau de Parfum 60ml from Giorgio Armani offers a sophisticated addition to your fragrance collection. Designed for those who appreciate contemporary masculine scents, this fragrance is ideal for everyday wear or special occasions. A refined choice for gifting or personal indulgence..",
       "productType": "Men's Fragrances",
@@ -28396,7 +28396,7 @@
       "priceGbp": 149.6,
       "wasPriceGbp": 176,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "In 2010, Le Labo was commissioned by AnOther Magazine to work on an exclusive scent. This project was born thanks to Sarah of colette who initiated the creative collaboration between Le Labo and Jefferson Hack, editor-in-chief of AnOther Magazine. The result of this collaboration is ANOTHER 13, a hypnotizing and unique scent..",
       "productType": "Women's Fragrances",

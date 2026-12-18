@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-18T17:22:01.261Z",
-  "seenAt": "2026-12-18T17:22:01.261Z",
+  "updatedAt": "2026-12-18T21:17:15.986Z",
+  "seenAt": "2026-12-18T21:17:15.986Z",
   "source": "live",
   "listings": [
     {
@@ -24,32 +24,6 @@
       },
       "retailerId": "sol-de-janeiro",
       "firstSeenAt": "2026-12-18T01:28:29.851Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": true,
-      "variantId": null
-    },
-    {
-      "retailerSku": "SJ99095200",
-      "url": "https://soldejaneiro.com/products/sol-passport-get-ready-with-me",
-      "rawTitle": "Sol Passport - Get Ready With Me",
-      "rawBrand": "Sol de Janeiro",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/2826/2250/files/Rewards_Shop_SummerKit_GRWM_Render_1.jpg?v=1797613576",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "house-direct",
-      "description": null,
-      "productType": "Passport Reward-dg",
-      "nativePrice": {
-        "amount": 34,
-        "currency": "USD"
-      },
-      "retailerId": "sol-de-janeiro",
-      "firstSeenAt": "2026-12-17T17:48:20.371Z",
       "status": "active",
       "delistedAt": null,
       "relistedAt": null,
@@ -85,7 +59,7 @@
     {
       "retailerSku": "SJ10572000",
       "url": "https://soldejaneiro.com/products/vanilla-maxxing-perfume-mist",
-      "rawTitle": "Cheirosa 62 VanillaMaxxing Perfume Mist 90ml",
+      "rawTitle": "Cheirosa 62 Vanillamaxxing Perfume Mist 90ml",
       "rawBrand": "Sol de Janeiro",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/2826/2250/files/01_SDJ_VanilaMaxxing_PPage_90mL_DTC_Render_1452x1452_69c55381-0bf0-4823-bde4-798149a96028.jpg?v=1797260979",
@@ -18462,6 +18436,33 @@
       "firstSeenAt": "2026-10-01T20:12:33.185Z",
       "status": "active",
       "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "SJ99095200",
+      "url": "https://soldejaneiro.com/products/sol-passport-get-ready-with-me",
+      "rawTitle": "Sol Passport - Get Ready With Me",
+      "rawBrand": "Sol de Janeiro",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2826/2250/files/Rewards_Shop_SummerKit_GRWM_Render_1.jpg?v=1797613576",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "house-direct",
+      "description": null,
+      "productType": "Passport Reward-dg",
+      "nativePrice": {
+        "amount": 34,
+        "currency": "USD"
+      },
+      "retailerId": "sol-de-janeiro",
+      "firstSeenAt": "2026-12-17T17:48:20.371Z",
+      "lastSeenAt": "2026-12-18T17:22:01.261Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-18T21:17:15.986Z",
       "relistedAt": null,
       "eligibleForNewBadge": true,
       "variantId": null
