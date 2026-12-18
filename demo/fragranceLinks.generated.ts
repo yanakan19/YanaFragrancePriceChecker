@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-17T09:52:47.437Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-18T09:38:49.838Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -1783,6 +1783,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "atralia|elixirdao": ["","https://atralia.com/products/elixir-dao"],
   "atralia|elixirdao|edp": ["","https://atralia.com/products/elixir-dao"],
   "atralia|elixir|edp": ["","https://atralia.com/products/atralia-elixir"],
+  "atralia|hourglass": ["","https://atralia.com/products/hourglass"],
+  "atralia|hourglass|edp": ["","https://atralia.com/products/hourglass"],
   "atralia|ibiza": ["","https://atralia.com/products/ibiza"],
   "atralia|ibiza|edp": ["","https://atralia.com/products/ibiza"],
   "atralia|magmaemberdusk": ["","https://atralia.com/products/magma-ember-dusk"],
@@ -2302,6 +2304,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "bondno9|bondno9madisonsquarepark|edp": ["","https://www.bondno9.com/en-gb/products/madison-square-park"],
   "bondno9|bondno9newyorkgardenia": ["","https://www.bondno9.com/en-gb/products/new-york-gardenia"],
   "bondno9|bondno9newyorkgardenia|edp": ["","https://www.bondno9.com/en-gb/products/new-york-gardenia"],
+  "bondno9|bondno9sisland": ["","https://www.bondno9.com/en-gb/products/bond-no-9s-island"],
+  "bondno9|bondno9sisland|edp": ["","https://www.bondno9.com/en-gb/products/bond-no-9s-island"],
   "bondno9|bondno9sonewyork": ["","https://www.bondno9.com/en-gb/products/so-new-york"],
   "bondno9|bondno9sonewyork|edp": ["","https://www.bondno9.com/en-gb/products/so-new-york"],
   "bondno9|centralparksouth": ["","https://www.bondno9.com/en-gb/products/central-park-south"],
