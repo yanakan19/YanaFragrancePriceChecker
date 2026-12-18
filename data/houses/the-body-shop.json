@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-18T05:16:42.221Z",
-  "seenAt": "2026-12-18T05:16:42.221Z",
+  "updatedAt": "2026-12-18T09:21:50.974Z",
+  "seenAt": "2026-12-18T09:21:50.974Z",
   "source": "live",
   "listings": [
     {
@@ -60,7 +60,7 @@
       "priceGbp": 15,
       "wasPriceGbp": 59,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Cleanse, nourish and moisturise with a feel-good self-care routine from head to toe..",
       "productType": "Bath and Body gifts",

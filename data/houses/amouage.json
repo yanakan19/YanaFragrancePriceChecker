@@ -1,9 +1,35 @@
 {
   "retailerId": "amouage",
-  "updatedAt": "2026-12-18T05:16:38.127Z",
-  "seenAt": "2026-12-18T05:16:38.127Z",
+  "updatedAt": "2026-12-18T09:21:45.909Z",
+  "seenAt": "2026-12-18T09:21:45.909Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "92811",
+      "url": "https://amouage.com/products/new-womens-exceptional-extraits-sampler-set",
+      "rawTitle": "Women's Extraits Set 4x2ml",
+      "rawBrand": "The House of Amouage",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Amouage_CS_Photo_Box_Woman_SamplerSet_2.jpg?v=1758892543",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "An exclusive discovery sampler set, containing four spray samples of the House of Amouage's Exceptional Extraits: Honour 43 Women , Epic 56 Woman , Dia 40 Woman and our latest creation, Guidance 46 .. Size: 4 x 2ml individual samples.",
+      "productType": "SET",
+      "nativePrice": {
+        "amount": 64,
+        "currency": "USD"
+      },
+      "retailerId": "amouage",
+      "firstSeenAt": "2026-08-05T18:12:05.174Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": "2026-12-18T09:21:45.909Z",
+      "eligibleForNewBadge": false,
+      "variantId": null
+    },
     {
       "retailerSku": "12668",
       "url": "https://amouage.com/products/love-delight-giftset",
@@ -3159,32 +3185,6 @@
       "lastSeenAt": "2026-09-28T02:01:50.759Z",
       "status": "delisted",
       "delistedAt": "2026-09-28T08:00:19.353Z",
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
-      "retailerSku": "92811",
-      "url": "https://amouage.com/products/new-womens-exceptional-extraits-sampler-set",
-      "rawTitle": "Women's Extraits Set 4x2ml",
-      "rawBrand": "The House of Amouage",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Amouage_CS_Photo_Box_Woman_SamplerSet_2.jpg?v=1758892543",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "house-direct",
-      "description": "An exclusive discovery sampler set, containing four spray samples of the House of Amouage's Exceptional Extraits: Honour 43 Women , Epic 56 Woman , Dia 40 Woman and our latest creation, Guidance 46 .. Size: 4 x 2ml individual samples.",
-      "nativePrice": {
-        "amount": 64,
-        "currency": "USD"
-      },
-      "retailerId": "amouage",
-      "firstSeenAt": "2026-08-05T18:12:05.174Z",
-      "lastSeenAt": "2026-09-23T12:49:03.841Z",
-      "status": "delisted",
-      "delistedAt": "2026-09-28T02:01:50.759Z",
       "relistedAt": null,
       "eligibleForNewBadge": false,
       "variantId": null

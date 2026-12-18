@@ -1,7 +1,7 @@
 {
   "retailerId": "bujairami",
-  "updatedAt": "2026-12-18T05:13:33.588Z",
-  "seenAt": "2026-12-18T05:13:33.588Z",
+  "updatedAt": "2026-12-18T09:18:32.309Z",
+  "seenAt": "2026-12-18T09:18:32.309Z",
   "source": "live",
   "listings": [
     {
@@ -846,7 +846,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "A bold and captivating fragrance that opens with the spicy warmth of pepper tree, pimento berries, and cloves. The heart reveals a rich blend of Bulgarian rose, earthy patchouli, and sweet praline, while vanilla, benzoin, and opoponax create a warm, resinous, and deeply sensual finish. . Fragrance Notes . Top: Pepper Tree, Pimento Berries, Cloves . . Heart: Bulgarian Rose, Patchouli, Praline . . Base: Vanilla, Benzoin, Opoponax . . Profile: Spicy • Floral • Sweet • Warm • Woody • Resinous . . . . . . . .",
       "productType": null,

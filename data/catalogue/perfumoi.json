@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-18T05:10:13.913Z",
-  "seenAt": "2026-12-18T05:10:13.913Z",
+  "updatedAt": "2026-12-18T09:15:18.320Z",
+  "seenAt": "2026-12-18T09:15:18.320Z",
   "source": "live",
   "listings": [
     {
@@ -3487,7 +3487,7 @@
       "priceGbp": 26,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Paloma Picasso Eau De Toilette Spray is an eau de toilette created for customers who enjoy a bold, floral chypre scent. It opens with a vibrant and expressive first impression, develops into a rich floral heart, and settles into a smooth, mossy base. Suitable for evening or special occasions, this fragrance is a strong choice for anyone looking for a scent that feels elegant and confident..",
       "productType": "Eau de Toilette",
