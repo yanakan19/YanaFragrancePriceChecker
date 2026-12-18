@@ -241336,6 +241336,17 @@
     "swf": 0.28,
     "shf": 0.863
   },
+  "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10026808.jpg?v=1767355187": {
+    "verdict": "boxed",
+    "score": 0.991,
+    "checkedAt": "2026-12-18T10:49:59.966Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.055,
+    "syf": 0.17,
+    "swf": 0.892,
+    "shf": 0.66
+  },
   "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10026831_25782d13-8fbd-4b44-971c-874a12b8fb80.jpg?v=1782214338": {
     "verdict": "bottle-only",
     "score": 0.764,
@@ -241884,6 +241895,17 @@
     "sxf": 0.357,
     "syf": 0.05,
     "swf": 0.285,
+    "shf": 0.9
+  },
+  "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10029512.jpg?v=1792620417": {
+    "verdict": "bottle-only",
+    "score": 0.939,
+    "checkedAt": "2026-12-18T10:49:59.742Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.355,
+    "syf": 0.05,
+    "swf": 0.29,
     "shf": 0.9
   },
   "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10029707.jpg?v=1709497459": {
@@ -297909,6 +297931,28 @@
     "swf": 0.9,
     "shf": 0.642
   },
+  "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10065753.jpg?v=1792620480": {
+    "verdict": "bottle-only",
+    "score": 0.886,
+    "checkedAt": "2026-12-18T10:50:00.090Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.307,
+    "syf": 0.05,
+    "swf": 0.385,
+    "shf": 0.9
+  },
+  "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10065754.jpg?v=1792620498": {
+    "verdict": "bottle-only",
+    "score": 0.967,
+    "checkedAt": "2026-12-18T10:50:00.216Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.383,
+    "syf": 0.05,
+    "swf": 0.237,
+    "shf": 0.892
+  },
   "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10065793.jpg?v=1791392150": {
     "verdict": "unsure",
     "score": 0.5,
@@ -330425,6 +330469,17 @@
     "swf": 0.357,
     "shf": 0.8
   },
+  "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/Untitleddesign_8_cdacfbcc-73b5-4719-b588-7a0eaa61daa9.png?v=1773403022": {
+    "verdict": "bottle-only",
+    "score": 0.879,
+    "checkedAt": "2026-12-18T10:50:00.706Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.34,
+    "syf": 0.075,
+    "swf": 0.375,
+    "shf": 0.85
+  },
   "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/Untitleddesign_94.jpg?v=1782208712": {
     "verdict": "boxed",
     "score": 0.823,
@@ -331920,6 +331975,17 @@
     "syf": 0.11,
     "swf": 0.662,
     "shf": 0.775
+  },
+  "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/YvesSaintLaurentMYSLFEaudeToiletteIntenseSpray100mlTester_0978780c-cd2d-441d-9726-136734d6f509.png?v=1797507433": {
+    "verdict": "bottle-only",
+    "score": 0.769,
+    "checkedAt": "2026-12-18T10:50:00.573Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.203,
+    "syf": 0.045,
+    "swf": 0.598,
+    "shf": 0.902
   },
   "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/YvesSaintLaurentOpiumEaudeParfumSpray90mlTester.png?v=1780332457": {
     "verdict": "boxed",
@@ -483572,6 +483638,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/8059082001841_1_58c4a422-8a9c-425d-aeb5-e0a96531533f.jpg?v=1776835958": {
+    "verdict": "bottle-only",
+    "score": 0.839,
+    "checkedAt": "2026-12-18T10:49:41.998Z",
+    "width": 700,
+    "height": 700,
+    "sxf": 0.35,
+    "syf": 0.105,
+    "swf": 0.425,
+    "shf": 0.815
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/900_4f00abaa-4e4b-46ba-8106-2719f49579e5.jpg?v=1777747996": {
     "verdict": "boxed",
     "score": 0.938,
@@ -499819,6 +499896,17 @@
     "swf": 0.637,
     "shf": 0.91
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Kenzo-Aqua-Kenzo-Pour-Femme-Eau-de-Toilette-30ml-S-4.jpg?v=1778404023": {
+    "verdict": "bottle-only",
+    "score": 0.894,
+    "checkedAt": "2026-12-18T10:50:00.819Z",
+    "width": 600,
+    "height": 600,
+    "sxf": 0.305,
+    "syf": 0.028,
+    "swf": 0.388,
+    "shf": 0.94
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Kenzo-Aqua-Kenzo-Pour-Femme-Fresh-Eau-de-Toilette-5.jpg?v=1778404025": {
     "verdict": "bottle-only",
     "score": 0.903,
@@ -500919,12 +501007,67 @@
     "swf": 0.29,
     "shf": 0.787
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/M05mL3pZUkVSZ3dCS1pMYm1IMWxxRkZDR3ZQTmpkS0M_3D.jpg?v=1797538587": {
+    "verdict": "boxed",
+    "score": 0.893,
+    "checkedAt": "2026-12-18T10:49:41.780Z",
+    "width": 141,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/M1V0MEw0bVVlbytpZWI4T2srOTJpVkZDR3ZQTmpkS0M_3D.jpg?v=1797538266": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:01.306Z",
+    "width": 80,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/M1V0MEw0bVVlbzhzdHdZZVJFL2lqRkZDR3ZQTmpkS0M_3D.jpg?v=1797537975": {
+    "verdict": "boxed",
+    "score": 0.893,
+    "checkedAt": "2026-12-18T10:49:41.678Z",
+    "width": 141,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/M1V0MEw0bVVlbzlFeWJrOXZJMUsvbEZDR3ZQTmpkS0M_3D.jpg?v=1797537968": {
+    "verdict": "boxed",
+    "score": 0.909,
+    "checkedAt": "2026-12-18T10:49:41.468Z",
+    "width": 145,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/M2tBWXRPR3VnMGg2MU9UYy8yZXBuRkZDR3ZQTmpkS0M_3D.jpg?v=1795032310": {
     "verdict": "boxed",
     "score": 1,
     "checkedAt": "2026-11-19T13:55:30.466Z",
     "width": 160,
     "height": 85,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/M3JBc1d4S2RVQUdlZjMwdGpuaU0vVkZDR3ZQTmpkS0M_3D.jpg?v=1797538543": {
+    "verdict": "boxed",
+    "score": 0.848,
+    "checkedAt": "2026-12-18T10:49:41.878Z",
+    "width": 130,
+    "height": 122,
     "sxf": 0,
     "syf": 0,
     "swf": 1,
@@ -500985,11 +501128,55 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/MVRlS1NRSzBYczIxK25Wc2dHamZoMUZDR3ZQTmpkS0M_3D.jpg?v=1797538136": {
+    "verdict": "boxed",
+    "score": 0.866,
+    "checkedAt": "2026-12-18T10:49:41.573Z",
+    "width": 130,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0.033,
+    "swf": 1,
+    "shf": 0.967
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/MWFqNUdCWnk5MEZ3cUtmQnIrTkhXRkZDR3ZQTmpkS0M_3D.jpg?v=1797508943": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:42.526Z",
+    "width": 160,
+    "height": 67,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/MWFqNUdCWnk5MEhpN2UyZ3N0djVRbEZDR3ZQTmpkS0M_3D.jpg?v=1797508920": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:42.720Z",
+    "width": 160,
+    "height": 82,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/MWtJR1pkaU1UZFF3cjdwQmhOdUp5RkZDR3ZQTmpkS0M_3D.jpg?v=1795262526": {
     "verdict": "unsure",
     "score": 0.5,
     "checkedAt": "2026-11-22T12:53:36.692Z",
     "width": 103,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/MWtJR1pkaU1UZFNESEh6UmxyQ3dlVkZDR3ZQTmpkS0M_3D.jpg?v=1797538393": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:42.214Z",
+    "width": 85,
     "height": 122,
     "sxf": 0,
     "syf": 0,
@@ -501013,6 +501200,17 @@
     "checkedAt": "2026-12-09T18:29:08.330Z",
     "width": 160,
     "height": 106,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/MnJ1NXEvVkkzaGJpN2UyZ3N0djVRbEZDR3ZQTmpkS0M_3D.jpg?v=1797537904": {
+    "verdict": "boxed",
+    "score": 0.823,
+    "checkedAt": "2026-12-18T10:50:01.024Z",
+    "width": 124,
+    "height": 122,
     "sxf": 0,
     "syf": 0,
     "swf": 1,
@@ -501348,11 +501546,33 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/NkZJbENObHJvUEk2L0xrV2tsMUx6RkZDR3ZQTmpkS0M_3D.jpg?v=1797538364": {
+    "verdict": "boxed",
+    "score": 0.782,
+    "checkedAt": "2026-12-18T10:49:42.624Z",
+    "width": 114,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/NkZJbENObHJvUElQZ3czekdOVnBrMUZDR3ZQTmpkS0M_3D.jpg?v=1795896312": {
     "verdict": "unsure",
     "score": 0.5,
     "checkedAt": "2026-11-29T13:48:43.039Z",
     "width": 100,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/NkZJbENObHJvUEo2MU9UYy8yZXBuRkZDR3ZQTmpkS0M_3D.jpg?v=1797538359": {
+    "verdict": "boxed",
+    "score": 0.811,
+    "checkedAt": "2026-12-18T10:49:42.318Z",
+    "width": 121,
     "height": 122,
     "sxf": 0,
     "syf": 0,
@@ -501369,6 +501589,28 @@
     "syf": 0.011,
     "swf": 1,
     "shf": 0.989
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/NkZJbENObHJvUEtlZjMwdGpuaU0vVkZDR3ZQTmpkS0M_3D.jpg?v=1797538371": {
+    "verdict": "boxed",
+    "score": 0.872,
+    "checkedAt": "2026-12-18T10:49:42.425Z",
+    "width": 136,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/NkZJbENObHJvUEtmV0g3cnptYzIyRkZDR3ZQTmpkS0M_3D.jpg?v=1797538362": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:42.816Z",
+    "width": 160,
+    "height": 95,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 0.994,
+    "shf": 1
   },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/NnVFeTk5N3VTRVBGQ0E4QXkrU0FJRkZDR3ZQTmpkS0M_3D.jpg?v=1795673019": {
     "verdict": "unsure",
@@ -501391,6 +501633,17 @@
     "syf": 0.008,
     "swf": 1,
     "shf": 0.992
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/NnlxL3NoeG1FNDRVRy9IOEZsaXBORkZDR3ZQTmpkS0M_3D.jpg?v=1797537935": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:42.943Z",
+    "width": 160,
+    "height": 105,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 0.99
   },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/NnlxL3NoeG1FNDZacWpBQ1VLZVJuRkZDR3ZQTmpkS0M_3D.jpg?v=1797422751": {
     "verdict": "unsure",
@@ -501431,6 +501684,39 @@
     "checkedAt": "2026-11-06T12:32:48.596Z",
     "width": 1132,
     "height": 1600,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/OENPVkJqOFE3anlUWDhDejYyN2VSVkZDR3ZQTmpkS0M_3D.jpg?v=1797537922": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:43.039Z",
+    "width": 160,
+    "height": 88,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/OHozY3M0emlGdElVRy9IOEZsaXBORkZDR3ZQTmpkS0M_3D.jpg?v=1797537942": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:43.130Z",
+    "width": 160,
+    "height": 96,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 0.99
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/OWFsWk9HdGZBY3RvbVVSeWFabHRIVFJIRTBxaTJ4cDI_3D.jpg?v=1797538531": {
+    "verdict": "boxed",
+    "score": 0.93,
+    "checkedAt": "2026-12-18T10:49:43.226Z",
+    "width": 150,
+    "height": 122,
     "sxf": 0,
     "syf": 0,
     "swf": 1,
@@ -501689,11 +501975,33 @@
     "swf": 0.948,
     "shf": 0.78
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/QVRZZEZGRnNSbUlTaHVWMVE0R201VFJIRTBxaTJ4cDI_3D.jpg?v=1797537890": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:01.117Z",
+    "width": 71,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/QVZ4dVFXbm1mYytrTnVPQXRVKzFNUmJVL3J5MVFUam4_3D.jpg?v=1795032295": {
     "verdict": "unsure",
     "score": 0.5,
     "checkedAt": "2026-11-19T13:56:41.559Z",
     "width": 85,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/QWRjUVM0bVR2SzdGQ0E4QXkrU0FJRkZDR3ZQTmpkS0M_3D.jpg?v=1797538078": {
+    "verdict": "boxed",
+    "score": 0.799,
+    "checkedAt": "2026-12-18T10:50:00.927Z",
+    "width": 118,
     "height": 122,
     "sxf": 0,
     "syf": 0,
@@ -501711,11 +502019,77 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/QmFBaHRmRmtkVlUxOGVoNnQzVUV0VkZDR3ZQTmpkS0M_3D.jpg?v=1797538381": {
+    "verdict": "boxed",
+    "score": 0.844,
+    "checkedAt": "2026-12-18T10:50:01.212Z",
+    "width": 128,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 0.992
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/QmV6ek9mKzJpdzlPYVh5aG9vMVRJRkZDR3ZQTmpkS0M_3D.jpg?v=1794830715": {
     "verdict": "boxed",
     "score": 0.938,
     "checkedAt": "2026-11-19T13:56:41.485Z",
     "width": 152,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/QmhLbExHZ29kY2tYc0MxbXpJZnJZMUZDR3ZQTmpkS0M_3D.jpg?v=1797451395": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:43.437Z",
+    "width": 104,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/QzFqVTMzdmRZZmtMbTg1bDlieW81MUZDR3ZQTmpkS0M_3D.jpg?v=1797538547": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:43.328Z",
+    "width": 160,
+    "height": 111,
+    "sxf": 0.006,
+    "syf": 0.009,
+    "swf": 0.994,
+    "shf": 0.991
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/QzR6Mkt0YzBTelF6N3pOb2FUV1BwRkZDR3ZQTmpkS0M_3D.jpg?v=1797538217": {
+    "verdict": "boxed",
+    "score": 0.844,
+    "checkedAt": "2026-12-18T10:50:01.402Z",
+    "width": 129,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/QzVsZ1lSeVVGVXVacWpBQ1VLZVJuRkZDR3ZQTmpkS0M_3D.jpg?v=1797538626": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:43.635Z",
+    "width": 160,
+    "height": 110,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/QzVsZ1lSeVVGVXVtZnVmRlB2b3IxRkZDR3ZQTmpkS0M_3D.jpg?v=1797538455": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-18T10:49:43.536Z",
+    "width": 122,
     "height": 122,
     "sxf": 0,
     "syf": 0,
@@ -501750,6 +502124,17 @@
     "checkedAt": "2026-11-19T13:56:41.632Z",
     "width": 64,
     "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/R2VzUnR4THJXaE4xY1M4MVhhMERMRkZDR3ZQTmpkS0M_3D.jpg?v=1797508930": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:43.730Z",
+    "width": 160,
+    "height": 67,
     "sxf": 0,
     "syf": 0,
     "swf": 1,
@@ -501799,6 +502184,28 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/RFFwMGh4UnFXRFBGQ0E4QXkrU0FJRkZDR3ZQTmpkS0M_3D.jpg?v=1797538406": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:01.496Z",
+    "width": 63,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/RFU5OXlLVW0vbmFMMEtuN2gxd0liVFJIRTBxaTJ4cDI_3D.jpg?v=1797537933": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:43.925Z",
+    "width": 160,
+    "height": 107,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/RHJKOGZqcXRaaFZ3cUtmQnIrTkhXRkZDR3ZQTmpkS0M_3D.jpg?v=1796155347": {
     "verdict": "unsure",
     "score": 0.5,
@@ -501815,6 +502222,28 @@
     "score": 0.762,
     "checkedAt": "2026-11-14T11:49:29.660Z",
     "width": 109,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/RUljb1ZrZ3VKL3NEM0RRcHVUSXdVRkZDR3ZQTmpkS0M_3D.jpg?v=1797538207": {
+    "verdict": "boxed",
+    "score": 0.795,
+    "checkedAt": "2026-12-18T10:50:01.785Z",
+    "width": 117,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/RUljb1ZrZ3VKL3ZQY0ZQcDRVN1g3VkZDR3ZQTmpkS0M_3D.jpg?v=1797538204": {
+    "verdict": "boxed",
+    "score": 0.79,
+    "checkedAt": "2026-12-18T10:50:01.689Z",
+    "width": 116,
     "height": 122,
     "sxf": 0,
     "syf": 0,
@@ -501843,6 +502272,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/RXZkbkVRMU96WVhubUpuYTA1ejc4bEZDR3ZQTmpkS0M_3D.jpg?v=1797538437": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:43.828Z",
+    "width": 160,
+    "height": 106,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Revlon-Fire-Ice-Cologne-Spray-50ml-4.jpg?v=1778404677": {
     "verdict": "unsure",
     "score": 0.5,
@@ -501865,12 +502305,56 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/RlNNL0xQSGZSMkk0NSsvODRieHdmRkZDR3ZQTmpkS0M_3D.jpg?v=1797538145": {
+    "verdict": "boxed",
+    "score": 0.897,
+    "checkedAt": "2026-12-18T10:49:44.042Z",
+    "width": 142,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/RlNNL0xQSGZSMkpLNXM0K3lFN1hKRkZDR3ZQTmpkS0M_3D.jpg?v=1797538046": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:44.140Z",
+    "width": 92,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/RlNNL0xQSGZSMktuYkN0VzNEdEpvbEZDR3ZQTmpkS0M_3D.jpg?v=1797538147": {
+    "verdict": "boxed",
+    "score": 0.889,
+    "checkedAt": "2026-12-18T10:49:44.236Z",
+    "width": 140,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Rm1JcktrdVByYzh6N3pOb2FUV1BwRkZDR3ZQTmpkS0M_3D.jpg?v=1794859441": {
     "verdict": "unsure",
     "score": 0.5,
     "checkedAt": "2026-11-17T13:53:54.504Z",
     "width": 97,
     "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Rm9rSTdYSkxUdHVBUTN4Sm5jYWVpRkZDR3ZQTmpkS0M_3D.jpg?v=1797538418": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:44.333Z",
+    "width": 160,
+    "height": 85,
     "sxf": 0,
     "syf": 0,
     "swf": 1,
@@ -501920,6 +502404,28 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/S3I5R0swV3VtRmM2L0xrV2tsMUx6RkZDR3ZQTmpkS0M_3D.jpg?v=1797538550": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:44.531Z",
+    "width": 160,
+    "height": 110,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/S3I5R0swV3VtRmNKTGh2QmdJZ1lubEZDR3ZQTmpkS0M_3D.jpg?v=1797538534": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:44.434Z",
+    "width": 160,
+    "height": 110,
+    "sxf": 0,
+    "syf": 0.009,
+    "swf": 1,
+    "shf": 0.991
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/S3hPQVZvMEhSWjEzUkwvY3dsMHVTbEZDR3ZQTmpkS0M_3D.jpg?v=1797487357": {
     "verdict": "unsure",
     "score": 0.5,
@@ -501929,6 +502435,17 @@
     "sxf": 0,
     "syf": 0,
     "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/SE1BdzZaalFyVXgxY1M4MVhhMERMRkZDR3ZQTmpkS0M_3D.jpg?v=1797538540": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:44.631Z",
+    "width": 160,
+    "height": 109,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 0.994,
     "shf": 1
   },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/SE8wTHYrNVI2Mm12RW9obGNOVDVLelJIRTBxaTJ4cDI_3D.jpg?v=1797451523": {
@@ -501975,12 +502492,100 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/SGpEYUVaL1U1TjJ0SGdybGhUZ0RCRkZDR3ZQTmpkS0M_3D.jpg?v=1797538447": {
+    "verdict": "boxed",
+    "score": 0.795,
+    "checkedAt": "2026-12-18T10:50:01.590Z",
+    "width": 117,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/SUEyd3psc29MdUpvbVVSeWFabHRIVFJIRTBxaTJ4cDI_3D.jpg?v=1797451528": {
     "verdict": "boxed",
     "score": 0.95,
     "checkedAt": "2026-12-17T11:18:06.521Z",
     "width": 155,
     "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/SUI1QVUyM3pXaGcrMWhsNkdUVmhWbEZDR3ZQTmpkS0M_3D.jpg?v=1797537963": {
+    "verdict": "boxed",
+    "score": 0.901,
+    "checkedAt": "2026-12-18T10:49:44.928Z",
+    "width": 143,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/SUI1QVUyM3pXaGg0VFdNUWNiNkhCMUZDR3ZQTmpkS0M_3D.jpg?v=1797538292": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:01.886Z",
+    "width": 105,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/SUI1QVUyM3pXaGgxY1M4MVhhMERMRkZDR3ZQTmpkS0M_3D.jpg?v=1797537958": {
+    "verdict": "boxed",
+    "score": 0.905,
+    "checkedAt": "2026-12-18T10:49:44.732Z",
+    "width": 144,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/SUI1QVUyM3pXaGkvL2lkd2VMTTg0VkZDR3ZQTmpkS0M_3D.jpg?v=1797538290": {
+    "verdict": "boxed",
+    "score": 0.79,
+    "checkedAt": "2026-12-18T10:50:01.982Z",
+    "width": 116,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/SUI1QVUyM3pXaGlCVW9maUlPa0M0RkZDR3ZQTmpkS0M_3D.jpg?v=1797537973": {
+    "verdict": "boxed",
+    "score": 0.893,
+    "checkedAt": "2026-12-18T10:49:44.830Z",
+    "width": 141,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/SUI1QVUyM3pXaGp2VFMzWFNuT2N5RkZDR3ZQTmpkS0M_3D.jpg?v=1797538288": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:45.125Z",
+    "width": 102,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 0.992
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/SUI1QVUyM3pXaGpVQS8xcFB6ajI0RkZDR3ZQTmpkS0M_3D.jpg?v=1797538616": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:45.027Z",
+    "width": 160,
+    "height": 102,
     "sxf": 0,
     "syf": 0,
     "swf": 1,
@@ -502073,6 +502678,28 @@
     "syf": 0,
     "swf": 0.995,
     "shf": 0.996
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/T0pEbVRJamdXWlVwaHVuSG5sRDhUVkZDR3ZQTmpkS0M_3D.jpg?v=1797538398": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:45.221Z",
+    "width": 104,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/T0pEbVRJamdXWlhFS1RibVdPcUthbEZDR3ZQTmpkS0M_3D.jpg?v=1797538396": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:45.318Z",
+    "width": 106,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
   },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/T524276-sourced.jpg?v=1783516054": {
     "verdict": "boxed",
@@ -502206,12 +502833,56 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/TEk1Y0FTaUZPV1NCVW9maUlPa0M0RkZDR3ZQTmpkS0M_3D.jpg?v=1797538281": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:02.079Z",
+    "width": 106,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/TEk1Y0FTaUZPV1NZc2Y5c1FpNTQ4MUZDR3ZQTmpkS0M_3D.jpg?v=1797538286": {
+    "verdict": "boxed",
+    "score": 0.758,
+    "checkedAt": "2026-12-18T10:49:45.427Z",
+    "width": 108,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/TEk5VW1Va0hDTDlnZStkNmVoaVF4bEZDR3ZQTmpkS0M_3D.jpg?v=1795032355": {
     "verdict": "boxed",
     "score": 1,
     "checkedAt": "2026-11-19T13:56:42.127Z",
     "width": 160,
     "height": 102,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/TFBoNHJ5aVEycjhCdWJqSDVuMEhJRkZDR3ZQTmpkS0M_3D.jpg?v=1797538433": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:45.527Z",
+    "width": 105,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/TFBoNHJ5aVEycjhVYnRXcDB2bzVRMUZDR3ZQTmpkS0M_3D.jpg?v=1797538430": {
+    "verdict": "boxed",
+    "score": 0.762,
+    "checkedAt": "2026-12-18T10:49:45.622Z",
+    "width": 109,
+    "height": 122,
     "sxf": 0,
     "syf": 0,
     "swf": 1,
@@ -502237,6 +502908,17 @@
     "sxf": 0.012,
     "syf": 0,
     "swf": 0.988,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/TVdLRllZSmFrMm1hL1paVGxxY1pkVkZDR3ZQTmpkS0M_3D.jpg?v=1797422736": {
+    "verdict": "boxed",
+    "score": 0.803,
+    "checkedAt": "2026-12-18T10:49:45.812Z",
+    "width": 119,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
     "shf": 1
   },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/TVdLRllZSmFrMm5PR2NpVFA3NU9mVkZDR3ZQTmpkS0M_3D.jpg?v=1797422749": {
@@ -502305,6 +502987,39 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/TmhMeVYwTXhqSzRTMGhMc2h5UXgrMUZDR3ZQTmpkS0M_3D.jpg?v=1797508884": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:02.369Z",
+    "width": 84,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/TmxFTTdiWGdsemZVOFdDeDdySnViMUZDR3ZQTmpkS0M_3D.jpg?v=1797538545": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:45.716Z",
+    "width": 160,
+    "height": 113,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/TnNZSnN5amo0S1JhQWRNZWhLUFg3bEZDR3ZQTmpkS0M_3D.jpg?v=1797538635": {
+    "verdict": "boxed",
+    "score": 0.811,
+    "checkedAt": "2026-12-18T10:49:46.004Z",
+    "width": 121,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/TnNZSnN5amo0S1RYak5qczYzeHFxbEZDR3ZQTmpkS0M_3D.jpg?v=1795205083": {
     "verdict": "boxed",
     "score": 0.987,
@@ -502337,6 +503052,61 @@
     "syf": 0.015,
     "swf": 0.405,
     "shf": 0.978
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/TytUbit6bU8xcjQ0NSsvODRieHdmRkZDR3ZQTmpkS0M_3D.jpg?v=1797538590": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:45.908Z",
+    "width": 103,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/U1hudEdUa3NQZ3cxOGVoNnQzVUV0VkZDR3ZQTmpkS0M_3D.jpg?v=1797538209": {
+    "verdict": "boxed",
+    "score": 0.848,
+    "checkedAt": "2026-12-18T10:49:46.103Z",
+    "width": 130,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/U1hudEdUa3NQZ3gzUkwvY3dsMHVTbEZDR3ZQTmpkS0M_3D.jpg?v=1797538460": {
+    "verdict": "boxed",
+    "score": 0.799,
+    "checkedAt": "2026-12-18T10:49:46.406Z",
+    "width": 118,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/U1hudEdUa3NQZ3hPYVh5aG9vMVRJRkZDR3ZQTmpkS0M_3D.jpg?v=1797538450": {
+    "verdict": "boxed",
+    "score": 0.799,
+    "checkedAt": "2026-12-18T10:49:46.301Z",
+    "width": 118,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/UFVGcEwrRUVra2pQY0ZQcDRVN1g3VkZDR3ZQTmpkS0M_3D.jpg?v=1797538070": {
+    "verdict": "boxed",
+    "score": 0.774,
+    "checkedAt": "2026-12-18T10:50:02.177Z",
+    "width": 112,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
   },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/UP3360373000081.jpg?v=1777293300": {
     "verdict": "bottle-only",
@@ -502382,12 +503152,45 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/UURhL1I2bWlSUzhiNmhVYjNzd21WelJIRTBxaTJ4cDI_3D.jpg?v=1797538297": {
+    "verdict": "boxed",
+    "score": 0.807,
+    "checkedAt": "2026-12-18T10:49:46.200Z",
+    "width": 120,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/UUdaN2FUMVYrOGxvbVVSeWFabHRIVFJIRTBxaTJ4cDI_3D.jpg?v=1795032244": {
     "verdict": "boxed",
     "score": 0.786,
     "checkedAt": "2026-11-19T13:55:31.535Z",
     "width": 115,
     "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Ui9Cck1RNDNXTi92ajExWlNuQU93VkZDR3ZQTmpkS0M_3D.jpg?v=1797573733": {
+    "verdict": "boxed",
+    "score": 0.976,
+    "checkedAt": "2026-12-18T10:50:02.274Z",
+    "width": 160,
+    "height": 121,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/UkZocEZudHdYS3hST3lNN1E4ZmQ5VkZDR3ZQTmpkS0M_3D.jpg?v=1797508953": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:46.610Z",
+    "width": 160,
+    "height": 74,
     "sxf": 0,
     "syf": 0,
     "swf": 1,
@@ -502635,6 +503438,61 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/VFg3ajY0SGROV0lKMGhoVHR1SUlJbEZDR3ZQTmpkS0M_3D.jpg?v=1797538375": {
+    "verdict": "boxed",
+    "score": 0.79,
+    "checkedAt": "2026-12-18T10:50:02.469Z",
+    "width": 116,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/VGdZZUJtOUZsUjBwaHVuSG5sRDhUVkZDR3ZQTmpkS0M_3D.jpg?v=1797538271": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:50:02.690Z",
+    "width": 160,
+    "height": 107,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/VHEvaDRLWUxrWkNtZnVmRlB2b3IxRkZDR3ZQTmpkS0M_3D.jpg?v=1797538061": {
+    "verdict": "boxed",
+    "score": 0.914,
+    "checkedAt": "2026-12-18T10:49:46.510Z",
+    "width": 146,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 0.993,
+    "shf": 0.992
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/VHdEemF1OXJOeWRMVjJpTHFIRFNPRFJIRTBxaTJ4cDI_3D.jpg?v=1797538138": {
+    "verdict": "boxed",
+    "score": 0.909,
+    "checkedAt": "2026-12-18T10:49:47.012Z",
+    "width": 145,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/VHdEemF1OXJOeWV2RW9obGNOVDVLelJIRTBxaTJ4cDI_3D.jpg?v=1797538153": {
+    "verdict": "boxed",
+    "score": 0.893,
+    "checkedAt": "2026-12-18T10:49:46.809Z",
+    "width": 141,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/VTR5Sy9XTHN3TnlrTnVPQXRVKzFNUmJVL3J5MVFUam4_3D.jpg?v=1794830692": {
     "verdict": "boxed",
     "score": 1,
@@ -502645,6 +503503,17 @@
     "syf": 0,
     "swf": 1,
     "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/VU5YOWpWdnozNWV1U3hCU01HS3R1MUZDR3ZQTmpkS0M_3D.jpg?v=1797538268": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:46.709Z",
+    "width": 92,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 0.992
   },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Versace-Crystal-Noir-Eau-de-Toilette-90ml-Spray-7.jpg?v=1778404784": {
     "verdict": "boxed",
@@ -502690,6 +503559,17 @@
     "swf": 0.865,
     "shf": 0.64
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/VkFTUXU4QXNQVncySTlQN0hJZXVDbEZDR3ZQTmpkS0M_3D.jpg?v=1797538310": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:46.910Z",
+    "width": 160,
+    "height": 110,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Vmt6U3R4N2pub3VQVFl4UGdycGl0RkZDR3ZQTmpkS0M_3D.jpg?v=1795550476": {
     "verdict": "boxed",
     "score": 1,
@@ -502712,11 +503592,55 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/VnU0MUxPcTg4QnpubUpuYTA1ejc4bEZDR3ZQTmpkS0M_3D.jpg?v=1797538633": {
+    "verdict": "boxed",
+    "score": 0.84,
+    "checkedAt": "2026-12-18T10:49:47.211Z",
+    "width": 128,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/WDhvbXgxUE0yTUFCdWJqSDVuMEhJRkZDR3ZQTmpkS0M_3D.jpg?v=1797538342": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:47.113Z",
+    "width": 160,
+    "height": 88,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 0.994,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/WGxLUU5EMnVCZC9MclprNTJ3Q2t6RkZDR3ZQTmpkS0M_3D.jpg?v=1797538222": {
+    "verdict": "boxed",
+    "score": 0.922,
+    "checkedAt": "2026-12-18T10:49:47.409Z",
+    "width": 147,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0.008,
+    "swf": 1,
+    "shf": 0.992
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/WHBuMlNoLy9RektxVUpsNTZxaTAvalJIRTBxaTJ4cDI_3D.jpg?v=1796126546": {
     "verdict": "boxed",
     "score": 0.786,
     "checkedAt": "2026-12-01T23:13:27.567Z",
     "width": 115,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/WUdJdG1IZ3ptY3lacWpBQ1VLZVJuRkZDR3ZQTmpkS0M_3D.jpg?v=1797537939": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:47.506Z",
+    "width": 105,
     "height": 122,
     "sxf": 0,
     "syf": 0,
@@ -502789,6 +503713,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/WkhoSFVpRFZyamdiNmhVYjNzd21WelJIRTBxaTJ4cDI_3D.jpg?v=1797508851": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:47.602Z",
+    "width": 160,
+    "height": 91,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/WllLc1BUM0tXRUZMVjJpTHFIRFNPRFJIRTBxaTJ4cDI_3D.jpg?v=1794513896": {
     "verdict": "unsure",
     "score": 0.5,
@@ -502821,6 +503756,61 @@
     "syf": 0.008,
     "swf": 1,
     "shf": 0.992
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/WmZpaGJGUXFUNTU0VFdNUWNiNkhCMUZDR3ZQTmpkS0M_3D.jpg?v=1797538611": {
+    "verdict": "boxed",
+    "score": 0.926,
+    "checkedAt": "2026-12-18T10:50:02.590Z",
+    "width": 149,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/WmZpaGJGUXFUNTVlakVTZldseW9EbEZDR3ZQTmpkS0M_3D.jpg?v=1797538623": {
+    "verdict": "boxed",
+    "score": 0.889,
+    "checkedAt": "2026-12-18T10:49:47.308Z",
+    "width": 140,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/WmZpaGJGUXFUNTYwRnhWQnNPY2UrMUZDR3ZQTmpkS0M_3D.jpg?v=1797538613": {
+    "verdict": "boxed",
+    "score": 0.889,
+    "checkedAt": "2026-12-18T10:49:47.701Z",
+    "width": 140,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/WmZpaGJGUXFUNTZvWjBkY3RsdU5xVkZDR3ZQTmpkS0M_3D.jpg?v=1797538618": {
+    "verdict": "boxed",
+    "score": 0.926,
+    "checkedAt": "2026-12-18T10:49:47.799Z",
+    "width": 149,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/WmZpaGJGUXFUNTdMZ1kyNEVLS2NuVkZDR3ZQTmpkS0M_3D.jpg?v=1797538620": {
+    "verdict": "boxed",
+    "score": 0.946,
+    "checkedAt": "2026-12-18T10:49:47.896Z",
+    "width": 154,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
   },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Xerjoff-Accento-Eau-de-Parfum-50ml-Spray-1.jpg?v=1778404806": {
     "verdict": "bottle-only",
@@ -502855,6 +503845,39 @@
     "swf": 0.892,
     "shf": 0.887
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Y1M4aXdSbGxxTjBzdHdZZVJFL2lqRkZDR3ZQTmpkS0M_3D.jpg?v=1797538466": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-18T10:49:48.091Z",
+    "width": 122,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Y2JqS1N2bFNiUVRBblJWbFBnaTFsMUZDR3ZQTmpkS0M_3D.jpg?v=1797538059": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:02.788Z",
+    "width": 38,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/YUdFaXUvbEhGZkcxK25Wc2dHamZoMUZDR3ZQTmpkS0M_3D.jpg?v=1797537899": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:50:02.985Z",
+    "width": 160,
+    "height": 109,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/YUpBZ2NUZEhRUDZMMEtuN2gxd0liVFJIRTBxaTJ4cDI_3D.jpg?v=1796126542": {
     "verdict": "boxed",
     "score": 0.856,
@@ -502888,6 +503911,72 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/YXJVY01aalVISmtOM2tvcUVqaUhhVkZDR3ZQTmpkS0M_3D.jpg?v=1797538463": {
+    "verdict": "boxed",
+    "score": 0.827,
+    "checkedAt": "2026-12-18T10:49:47.991Z",
+    "width": 125,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/YXJVY01aalVISmtTMGhMc2h5UXgrMUZDR3ZQTmpkS0M_3D.jpg?v=1797538537": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:48.192Z",
+    "width": 160,
+    "height": 107,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/YXJVY01aalVISmxLNXM0K3lFN1hKRkZDR3ZQTmpkS0M_3D.jpg?v=1797538435": {
+    "verdict": "boxed",
+    "score": 0.795,
+    "checkedAt": "2026-12-18T10:49:48.385Z",
+    "width": 117,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/YXdyMVJublQ0ejRRUHdNNERqSnJyRkZDR3ZQTmpkS0M_3D.jpg?v=1797538345": {
+    "verdict": "boxed",
+    "score": 0.942,
+    "checkedAt": "2026-12-18T10:49:48.289Z",
+    "width": 153,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/YXdyMVJublQ0ejZpZWI4T2srOTJpVkZDR3ZQTmpkS0M_3D.jpg?v=1797538339": {
+    "verdict": "boxed",
+    "score": 0.958,
+    "checkedAt": "2026-12-18T10:49:48.581Z",
+    "width": 157,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/YjZ0VjkvanNVa2M2L0xrV2tsMUx6RkZDR3ZQTmpkS0M_3D.jpg?v=1797537902": {
+    "verdict": "boxed",
+    "score": 0.86,
+    "checkedAt": "2026-12-18T10:49:48.679Z",
+    "width": 133,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/YjZ6U2FZRlhnS0ZMVjJpTHFIRFNPRFJIRTBxaTJ4cDI_3D.jpg?v=1795809760": {
     "verdict": "boxed",
     "score": 0.803,
@@ -502904,6 +503993,17 @@
     "score": 0.778,
     "checkedAt": "2026-12-03T04:22:14.199Z",
     "width": 113,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/YmExMVFkRzVYU0MwRnhWQnNPY2UrMUZDR3ZQTmpkS0M_3D.jpg?v=1797538552": {
+    "verdict": "boxed",
+    "score": 0.864,
+    "checkedAt": "2026-12-18T10:49:48.483Z",
+    "width": 134,
     "height": 122,
     "sxf": 0,
     "syf": 0,
@@ -502965,6 +504065,28 @@
     "swf": 0.956,
     "shf": 0.922
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Z0xtU3gzYkVzUDBCdWJqSDVuMEhJRkZDR3ZQTmpkS0M_3D.jpg?v=1797538366": {
+    "verdict": "boxed",
+    "score": 0.95,
+    "checkedAt": "2026-12-18T10:49:48.882Z",
+    "width": 155,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Z0xtU3gzYkVzUDBKTGh2QmdJZ1lubEZDR3ZQTmpkS0M_3D.jpg?v=1797538369": {
+    "verdict": "boxed",
+    "score": 0.954,
+    "checkedAt": "2026-12-18T10:49:48.979Z",
+    "width": 156,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Z173815-sourced.jpg?v=1783514643": {
     "verdict": "boxed",
     "score": 0.847,
@@ -502981,6 +504103,83 @@
     "score": 0.5,
     "checkedAt": "2026-12-17T11:18:06.769Z",
     "width": 98,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Z1FYQTNhRm5zRzBzdHdZZVJFL2lqRkZDR3ZQTmpkS0M_3D.jpg?v=1797538239": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:02.887Z",
+    "width": 44,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Z1FYQTNhRm5zRzEyelBOQ3ZocFVLbEZDR3ZQTmpkS0M_3D.jpg?v=1797538237": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:03.196Z",
+    "width": 93,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Z1FYQTNhRm5zRzEzUkwvY3dsMHVTbEZDR3ZQTmpkS0M_3D.jpg?v=1797538244": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:03.295Z",
+    "width": 56,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Z1FYQTNhRm5zRzJ0cTBOYzRtTFU1VkZDR3ZQTmpkS0M_3D.jpg?v=1797538247": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:03.093Z",
+    "width": 94,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Z1FYQTNhRm5zRzJ1ckVueGYwS0l6MUZDR3ZQTmpkS0M_3D.jpg?v=1797538257": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:03.588Z",
+    "width": 54,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Z1FYQTNhRm5zRzJFVTU4ZXZ6WGVNMUZDR3ZQTmpkS0M_3D.jpg?v=1797538254": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:03.395Z",
+    "width": 82,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/Z1FYQTNhRm5zRzJVUmtzVnVPQkxYMUZDR3ZQTmpkS0M_3D.jpg?v=1797538261": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:03.492Z",
+    "width": 41,
     "height": 122,
     "sxf": 0,
     "syf": 0,
@@ -503130,6 +504329,50 @@
     "swf": 0.96,
     "shf": 0.733
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ZDhFQ3VLZlM0c2VmV0g3cnptYzIyRkZDR3ZQTmpkS0M_3D.jpg?v=1797538428": {
+    "verdict": "boxed",
+    "score": 0.758,
+    "checkedAt": "2026-12-18T10:50:03.781Z",
+    "width": 108,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ZENKcDdGNkxFb1VKMGhoVHR1SUlJbEZDR3ZQTmpkS0M_3D.jpg?v=1797538140": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:48.783Z",
+    "width": 160,
+    "height": 110,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ZENKcDdGNkxFb1hraEZ5ZWE5cHBTVkZDR3ZQTmpkS0M_3D.jpg?v=1797538150": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:49.078Z",
+    "width": 160,
+    "height": 85,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ZEd5R2ZiNERhaFlOM2tvcUVqaUhhVkZDR3ZQTmpkS0M_3D.jpg?v=1797538607": {
+    "verdict": "boxed",
+    "score": 0.795,
+    "checkedAt": "2026-12-18T10:49:49.174Z",
+    "width": 118,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 0.992,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ZElUeGhpSXF2MUd0SGdybGhUZ0RCRkZDR3ZQTmpkS0M_3D.jpg?v=1796277729": {
     "verdict": "unsure",
     "score": 0.5,
@@ -503146,6 +504389,28 @@
     "score": 0.5,
     "checkedAt": "2026-12-03T04:22:39.242Z",
     "width": 56,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ZElUeGhpSXF2MUdFVTU4ZXZ6WGVNMUZDR3ZQTmpkS0M_3D.jpg?v=1797537927": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:49.272Z",
+    "width": 55,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ZElUeGhpSXF2MUhWNWYwN0NPZyt5RkZDR3ZQTmpkS0M_3D.jpg?v=1797538458": {
+    "verdict": "boxed",
+    "score": 0.823,
+    "checkedAt": "2026-12-18T10:49:49.371Z",
+    "width": 124,
     "height": 122,
     "sxf": 0,
     "syf": 0,
@@ -503174,12 +504439,45 @@
     "swf": 0.472,
     "shf": 0.882
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ZjRIUmtQRFp5c0lzdHdZZVJFL2lqRkZDR3ZQTmpkS0M_3D.jpg?v=1797538400": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:49.468Z",
+    "width": 90,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ZjRIUmtQRFp5c0tUWDhDejYyN2VSVkZDR3ZQTmpkS0M_3D.jpg?v=1797538403": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:49.576Z",
+    "width": 160,
+    "height": 113,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ZjRsWi9ueXRRWjlMVjJpTHFIRFNPRFJIRTBxaTJ4cDI_3D.jpg?v=1795636916": {
     "verdict": "boxed",
     "score": 0.893,
     "checkedAt": "2026-11-26T14:30:26.900Z",
     "width": 141,
     "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ZkNSTGhEbmtKbnJpN2UyZ3N0djVRbEZDR3ZQTmpkS0M_3D.jpg?v=1797538068": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:49.877Z",
+    "width": 160,
+    "height": 115,
     "sxf": 0,
     "syf": 0,
     "swf": 1,
@@ -503228,6 +504526,17 @@
     "syf": 0.098,
     "swf": 0.662,
     "shf": 0.772
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/a1BQd25VbTNQRmlYRDRDR1VsYUxsRkZDR3ZQTmpkS0M_3D.jpg?v=1797537897": {
+    "verdict": "boxed",
+    "score": 0.942,
+    "checkedAt": "2026-12-18T10:49:49.677Z",
+    "width": 153,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
   },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/a1BQd25VbTNQRmltZnVmRlB2b3IxRkZDR3ZQTmpkS0M_3D.jpg?v=1794463472": {
     "verdict": "boxed",
@@ -503284,10 +504593,32 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/aTF6a0hPQmp5TXlESEh6UmxyQ3dlVkZDR3ZQTmpkS0M_3D.jpg?v=1797537895": {
+    "verdict": "boxed",
+    "score": 0.946,
+    "checkedAt": "2026-12-18T10:49:49.777Z",
+    "width": 154,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/aTF6a0hPQmp5TXlhL1paVGxxY1pkVkZDR3ZQTmpkS0M_3D.jpg?v=1797451372": {
     "verdict": "boxed",
     "score": 0.795,
     "checkedAt": "2026-12-17T11:17:50.137Z",
+    "width": 117,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/aTF6a0hPQmp5TXp2ajExWlNuQU93VkZDR3ZQTmpkS0M_3D.jpg?v=1797537892": {
+    "verdict": "boxed",
+    "score": 0.795,
+    "checkedAt": "2026-12-18T10:49:50.077Z",
     "width": 117,
     "height": 122,
     "sxf": 0,
@@ -503300,6 +504631,50 @@
     "score": 0.819,
     "checkedAt": "2026-11-22T12:53:29.071Z",
     "width": 123,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/aTZUWUxqUENKb3UxQ2VIR28yVmpwRkZDR3ZQTmpkS0M_3D.jpg?v=1797537961": {
+    "verdict": "boxed",
+    "score": 0.893,
+    "checkedAt": "2026-12-18T10:49:49.979Z",
+    "width": 141,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/aTZUWUxqUENKb3VUK3d6NDhFcW5PbEZDR3ZQTmpkS0M_3D.jpg?v=1797538049": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:50.178Z",
+    "width": 68,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/aTZUWUxqUENKb3VpZWI4T2srOTJpVkZDR3ZQTmpkS0M_3D.jpg?v=1797538080": {
+    "verdict": "boxed",
+    "score": 0.918,
+    "checkedAt": "2026-12-18T10:50:03.878Z",
+    "width": 147,
+    "height": 122,
+    "sxf": 0.007,
+    "syf": 0,
+    "swf": 0.993,
+    "shf": 0.992
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/aTZUWUxqUENKb3ZXYlcrQW8yR21DRkZDR3ZQTmpkS0M_3D.jpg?v=1797537966": {
+    "verdict": "boxed",
+    "score": 0.909,
+    "checkedAt": "2026-12-18T10:49:50.281Z",
+    "width": 145,
     "height": 122,
     "sxf": 0,
     "syf": 0,
@@ -503334,6 +504709,17 @@
     "checkedAt": "2026-11-26T14:31:04.426Z",
     "width": 117,
     "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/aVJGdW80NGR2WnluYkN0VzNEdEpvbEZDR3ZQTmpkS0M_3D.jpg?v=1797538452": {
+    "verdict": "boxed",
+    "score": 0.982,
+    "checkedAt": "2026-12-18T10:49:50.386Z",
+    "width": 160,
+    "height": 120,
     "sxf": 0,
     "syf": 0,
     "swf": 1,
@@ -503394,6 +504780,28 @@
     "swf": 0.388,
     "shf": 0.752
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ajBRVEJPZFVVMGNKc1J2QllmalVaVkZDR3ZQTmpkS0M_3D.jpg?v=1797538023": {
+    "verdict": "boxed",
+    "score": 0.848,
+    "checkedAt": "2026-12-18T10:50:03.686Z",
+    "width": 130,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ajBRVEJPZFVVMGVhL1paVGxxY1pkVkZDR3ZQTmpkS0M_3D.jpg?v=1797538195": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:50.484Z",
+    "width": 160,
+    "height": 108,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ajBvRng3enFabVZST3lNN1E4ZmQ5VkZDR3ZQTmpkS0M_3D.jpg?v=1795636906": {
     "verdict": "unsure",
     "score": 0.5,
@@ -503433,6 +504841,28 @@
     "checkedAt": "2026-11-25T14:59:44.067Z",
     "width": 68,
     "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ako4RWZPT29NMWEwRnhWQnNPY2UrMUZDR3ZQTmpkS0M_3D.jpg?v=1797538044": {
+    "verdict": "boxed",
+    "score": 0.786,
+    "checkedAt": "2026-12-18T10:49:50.805Z",
+    "width": 115,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ako4RWZPT29NMWF0cTBOYzRtTFU1VkZDR3ZQTmpkS0M_3D.jpg?v=1797537956": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:50.593Z",
+    "width": 160,
+    "height": 107,
     "sxf": 0,
     "syf": 0,
     "swf": 1,
@@ -503559,6 +504989,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/b29GeFlYeFQ1UU96RkZ3dWRqY1JGRFJIRTBxaTJ4cDI_3D.jpg?v=1797538129": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:50.702Z",
+    "width": 100,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/b2Jib1REYXRWQjJ2RW9obGNOVDVLelJIRTBxaTJ4cDI_3D.jpg?v=1795673014": {
     "verdict": "boxed",
     "score": 0.79,
@@ -503614,12 +505055,34 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/bHBOdFBOVHBqS2diNmhVYjNzd21WelJIRTBxaTJ4cDI_3D.jpg?v=1797538648": {
+    "verdict": "boxed",
+    "score": 0.95,
+    "checkedAt": "2026-12-18T10:50:04.199Z",
+    "width": 155,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/bTJBSytpSkxnalpvbVVSeWFabHRIVFJIRTBxaTJ4cDI_3D.jpg?v=1795521703": {
     "verdict": "boxed",
     "score": 0.913,
     "checkedAt": "2026-11-24T15:19:52.510Z",
     "width": 146,
     "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/bUdZQm5rVXZoR2NTaHVWMVE0R201VFJIRTBxaTJ4cDI_3D.jpg?v=1797538134": {
+    "verdict": "boxed",
+    "score": 0.999,
+    "checkedAt": "2026-12-18T10:50:04.082Z",
+    "width": 160,
+    "height": 117,
     "sxf": 0,
     "syf": 0,
     "swf": 1,
@@ -503652,6 +505115,17 @@
     "score": 0.786,
     "checkedAt": "2026-11-21T13:03:12.907Z",
     "width": 115,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/bVhzYTNSbjRXWGl4d2MyeVBkTE1mVkZDR3ZQTmpkS0M_3D.jpg?v=1797537954": {
+    "verdict": "boxed",
+    "score": 0.868,
+    "checkedAt": "2026-12-18T10:49:51.105Z",
+    "width": 135,
     "height": 122,
     "sxf": 0,
     "syf": 0,
@@ -503711,6 +505185,17 @@
     "sxf": 0.025,
     "syf": 0,
     "swf": 0.975,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/blBzSEswWXp0elVoT2cyOUFLT1FSbEZDR3ZQTmpkS0M_3D.jpg?v=1797538377": {
+    "verdict": "boxed",
+    "score": 0.993,
+    "checkedAt": "2026-12-18T10:49:50.907Z",
+    "width": 160,
+    "height": 118,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
     "shf": 1
   },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/boite-eau-de-parfum-island-bliss_c466e18c-e2d2-454c-9633-b7a7dc336557.jpg?v=1778477146": {
@@ -503801,6 +505286,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cDFrbEFBUC9UWFdtZmNlVEc2NVNwbEZDR3ZQTmpkS0M_3D.jpg?v=1797538424": {
+    "verdict": "boxed",
+    "score": 0.976,
+    "checkedAt": "2026-12-18T10:49:51.008Z",
+    "width": 160,
+    "height": 121,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cE1rQXNoZ1ZVZFBQY0ZQcDRVN1g3VkZDR3ZQTmpkS0M_3D.jpg?v=1795723483": {
     "verdict": "boxed",
     "score": 1,
@@ -503834,11 +505330,33 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cEQ0d3pmNWlLU05nZStkNmVoaVF4bEZDR3ZQTmpkS0M_3D.jpg?v=1797537946": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:51.202Z",
+    "width": 104,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cER4T2ZBRVJQTktMMEtuN2gxd0liVFJIRTBxaTJ4cDI_3D.jpg?v=1795636921": {
     "verdict": "unsure",
     "score": 0.5,
     "checkedAt": "2026-11-26T14:30:27.047Z",
     "width": 106,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cFFucnZ1NnJjUUxraEZ5ZWE5cHBTVkZDR3ZQTmpkS0M_3D.jpg?v=1797538143": {
+    "verdict": "boxed",
+    "score": 0.942,
+    "checkedAt": "2026-12-18T10:49:51.304Z",
+    "width": 153,
     "height": 122,
     "sxf": 0,
     "syf": 0,
@@ -503889,10 +505407,43 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cGg1aUpwVGo0YlFEM0RRcHVUSXdVRkZDR3ZQTmpkS0M_3D.jpg?v=1797538166": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:03.974Z",
+    "width": 96,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cWpNYm0vMnRXY1NCVW9maUlPa0M0RkZDR3ZQTmpkS0M_3D.jpg?v=1797508900": {
+    "verdict": "boxed",
+    "score": 0.958,
+    "checkedAt": "2026-12-18T10:49:51.417Z",
+    "width": 157,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cXhwdTc4ZWRsNWhCVzI3a1hCR3BKalJIRTBxaTJ4cDI_3D_0f370b49-fc6e-41a2-bd4e-7ad38cc7935a.jpg?v=1797487360": {
     "verdict": "boxed",
     "score": 0.982,
     "checkedAt": "2026-12-17T11:17:50.799Z",
+    "width": 160,
+    "height": 120,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cXhwdTc4ZWRsNWhCVzI3a1hCR3BKalJIRTBxaTJ4cDI_3D_868ad598-5c58-4982-a012-dd963cb4ed88.jpg?v=1797573752": {
+    "verdict": "boxed",
+    "score": 0.982,
+    "checkedAt": "2026-12-18T10:49:51.734Z",
     "width": 160,
     "height": 120,
     "sxf": 0,
@@ -503943,6 +505494,39 @@
     "syf": 0.378,
     "swf": 0.437,
     "shf": 0.453
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ci9KL0t0MENXeS9PR2NpVFA3NU9mVkZDR3ZQTmpkS0M_3D.jpg?v=1797538019": {
+    "verdict": "boxed",
+    "score": 0.848,
+    "checkedAt": "2026-12-18T10:49:51.514Z",
+    "width": 130,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ci9KL0t0MENXeStQVFl4UGdycGl0RkZDR3ZQTmpkS0M_3D.jpg?v=1797537970": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:51.621Z",
+    "width": 160,
+    "height": 113,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/ci9KL0t0MENXeTlLNXM0K3lFN1hKRkZDR3ZQTmpkS0M_3D.jpg?v=1797538039": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:51.929Z",
+    "width": 76,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
   },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cloud-collection-no-2___240919_73fb5013-854c-44a8-b6dc-0985c7fb44bb.jpg?v=1776838823": {
     "verdict": "bottle-only",
@@ -504043,6 +505627,28 @@
     "swf": 0.7,
     "shf": 0.895
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/d0JyK01FcnEwdFJvbVVSeWFabHRIVFJIRTBxaTJ4cDI_3D.jpg?v=1797538131": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-18T10:49:51.832Z",
+    "width": 122,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/d216ZFRVTHN0UVpPYVh5aG9vMVRJRkZDR3ZQTmpkS0M_3D.jpg?v=1797537949": {
+    "verdict": "boxed",
+    "score": 0.971,
+    "checkedAt": "2026-12-18T10:50:04.495Z",
+    "width": 160,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/d25kUWJhNTN0Y3lranhPQkxmSGFybEZDR3ZQTmpkS0M_3D.jpg?v=1795032235": {
     "verdict": "boxed",
     "score": 0.795,
@@ -504059,6 +505665,17 @@
     "score": 0.5,
     "checkedAt": "2026-12-09T18:29:55.839Z",
     "width": 99,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/dFlNeDZmQ2J0Q3RZbVhMY0lpdUxQRFJIRTBxaTJ4cDI_3D.jpg?v=1797508882": {
+    "verdict": "boxed",
+    "score": 0.831,
+    "checkedAt": "2026-12-18T10:50:04.399Z",
+    "width": 126,
     "height": 122,
     "sxf": 0,
     "syf": 0,
@@ -504114,6 +505731,72 @@
     "score": 0.958,
     "checkedAt": "2026-11-18T13:28:46.067Z",
     "width": 157,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/dkpzaG1vSWlpdXgrQnYrTkxDSjlybEZDR3ZQTmpkS0M_3D.jpg?v=1797537907": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:50:04.300Z",
+    "width": 160,
+    "height": 109,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/dktaZWk4eEY4VFVKMGhoVHR1SUlJbEZDR3ZQTmpkS0M_3D.jpg?v=1797537930": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:50:04.594Z",
+    "width": 160,
+    "height": 90,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/dktaZWk4eEY4VFVKc1J2QllmalVaVkZDR3ZQTmpkS0M_3D.jpg?v=1797538585": {
+    "verdict": "boxed",
+    "score": 0.901,
+    "checkedAt": "2026-12-18T10:49:52.027Z",
+    "width": 143,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/dktaZWk4eEY4VFZ4UTdtYWtrM21DVkZDR3ZQTmpkS0M_3D.jpg?v=1797537951": {
+    "verdict": "boxed",
+    "score": 0.885,
+    "checkedAt": "2026-12-18T10:49:52.320Z",
+    "width": 138,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 0.992
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/dktaZWk4eEY4VFZST3lNN1E4ZmQ5VkZDR3ZQTmpkS0M_3D.jpg?v=1797537944": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:52.124Z",
+    "width": 104,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/dktaZWk4eEY4VFhFS1RibVdPcUthbEZDR3ZQTmpkS0M_3D.jpg?v=1797537937": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:52.220Z",
+    "width": 105,
     "height": 122,
     "sxf": 0,
     "syf": 0,
@@ -504230,6 +505913,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/eE1NNGxsdm81OUFOM2tvcUVqaUhhVkZDR3ZQTmpkS0M_3D.jpg?v=1797538201": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:52.520Z",
+    "width": 160,
+    "height": 109,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/eE1NNGxsdm81OUN0SGdybGhUZ0RCRkZDR3ZQTmpkS0M_3D.jpg?v=1796212938": {
     "verdict": "boxed",
     "score": 1,
@@ -504258,6 +505952,94 @@
     "checkedAt": "2026-11-26T14:30:27.634Z",
     "width": 150,
     "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/eEFXY2dCNXJEVTVLNXM0K3lFN1hKRkZDR3ZQTmpkS0M_3D.jpg?v=1797538199": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:52.418Z",
+    "width": 160,
+    "height": 110,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/eEhObXQxRTYvallKc1J2QllmalVaVkZDR3ZQTmpkS0M_3D.jpg?v=1797538242": {
+    "verdict": "boxed",
+    "score": 0.971,
+    "checkedAt": "2026-12-18T10:49:52.622Z",
+    "width": 160,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/eEhObXQxRTYvallYc0MxbXpJZnJZMUZDR3ZQTmpkS0M_3D.jpg?v=1797538259": {
+    "verdict": "boxed",
+    "score": 0.958,
+    "checkedAt": "2026-12-18T10:49:52.721Z",
+    "width": 157,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/eEhObXQxRTYvalp4UTdtYWtrM21DVkZDR3ZQTmpkS0M_3D.jpg?v=1797538250": {
+    "verdict": "boxed",
+    "score": 0.954,
+    "checkedAt": "2026-12-18T10:49:52.821Z",
+    "width": 156,
+    "height": 122,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/eEhObXQxRTYvalpST3lNN1E4ZmQ5VkZDR3ZQTmpkS0M_3D.jpg?v=1797538234": {
+    "verdict": "boxed",
+    "score": 0.976,
+    "checkedAt": "2026-12-18T10:49:52.924Z",
+    "width": 160,
+    "height": 121,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/eEhObXQxRTYvamJFS1RibVdPcUthbEZDR3ZQTmpkS0M_3D.jpg?v=1797538232": {
+    "verdict": "boxed",
+    "score": 0.976,
+    "checkedAt": "2026-12-18T10:49:53.023Z",
+    "width": 160,
+    "height": 121,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/eExRVDVkcDUwZit2RW9obGNOVDVLelJIRTBxaTJ4cDI_3D.jpg?v=1797538373": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:50:04.695Z",
+    "width": 160,
+    "height": 116,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/eFkxaGhBb0Q3ZkxtSjVEOTFNcWdWbEZDR3ZQTmpkS0M_3D.jpg?v=1797538193": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:53.124Z",
+    "width": 160,
+    "height": 109,
     "sxf": 0,
     "syf": 0,
     "swf": 1,
@@ -504845,6 +506627,17 @@
     "syf": 0.285,
     "swf": 0.3,
     "shf": 0.547
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/regent-leather___250422_c73587ea-28e4-42e4-84e5-420a4cb2b7df.jpg?v=1776833790": {
+    "verdict": "bottle-only",
+    "score": 0.794,
+    "checkedAt": "2026-12-18T10:49:53.231Z",
+    "width": 269,
+    "height": 450,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 0.978
   },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/rochas-man-intense___231002.jpg?v=1776839315": {
     "verdict": "unsure",
@@ -516275,6 +518068,17 @@
     "swf": 0.912,
     "shf": 0.77
   },
+  "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Hourglass-Perfume-100ml-EDP-Atralia-294701951.jpg?v=1797530957": {
+    "verdict": "boxed",
+    "score": 0.839,
+    "checkedAt": "2026-12-18T10:49:53.547Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.075,
+    "syf": 0.095,
+    "swf": 0.917,
+    "shf": 0.875
+  },
   "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Hudson-Valley-Perfume-200ml-EDP-Gissah-195641654.webp?v=1786473160": {
     "verdict": "boxed",
     "score": 0.788,
@@ -523006,6 +524810,17 @@
     "syf": 0.072,
     "swf": 0.398,
     "shf": 0.873
+  },
+  "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Mystic-Muse-Perfume-100ml-EDP-Atralia-294702731.jpg?v=1797531857": {
+    "verdict": "boxed",
+    "score": 0.839,
+    "checkedAt": "2026-12-18T10:49:54.240Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.062,
+    "syf": 0.075,
+    "swf": 0.887,
+    "shf": 0.848
   },
   "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Mystique-Bouquet-Perfume-80ml-EDP-Afnan-169348490.jpg?v=1749177476": {
     "verdict": "unsure",
@@ -555666,6 +557481,17 @@
     "swf": 0.85,
     "shf": 0.713
   },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Clarins_Extra-Firming_Day_Cream_-_Dry_Skin_50ml_Refill.png?v=1797510257": {
+    "verdict": "boxed",
+    "score": 0.762,
+    "checkedAt": "2026-12-18T10:50:05.146Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.145,
+    "syf": 0.152,
+    "swf": 0.757,
+    "shf": 0.848
+  },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Clarins_Extra-Firming_Day_Cream_SPF15_-_All_Skin_Types_50ml.png?v=1795866327": {
     "verdict": "boxed",
     "score": 0.895,
@@ -555677,6 +557503,28 @@
     "swf": 0.85,
     "shf": 0.733
   },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Clarins_Extra-Firming_Day_Cream_SPF15_-_All_Skin_Types_50ml_Refill.png?v=1797510036": {
+    "verdict": "boxed",
+    "score": 0.762,
+    "checkedAt": "2026-12-18T10:50:05.350Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.145,
+    "syf": 0.152,
+    "swf": 0.757,
+    "shf": 0.848
+  },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Clarins_Extra-Firming_Energy_Cream_50ml_1246b7ed-490a-43d2-9721-c30cf841888f.png?v=1797510740": {
+    "verdict": "boxed",
+    "score": 0.916,
+    "checkedAt": "2026-12-18T10:50:06.157Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.075,
+    "syf": 0.292,
+    "swf": 0.85,
+    "shf": 0.708
+  },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Clarins_Extra-Firming_Energy_Cream_50ml_1df3fc87-3bca-4f9c-8262-20ae9eaf5ec9.png?v=1774599741": {
     "verdict": "boxed",
     "score": 0.895,
@@ -555687,6 +557535,17 @@
     "syf": 0.275,
     "swf": 0.833,
     "shf": 0.718
+  },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Clarins_Extra-Firming_Energy_Cream_50ml_Refill.png?v=1797510929": {
+    "verdict": "boxed",
+    "score": 0.761,
+    "checkedAt": "2026-12-18T10:50:05.751Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.145,
+    "syf": 0.15,
+    "swf": 0.757,
+    "shf": 0.85
   },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Clarins_Extra-Firming_Energy_Cream_50ml_Refill_Bottom.png?v=1774537111": {
     "verdict": "boxed",
@@ -555753,6 +557612,17 @@
     "syf": 0.287,
     "swf": 0.85,
     "shf": 0.713
+  },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Clarins_Extra-Firming_Revitalizing_Night_Cream_-_Dry_Skin_50ml_Refill.png?v=1797510468": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:05.955Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.165,
+    "syf": 0.15,
+    "swf": 0.715,
+    "shf": 0.85
   },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Clarins_Fix_Make-Up_50ml.png?v=1795784427": {
     "verdict": "bottle-only",
@@ -556084,6 +557954,17 @@
     "swf": 0.31,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Clarins_Men_Super_Moisture_Gel_50ml.png?v=1797508945": {
+    "verdict": "bottle-only",
+    "score": 0.956,
+    "checkedAt": "2026-12-18T10:50:05.546Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.378,
+    "syf": 0.15,
+    "swf": 0.245,
+    "shf": 0.85
+  },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Clarins_Moisture-Rich_Body_Lotion_200ml_6dd4622a-5f91-4870-baf2-9028159d6152.png?v=1789988728": {
     "verdict": "bottle-only",
     "score": 0.9,
@@ -556314,6 +558195,17 @@
     "syf": 0.13,
     "swf": 0.998,
     "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Clarins_Nutri-Lumiere_Revive_Day_Cream_50ml_e78d9c7a-3b2d-4d93-b34f-994ce70cb6ed.png?v=1797509172": {
+    "verdict": "boxed",
+    "score": 0.98,
+    "checkedAt": "2026-12-18T10:50:06.404Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.077,
+    "syf": 0.362,
+    "swf": 0.848,
+    "shf": 0.637
   },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Clarins_Nutri-Lumiere_SPF15_Day_Cream_50ml_9dd957dc-4486-47a8-a3d9-32677e5d28fc.png?v=1794578924": {
     "verdict": "boxed",
@@ -577182,6 +579074,17 @@
     "swf": 0.225,
     "shf": 0.853
   },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Uriage_Cica-Daily_Gel-Cream_40ml.png?v=1797507207": {
+    "verdict": "bottle-only",
+    "score": 0.965,
+    "checkedAt": "2026-12-18T10:50:06.602Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.385,
+    "syf": 0.15,
+    "swf": 0.23,
+    "shf": 0.85
+  },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Uriage_Cica-Daily_Repairing_Cream_Concentrate_50ml.png?v=1755166628": {
     "verdict": "boxed",
     "score": 0.909,
@@ -577192,6 +579095,17 @@
     "syf": 0.247,
     "swf": 0.65,
     "shf": 0.547
+  },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Uriage_Cica-Daily_Repairing_Cream_Concentrate_50ml.png?v=1797505887": {
+    "verdict": "boxed",
+    "score": 0.907,
+    "checkedAt": "2026-12-18T10:50:06.886Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.075,
+    "syf": 0.282,
+    "swf": 0.85,
+    "shf": 0.718
   },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Uriage_Cica-Daily_Serum_30ml.png?v=1797500719": {
     "verdict": "bottle-only",
@@ -577314,6 +579228,28 @@
     "swf": 0.427,
     "shf": 0.988
   },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Uriage_Hyseac_3-Regul_Global_Anti-Blemish_Care_40ml.png?v=1797513536": {
+    "verdict": "bottle-only",
+    "score": 0.891,
+    "checkedAt": "2026-12-18T10:50:07.286Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.323,
+    "syf": 0.15,
+    "swf": 0.355,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Uriage_Hyseac_3-Regul_Global_Tinted_Skin-Care_SPF30_40ml.png?v=1797513994": {
+    "verdict": "bottle-only",
+    "score": 0.891,
+    "checkedAt": "2026-12-18T10:50:07.087Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.323,
+    "syf": 0.15,
+    "swf": 0.355,
+    "shf": 0.85
+  },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Uriage_Hyseac_3-Regul_Global_Tinted_Skincare_SPF30_40ml_with_Swatch_603bb819-b4a6-4b7d-adb5-98324cda15d8.png?v=1729191846": {
     "verdict": "bottle-only",
     "score": 0.89,
@@ -577336,6 +579272,17 @@
     "swf": 0.398,
     "shf": 0.922
   },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Uriage_Hyseac_Exfoliating_Mask_100ml.png?v=1797510632": {
+    "verdict": "bottle-only",
+    "score": 0.883,
+    "checkedAt": "2026-12-18T10:50:07.485Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.282,
+    "syf": 0.003,
+    "swf": 0.432,
+    "shf": 0.998
+  },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Uriage_Hyseac_Hydra_Soothing_Cream_40ml.png?v=1729191849": {
     "verdict": "bottle-only",
     "score": 0.889,
@@ -577347,6 +579294,17 @@
     "swf": 0.39,
     "shf": 0.925
   },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Uriage_Hyseac_Hydra_Soothing_Cream_40ml.png?v=1797511489": {
+    "verdict": "bottle-only",
+    "score": 0.891,
+    "checkedAt": "2026-12-18T10:50:07.721Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.323,
+    "syf": 0.15,
+    "swf": 0.355,
+    "shf": 0.85
+  },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Uriage_Hyseac_MAT_Matifying_Emulsion_40ml.png?v=1797005558": {
     "verdict": "bottle-only",
     "score": 0.891,
@@ -577357,6 +579315,28 @@
     "syf": 0.15,
     "swf": 0.355,
     "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Uriage_Hyseac_New_Skin_Serum_30ml.png?v=1797512562": {
+    "verdict": "bottle-only",
+    "score": 0.921,
+    "checkedAt": "2026-12-18T10:50:07.960Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.347,
+    "syf": 0.15,
+    "swf": 0.305,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Uriage_Hyseac_SOS_Paste_15g.png?v=1797513111": {
+    "verdict": "boxed",
+    "score": 0.92,
+    "checkedAt": "2026-12-18T10:50:08.152Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.075,
+    "syf": 0.297,
+    "swf": 0.85,
+    "shf": 0.703
   },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Uriage_Hyseac_SOS_Paste_15g_with_Swatch_b4cfc6f4-3893-4758-931d-327d99178767.png?v=1729191858": {
     "verdict": "boxed",
@@ -592965,6 +594945,17 @@
     "sxf": 0.328,
     "syf": 0.037,
     "swf": 0.343,
+    "shf": 0.922
+  },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/mason_pearson_hairbrush_cleaner_100ml.png?v=1729191453": {
+    "verdict": "bottle-only",
+    "score": 0.967,
+    "checkedAt": "2026-12-18T10:50:08.401Z",
+    "width": 1080,
+    "height": 1080,
+    "sxf": 0.378,
+    "syf": 0.04,
+    "swf": 0.245,
     "shf": 0.922
   },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/masonpearsonb1_0003-oa.png?v=1729190424": {
@@ -621072,6 +623063,17 @@
     "swf": 0.395,
     "shf": 0.958
   },
+  "https://cdn.shopify.com/s/files/1/0862/4914/4654/files/Issey_Miyake_L_Eau_D_Issey_EDT_Spray_50ml.jpg?v=1797508781": {
+    "verdict": "bottle-only",
+    "score": 0.983,
+    "checkedAt": "2026-12-18T10:50:08.561Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.388,
+    "syf": 0.02,
+    "swf": 0.225,
+    "shf": 0.96
+  },
   "https://cdn.shopify.com/s/files/1/0862/4914/4654/files/JimmyChooEaudeToilette40ml.jpg?v=1760355188": {
     "verdict": "boxed",
     "score": 0.955,
@@ -631368,6 +633370,17 @@
     "swf": 0.578,
     "shf": 0.92
   },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/196356873-1.jpg?v=1790899310": {
+    "verdict": "bottle-only",
+    "score": 0.892,
+    "checkedAt": "2026-12-18T10:50:08.264Z",
+    "width": 400,
+    "height": 400,
+    "sxf": 0.33,
+    "syf": 0.1,
+    "swf": 0.343,
+    "shf": 0.823
+  },
   "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/197374.jpg?v=1756990313": {
     "verdict": "unsure",
     "score": 0.5,
@@ -638100,6 +640113,17 @@
     "swf": 0.42,
     "shf": 0.873
   },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/7127vu6nRNL._SL1500-Copy.jpg?v=1756986615": {
+    "verdict": "bottle-only",
+    "score": 0.903,
+    "checkedAt": "2026-12-18T10:50:08.700Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.398,
+    "syf": 0.282,
+    "swf": 0.2,
+    "shf": 0.507
+  },
   "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/713N_TEY3OL.jpg?v=1756991254": {
     "verdict": "boxed",
     "score": 1,
@@ -639188,6 +641212,17 @@
     "syf": 0,
     "swf": 1,
     "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/7da42ff7610ed8f7b189046d6d87028c.jpg?v=1756992333": {
+    "verdict": "boxed",
+    "score": 0.962,
+    "checkedAt": "2026-12-18T10:49:53.360Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.16,
+    "syf": 0.345,
+    "swf": 0.672,
+    "shf": 0.52
   },
   "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/80037499_o.jpg?v=1790560454": {
     "verdict": "bottle-only",
@@ -640278,6 +642313,17 @@
     "swf": 0.292,
     "shf": 0.748
   },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/99066-86043-1680261573.jpg?v=1756991746": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:53.937Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.08,
+    "syf": 0.237,
+    "swf": 0.845,
+    "shf": 0.51
+  },
   "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/99350031938_000_24.jpg?v=1779769204": {
     "verdict": "bottle-only",
     "score": 0.88,
@@ -640453,6 +642499,17 @@
     "syf": 0.19,
     "swf": 0.25,
     "shf": 0.618
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/AL-Nashama-Caprice-Perfume-Eau-De-Parfum-100ml-by-Lattafa-Perfumes.jpg?v=1756986401": {
+    "verdict": "boxed",
+    "score": 0.82,
+    "checkedAt": "2026-12-18T10:50:09.014Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.113,
+    "syf": 0.182,
+    "swf": 0.723,
+    "shf": 0.715
   },
   "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/ALOE-VERA-TIN-LIP-BALM.jpg?v=1789396712": {
     "verdict": "unsure",
@@ -641685,6 +643742,17 @@
     "syf": 0.145,
     "swf": 0.182,
     "shf": 0.715
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/Credible-Homme_80af8afc-7115-42b7-8f4c-2b71ef49b13b.webp?v=1781771881": {
+    "verdict": "bottle-only",
+    "score": 0.757,
+    "checkedAt": "2026-12-18T10:50:08.848Z",
+    "width": 1600,
+    "height": 1600,
+    "sxf": 0.193,
+    "syf": 0.043,
+    "swf": 0.642,
+    "shf": 0.938
   },
   "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/CristianoRonaldoCR7_Men_PZ_1200x_cca4c6d2-3b85-4548-b1de-c9d3400001c2.jpg?v=1756991293": {
     "verdict": "bottle-only",
@@ -741577,6 +743645,39 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0960/9458/5161/files/Jorum_Study_In_Scarlet-2.jpg?v=1797509584": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:55.623Z",
+    "width": 3298,
+    "height": 4947,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0960/9458/5161/files/Jorum_Tessarae-2.jpg?v=1797509583": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:55.296Z",
+    "width": 3179,
+    "height": 4768,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0960/9458/5161/files/Jorum_Young_Pretender-2.jpg?v=1797509584": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:54.715Z",
+    "width": 3359,
+    "height": 5039,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0960/9458/5161/files/Kismet_Nostalgia-2.jpg?v=1762944862": {
     "verdict": "unsure",
     "score": 0.5,
@@ -742133,6 +744234,17 @@
     "checkedAt": "2026-10-12T12:30:16.997Z",
     "width": 2672,
     "height": 4008,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0960/9458/5161/files/Mabelle_O_Rama_Signal_504.jpg?v=1797509751": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:54.986Z",
+    "width": 2677,
+    "height": 4016,
     "sxf": 0,
     "syf": 0,
     "swf": 1,
@@ -765512,6 +767624,17 @@
     "syf": 0.18,
     "swf": 0.818,
     "shf": 0.718
+  },
+  "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/reef-zahwa-gift-set-contents.webp?v=1797506840": {
+    "verdict": "boxed",
+    "score": 0.888,
+    "checkedAt": "2026-12-18T10:50:09.303Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.092,
+    "syf": 0.185,
+    "swf": 0.785,
+    "shf": 0.685
   },
   "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/res_31d52ed75e97f65f05b511ce66334112.webp?v=1777397699": {
     "verdict": "boxed",
@@ -870376,6 +872499,17 @@
     "swf": 0.933,
     "shf": 0.953
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Blackcurrant_n_Mint.jpg?v=1797528146": {
+    "verdict": "bottle-only",
+    "score": 0.932,
+    "checkedAt": "2026-12-18T10:49:54.355Z",
+    "width": 414,
+    "height": 1072,
+    "sxf": 0.097,
+    "syf": 0.043,
+    "swf": 0.805,
+    "shf": 0.925
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Book.png?v=1740649723": {
     "verdict": "bottle-only",
     "score": 0.876,
@@ -871739,6 +873873,17 @@
     "syf": 0.072,
     "swf": 0.888,
     "shf": 0.887
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Meadow-Strawberry.jpg?v=1797528781": {
+    "verdict": "bottle-only",
+    "score": 0.929,
+    "checkedAt": "2026-12-18T10:49:55.909Z",
+    "width": 1008,
+    "height": 2660,
+    "sxf": 0.06,
+    "syf": 0.022,
+    "swf": 0.881,
+    "shf": 0.975
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Milk.png?v=1740650974": {
     "verdict": "bottle-only",
@@ -874083,6 +876228,50 @@
     "swf": 0.851,
     "shf": 0.9
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/bu_feng_drunken_7bdc46cc-d875-4630-8bda-756061fb1116.jpg?v=1797530850": {
+    "verdict": "bottle-only",
+    "score": 0.766,
+    "checkedAt": "2026-12-18T10:49:55.758Z",
+    "width": 1125,
+    "height": 1500,
+    "sxf": 0.08,
+    "syf": 0.03,
+    "swf": 0.837,
+    "shf": 0.94
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/bu_feng_elegant_jade.jpg?v=1797530323": {
+    "verdict": "bottle-only",
+    "score": 0.766,
+    "checkedAt": "2026-12-18T10:49:56.033Z",
+    "width": 666,
+    "height": 975,
+    "sxf": 0.048,
+    "syf": 0.04,
+    "swf": 0.901,
+    "shf": 0.92
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/bu_feng_flare.jpg?v=1797531179": {
+    "verdict": "bottle-only",
+    "score": 0.772,
+    "checkedAt": "2026-12-18T10:49:56.232Z",
+    "width": 888,
+    "height": 1274,
+    "sxf": 0.068,
+    "syf": 0.045,
+    "swf": 0.863,
+    "shf": 0.915
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/bu_feng_white_deer_5a23971a-a8a5-4da8-b3d1-89a3f95c00d2.jpg?v=1797529826": {
+    "verdict": "bottle-only",
+    "score": 0.881,
+    "checkedAt": "2026-12-18T10:49:56.344Z",
+    "width": 440,
+    "height": 918,
+    "sxf": 0.068,
+    "syf": 0.043,
+    "swf": 0.853,
+    "shf": 0.93
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/cacao_pimento_8ff21320-e107-4b4c-8fa8-1254960a4598.jpg?v=1790694364": {
     "verdict": "bottle-only",
     "score": 0.884,
@@ -874258,6 +876447,17 @@
     "syf": 0.033,
     "swf": 0.791,
     "shf": 0.938
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/cherry_lady.jpg?v=1797527852": {
+    "verdict": "boxed",
+    "score": 0.843,
+    "checkedAt": "2026-12-18T10:49:56.476Z",
+    "width": 1026,
+    "height": 980,
+    "sxf": 0.048,
+    "syf": 0.052,
+    "swf": 0.91,
+    "shf": 0.903
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/chinese_calligraphy.jpg?v=1762938102": {
     "verdict": "unsure",
@@ -874633,6 +876833,17 @@
     "swf": 0.859,
     "shf": 0.925
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/delusions.jpg?v=1797516594": {
+    "verdict": "bottle-only",
+    "score": 0.76,
+    "checkedAt": "2026-12-18T10:49:56.722Z",
+    "width": 788,
+    "height": 1092,
+    "sxf": 0.069,
+    "syf": 0.043,
+    "swf": 0.858,
+    "shf": 0.907
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/demain_promis.jpg?v=1702056064": {
     "verdict": "bottle-only",
     "score": 0.885,
@@ -874765,6 +876976,17 @@
     "swf": 0.857,
     "shf": 0.943
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/dopamine_rose.jpg?v=1797516001": {
+    "verdict": "bottle-only",
+    "score": 0.757,
+    "checkedAt": "2026-12-18T10:49:56.848Z",
+    "width": 776,
+    "height": 1060,
+    "sxf": 0.068,
+    "syf": 0.045,
+    "swf": 0.856,
+    "shf": 0.91
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/dorian_spleen.jpg?v=1766575171": {
     "verdict": "bottle-only",
     "score": 0.907,
@@ -874808,6 +877030,17 @@
     "syf": 0.03,
     "swf": 0.837,
     "shf": 0.94
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/dreams_and_nightmares.jpg?v=1797516247": {
+    "verdict": "bottle-only",
+    "score": 0.758,
+    "checkedAt": "2026-12-18T10:49:56.599Z",
+    "width": 796,
+    "height": 1064,
+    "sxf": 0.08,
+    "syf": 0.045,
+    "swf": 0.836,
+    "shf": 0.912
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/duro.jpg?v=1756736218": {
     "verdict": "bottle-only",
@@ -875105,6 +877338,17 @@
     "syf": 0.04,
     "swf": 0.823,
     "shf": 0.92
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/fathom_V_d0850217-c1ae-411b-ae4f-404b76e33c04.jpg?v=1797445723": {
+    "verdict": "bottle-only",
+    "score": 0.831,
+    "checkedAt": "2026-12-18T10:50:09.128Z",
+    "width": 540,
+    "height": 956,
+    "sxf": 0.053,
+    "syf": 0.037,
+    "swf": 0.889,
+    "shf": 0.93
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/fathom_v_02_53b46293-1d32-434a-bb69-8af9023eb362.jpg?v=1774687223": {
     "verdict": "bottle-only",
@@ -876051,6 +878295,17 @@
     "syf": 0.035,
     "swf": 0.96,
     "shf": 0.935
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/inner_child_73d7d036-1159-48c7-a8b3-450af24aa5ef.jpg?v=1797515789": {
+    "verdict": "bottle-only",
+    "score": 0.758,
+    "checkedAt": "2026-12-18T10:49:56.971Z",
+    "width": 796,
+    "height": 1080,
+    "sxf": 0.071,
+    "syf": 0.045,
+    "swf": 0.844,
+    "shf": 0.907
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/iris_altesse.jpg?v=1781384722": {
     "verdict": "bottle-only",
@@ -877085,6 +879340,17 @@
     "syf": 0.055,
     "swf": 0.879,
     "shf": 0.897
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/mallo_pas.jpg?v=1797501722": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:57.091Z",
+    "width": 766,
+    "height": 962,
+    "sxf": 0.05,
+    "syf": 0.043,
+    "swf": 0.896,
+    "shf": 0.915
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/mallow.jpg?v=1781696999": {
     "verdict": "bottle-only",
@@ -879506,6 +881772,17 @@
     "swf": 0.834,
     "shf": 0.94
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/serotonin.jpg?v=1797515541": {
+    "verdict": "bottle-only",
+    "score": 0.764,
+    "checkedAt": "2026-12-18T10:49:57.210Z",
+    "width": 786,
+    "height": 1047,
+    "sxf": 0.083,
+    "syf": 0.037,
+    "swf": 0.827,
+    "shf": 0.922
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/serpentine.jpg?v=1780922371": {
     "verdict": "bottle-only",
     "score": 0.755,
@@ -880022,6 +882299,17 @@
     "syf": 0.04,
     "swf": 0.887,
     "shf": 0.915
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/tomato_leaves.jpg?v=1797528473": {
+    "verdict": "bottle-only",
+    "score": 0.931,
+    "checkedAt": "2026-12-18T10:49:57.431Z",
+    "width": 350,
+    "height": 902,
+    "sxf": 0.09,
+    "syf": 0.033,
+    "swf": 0.819,
+    "shf": 0.938
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/tonka.jpg?v=1765382379": {
     "verdict": "bottle-only",
@@ -880748,6 +883036,83 @@
     "syf": 0.043,
     "swf": 0.756,
     "shf": 0.912
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/zhufu_DONGLIN-TEMPLE.jpg?v=1797521943": {
+    "verdict": "bottle-only",
+    "score": 0.966,
+    "checkedAt": "2026-12-18T10:49:57.659Z",
+    "width": 546,
+    "height": 1580,
+    "sxf": 0.145,
+    "syf": 0.045,
+    "swf": 0.71,
+    "shf": 0.912
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/zhufu_above.jpg?v=1797523523": {
+    "verdict": "bottle-only",
+    "score": 0.968,
+    "checkedAt": "2026-12-18T10:49:57.540Z",
+    "width": 343,
+    "height": 968,
+    "sxf": 0.156,
+    "syf": 0.037,
+    "swf": 0.695,
+    "shf": 0.927
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/zhufu_aged.jpg?v=1797517907": {
+    "verdict": "bottle-only",
+    "score": 0.965,
+    "checkedAt": "2026-12-18T10:49:57.324Z",
+    "width": 595,
+    "height": 1750,
+    "sxf": 0.14,
+    "syf": 0.045,
+    "swf": 0.721,
+    "shf": 0.907
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/zhufu_mango_1c60b8ec-892b-48fd-a6a9-66a2d3d17d09.jpg?v=1797523021": {
+    "verdict": "bottle-only",
+    "score": 0.991,
+    "checkedAt": "2026-12-18T10:49:57.766Z",
+    "width": 230,
+    "height": 784,
+    "sxf": 0.154,
+    "syf": 0.04,
+    "swf": 0.684,
+    "shf": 0.92
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/zhufu_master.jpg?v=1797518402": {
+    "verdict": "bottle-only",
+    "score": 0.966,
+    "checkedAt": "2026-12-18T10:49:57.886Z",
+    "width": 637,
+    "height": 1771,
+    "sxf": 0.161,
+    "syf": 0.052,
+    "swf": 0.671,
+    "shf": 0.897
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/zhufu_throne.jpg?v=1797518865": {
+    "verdict": "bottle-only",
+    "score": 0.966,
+    "checkedAt": "2026-12-18T10:49:58.109Z",
+    "width": 573,
+    "height": 1708,
+    "sxf": 0.134,
+    "syf": 0.037,
+    "swf": 0.746,
+    "shf": 0.932
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/zhufu_triple.jpg?v=1797523667": {
+    "verdict": "bottle-only",
+    "score": 0.991,
+    "checkedAt": "2026-12-18T10:49:57.994Z",
+    "width": 298,
+    "height": 980,
+    "sxf": 0.165,
+    "syf": 0.04,
+    "swf": 0.661,
+    "shf": 0.92
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/ziveli.jpg?v=1797447277": {
     "verdict": "bottle-only",
@@ -910064,6 +912429,17 @@
     "swf": 0.415,
     "shf": 1
   },
+  "https://cdn2.parfumdreams.de/image/product/130454-208327-14-32.webp": {
+    "verdict": "bottle-only",
+    "score": 0.893,
+    "checkedAt": "2026-12-18T10:50:09.959Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.292,
+    "syf": 0,
+    "swf": 0.412,
+    "shf": 0.998
+  },
   "https://cdn2.parfumdreams.de/image/product/130455-208328-0-0.webp": {
     "verdict": "bottle-only",
     "score": 0.809,
@@ -914189,6 +916565,17 @@
     "swf": 0.688,
     "shf": 1
   },
+  "https://cdn2.parfumdreams.de/image/product/135561-218924-0-15.webp": {
+    "verdict": "bottle-only",
+    "score": 0.755,
+    "checkedAt": "2026-12-18T10:50:10.309Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.155,
+    "syf": 0,
+    "swf": 0.69,
+    "shf": 1
+  },
   "https://cdn2.parfumdreams.de/image/product/135561-218925-5-5.webp": {
     "verdict": "bottle-only",
     "score": 0.895,
@@ -914200,6 +916587,17 @@
     "swf": 0.41,
     "shf": 1
   },
+  "https://cdn2.parfumdreams.de/image/product/135561-218925-6-21.webp": {
+    "verdict": "bottle-only",
+    "score": 0.896,
+    "checkedAt": "2026-12-18T10:50:10.055Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.295,
+    "syf": 0,
+    "swf": 0.407,
+    "shf": 1
+  },
   "https://cdn2.parfumdreams.de/image/product/135561-218926-10-10.webp": {
     "verdict": "bottle-only",
     "score": 0.892,
@@ -914209,6 +916607,17 @@
     "sxf": 0.292,
     "syf": 0,
     "swf": 0.415,
+    "shf": 1
+  },
+  "https://cdn2.parfumdreams.de/image/product/135561-218926-12-27.webp": {
+    "verdict": "bottle-only",
+    "score": 0.891,
+    "checkedAt": "2026-12-18T10:50:10.526Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.29,
+    "syf": 0,
+    "swf": 0.417,
     "shf": 1
   },
   "https://cdn2.parfumdreams.de/image/product/13562-0-0-1.webp": {
@@ -920624,6 +923033,17 @@
     "swf": 0.69,
     "shf": 1
   },
+  "https://cdn2.parfumdreams.de/image/product/142715-232384-0-24.webp": {
+    "verdict": "bottle-only",
+    "score": 0.755,
+    "checkedAt": "2026-12-18T10:50:10.177Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.155,
+    "syf": 0,
+    "swf": 0.69,
+    "shf": 1
+  },
   "https://cdn2.parfumdreams.de/image/product/142715-232385-8-8.webp": {
     "verdict": "bottle-only",
     "score": 0.899,
@@ -920635,10 +923055,32 @@
     "swf": 0.403,
     "shf": 1
   },
+  "https://cdn2.parfumdreams.de/image/product/142715-232385-9-33.webp": {
+    "verdict": "bottle-only",
+    "score": 0.897,
+    "checkedAt": "2026-12-18T10:50:10.433Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.297,
+    "syf": 0,
+    "swf": 0.405,
+    "shf": 1
+  },
   "https://cdn2.parfumdreams.de/image/product/142715-232386-16-16.webp": {
     "verdict": "bottle-only",
     "score": 0.895,
     "checkedAt": "2026-11-29T13:49:22.549Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.295,
+    "syf": 0,
+    "swf": 0.41,
+    "shf": 1
+  },
+  "https://cdn2.parfumdreams.de/image/product/142715-232386-18-42.webp": {
+    "verdict": "bottle-only",
+    "score": 0.895,
+    "checkedAt": "2026-12-18T10:50:11.133Z",
     "width": 900,
     "height": 900,
     "sxf": 0.295,
@@ -928060,6 +930502,17 @@
     "swf": 0.315,
     "shf": 0.968
   },
+  "https://cdn2.parfumdreams.de/image/product/15340-8565-3-53.webp": {
+    "verdict": "bottle-only",
+    "score": 0.937,
+    "checkedAt": "2026-12-18T10:50:11.631Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.345,
+    "syf": 0.02,
+    "swf": 0.315,
+    "shf": 0.968
+  },
   "https://cdn2.parfumdreams.de/image/product/15340-8566-0-45.webp": {
     "verdict": "bottle-only",
     "score": 0.941,
@@ -928097,6 +930550,17 @@
     "verdict": "bottle-only",
     "score": 0.936,
     "checkedAt": "2026-12-04T05:36:45.807Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.343,
+    "syf": 0.015,
+    "swf": 0.318,
+    "shf": 0.97
+  },
+  "https://cdn2.parfumdreams.de/image/product/15340-8567-4-53.webp": {
+    "verdict": "bottle-only",
+    "score": 0.936,
+    "checkedAt": "2026-12-18T10:50:11.256Z",
     "width": 900,
     "height": 900,
     "sxf": 0.343,
@@ -943251,6 +945715,17 @@
     "swf": 0.525,
     "shf": 1
   },
+  "https://cdn2.parfumdreams.de/image/product/86787-133731-4-127.webp": {
+    "verdict": "bottle-only",
+    "score": 0.888,
+    "checkedAt": "2026-12-18T10:50:11.380Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.29,
+    "syf": 0,
+    "swf": 0.422,
+    "shf": 0.998
+  },
   "https://cdn2.parfumdreams.de/image/product/86787-133731-6-98.webp": {
     "verdict": "bottle-only",
     "score": 0.889,
@@ -943282,6 +945757,17 @@
     "sxf": 0.133,
     "syf": 0,
     "swf": 0.738,
+    "shf": 0.998
+  },
+  "https://cdn2.parfumdreams.de/image/product/86787-133732-0-123.webp": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:58.915Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.13,
+    "syf": 0,
+    "swf": 0.743,
     "shf": 0.998
   },
   "https://cdn2.parfumdreams.de/image/product/86787-133732-0-92.webp": {
@@ -943317,6 +945803,17 @@
     "swf": 0.427,
     "shf": 0.998
   },
+  "https://cdn2.parfumdreams.de/image/product/86787-144557-8-131.webp": {
+    "verdict": "bottle-only",
+    "score": 0.885,
+    "checkedAt": "2026-12-18T10:50:11.505Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.285,
+    "syf": 0,
+    "swf": 0.43,
+    "shf": 1
+  },
   "https://cdn2.parfumdreams.de/image/product/86787-207135-12-119.webp": {
     "verdict": "bottle-only",
     "score": 0.979,
@@ -943327,6 +945824,17 @@
     "syf": 0,
     "swf": 0.242,
     "shf": 1
+  },
+  "https://cdn2.parfumdreams.de/image/product/86787-207135-12-135.webp": {
+    "verdict": "bottle-only",
+    "score": 0.978,
+    "checkedAt": "2026-12-18T10:50:11.728Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.378,
+    "syf": 0.003,
+    "swf": 0.242,
+    "shf": 0.998
   },
   "https://cdn2.parfumdreams.de/image/product/86787-207135-9-101.webp": {
     "verdict": "bottle-only",
@@ -970211,6 +972719,17 @@
     "syf": 0.302,
     "swf": 0.513,
     "shf": 0.53
+  },
+  "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/10301226-1685323288036314.jpg&format=webp&width=1500&height=1500&fit=cover": {
+    "verdict": "boxed",
+    "score": 0.879,
+    "checkedAt": "2026-12-18T10:49:58.497Z",
+    "width": 1500,
+    "height": 2000,
+    "sxf": 0.22,
+    "syf": 0.463,
+    "swf": 0.557,
+    "shf": 0.37
   },
   "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/10302652-2005257697660772.jpg&format=webp&width=1500&height=1500&fit=cover": {
     "verdict": "unsure",
@@ -1002001,6 +1004520,17 @@
     "syf": 0.258,
     "swf": 0.33,
     "shf": 0.733
+  },
+  "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/16859300-1965270741239116.jpg&format=webp&width=1500&height=1500&fit=cover": {
+    "verdict": "bottle-only",
+    "score": 0.989,
+    "checkedAt": "2026-12-18T10:49:58.341Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.443,
+    "syf": 0.475,
+    "swf": 0.115,
+    "shf": 0.52
   },
   "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/16870756-2165321294233416.jpg&format=webp&width=1500&height=1500&fit=cover": {
     "verdict": "boxed",
@@ -1069388,6 +1071918,17 @@
     "swf": 0.83,
     "shf": 0.955
   },
+  "https://media.niche-beauty.com/images/generated/rdet/15/79/darling-multi-biotics-nourishing-restoring-body-butter.jpg": {
+    "verdict": "boxed",
+    "score": 0.897,
+    "checkedAt": "2026-12-18T10:50:12.527Z",
+    "width": 700,
+    "height": 606,
+    "sxf": 0.04,
+    "syf": 0.04,
+    "swf": 0.925,
+    "shf": 0.919
+  },
   "https://media.niche-beauty.com/images/generated/rdet/15/8/bondi-wash-essential-oil.jpg": {
     "verdict": "bottle-only",
     "score": 0.823,
@@ -1076043,6 +1078584,17 @@
     "swf": 0.895,
     "shf": 0.96
   },
+  "https://media.niche-beauty.com/images/generated/rdet/22/87/facile-discover-your-core-set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:50:12.609Z",
+    "width": 700,
+    "height": 434,
+    "sxf": 0.015,
+    "syf": 0.028,
+    "swf": 0.968,
+    "shf": 0.935
+  },
   "https://media.niche-beauty.com/images/generated/rdet/22/87/gitti-gitti-no-137.jpg": {
     "verdict": "bottle-only",
     "score": 0.868,
@@ -1077538,6 +1080090,17 @@
     "syf": 0.006,
     "swf": 0.993,
     "shf": 0.987
+  },
+  "https://media.niche-beauty.com/images/generated/rdet/24/79/darling-nourish-repair-multi-biotics-bodycare-kit.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:50:12.441Z",
+    "width": 700,
+    "height": 394,
+    "sxf": 0.018,
+    "syf": 0.031,
+    "swf": 0.963,
+    "shf": 0.938
   },
   "https://media.niche-beauty.com/images/generated/rdet/24/8/fara-homidi-essential-bronzer-compact.jpg": {
     "verdict": "bottle-only",
@@ -1080508,6 +1083071,17 @@
     "syf": 0.013,
     "swf": 0.966,
     "shf": 0.978
+  },
+  "https://media.niche-beauty.com/images/generated/rdet/28/42/hourglass-ambient-lighting-finishing-powder.jpg": {
+    "verdict": "boxed",
+    "score": 0.799,
+    "checkedAt": "2026-12-18T10:50:12.699Z",
+    "width": 685,
+    "height": 700,
+    "sxf": 0.013,
+    "syf": 0.007,
+    "swf": 0.974,
+    "shf": 0.985
   },
   "https://media.niche-beauty.com/images/generated/rdet/28/42/iles-formula-travel-essentials-kit.jpg": {
     "verdict": "boxed",
@@ -1096546,6 +1099120,17 @@
     "syf": 0.015,
     "swf": 0.808,
     "shf": 0.973
+  },
+  "https://media.niche-beauty.com/images/generated/rdet/45/82/waphyto-intimate-mist.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.983,
+    "checkedAt": "2026-12-18T10:50:12.259Z",
+    "width": 175,
+    "height": 700,
+    "sxf": 0.04,
+    "syf": 0.003,
+    "swf": 0.93,
+    "shf": 0.995
   },
   "https://media.niche-beauty.com/images/generated/rdet/45/84/david-mallett-conditioning-mist.jpg": {
     "verdict": "bottle-only",
@@ -1124894,6 +1127479,17 @@
     "swf": 0.952,
     "shf": 0.975
   },
+  "https://media.niche-beauty.com/images/generated/rdet/79/86/facile-destress.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.902,
+    "checkedAt": "2026-12-18T10:50:12.363Z",
+    "width": 296,
+    "height": 700,
+    "sxf": 0.059,
+    "syf": 0.02,
+    "swf": 0.899,
+    "shf": 0.96
+  },
   "https://media.niche-beauty.com/images/generated/rdet/79/88/moods-charisma-moodroller.jpg": {
     "verdict": "bottle-only",
     "score": 1,
@@ -1144243,6 +1146839,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://mediahub.debenhams.com/m0886767831077_cool%20white_xl.jpeg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:12.875Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.193,
+    "syf": 0.128,
+    "swf": 0.6,
+    "shf": 0.785
+  },
   "https://mediahub.debenhams.com/m0886767831084_cool%20white_xl.jpeg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1144374,6 +1146981,17 @@
     "syf": 0.077,
     "swf": 0.562,
     "shf": 0.815
+  },
+  "https://mediahub.debenhams.com/m0886767831480_clear_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.751,
+    "checkedAt": "2026-12-18T10:50:13.488Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0.223,
+    "syf": 0.083,
+    "swf": 0.565,
+    "shf": 0.81
   },
   "https://mediahub.debenhams.com/m191401173285_silver_xl.jpeg": {
     "verdict": "boxed",
@@ -1149875,6 +1152493,17 @@
     "swf": 0.623,
     "shf": 0.78
   },
+  "https://mediahub.debenhams.com/m5037028236512_light%20pink_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.922,
+    "checkedAt": "2026-12-18T10:50:13.285Z",
+    "width": 1080,
+    "height": 1080,
+    "sxf": 0.13,
+    "syf": 0.195,
+    "swf": 0.74,
+    "shf": 0.61
+  },
   "https://mediahub.debenhams.com/m5037028238073_yellow_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.935,
@@ -1152845,6 +1155474,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://mediahub.debenhams.com/m5056386295269_white_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-18T10:50:13.790Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://mediahub.debenhams.com/m5056386295276_white_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.815,
@@ -1153977,6 +1156617,17 @@
     "syf": 0.247,
     "swf": 0.996,
     "shf": 0.512
+  },
+  "https://mediahub.debenhams.com/m5056411327064_white_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.764,
+    "checkedAt": "2026-12-18T10:50:14.063Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0.026,
+    "syf": 0.025,
+    "swf": 0.962,
+    "shf": 0.953
   },
   "https://mediahub.debenhams.com/m5056411327071_white_xl.jpeg": {
     "verdict": "boxed",
@@ -1156805,6 +1159456,17 @@
     "swf": 0.97,
     "shf": 0.58
   },
+  "https://mediahub.debenhams.com/m5056564740468_black_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.925,
+    "checkedAt": "2026-12-18T10:50:13.154Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0.071,
+    "syf": 0.207,
+    "swf": 0.895,
+    "shf": 0.487
+  },
   "https://mediahub.debenhams.com/m5056564740482_black_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.817,
@@ -1157619,6 +1160281,28 @@
     "swf": 0.624,
     "shf": 0.89
   },
+  "https://mediahub.debenhams.com/m5056564767793_white_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.868,
+    "checkedAt": "2026-12-18T10:50:13.619Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0.241,
+    "syf": 0.052,
+    "swf": 0.624,
+    "shf": 0.895
+  },
+  "https://mediahub.debenhams.com/m5056564767809_white_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.868,
+    "checkedAt": "2026-12-18T10:50:13.920Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0.241,
+    "syf": 0.052,
+    "swf": 0.624,
+    "shf": 0.895
+  },
   "https://mediahub.debenhams.com/m5056564767816_white_xl.jpeg": {
     "verdict": "bottle-only",
     "score": 0.867,
@@ -1157997,6 +1160681,17 @@
     "verdict": "boxed",
     "score": 0.815,
     "checkedAt": "2026-12-09T18:30:26.588Z",
+    "width": 1040,
+    "height": 1040,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://mediahub.debenhams.com/m5056654756096_beige_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-18T10:50:14.188Z",
     "width": 1040,
     "height": 1040,
     "sxf": 0,
@@ -1158967,6 +1161662,17 @@
     "checkedAt": "2026-12-09T18:30:43.455Z",
     "width": 1500,
     "height": 1500,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://mediahub.debenhams.com/m5056713292695_cream_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-18T10:50:15.238Z",
+    "width": 1200,
+    "height": 1200,
     "sxf": 0,
     "syf": 0,
     "swf": 1,
@@ -1163438,6 +1166144,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://mediahub.debenhams.com/m5060534660618_both_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-18T10:50:15.368Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://mediahub.debenhams.com/m5060539992707_natural_xl.jpeg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1166815,6 +1169532,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://mediahub.debenhams.com/m5063402280758_black_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-18T10:50:14.506Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://mediahub.debenhams.com/m5063402280765_black_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.815,
@@ -1168310,6 +1171038,17 @@
     "syf": 0.102,
     "swf": 0.782,
     "shf": 0.818
+  },
+  "https://mediahub.debenhams.com/m5063852531660_multi_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:50:14.333Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.062,
+    "syf": 0.352,
+    "swf": 0.887,
+    "shf": 0.297
   },
   "https://mediahub.debenhams.com/m5063852531783_multi_xl.jpeg": {
     "verdict": "boxed",
@@ -1171776,6 +1174515,17 @@
     "swf": 0.795,
     "shf": 0.787
   },
+  "https://mediahub.debenhams.com/m5063918560474_brown_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.812,
+    "checkedAt": "2026-12-18T10:50:14.652Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.11,
+    "syf": 0.107,
+    "swf": 0.782,
+    "shf": 0.787
+  },
   "https://mediahub.debenhams.com/m5063918563024_cream_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.967,
@@ -1173161,6 +1175911,17 @@
     "syf": 0.21,
     "swf": 0.365,
     "shf": 0.583
+  },
+  "https://mediahub.debenhams.com/m5064073227844_pink_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.811,
+    "checkedAt": "2026-12-18T10:50:14.786Z",
+    "width": 1080,
+    "height": 1620,
+    "sxf": 0,
+    "syf": 0.165,
+    "swf": 1,
+    "shf": 0.67
   },
   "https://mediahub.debenhams.com/m5064073228766_multi_xl.jpeg": {
     "verdict": "bottle-only",
@@ -1175934,6 +1178695,17 @@
     "swf": 1,
     "shf": 0.915
   },
+  "https://mediahub.debenhams.com/m6287042280070_blue_xl.jpeg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:58.788Z",
+    "width": 1024,
+    "height": 1536,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://mediahub.debenhams.com/m6287042280100_black_xl.jpeg": {
     "verdict": "bottle-only",
     "score": 0.874,
@@ -1175955,6 +1178727,17 @@
     "syf": 0.21,
     "swf": 0.312,
     "shf": 0.615
+  },
+  "https://mediahub.debenhams.com/m6287042282517_blue_xl.jpeg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:58.646Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.312,
+    "syf": 0.245,
+    "swf": 0.407,
+    "shf": 0.547
   },
   "https://mediahub.debenhams.com/m6287042282623_pink_xl.jpeg": {
     "verdict": "bottle-only",
@@ -1188814,6 +1191597,17 @@
     "syf": 0.372,
     "swf": 0.827,
     "shf": 0.427
+  },
+  "https://mediahub.debenhams.com/ydd27005_misc_xl": {
+    "verdict": "boxed",
+    "score": 0.808,
+    "checkedAt": "2026-12-18T10:50:14.924Z",
+    "width": 1080,
+    "height": 1620,
+    "sxf": 0.098,
+    "syf": 0.273,
+    "swf": 0.812,
+    "shf": 0.547
   },
   "https://mediahub.debenhams.com/ydd27049_misc_xl": {
     "verdict": "bottle-only",
@@ -1257191,6 +1259985,17 @@
     "swf": 0.223,
     "shf": 0.819
   },
+  "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/s/o/sol_de_janeiro_cheirosa_62_hair_body_perfume_body_mist_90ml.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.946,
+    "checkedAt": "2026-12-18T10:50:15.694Z",
+    "width": 265,
+    "height": 265,
+    "sxf": 0.351,
+    "syf": 0.019,
+    "swf": 0.298,
+    "shf": 0.97
+  },
   "https://www.beautyflash.co.uk/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/s/p/spicebomb.jpg": {
     "verdict": "bottle-only",
     "score": 0.801,
@@ -1275814,6 +1278619,17 @@
     "swf": 0.605,
     "shf": 0.7
   },
+  "https://www.directcosmetics.com/images/products/zoom/1793798895-70062000.jpg": {
+    "verdict": "boxed",
+    "score": 0.834,
+    "checkedAt": "2026-12-18T10:50:17.120Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.188,
+    "syf": 0.15,
+    "swf": 0.623,
+    "shf": 0.6
+  },
   "https://www.directcosmetics.com/images/products/zoom/1796375556-93010000.jpg": {
     "verdict": "boxed",
     "score": 0.83,
@@ -1280580,7 +1283396,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/0/4/041.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:18.311Z",
+    "checkedAt": "2026-12-18T10:50:15.896Z",
     "width": 262,
     "height": 262
   },
@@ -1283337,7 +1286153,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/1/6/168_2.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:18.455Z",
+    "checkedAt": "2026-12-18T10:50:15.972Z",
     "width": 262,
     "height": 262
   },
@@ -1283575,7 +1286391,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/0/202506131549yfyx.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:18.383Z",
+    "checkedAt": "2026-12-18T10:50:16.043Z",
     "width": 262,
     "height": 262
   },
@@ -1283923,14 +1286739,14 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/252.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:18.730Z",
+    "checkedAt": "2026-12-18T10:50:16.114Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/254.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:18.803Z",
+    "checkedAt": "2026-12-18T10:50:16.405Z",
     "width": 262,
     "height": 262
   },
@@ -1283948,7 +1286764,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/256.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:19.460Z",
+    "checkedAt": "2026-12-18T10:50:16.190Z",
     "width": 262,
     "height": 262
   },
@@ -1283977,7 +1286793,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/6/265.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:19.105Z",
+    "checkedAt": "2026-12-18T10:50:16.261Z",
     "width": 262,
     "height": 262
   },
@@ -1284006,14 +1286822,14 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/7/277_1.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:19.176Z",
+    "checkedAt": "2026-12-18T10:50:16.333Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/2/8/280.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:19.387Z",
+    "checkedAt": "2026-12-18T10:50:16.475Z",
     "width": 262,
     "height": 262
   },
@@ -1285593,7 +1288409,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/3/6/3614273356053.png": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:19.914Z",
+    "checkedAt": "2026-12-18T10:50:16.552Z",
     "width": 262,
     "height": 262
   },
@@ -1286267,6 +1289083,17 @@
     "syf": 0.438,
     "swf": 0.98,
     "shf": 0.48
+  },
+  "https://www.fragranceclick.co.uk/media/catalog/product/3/6/3616307212861_3.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:59.518Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.12,
+    "syf": 0.037,
+    "swf": 0.685,
+    "shf": 0.94
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/3/6/3616307214292_2.jpg": {
     "verdict": "bottle-only",
@@ -1288776,6 +1291603,17 @@
     "swf": 0.53,
     "shf": 0.892
   },
+  "https://www.fragranceclick.co.uk/media/catalog/product/8/0/8056669925712.png": {
+    "verdict": "bottle-only",
+    "score": 0.788,
+    "checkedAt": "2026-12-18T10:50:00.341Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.212,
+    "syf": 0.022,
+    "swf": 0.573,
+    "shf": 0.917
+  },
   "https://www.fragranceclick.co.uk/media/catalog/product/8/0/8056669925781_2.jpg": {
     "verdict": "bottle-only",
     "score": 0.91,
@@ -1291152,6 +1293990,17 @@
     "swf": 0.907,
     "shf": 0.585
   },
+  "https://www.fragranceclick.co.uk/media/catalog/product/c/m/cmmxy3ksu02dm80n4obstzy0k-cd6f6486-120a-4886-8677-bcf9bd524f59.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.817,
+    "checkedAt": "2026-12-18T10:49:59.299Z",
+    "width": 750,
+    "height": 750,
+    "sxf": 0.287,
+    "syf": 0.135,
+    "swf": 0.425,
+    "shf": 0.75
+  },
   "https://www.fragranceclick.co.uk/media/catalog/product/c/m/cmmxy3ksv02ht80n46ssfxgai-46d6787c-19b2-4213-9005-35297cfc8b21.jpg": {
     "verdict": "bottle-only",
     "score": 0.813,
@@ -1291331,7 +1294180,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/d/-/d-by-diesel-eau-de-toilette_1.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:19.530Z",
+    "checkedAt": "2026-12-18T10:50:16.626Z",
     "width": 262,
     "height": 262
   },
@@ -1291415,35 +1294264,35 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-loverdose-edp-75ml.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:19.599Z",
+    "checkedAt": "2026-12-18T10:50:16.698Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-only-the-brave-eau-de-parfum.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:19.670Z",
+    "checkedAt": "2026-12-18T10:50:16.844Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-unisex-d-red-edp-spray-34-oz-fragrances-3614273924450_2.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:20.221Z",
+    "checkedAt": "2026-12-18T10:50:16.773Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-zero-plus-feminine.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:19.836Z",
+    "checkedAt": "2026-12-18T10:50:16.917Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel_bad_eau_de_toilette_50ml_spray_.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:20.059Z",
+    "checkedAt": "2026-12-18T10:50:16.991Z",
     "width": 262,
     "height": 262
   },
@@ -1292381,6 +1295230,17 @@
     "syf": 0.045,
     "swf": 0.405,
     "shf": 0.92
+  },
+  "https://www.fragranceclick.co.uk/media/catalog/product/i/m/images_2_4.jpeg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:49:59.206Z",
+    "width": 554,
+    "height": 554,
+    "sxf": 0.28,
+    "syf": 0.188,
+    "swf": 0.44,
+    "shf": 0.625
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/i/n/intensa.jpg": {
     "verdict": "bottle-only",
@@ -1293878,6 +1296738,17 @@
     "swf": 0.828,
     "shf": 0.767
   },
+  "https://www.fragranceclick.co.uk/media/catalog/product/p/a/paco_rabanne_phantom_parfum_refill_1600x1600.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.948,
+    "checkedAt": "2026-12-18T10:50:17.302Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.36,
+    "syf": 0.043,
+    "swf": 0.278,
+    "shf": 0.91
+  },
   "https://www.fragranceclick.co.uk/media/catalog/product/p/a/paco_rose.png": {
     "verdict": "bottle-only",
     "score": 0.903,
@@ -1294098,6 +1296969,17 @@
     "swf": 0.512,
     "shf": 0.96
   },
+  "https://www.fragranceclick.co.uk/media/catalog/product/r/a/rabanne-lady-million-gift-set-edp-80ml-body-lotion-100ml-1.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:59.619Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.007,
+    "syf": 0.3,
+    "swf": 0.975,
+    "shf": 0.685
+  },
   "https://www.fragranceclick.co.uk/media/catalog/product/r/a/rabanne_lady_million_gold_gift_set.png": {
     "verdict": "boxed",
     "score": 0.979,
@@ -1294178,7 +1297060,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/r/a/ralph_lauren_polo_big_pony_2_100ml_eau_de_toilette.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-17T11:18:19.986Z",
+    "checkedAt": "2026-12-18T10:50:17.198Z",
     "width": 262,
     "height": 262
   },
@@ -1304191,6 +1307073,17 @@
     "syf": 0.102,
     "swf": 0.932,
     "shf": 0.796
+  },
+  "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/s/o/sol_de_janeiro_cheirosa_62_hair_body_perfume_body_mist_90ml.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.946,
+    "checkedAt": "2026-12-18T10:50:17.395Z",
+    "width": 265,
+    "height": 265,
+    "sxf": 0.351,
+    "syf": 0.019,
+    "swf": 0.298,
+    "shf": 0.97
   },
   "https://www.gorgeousshop.com/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/s/p/spicebomb.jpg": {
     "verdict": "bottle-only",
@@ -1340492,6 +1343385,17 @@
     "swf": 0.385,
     "shf": 0.55
   },
+  "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/3/6/3616304895654_1.webp": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-18T10:50:17.827Z",
+    "width": 1600,
+    "height": 1600,
+    "sxf": 0.307,
+    "syf": 0.352,
+    "swf": 0.385,
+    "shf": 0.55
+  },
   "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/3/6/3616304895661_1.webp": {
     "verdict": "bottle-only",
     "score": 0.875,
@@ -1343884,6 +1346788,17 @@
     "verdict": "boxed",
     "score": 1,
     "checkedAt": "2026-10-21T09:43:05.921Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.062,
+    "syf": 0.198,
+    "swf": 0.875,
+    "shf": 0.603
+  },
+  "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/8/4/8435415103268_1.webp": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-18T10:49:59.840Z",
     "width": 800,
     "height": 800,
     "sxf": 0.062,
@@ -1350997,6 +1353912,17 @@
     "swf": 0.34,
     "shf": 0.67
   },
+  "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/d/3/d3896c26-4579-4883-b9f0-d0e89237a7dc.jpg_1.webp": {
+    "verdict": "bottle-only",
+    "score": 0.846,
+    "checkedAt": "2026-12-18T10:50:17.913Z",
+    "width": 600,
+    "height": 600,
+    "sxf": 0.333,
+    "syf": 0.168,
+    "swf": 0.34,
+    "shf": 0.67
+  },
   "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/d/7/d78dc62e-7287-4b24-9780-7fedc1ca8ef0_1.webp": {
     "verdict": "bottle-only",
     "score": 0.787,
@@ -1357751,6 +1360677,17 @@
     "swf": 0.295,
     "shf": 0.685
   },
+  "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/i/-/i-want-choo-le-parfum-format-voyage.jpg_1.webp": {
+    "verdict": "bottle-only",
+    "score": 0.885,
+    "checkedAt": "2026-12-18T10:50:18.007Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.362,
+    "syf": 0.158,
+    "swf": 0.295,
+    "shf": 0.685
+  },
   "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/i/d/idealsport_1.webp": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1363717,6 +1366654,17 @@
     "verdict": "bottle-only",
     "score": 0.762,
     "checkedAt": "2026-12-16T00:47:50.245Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.24,
+    "syf": 0.142,
+    "swf": 0.485,
+    "shf": 0.718
+  },
+  "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/m/a/marc-jacobs-daisy-eau-de-toilette-50ml-spray-p73137-26863_image_1.webp": {
+    "verdict": "bottle-only",
+    "score": 0.762,
+    "checkedAt": "2026-12-18T10:50:18.104Z",
     "width": 1000,
     "height": 1000,
     "sxf": 0.24,
