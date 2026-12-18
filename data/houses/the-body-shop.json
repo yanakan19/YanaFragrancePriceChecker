@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-18T13:15:24.174Z",
-  "seenAt": "2026-12-18T13:15:24.174Z",
+  "updatedAt": "2026-12-18T17:22:03.254Z",
+  "seenAt": "2026-12-18T17:22:03.254Z",
   "source": "live",
   "listings": [
     {
@@ -287,8 +287,8 @@
       "rawBrand": "The Body Shop",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0840/6679/5785/files/PINK_GRAPEFRUIT_BODY_MIST_100ml_1_INECMPS107_820fc290-07cb-4083-a472-8d5137d71c23.jpg?v=1736264463",
-      "priceGbp": 9.8,
-      "wasPriceGbp": 14,
+      "priceGbp": 14,
+      "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",

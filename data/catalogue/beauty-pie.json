@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-18T13:13:27.797Z",
-  "seenAt": "2026-12-18T13:13:27.797Z",
+  "updatedAt": "2026-12-18T17:15:37.264Z",
+  "seenAt": "2026-12-18T17:15:37.264Z",
   "source": "live",
   "listings": [
     {
@@ -175,7 +175,7 @@
       "priceGbp": 562,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Think of it as speed dating with our bestsellers. Except you keep all five. The absolute best first date with Beauty Pie: five member favourites in one kit. A Japanese cleansing balm that melts make-up, a Swiss vitamin cream with 3% stable Vit-C Complex and 2% Niacinamide, a French micro-caviar overnight mask, a featherweight body crème and a sheer Italian lip oil. Plus 12 months of membership, so whatever you fall for next comes at member prices..",
       "productType": null,

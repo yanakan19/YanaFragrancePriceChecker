@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-18T13:15:22.434Z",
-  "seenAt": "2026-12-18T13:15:22.434Z",
+  "updatedAt": "2026-12-18T17:22:01.261Z",
+  "seenAt": "2026-12-18T17:22:01.261Z",
   "source": "live",
   "listings": [
     {
@@ -36,7 +36,7 @@
       "rawTitle": "Sol Passport - Get Ready With Me",
       "rawBrand": "Sol de Janeiro",
       "ean": null,
-      "imageUrl": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2826/2250/files/Rewards_Shop_SummerKit_GRWM_Render_1.jpg?v=1797613576",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
@@ -62,7 +62,7 @@
       "rawTitle": "Sol Passport - Body Badalada™ Lotion 30ml Free Product Reward",
       "rawBrand": "Sol de Janeiro",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/2826/2250/files/Badalada30ml.jpg?v=1774912150",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2826/2250/files/Rewards_Shop_BadaladaTube_Render_2.jpg?v=1797613604",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,

@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-18T13:15:25.557Z",
-  "seenAt": "2026-12-18T13:15:25.557Z",
+  "updatedAt": "2026-12-18T17:22:04.923Z",
+  "seenAt": "2026-12-18T17:22:04.923Z",
   "source": "live",
   "listings": [
     {
@@ -3165,7 +3165,7 @@
       "priceGbp": 35,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Refill your Fragrance Paintbrush™ with the captivating Cobalt Patchouli and Cedar scent, inspired by Jo's cherished memory of a carefree moment on a sunny day in London. This refill set contains three 7ml cartridges, allowing you to experience the fragrance's blend of grapefruit, geranium bourbon, cedar leaves, nutmeg, cedarwood atlas, vetiver, patchouli, and musk. Twist the base of your Paintbrush anticlockwise to remove the empty cartridge, replace it with the refill, and secure it clockwise. Recycle the refill cap and empty cartridge, and let the scent of hope, resilience, and blue sky happiness transport you to your own moment of freedom and joy.",
       "productType": null,
