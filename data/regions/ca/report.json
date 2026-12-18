@@ -1,23 +1,23 @@
 {
   "region": "CA",
   "currency": "CAD",
-  "builtAt": "2026-12-17T11:59:39.448Z",
+  "builtAt": "2026-12-18T11:43:34.618Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /ca/ pages are built from these files at deploy time.",
   "shopsWired": 20,
   "shopsEnabled": 11,
   "shopsPriced": 11,
-  "crawlMinutes": 6.94,
-  "harvestRanAt": "2026-12-17T11:52:42.611Z",
-  "listingsPriced": 49676,
-  "listingsKept": 39032,
+  "crawlMinutes": 9.74,
+  "harvestRanAt": "2026-12-18T11:33:49.526Z",
+  "listingsPriced": 49690,
+  "listingsKept": 39048,
   "staleAfterDays": 7,
-  "products": 28188,
-  "productsWithTwoOrMoreShops": 6610,
-  "shareWithTwoOrMoreShops": 0.234,
-  "productsWithTwoOrMoreIndependentShops": 6610,
-  "shareWithTwoOrMoreIndependentShops": 0.234,
-  "productsWithThreeOrMoreShops": 2447,
+  "products": 28196,
+  "productsWithTwoOrMoreShops": 6612,
+  "shareWithTwoOrMoreShops": 0.235,
+  "productsWithTwoOrMoreIndependentShops": 6612,
+  "shareWithTwoOrMoreIndependentShops": 0.235,
+  "productsWithThreeOrMoreShops": 2448,
   "medianPriceGap": 0.237,
   "listingBarcodeShare": 0.246,
   "productsMatchingUkByBarcode": 2808,
@@ -29,23 +29,23 @@
     },
     {
       "id": "fragrance-canada",
-      "products": 6000,
-      "shared": 3589
+      "products": 6005,
+      "shared": 3591
     },
     {
       "id": "fragrance-online-co",
-      "products": 925,
-      "shared": 550
+      "products": 931,
+      "shared": 552
     },
     {
       "id": "h-parfums",
-      "products": 723,
+      "products": 724,
       "shared": 100
     },
     {
       "id": "maximum-fragrance",
-      "products": 9702,
-      "shared": 4564
+      "products": 9703,
+      "shared": 4563
     },
     {
       "id": "my-royal-musk",
@@ -64,8 +64,8 @@
     },
     {
       "id": "perfume-factory-ca",
-      "products": 680,
-      "shared": 528
+      "products": 682,
+      "shared": 529
     },
     {
       "id": "perfume-plus-ca",
@@ -74,15 +74,15 @@
     },
     {
       "id": "perfumeonline-ca",
-      "products": 13508,
-      "shared": 5492
+      "products": 13507,
+      "shared": 5496
     }
   ],
-  "productsShown": 28188,
-  "productsWithUkPhoto": 6318,
+  "productsShown": 28196,
+  "productsWithUkPhoto": 6327,
   "productsWithUkPhotoByBarcode": 1662,
-  "productsWithUkPhotoByName": 4656,
-  "listingsWithReference": 12731,
+  "productsWithUkPhotoByName": 4665,
+  "listingsWithReference": 12745,
   "offersWithCorroboratedReference": 3895,
   "deals": 1168,
   "shareWithUkPhoto": 0.224,
