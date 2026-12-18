@@ -1,31 +1,31 @@
 {
   "region": "IN",
   "currency": "INR",
-  "builtAt": "2026-12-17T02:23:20.455Z",
+  "builtAt": "2026-12-18T00:37:09.179Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /in/ pages are built from these files at deploy time.",
   "shopsWired": 21,
   "shopsEnabled": 18,
   "shopsPriced": 18,
-  "crawlMinutes": 55.35,
-  "harvestRanAt": "2026-12-17T01:27:58.863Z",
-  "listingsPriced": 34492,
-  "listingsKept": 23142,
+  "crawlMinutes": 55.36,
+  "harvestRanAt": "2026-12-17T23:41:47.033Z",
+  "listingsPriced": 34591,
+  "listingsKept": 23209,
   "staleAfterDays": 7,
-  "products": 19330,
-  "productsWithTwoOrMoreShops": 3714,
-  "shareWithTwoOrMoreShops": 0.192,
-  "productsWithTwoOrMoreIndependentShops": 3714,
-  "shareWithTwoOrMoreIndependentShops": 0.192,
-  "productsWithThreeOrMoreShops": 1318,
+  "products": 19350,
+  "productsWithTwoOrMoreShops": 3728,
+  "shareWithTwoOrMoreShops": 0.193,
+  "productsWithTwoOrMoreIndependentShops": 3728,
+  "shareWithTwoOrMoreIndependentShops": 0.193,
+  "productsWithThreeOrMoreShops": 1320,
   "medianPriceGap": 0.222,
   "listingBarcodeShare": 0.012,
   "productsMatchingUkByBarcode": 139,
   "shops": [
     {
       "id": "aar-fragrances",
-      "products": 2334,
-      "shared": 1544
+      "products": 2333,
+      "shared": 1545
     },
     {
       "id": "all-arabic",
@@ -39,8 +39,8 @@
     },
     {
       "id": "fridaycharm",
-      "products": 5707,
-      "shared": 2115
+      "products": 5711,
+      "shared": 2125
     },
     {
       "id": "maison-des-parfums-in",
@@ -54,18 +54,18 @@
     },
     {
       "id": "nykaa",
-      "products": 2217,
-      "shared": 372
+      "products": 2231,
+      "shared": 375
     },
     {
       "id": "perfume-network",
-      "products": 1917,
-      "shared": 867
+      "products": 1925,
+      "shared": 872
     },
     {
       "id": "perfume-palace",
-      "products": 6779,
-      "shared": 2383
+      "products": 6792,
+      "shared": 2394
     },
     {
       "id": "scentido",
@@ -75,12 +75,12 @@
     {
       "id": "scentira",
       "products": 2473,
-      "shared": 812
+      "shared": 813
     },
     {
       "id": "scentopia",
       "products": 1258,
-      "shared": 516
+      "shared": 517
     },
     {
       "id": "the-man-company",
@@ -98,13 +98,13 @@
       "shared": 5
     }
   ],
-  "productsShown": 18712,
-  "productsWithUkPhoto": 2948,
+  "productsShown": 18732,
+  "productsWithUkPhoto": 2957,
   "productsWithUkPhotoByBarcode": 122,
-  "productsWithUkPhotoByName": 2826,
-  "listingsWithReference": 15053,
-  "offersWithCorroboratedReference": 3073,
-  "deals": 1084,
+  "productsWithUkPhotoByName": 2835,
+  "listingsWithReference": 15078,
+  "offersWithCorroboratedReference": 3074,
+  "deals": 1085,
   "shareWithUkPhoto": 0.158,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",

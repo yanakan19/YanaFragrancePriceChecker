@@ -1,13 +1,13 @@
 {
   "region": "IN",
   "currency": "INR",
-  "ranAt": "2026-12-17T01:27:58.863Z",
-  "minutes": 55.35,
+  "ranAt": "2026-12-17T23:41:47.033Z",
+  "minutes": 55.36,
   "dryRun": false,
   "shopsWired": 21,
   "shopsEnabled": 18,
   "shopsPriced": 18,
-  "listingsKept": 23142,
+  "listingsKept": 23209,
   "shops": [
     {
       "id": "nykaa",
@@ -15,12 +15,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1193,
-      "priced": 1192,
-      "kept": 1167,
-      "withBarcode": 115,
-      "pagesFetched": 1335,
-      "seconds": 3301,
+      "listingsRead": 1227,
+      "priced": 1227,
+      "kept": 1202,
+      "withBarcode": 252,
+      "pagesFetched": 1371,
+      "seconds": 3302,
       "currency": "JSON-LD offers named: INR",
       "errors": [
         "https://www.nykaa.com/calvin-klein-eternity-for-men-eau-de-parfum/p/697987: HTTP 404",
@@ -36,7 +36,7 @@
         "https://www.nykaa.com/ulric-de-varens-flash-eau-de-toilette-natural-spray-for-men/p/9329009: HTTP 404",
         "https://www.nykaa.com/giorgio-armani-si-passione-eau-de-parfum-100ml/p/363622: HTTP 404",
         "https://www.nykaa.com/ajmal-india-amir-two-eau-de-perfume-gift/p/21243141: HTTP 404",
-        "sitemap: 3253 product address(es) found, first read https://www.nykaa.com/yves-saint-laurent-libre-eau-de-parfum/p/709516"
+        "sitemap: 3250 product address(es) found, first read https://www.nykaa.com/yves-saint-laurent-libre-eau-de-parfum/p/709516"
       ]
     },
     {
@@ -61,12 +61,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 8185,
-      "priced": 8185,
-      "kept": 6835,
+      "listingsRead": 8206,
+      "priced": 8206,
+      "kept": 6848,
       "withBarcode": 0,
       "pagesFetched": 36,
-      "seconds": 76,
+      "seconds": 68,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -76,12 +76,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6927,
-      "priced": 6927,
-      "kept": 5753,
+      "listingsRead": 6934,
+      "priced": 6934,
+      "kept": 5758,
       "withBarcode": 0,
       "pagesFetched": 28,
-      "seconds": 51,
+      "seconds": 49,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -91,12 +91,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 2212,
-      "priced": 2212,
-      "kept": 1924,
+      "listingsRead": 2237,
+      "priced": 2237,
+      "kept": 1932,
       "withBarcode": 0,
-      "pagesFetched": 10,
-      "seconds": 19,
+      "pagesFetched": 11,
+      "seconds": 20,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -106,11 +106,11 @@
       "route": "og-price",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1076,
-      "priced": 1076,
-      "kept": 1023,
+      "listingsRead": 1082,
+      "priced": 1082,
+      "kept": 1029,
       "withBarcode": 0,
-      "pagesFetched": 1078,
+      "pagesFetched": 1084,
       "seconds": 3302,
       "currency": "og:price tags named: INR",
       "errors": [
@@ -119,7 +119,7 @@
       ],
       "diagnostics": [
         "https://www.aarfragrances.com/product/naseem-aura-3: HTTP 404",
-        "sitemap: 2388 product address(es)"
+        "sitemap: 2389 product address(es)"
       ]
     },
     {
@@ -203,8 +203,8 @@
       "route": "shopify",
       "singleBrand": true,
       "status": "priced",
-      "listingsRead": 690,
-      "priced": 651,
+      "listingsRead": 693,
+      "priced": 654,
       "kept": 86,
       "withBarcode": 0,
       "pagesFetched": 6,
@@ -218,16 +218,16 @@
       "route": "sitemap",
       "singleBrand": true,
       "status": "priced",
-      "listingsRead": 3,
-      "priced": 3,
+      "listingsRead": 5,
+      "priced": 5,
       "kept": 2,
       "withBarcode": 0,
-      "pagesFetched": 10,
-      "seconds": 31,
+      "pagesFetched": 12,
+      "seconds": 36,
       "currency": "JSON-LD offers named: INR",
       "errors": [],
       "diagnostics": [
-        "sitemap: 10 product address(es) found, first read https://www.ustraa.com/cologne-spray-ammunition-125ml/p"
+        "sitemap: 10 product address(es) found, first read https://www.ustraa.com/cologne-for-men-base-camp/p"
       ]
     },
     {
@@ -302,7 +302,7 @@
       "kept": 2474,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 24,
+      "seconds": 21,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -333,7 +333,7 @@
       "kept": 1260,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 15,
+      "seconds": 14,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -348,7 +348,7 @@
       "kept": 504,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 11,
+      "seconds": 10,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     }
