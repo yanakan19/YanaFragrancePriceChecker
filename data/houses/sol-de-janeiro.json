@@ -1,9 +1,35 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-17T21:39:45.279Z",
-  "seenAt": "2026-12-17T21:39:45.279Z",
+  "updatedAt": "2026-12-18T01:28:29.851Z",
+  "seenAt": "2026-12-18T01:28:29.851Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "15654389252198-Default Title",
+      "url": "https://soldejaneiro.com/products/choose-your-perfume-mist-body-cream-duo",
+      "rawTitle": "Choose Your Perfume Mist + Body Cream Duo",
+      "rawBrand": "Sol de Janeiro",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2826/2250/files/01_SDJ_PPage_Brazilian_Icons_Duo_BUNDLE_OVERHEAD_RGB_1452X1452_8cb75c10-2ff0-4f25-ba05-35438fbf9efe.jpg?v=1788866656",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "house-direct",
+      "description": null,
+      "productType": "bundle-dg",
+      "nativePrice": {
+        "amount": 78,
+        "currency": "USD"
+      },
+      "retailerId": "sol-de-janeiro",
+      "firstSeenAt": "2026-12-18T01:28:29.851Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "SJ99095200",
       "url": "https://soldejaneiro.com/products/sol-passport-get-ready-with-me",
@@ -560,7 +586,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": null,
       "productType": "Passport Reward",

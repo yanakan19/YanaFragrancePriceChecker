@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-17T21:39:46.605Z",
-  "seenAt": "2026-12-17T21:39:46.605Z",
+  "updatedAt": "2026-12-18T01:28:32.942Z",
+  "seenAt": "2026-12-18T01:28:32.942Z",
   "source": "live",
   "listings": [
     {
@@ -6201,7 +6201,7 @@
       "priceGbp": 1.2,
       "wasPriceGbp": 4,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Your gift box is handcrafted using recycled paper and upcycled cotton offcuts by our Community Fair Trade partner, Get Paper Industry (GPI). .",
       "productType": "Gift Bags and Boxes",

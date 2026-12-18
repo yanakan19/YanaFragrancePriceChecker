@@ -1,7 +1,7 @@
 {
   "retailerId": "rasasi-uk-store",
-  "updatedAt": "2026-12-17T21:33:09.075Z",
-  "seenAt": "2026-12-17T21:33:09.075Z",
+  "updatedAt": "2026-12-18T01:22:17.020Z",
+  "seenAt": "2026-12-18T01:22:17.020Z",
   "source": "live",
   "listings": [
     {
@@ -266,8 +266,8 @@
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {
-        "value": 4.8,
-        "count": 128
+        "value": 4.9,
+        "count": 10
       },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
@@ -291,8 +291,8 @@
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {
-        "value": 4.9,
-        "count": 311
+        "value": 4.7,
+        "count": 91
       },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
@@ -316,8 +316,8 @@
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {
-        "value": 4.7,
-        "count": 40
+        "value": 4.4,
+        "count": 19
       },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
@@ -341,8 +341,8 @@
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {
-        "value": 4.3,
-        "count": 105
+        "value": 5,
+        "count": 1
       },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
@@ -367,7 +367,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.7,
-        "count": 222
+        "count": 10
       },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
@@ -481,10 +481,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
-      "rating": {
-        "value": 4.1,
-        "count": 64
-      },
+      "rating": null,
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
       "status": "active",
@@ -579,8 +576,8 @@
       "inStock": false,
       "sectionId": "sitemap",
       "rating": {
-        "value": 4.3,
-        "count": 6
+        "value": 3.7,
+        "count": 3
       },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",

@@ -1,7 +1,7 @@
 {
   "retailerId": "lloyds-pharmacy",
-  "updatedAt": "2026-12-17T21:33:17.591Z",
-  "seenAt": "2026-12-17T21:33:17.591Z",
+  "updatedAt": "2026-12-18T01:22:21.176Z",
+  "seenAt": "2026-12-18T01:22:21.176Z",
   "source": "live",
   "listings": [
     {
@@ -1785,7 +1785,7 @@
       "priceGbp": 12,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Product features. ##features##. Delivers a classic fragrance profile that enhances everyday elegance. Helps create a lasting impression with a refined and feminine character. Suitable for regular wear across a range of occasions. ##end-features##. Product description. A timeless eau de toilette designed to enhance femininity with a classic and elegant fragrance. . This eau de toilette offers a beautifully balanced scent that combines soft floral notes with gentle warmth for a refined and enduring fragrance experience. The composition is designed to feel graceful and comforting, making it suitable for everyday wear as well as more special occasions. As the fragrance settles on the skin, it develops smoothly while maintaining a classic character that remains relevant and wearable. Ideal for those who appreciate a traditional yet elegant scent, it provides a subtle but lasting presence throughout the day.. Features of L'aimant EDT 50ml. Classic floral fragrance composition. Designed to wear comfortably throughout the day. Balanced scent development on the skin. Spray application for easy and controlled use. ##accordion-start##. Specifications. Size 50ml. ##accordion-item-end##. Suitable for. Adults. ##accordion-item-end##. Warnings and cautions. For external use only. Flammable keep away from heat or flame. Avoid contact with eyes and broken skin. Keep out of reach of children. ##accordion-item-end##. How to use. Spray lightly onto pulse points such as the neck or wrists.. Allow the fragrance to dry naturally on the skin.. ##accordion-item-end##. Ingredients. A blend of alcohol, water, and aromatic fragrance components formulated to deliver a classic floral scent.. ##accordion-item-end##. ##delivery-accordion##. ##accordion-end##.",
       "productType": "Fragrance",
@@ -5028,7 +5028,7 @@
       "priceGbp": 14.99,
       "wasPriceGbp": 62,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Product features. ##features##. Fruity, flowery fragrance. 50ml spray bottle. Long-lasting scent . ##end-features##. Product description. Experience the subtle yet captivating aroma of DKNY Be Delicious Fresh Blossom EDP Spray. This 50ml spray bottle packs in a blend of lively floral and fruity notes to deliver a refreshing feminine scent. . Inspired by the beauty of blossoms in the city, this fragrance captures the essence of their delicate, sheer petals to give you a scent that's both vibrant and soft, perfect to wear on any occasion. . Let the enticing notes of this spray take you on a sensory journey through New York City during Spring, experiencing the freshness of flowers, the crispness of fruit, all wrapped up in an elegant, long lasting scent.. Features of DKNY Be Delicious Fresh Blossom EDP Spray 50ml. Crisp and fresh fragrance. Suitable for day and night wear. Presented in an iconic apple-shaped bottle. Perfect as a gift or for personal use. ##accordion-start##. Specifications. 50ml spray bottle. ##accordion-item-end##. Suitable for. Women of all ages. ##accordion-item-end##. Warnings and cautions. For external use only. Avoid direct contact with eyes. Keep out of reach of children. Store in a cool, dry place away from direct sunlight. ##accordion-item-end##. How to use. Spray onto pulse points - wrists, neck and behind the ears. Reapply as needed. Do not rub the skin after spraying, this will alter the scent. ##accordion-item-end##. Ingredients. Packed with a delightful blend of floral and fruity fragrant notes. Please refer to the packaging for a comprehensive list of ingredients.. ##accordion-item-end##. ##delivery-accordion##. ##accordion-end##.",
       "productType": "Fragrance",

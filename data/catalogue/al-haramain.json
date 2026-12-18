@@ -1,7 +1,7 @@
 {
   "retailerId": "al-haramain",
-  "updatedAt": "2026-12-17T21:33:09.075Z",
-  "seenAt": "2026-12-17T21:33:09.075Z",
+  "updatedAt": "2026-12-18T01:22:17.020Z",
+  "seenAt": "2026-12-18T01:22:17.020Z",
   "source": "live",
   "listings": [
     {
@@ -4335,7 +4335,7 @@
       "rawBrand": "AL HARAMAIN",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0256/2683/7043/products/AHP1049-Amber-Oud-Gold-Edition-120ML-Bottle.jpg?v=1724057294",
-      "priceGbp": 50,
+      "priceGbp": 60,
       "wasPriceGbp": 70,
       "promoEndsAt": null,
       "inStock": true,
