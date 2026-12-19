@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-19T13:19:47.456Z",
-  "seenAt": "2026-12-19T13:19:47.456Z",
+  "updatedAt": "2026-12-19T17:20:09.992Z",
+  "seenAt": "2026-12-19T17:20:09.992Z",
   "source": "live",
   "listings": [
     {
@@ -451,7 +451,7 @@
       "priceGbp": 55,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Bestselling Christmas Trees returns for 2026, in a new design inspired by festive markets. Notes of fresh pine weave beautifully together with aromatic lavender, incense and amber to create a wonderfully warm and comforting fragrance.",
       "productType": null,

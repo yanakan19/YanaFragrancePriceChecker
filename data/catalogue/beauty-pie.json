@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-19T13:15:30.387Z",
-  "seenAt": "2026-12-19T13:15:30.387Z",
+  "updatedAt": "2026-12-19T17:15:36.006Z",
+  "seenAt": "2026-12-19T17:15:36.006Z",
   "source": "live",
   "listings": [
     {
@@ -819,7 +819,7 @@
       "priceGbp": 70,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Winter Greens and Sweet Orange provide the backdrop to this elegant diffuser. An elegant reed diffuser version of our best-selling winter candle. A fresh nectar glow of Sweet Orange warms into a blend of Forest Green Firewood, with hints of Sandalwood and Clove. Crisp, outdoorsy and the perfect nod to the holiday season. .",
       "productType": null,
