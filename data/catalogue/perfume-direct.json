@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-19T01:18:27.970Z",
-  "seenAt": "2026-12-19T01:18:27.970Z",
+  "updatedAt": "2026-12-19T05:10:07.543Z",
+  "seenAt": "2026-12-19T05:10:07.543Z",
   "source": "live",
   "listings": [
     {
@@ -5364,7 +5364,7 @@
       "priceGbp": 109.99,
       "wasPriceGbp": 120,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Experience intense masculinity with the Jean Paul Gaultier Le Male Elixir Parfum Gift Set. This luxurious collection includes a 125ml Parfum, 75ml Shower Gel and convenient 10ml travel spray. Combining aromatic lavender, rich vanilla, warm tonka bean and sweet honey, this captivating fragrance delivers a bold, sensual scent. Perfect for layering, this indulgent three-piece set makes an unforgettable gift for any special occasion or everyday luxury. Fragrance Type: Amber, Fougere Fragrance Notes: - Top notes: Lavender, Mint - Middle notes: Vanilla, Benzoin - Base notes: Honey, Tobacco, Tonka Bean Launched: 2023 Gift Set Includes: - 125ml Parfum - 75ml Shower Gel - 10ml Parfum.",
       "productType": "Men's Aftershave",
@@ -39964,7 +39964,7 @@
       "priceGbp": 26.99,
       "wasPriceGbp": 36.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Discover seasonal scents with the Yankee Candle Wax Melt Discovery Gift Set. This beautifully curated collection includes a variety of richly fragranced wax melts, perfect for creating a warm, inviting atmosphere at home. From cosy spices to crisp autumn notes, each melt delivers long-lasting aroma without the flame. Ideal as a gift or a treat for yourself, it’s the perfect way to explore Yankee Candle’s autumn and winter favourites.. Gift Set Includes: - 1x Ceramic aroma lamp - 22g Yankee Candle Silver Sage & Pine wax melt - 22g Christmas Eve wax melt - 22g Cinnamon Stick wax melt - 22g Yankee Candle Midnight Jasmine wax melt - 22g Yankee Candle Vanilla Cupcake wax melt - 22g Yankee Candle Red Apple Wreath wax melt - 22g Yankee Candle Magical Bright Lights wax melt - 22g Vanilla Crème Brûlée wax melt - 22g Yankee Candle Warm Cashmere wax melt - 22g Yankee Candle Sparkling Winterberry wax melt - 22g Yankee Candle White Spruce & Grapefruit wax melt - 22g Yankee Candle Stargazing wax melt.",
       "productType": "Candle",
@@ -44663,7 +44663,7 @@
       "priceGbp": 23.99,
       "wasPriceGbp": 76.45,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About the Product: . Bentley Infinite Intense is a woody-aromatic fragrance for men. Infinite Intense is a captivating fragrance which embodies a desire for freedom and individuality, yet maintaining it's elegance and sophistication. Aromatic notes built strong around notes of pepper and spices. Elegance with Power. The scent offers an even longer lasting fragrance as this Eau de Parfum contains a higher percentage of aroma's to regular scents. Perfect for day or night wear. The bottle is designed to be elegant and full of power featuring the luxury car brands' iconic logo.. Fragrance Type: . Woody Fragrance Notes: -Top notes: Black Pepper, Violet Leaf Absolute, Lavender, Geranium Bourbon -Middle notes: Ambergris, Elemi resin, Spices, Siam Benzoin, Nutmeg -Base notes: Haitian Vetiver, Moroccan Cedarwood, Moss, Patchouli. Launched: . 2015.",
       "productType": "Men's Aftershave",

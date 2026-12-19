@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-19T01:18:34.667Z",
-  "seenAt": "2026-12-19T01:18:34.667Z",
+  "updatedAt": "2026-12-19T05:10:30.642Z",
+  "seenAt": "2026-12-19T05:10:30.642Z",
   "source": "live",
   "listings": [
     {
@@ -70141,7 +70141,7 @@
       "priceGbp": 37.69,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Etro Galatea Candle 170g.",
       "productType": "Candle",
