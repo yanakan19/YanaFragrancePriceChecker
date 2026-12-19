@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-19T14:10:37.187Z";
+export const DEALS_GENERATED_AT = "2026-12-19T17:11:49.809Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -6758,16 +6758,6 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 65,
     "percentOff": 51,
     "retailerId": "perfume-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-3360377002968",
-    "price": 56.95,
-    "delivered": true,
-    "wasPrice": 102,
-    "percentOff": 44,
-    "retailerId": "fragrance-click",
     "kind": "retailer",
     "houseName": null
   },
