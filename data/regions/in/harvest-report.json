@@ -1,13 +1,13 @@
 {
   "region": "IN",
   "currency": "INR",
-  "ranAt": "2026-12-17T23:41:47.033Z",
+  "ranAt": "2026-12-18T23:45:48.223Z",
   "minutes": 55.36,
   "dryRun": false,
   "shopsWired": 21,
   "shopsEnabled": 18,
   "shopsPriced": 18,
-  "listingsKept": 23209,
+  "listingsKept": 23069,
   "shops": [
     {
       "id": "nykaa",
@@ -15,12 +15,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1227,
-      "priced": 1227,
-      "kept": 1202,
-      "withBarcode": 252,
-      "pagesFetched": 1371,
-      "seconds": 3302,
+      "listingsRead": 1072,
+      "priced": 1072,
+      "kept": 1046,
+      "withBarcode": 66,
+      "pagesFetched": 1215,
+      "seconds": 3303,
       "currency": "JSON-LD offers named: INR",
       "errors": [
         "https://www.nykaa.com/calvin-klein-eternity-for-men-eau-de-parfum/p/697987: HTTP 404",
@@ -36,7 +36,7 @@
         "https://www.nykaa.com/ulric-de-varens-flash-eau-de-toilette-natural-spray-for-men/p/9329009: HTTP 404",
         "https://www.nykaa.com/giorgio-armani-si-passione-eau-de-parfum-100ml/p/363622: HTTP 404",
         "https://www.nykaa.com/ajmal-india-amir-two-eau-de-perfume-gift/p/21243141: HTTP 404",
-        "sitemap: 3250 product address(es) found, first read https://www.nykaa.com/yves-saint-laurent-libre-eau-de-parfum/p/709516"
+        "sitemap: 3267 product address(es) found, first read https://www.nykaa.com/yves-saint-laurent-libre-eau-de-parfum/p/709516"
       ]
     },
     {
@@ -66,7 +66,7 @@
       "kept": 6848,
       "withBarcode": 0,
       "pagesFetched": 36,
-      "seconds": 68,
+      "seconds": 75,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -76,12 +76,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6934,
-      "priced": 6934,
-      "kept": 5758,
+      "listingsRead": 6944,
+      "priced": 6944,
+      "kept": 5769,
       "withBarcode": 0,
       "pagesFetched": 28,
-      "seconds": 49,
+      "seconds": 51,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -106,12 +106,12 @@
       "route": "og-price",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1082,
-      "priced": 1082,
-      "kept": 1029,
+      "listingsRead": 1094,
+      "priced": 1094,
+      "kept": 1041,
       "withBarcode": 0,
-      "pagesFetched": 1084,
-      "seconds": 3302,
+      "pagesFetched": 1096,
+      "seconds": 3301,
       "currency": "og:price tags named: INR",
       "errors": [
         "https://www.aarfragrances.com/product/naseem-aura-3: HTTP 404",
@@ -119,7 +119,7 @@
       ],
       "diagnostics": [
         "https://www.aarfragrances.com/product/naseem-aura-3: HTTP 404",
-        "sitemap: 2389 product address(es)"
+        "sitemap: 2390 product address(es)"
       ]
     },
     {
@@ -178,7 +178,7 @@
       "kept": 26,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 5,
+      "seconds": 6,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -188,12 +188,12 @@
       "route": "shopify",
       "singleBrand": true,
       "status": "priced",
-      "listingsRead": 430,
-      "priced": 430,
+      "listingsRead": 425,
+      "priced": 425,
       "kept": 0,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 6,
+      "seconds": 7,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -208,7 +208,7 @@
       "kept": 86,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 10,
+      "seconds": 11,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -252,8 +252,8 @@
       "route": "shopify",
       "singleBrand": true,
       "status": "priced",
-      "listingsRead": 1016,
-      "priced": 1016,
+      "listingsRead": 1022,
+      "priced": 1022,
       "kept": 0,
       "withBarcode": 0,
       "pagesFetched": 7,
@@ -272,7 +272,7 @@
       "kept": 173,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 11,
+      "seconds": 12,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -282,9 +282,9 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1724,
-      "priced": 1710,
-      "kept": 1435,
+      "listingsRead": 1717,
+      "priced": 1703,
+      "kept": 1428,
       "withBarcode": 0,
       "pagesFetched": 9,
       "seconds": 19,
@@ -302,7 +302,7 @@
       "kept": 2474,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 21,
+      "seconds": 23,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -333,7 +333,7 @@
       "kept": 1260,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 14,
+      "seconds": 15,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -348,7 +348,7 @@
       "kept": 504,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 10,
+      "seconds": 11,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     }

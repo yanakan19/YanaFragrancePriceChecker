@@ -1,31 +1,31 @@
 {
   "region": "IN",
   "currency": "INR",
-  "builtAt": "2026-12-18T00:37:09.179Z",
+  "builtAt": "2026-12-19T00:41:10.655Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /in/ pages are built from these files at deploy time.",
   "shopsWired": 21,
   "shopsEnabled": 18,
   "shopsPriced": 18,
   "crawlMinutes": 55.36,
-  "harvestRanAt": "2026-12-17T23:41:47.033Z",
-  "listingsPriced": 34591,
-  "listingsKept": 23209,
+  "harvestRanAt": "2026-12-18T23:45:48.223Z",
+  "listingsPriced": 34452,
+  "listingsKept": 23069,
   "staleAfterDays": 7,
-  "products": 19350,
-  "productsWithTwoOrMoreShops": 3728,
+  "products": 19354,
+  "productsWithTwoOrMoreShops": 3729,
   "shareWithTwoOrMoreShops": 0.193,
-  "productsWithTwoOrMoreIndependentShops": 3728,
+  "productsWithTwoOrMoreIndependentShops": 3729,
   "shareWithTwoOrMoreIndependentShops": 0.193,
-  "productsWithThreeOrMoreShops": 1320,
-  "medianPriceGap": 0.222,
+  "productsWithThreeOrMoreShops": 1321,
+  "medianPriceGap": 0.224,
   "listingBarcodeShare": 0.012,
   "productsMatchingUkByBarcode": 139,
   "shops": [
     {
       "id": "aar-fragrances",
-      "products": 2333,
-      "shared": 1545
+      "products": 2334,
+      "shared": 1549
     },
     {
       "id": "all-arabic",
@@ -39,13 +39,13 @@
     },
     {
       "id": "fridaycharm",
-      "products": 5711,
-      "shared": 2125
+      "products": 5722,
+      "shared": 2129
     },
     {
       "id": "maison-des-parfums-in",
-      "products": 1435,
-      "shared": 499
+      "products": 1428,
+      "shared": 498
     },
     {
       "id": "naso-profumi",
@@ -54,13 +54,13 @@
     },
     {
       "id": "nykaa",
-      "products": 2231,
-      "shared": 375
+      "products": 2232,
+      "shared": 372
     },
     {
       "id": "perfume-network",
       "products": 1925,
-      "shared": 872
+      "shared": 871
     },
     {
       "id": "perfume-palace",
@@ -98,13 +98,13 @@
       "shared": 5
     }
   ],
-  "productsShown": 18732,
-  "productsWithUkPhoto": 2957,
-  "productsWithUkPhotoByBarcode": 122,
-  "productsWithUkPhotoByName": 2835,
-  "listingsWithReference": 15078,
-  "offersWithCorroboratedReference": 3074,
-  "deals": 1085,
+  "productsShown": 18736,
+  "productsWithUkPhoto": 2960,
+  "productsWithUkPhotoByBarcode": 121,
+  "productsWithUkPhotoByName": 2839,
+  "listingsWithReference": 14916,
+  "offersWithCorroboratedReference": 3069,
+  "deals": 1084,
   "shareWithUkPhoto": 0.158,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
