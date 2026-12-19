@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-18T21:10:56.210Z",
-  "seenAt": "2026-12-18T21:10:56.210Z",
+  "updatedAt": "2026-12-19T01:18:27.970Z",
+  "seenAt": "2026-12-19T01:18:27.970Z",
   "source": "live",
   "listings": [
     {
@@ -10096,7 +10096,7 @@
       "priceGbp": 17.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "LEGO 40707 Year of the Snake.",
       "productType": "LEGO",
@@ -39964,7 +39964,7 @@
       "priceGbp": 26.99,
       "wasPriceGbp": 36.99,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Discover seasonal scents with the Yankee Candle Wax Melt Discovery Gift Set. This beautifully curated collection includes a variety of richly fragranced wax melts, perfect for creating a warm, inviting atmosphere at home. From cosy spices to crisp autumn notes, each melt delivers long-lasting aroma without the flame. Ideal as a gift or a treat for yourself, it’s the perfect way to explore Yankee Candle’s autumn and winter favourites.. Gift Set Includes: - 1x Ceramic aroma lamp - 22g Yankee Candle Silver Sage & Pine wax melt - 22g Christmas Eve wax melt - 22g Cinnamon Stick wax melt - 22g Yankee Candle Midnight Jasmine wax melt - 22g Yankee Candle Vanilla Cupcake wax melt - 22g Yankee Candle Red Apple Wreath wax melt - 22g Yankee Candle Magical Bright Lights wax melt - 22g Vanilla Crème Brûlée wax melt - 22g Yankee Candle Warm Cashmere wax melt - 22g Yankee Candle Sparkling Winterberry wax melt - 22g Yankee Candle White Spruce & Grapefruit wax melt - 22g Yankee Candle Stargazing wax melt.",
       "productType": "Candle",
@@ -62636,7 +62636,7 @@
       "priceGbp": 67.99,
       "wasPriceGbp": 126.5,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: . The One by Dolce & Gabbana is a woody-spicy fragrance for men.. . Reflecting the Dolce & Gabbana man: charismatic and sophisticated. This eau de parfum is a more intense offering compared to the eau de toilette.. Opening with fresh, sparkling notes of bergamot, coriander and basil with a spicy heart on a warm and woody base.. . Fragrance Type: . Woody, Spicy. . Fragrance Notes: . - Top notes: Coriander, Basil, Grapefruit. - Middle notes: Ginger, Orange Blossom, Cardamom. - Base notes: Amber, Cedar, Tobacco. . Launched: . 2015.",
       "productType": "Men's Aftershave",

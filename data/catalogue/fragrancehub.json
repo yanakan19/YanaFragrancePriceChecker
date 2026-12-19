@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-18T21:10:56.210Z",
-  "seenAt": "2026-12-18T21:10:56.210Z",
+  "updatedAt": "2026-12-19T01:18:27.970Z",
+  "seenAt": "2026-12-19T01:18:27.970Z",
   "source": "live",
   "listings": [
     {
@@ -865,7 +865,7 @@
       "priceGbp": 52.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Amjad Honour opens with cardamom, Sichuan pepper, and lemon for a sharp, vibrant start. Patchouli, saffron, rose, and orange blossom create a rich, evolving heart. Frankincense, opoponax, oud, amber, and vanilla provide a deep, resinous finish. . Top Notes: Frankincense, Elemi, Cardamom, Lemon, Sichuan Pepper Heart Notes: Patchouli, Rose, Saffron, Orange Blossom, Geranium Base Notes: Vanilla, Amber, Oud, Ambergris, Benzoin.",
       "productType": null,
