@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 412,
+ "folded": 413,
  "groups": [
   {
    "canonical": "set-abercrombie-and-fitch-fierce-gift-set-edc-100ml-edc-10ml",
@@ -9585,6 +9585,38 @@
    ]
   },
   {
+   "canonical": "set-ean-8011003903221",
+   "absorbed": [
+    "set-versace-versense-gift-set-30ml-edt-50ml-body-lotion"
+   ],
+   "members": [
+    {
+     "id": "set-ean-8011003903221",
+     "brand": "Versace",
+     "name": "Versense Eau De Toilette 30ml & Body Lotion 50ml Gift Set",
+     "concentration": "Eau de Toilette",
+     "ean": "8011003903221",
+     "scent": "versense",
+     "signature": "1x30fragrance|1x50body",
+     "shops": [
+      "beautybase"
+     ]
+    },
+    {
+     "id": "set-versace-versense-gift-set-30ml-edt-50ml-body-lotion",
+     "brand": "Versace",
+     "name": "Versense Gift Set 30ml EDT + 50ml Body Lotion",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "versense",
+     "signature": "1x30fragrance|1x50body",
+     "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-8011003903436",
    "absorbed": [
     "set-dsquared-icon-pour-femme-gift-set-100ml-edp-10ml-edp-toiletry-bag"
@@ -11009,12 +11041,13 @@
     {
      "id": "set-ean-8411061142264",
      "brand": "Carolina Herrera",
-     "name": "Good Girl Gift Set 80ml EDP + 100ml Body Lotion",
+     "name": "Good Girl Eau De Parfum 80ml & Body Lotion 100ml Gift Set",
      "concentration": "Eau de Parfum",
      "ean": "8411061142264",
      "scent": "girl good",
      "signature": "1x100body|1x80fragrance",
      "shops": [
+      "beautybase",
       "perfume-click"
      ]
     },
@@ -17054,6 +17087,38 @@
      "shops": [
       "beaute-boulevard",
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
      ]
     }
    ]
