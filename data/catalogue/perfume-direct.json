@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-19T05:10:07.543Z",
-  "seenAt": "2026-12-19T05:10:07.543Z",
+  "updatedAt": "2026-12-19T09:15:20.569Z",
+  "seenAt": "2026-12-19T09:15:20.569Z",
   "source": "live",
   "listings": [
     {
@@ -5488,7 +5488,7 @@
       "priceGbp": 15.49,
       "wasPriceGbp": 15.9,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: . Target visible signs of ageing with The Ordinary Granactive Retinoid 5% in Squalane, a high-strength, water-free serum designed to improve skin texture and promote a smoother, more youthful-looking complexion. Formulated with advanced retinoid technology and hydrating squalane, this lightweight treatment helps reduce the appearance of fine lines, wrinkles and uneven skin tone. Ideal for experienced retinoid users, it delivers effective anti-ageing benefits while supporting skin hydration and softness. . . Key Benefits . - Targets Signs of Ageing: Helps reduce the appearance of fine lines and wrinkles. . - Improves Skin Texture: Promotes smoother, more even-looking skin. . - Evens Skin Tone: Helps improve the appearance of uneven pigmentation. . - Hydrating Formula: Contains squalane to support moisture retention and skin softness. . - Advanced Retinoid Technology: Designed to target signs of ageing with less irritation than some traditional retinoids. . - High-Strength Formula: Ideal for experienced retinoid users seeking more intensive results. .",
       "productType": "Skin Care",
