@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T09:22:08.415Z",
+  "checkedAt": "2026-12-19T13:19:47.939Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -331,9 +331,9 @@
       "origin": "https://dumontparfums.com",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 146,
+      "listings": 151,
       "pricedInGbp": 0,
-      "withPhoto": 146,
+      "withPhoto": 151,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",

@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-19T09:15:42.436Z",
-  "seenAt": "2026-12-19T09:15:42.436Z",
+  "updatedAt": "2026-12-19T13:15:21.912Z",
+  "seenAt": "2026-12-19T13:15:21.912Z",
   "source": "live",
   "listings": [
     {
@@ -1828,7 +1828,7 @@
       "rawBrand": "Lacoste",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/7D4DD1F6-BBA7-4421-AFDB-8AC57E757397.jpg?v=1742033316",
-      "priceGbp": 13.75,
+      "priceGbp": 14.75,
       "wasPriceGbp": 50,
       "promoEndsAt": null,
       "inStock": true,
@@ -108341,7 +108341,7 @@
       "rawBrand": "Jovan",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/Jovan_Black_Musk_Men_Eau_de_Cologne_Spray_88ml.jpg?v=1797600376",
-      "priceGbp": 6.59,
+      "priceGbp": 5.99,
       "wasPriceGbp": 25.5,
       "promoEndsAt": null,
       "inStock": true,

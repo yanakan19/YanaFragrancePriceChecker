@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-19T09:15:42.436Z",
-  "seenAt": "2026-12-19T09:15:42.436Z",
+  "updatedAt": "2026-12-19T13:15:21.912Z",
+  "seenAt": "2026-12-19T13:15:21.912Z",
   "source": "live",
   "listings": [
     {
@@ -20530,7 +20530,7 @@
       "priceGbp": 11,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "0.",
       "productType": "FRAGRANCE",
@@ -39505,7 +39505,7 @@
       "priceGbp": 20,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About me: Wrap yourself in the fragrance that’s perfect for every occasion, the floral and oriental perfume of Little Black Dress Eau de Parfum. Elegant scents of beautiful honeysuckle, exotic ylang-ylang and sophisticated milkwood. Product specification: • Top note: honeysuckle. • Middle note: ylang-ylang. • Base note: milkwood. • 100ml. How to wear me: Feel your most confident whether you’re heading to the office, on the school run or for dinner with friends. Spritz the floral and oriental perfume onto your pulse points for the perfect final accessory. Make the scent last even longer by pairing with the matching body lotion.",
       "productType": "FRAGRANCE",

@@ -1,7 +1,7 @@
 {
   "retailerId": "bujairami",
-  "updatedAt": "2026-12-19T09:18:58.202Z",
-  "seenAt": "2026-12-19T09:18:58.202Z",
+  "updatedAt": "2026-12-19T13:16:47.094Z",
+  "seenAt": "2026-12-19T13:16:47.094Z",
   "source": "live",
   "listings": [
     {
@@ -3784,7 +3784,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "A fresh and aromatic fragrance opening with sparkling bergamot, juicy mandarin, and spicy pink pepper. The heart blends herbal clary sage with fruity blackcurrant, while vetiver and tonka bean create a smooth, warm, and refined finish.. Fragrance Notes . Top: Pink Pepper, Bergamot, Mandarin. Heart: Clary Sage, Blackcurrant. Base: Vetiver, Tonka Bean. Profile: Fresh • Citrus • Aromatic • Fruity • Woody • Warm.",
       "productType": null,

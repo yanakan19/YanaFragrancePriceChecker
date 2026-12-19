@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-19T09:22:06.623Z",
-  "seenAt": "2026-12-19T09:22:06.623Z",
+  "updatedAt": "2026-12-19T13:19:45.980Z",
+  "seenAt": "2026-12-19T13:19:45.980Z",
   "source": "live",
   "listings": [
     {
@@ -6592,7 +6592,7 @@
       "priceGbp": 11,
       "wasPriceGbp": 20,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Our White Musk® L’Eau Eau de Toilette has fresh, light and fruity notes that leave you feeling unafraid to express yourself. Made with cruelty-free musk..",
       "productType": "Eau De Toilette",

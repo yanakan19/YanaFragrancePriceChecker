@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-12-19T09:15:20.569Z",
-  "seenAt": "2026-12-19T09:15:20.569Z",
+  "updatedAt": "2026-12-19T13:15:30.387Z",
+  "seenAt": "2026-12-19T13:15:30.387Z",
   "source": "live",
   "listings": [
     {
@@ -1624,7 +1624,7 @@
       "priceGbp": 50,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "A study of tea – the perfumer’s favourite beverage. Drinking tea is a ritual that reveals all of life’s secrets and truths. Twists of steam. Infusions of citrus, green plum, and pale jasmine petals. Brews of dried jade and smoked black leaves, peace and calm steeped in emerald.. Earl Grey, hot. – Jean-Luc Picard. The formula for THÉ TEA blends extractions of black tea, green tea, maté and a captive jasmine infusion exclusive to our partners Accords & Parfums.. NOTES / SCENT IMPRESSIONS. Bergamot, Green mandarin, Earl Grey, Rosewood, Maesil-cha. White tea, Black tea, Jasmine tea, Green tea. Maté, Matcha, Cedarwood, Boxwood. FRAGRANCE GENRE / FAMILY. Tea, Citrus, Floral, Green.",
       "productType": "Perfume",
@@ -1693,7 +1693,7 @@
       "priceGbp": 50,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "A floral bouquet inspired by the idealised memory of a 1980s face cream and cosmetics. Orris and rose de mai form the centre of this sentimental creation, bringing powdery softness, whilst neroli and tuberose impart freshness and natural complexity.. A previous version of ICONIC, designed specifically for skincare applications, was exhibited in Unveiling the Essence: A Journey into Perfumery Formulas at the Institute of Art and Olfaction in 2025. The formula has been modified to perform as perfume.. NOTES / SCENT IMPRESSIONS. Neroli, Violet. Orris, Rose de Mai, Tuberose. Sandalwood, Patchouli, Musk, Vanilla. FRAGRANCE GENRE / FAMILY. Powdery, Floral, Creamy.",
       "productType": "Perfume",
@@ -3855,7 +3855,7 @@
       "priceGbp": 120,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Strawberries, Bubbles, Ginger, Magnolia, Iso E Super, Sandalwood, Leather, Musk. . This dazzling leather floral unisex fragrance is for those who are not afraid to embrace their playful side.. . \"LAURAKIMOU! - translated as \"My Little Laura\" from Greek and is dedicated to the perfumer's daughter. Lauraki (λαβράκι) also is the Greek word for sea bass, and it is used as a term to express good fortune like hitting the jackpot. And so my little Laura also happens to be my jackpot. 10 years ago we started working on her scent. As Laura got older, her taste matured with her and so did the perfume. After more than 400 trials and numerous restarts from scratch, we have arrived at this version we present today. A magnolia overdose spiked with ginger and champagne-soaked strawberries, musk, sandalwood and leather, this cocktail is guaranteed to turn some heads. Playful yet fearless, this fragrance captures the wicked spirit of those who do not play by the rules.\" - Spyros Drosopoulos .",
       "productType": "Perfume",

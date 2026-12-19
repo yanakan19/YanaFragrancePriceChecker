@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-19T09:22:07.781Z",
-  "seenAt": "2026-12-19T09:22:07.781Z",
+  "updatedAt": "2026-12-19T13:19:47.456Z",
+  "seenAt": "2026-12-19T13:19:47.456Z",
   "source": "live",
   "listings": [
     {
@@ -3602,7 +3602,7 @@
       "priceGbp": 39,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Indulge in a luxurious cleansing experience with our Bath & Shower Gel, infused with the captivating scent of Norma Jean White Rose, Peppered Citrus, and Cedarwood, gently soothing your skin with Aloe Leaf Juice.",
       "productType": null,

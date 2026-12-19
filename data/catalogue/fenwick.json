@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-19T09:15:20.569Z",
-  "seenAt": "2026-12-19T09:15:20.569Z",
+  "updatedAt": "2026-12-19T13:15:30.387Z",
+  "seenAt": "2026-12-19T13:15:30.387Z",
   "source": "live",
   "listings": [
     {
@@ -2912,7 +2912,7 @@
       "priceGbp": 87,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "The I Will Eau de Parfum 60ml from Giorgio Armani offers a sophisticated addition to your fragrance collection. Designed for those who appreciate contemporary masculine scents, this fragrance is ideal for everyday wear or special occasions. A refined choice for gifting or personal indulgence..",
       "productType": "Men's Fragrances",
@@ -5925,7 +5925,7 @@
       "priceGbp": 230,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Tom Ford Tobacco Chocolat Eau de Parfum brings together the rich character suggested by tobacco and chocolate in an indulgent fragrance composition. Deep and sophisticated, the scent is designed to create a warm, distinctive and memorable impression..",
       "productType": "Women's Fragrances",
@@ -6638,7 +6638,7 @@
       "priceGbp": 115,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover the distinctive character of Kilian Paris Midnight Espresso Eau De Parfum, a sophisticated unisex fragrance with an expressive and refined presence. Presented in a generous 75ml size, it offers a luxurious addition to an everyday or evening fragrance collection..",
       "productType": "Unisex Fragrance",

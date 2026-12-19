@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-19T09:15:20.569Z",
-  "seenAt": "2026-12-19T09:15:20.569Z",
+  "updatedAt": "2026-12-19T13:15:30.387Z",
+  "seenAt": "2026-12-19T13:15:30.387Z",
   "source": "live",
   "listings": [
     {
@@ -106,7 +106,7 @@
       "priceGbp": 32.99,
       "wasPriceGbp": 39.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Afnan Rare Reef 100ml unisex perfume combines citrus top notes with herbal and floral middle notes, supported by a warm, musky base. Its balanced composition offers a complex scent profile suitable for diverse environments and prolonged wear. .",
       "productType": null,
@@ -2038,7 +2038,7 @@
       "priceGbp": 49.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": null,
       "productType": "Eau De Parfum",
