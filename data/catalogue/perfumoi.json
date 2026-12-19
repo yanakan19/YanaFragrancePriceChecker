@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-19T17:15:36.006Z",
-  "seenAt": "2026-12-19T17:15:36.006Z",
+  "updatedAt": "2026-12-19T21:11:14.622Z",
+  "seenAt": "2026-12-19T21:11:14.622Z",
   "source": "live",
   "listings": [
     {
@@ -3579,7 +3579,7 @@
       "priceGbp": 19.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Calvin Klein Obsession Eau de Parfum Spray is a warm fragrance created for customers who enjoy a rich and expressive scent. It opens with vibrant first notes of vanilla, mandarin, and peach, develops into a complex heart featuring jasmine, cedarwood, and exotic spices, and settles into a smooth lasting base of musk, amber, and vetiver. Suitable for evening wear and cooler seasons, this fragrance is a strong choice for anyone looking for a scent that feels elegant and confident.. Why customers choose it Well-suited for evenings and cooler weather. A great option for special occasions and evening wear. Designed for customers who prefer warm, oriental scents.",
       "productType": "Eau de Parfum",

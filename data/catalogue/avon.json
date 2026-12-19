@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-19T17:15:52.011Z",
-  "seenAt": "2026-12-19T17:15:52.011Z",
+  "updatedAt": "2026-12-19T21:10:55.427Z",
+  "seenAt": "2026-12-19T21:10:55.427Z",
   "source": "live",
   "listings": [
     {
@@ -3579,7 +3579,7 @@
       "priceGbp": 9.5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About me: . It’s time for you to shimmer from sunset to sunrise with this light-reflecting Glow On Highlighter. All it takes it a few simple sweeps and you’re good to glow!. . Product Specification: . Illuminating highlighter builds to a luminous glow with a silky feel. Weightless formula lasts all day*. Infused with light-reflecting pearls for a dewy radiance.. . How to use me: . Sweep across your cheekbones, brow bones and the bridge of your nose with our Fan Brush to illuminate and accentuate.. . . *Based on a consumer study with 123 participants..",
       "productType": "COLOR",
@@ -5787,7 +5787,7 @@
       "priceGbp": 21,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "What is the Far Away Beyond Opulence Gift Set?. It’s a radiant luxurious fragrance gift set designed to bloom with you from day to night.. Featuring our first 10-hour parfum* powered by Max Bloom Technology, it releases waves of rich, opulent scent with every movement.. Expect a velvety floral heart, wrapped in spiced warmth and glowing amber woods, plus an exclusive purse spray for on-the-go fragrance allure.. Set includes. Eau de Parfum 50 ml. Purse Spray 10 ml. Scent type. A bold, radiant floral amber spicy fragrance.. Key notes. Top: Cardamom Milk Accord, Pink Peppercorn CO₂ Orpur™, Caramelised Plum. Middle: Ylang Ylang Oil Orpur™, Tuberose Aura, Camellia Elegans. Bottom: Amber Gem, Sandalwood, Magnified Vanilla. Why you’ll love it. Long-lasting trail that leaves a confident, unforgettable impression.. Purse spray is perfect for on-the-go fragrance top-ups. Beautiful, gift-ready packaging that feels as special as it looks.. *Based on a sensory test carried out by up to 13 specialists evaluating fragrance intensity, January 21, 2025.. . Spray Eau de Parfum onto pulse points – wrists, neck and décolletage – to unleash the scent.. Use the Purse Spray for on-the-go top-ups..",
       "productType": "FRAGRANCE",
@@ -14688,7 +14688,7 @@
       "priceGbp": 3.75,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Get to know it: We get it, mornings can be chaotic, so we’ve created a body lotion that delivers the all-day hydration your skin craves. Formulated with vitamin E, our Moisture Lock Complex and enriched with natural watermelon extract, it works to help keep your skin looking smooth and healthy.. Why you’ll love it: • Formulated with vitamin E & enriched with natural watermelon extract. • Instantly hydrates. • Gentle on skin & non-greasy feel. • Absorbs quickly. • All day moisture.* • Refreshing, watermelon scent.. How to use it: After showering, massage a generous amount of this watermelon-scented body lotion for gorgeously hydrated skin.. What’s in: Body lotions that match your life’s pace.. What’s out: Heavy, greasy body lotions that don’t absorb quickly.. *Based on clinical efficacy studies with 28 (hand cream) and 35 (lotion gel cream & lotion mist spray) people and consumer science study 07-693 (body lotion & multipurpose cream)..",
       "productType": "BODY",

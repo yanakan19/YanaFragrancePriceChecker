@@ -1,7 +1,7 @@
 {
   "retailerId": "rasasi-uk-store",
-  "updatedAt": "2026-12-19T17:15:52.011Z",
-  "seenAt": "2026-12-19T17:15:52.011Z",
+  "updatedAt": "2026-12-19T21:10:55.427Z",
+  "seenAt": "2026-12-19T21:10:55.427Z",
   "source": "live",
   "listings": [
     {
@@ -267,7 +267,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.9,
-        "count": 11
+        "count": 12
       },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
@@ -309,7 +309,7 @@
       "rawBrand": "Rasasi",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/hawas-sapphire_3a845680-123b-4e2e-b7ee-5827da182340.png?v=1794745220",
-      "description": "The FBF Edition of Hawas Sapphire — a vibrant, electric Eau de Parfum for him, inspired by the energy of the ocean caught beneath a flash of lightning. Crisp citrus and sun-warmed spice open with a refreshing rush, while orange blossom and sandalwood add depth and a warm musk-and-ambergris base keeps it engaging. Bright, powerful and confidently masculine — built for spring and summer, daytime wear and travel, with enough spice to carry into the evening. Often searched as Hawas Saphire — this is the genuine Rasasi Hawas Sapphire, shipped free across the UK.",
+      "description": "Rasasi's FBFragrances Edition of Hawas Sapphire — a vibrant, electric Eau de Parfum for him, inspired by the energy of the ocean caught beneath a flash of lightning. Crisp citrus and sun-warmed spice open with a refreshing rush, while orange blossom and sandalwood add depth and a warm musk-and-ambergris base keeps it engaging. Bright, powerful and confidently masculine — built for spring and summer, daytime wear and travel, with enough spice to carry into the evening.",
       "priceGbp": 39.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
@@ -366,8 +366,8 @@
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {
-        "value": 4.7,
-        "count": 11
+        "value": 4.8,
+        "count": 12
       },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-10-08T06:03:30.337Z",
@@ -741,7 +741,7 @@
       "rawBrand": "Rasasi",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/shuhrah-sensuelle-1.jpg?v=1786950336",
-      "description": "Shuhrah Sensuelle For Her — the feminine counterpart to Shuhrah Pour Homme, and a floral ode to elegance and charm. It opens on fresh lemon lifted by a touch of sensual sage, then unfolds into an elegant heart of lily of the valley, jasmine and iris. The composition settles on distinctive musk, exotic patchouli, exclusive ambergris and agar wood — aromatic, softly oriental and refined enough for everyday wear.",
+      "description": "Shuhrah Sensuelle For Her — the feminine counterpart to Shuhrah Pour Homme, and a floral ode to elegance and charm. It opens on fresh lemon lifted by a touch of sensual sage, then unfolds into an elegant heart of lily of the valley, jasmine and iris. The composition settles on distinctive musk, exotic patchouli, ambergris and agar wood — aromatic, softly oriental and refined enough for everyday wear.",
       "priceGbp": 16,
       "wasPriceGbp": null,
       "promoEndsAt": null,

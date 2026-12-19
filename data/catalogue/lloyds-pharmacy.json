@@ -1,7 +1,7 @@
 {
   "retailerId": "lloyds-pharmacy",
-  "updatedAt": "2026-12-19T17:15:36.006Z",
-  "seenAt": "2026-12-19T17:15:36.006Z",
+  "updatedAt": "2026-12-19T21:11:14.622Z",
+  "seenAt": "2026-12-19T21:11:14.622Z",
   "source": "live",
   "listings": [
     {
@@ -3671,7 +3671,7 @@
       "priceGbp": 28.43,
       "wasPriceGbp": 57,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Product features. ##features##. Sophisticated and masculine. Blends lavender, melon, and mandarin notes. Long-lasting scent. ##end-features##. Product description. An effortlessly confident fragrance; the encapsulation of modern masculine elegance. Jimmy Choo Man Intense EDT 50ml, with its distinctive scent, captures the essence of style, power, and refinement. . Featuring a blend of lavender, melon, mandarin for a fruity freshness that dries down to reveal a base spice of patchouli and tonka bean. Jimmy Choo Man Intense is incredibly masculine and purely seductive.. Features of Jimmy Choo Man Intense EDT 50ml. Includes top notes of lavender. Middle note of honeysuckle for a fresh, floral scent. Base notes of patchouli and tonka bean for spice and depth. ##accordion-start##. Specifications. Brand: Jimmy Choo. Volume: 50ml. Type: Eau De Toilette. ##accordion-item-end##. Suitable for. Men. Everyday use. ##accordion-item-end##. Warnings and cautions. For external use only. Avoid contact with eyes. Store in a cool, dry place. Keep out of reach of children. ##accordion-item-end##. How to use. Spray onto pulse points (wrists, neck, etc.). Do not rub the skin after spraying, this will alter how the fragrance develops.. ##accordion-item-end##. Ingredients. Lavender, Melon, Mandarin, Patchouli, Tonka Bean. ##accordion-item-end##. ##delivery-accordion##. ##accordion-end##.",
       "productType": "Fragrance",
