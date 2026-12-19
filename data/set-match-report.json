@@ -1,39 +1,7 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 418,
+ "folded": 411,
  "groups": [
-  {
-   "canonical": "set-125th-bloom-eau-de-parfum-3x10-ml",
-   "absorbed": [
-    "set-125th-bloom-eau-de-parfum-3x10ml"
-   ],
-   "members": [
-    {
-     "id": "set-125th-bloom-eau-de-parfum-3x10-ml",
-     "brand": "Vilhelm Parfumerie",
-     "name": "125th & Bloom Eau de Parfum 3x10 ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "125th bloom",
-     "signature": "3x10fragrance",
-     "shops": [
-      "nicchia-luxury-uk"
-     ]
-    },
-    {
-     "id": "set-125th-bloom-eau-de-parfum-3x10ml",
-     "brand": "Vilhelm Parfumerie",
-     "name": "125th & Bloom Eau de Parfum 3x10ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "125th bloom",
-     "signature": "3x10fragrance",
-     "shops": [
-      "liberty-london"
-     ]
-    }
-   ]
-  },
   {
    "canonical": "set-abercrombie-and-fitch-fierce-gift-set-edc-100ml-edc-10ml",
    "absorbed": [
@@ -62,38 +30,6 @@
      "signature": "1x100fragrance|1x10fragrance",
      "shops": [
       "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-back-to-the-roots-eau-de-parfum-3x10-ml",
-   "absorbed": [
-    "set-back-to-the-roots-eau-de-parfum-3x10ml"
-   ],
-   "members": [
-    {
-     "id": "set-back-to-the-roots-eau-de-parfum-3x10-ml",
-     "brand": "Vilhelm Parfumerie",
-     "name": "Back to the Roots Eau de Parfum 3x10 ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "back roots to",
-     "signature": "3x10fragrance",
-     "shops": [
-      "nicchia-luxury-uk"
-     ]
-    },
-    {
-     "id": "set-back-to-the-roots-eau-de-parfum-3x10ml",
-     "brand": "Vilhelm Parfumerie",
-     "name": "Back to the Roots Eau de Parfum 3x10ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "back roots to",
-     "signature": "3x10fragrance",
-     "shops": [
-      "liberty-london"
      ]
     }
    ]
@@ -236,38 +172,6 @@
      "signature": "1x100fragrance|1x150body|1x150wash",
      "shops": [
       "the-beauty-store-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-dear-polly-eau-de-parfum-3-x-10ml",
-   "absorbed": [
-    "set-dear-polly-eau-de-parfum-3x10-ml"
-   ],
-   "members": [
-    {
-     "id": "set-dear-polly-eau-de-parfum-3-x-10ml",
-     "brand": "Vilhelm Parfumerie",
-     "name": "Dear Polly Eau de Parfum 3 x 10ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "dear polly",
-     "signature": "3x10fragrance",
-     "shops": [
-      "liberty-london"
-     ]
-    },
-    {
-     "id": "set-dear-polly-eau-de-parfum-3x10-ml",
-     "brand": "Vilhelm Parfumerie",
-     "name": "Dear Polly Eau de Parfum 3x10 ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "dear polly",
-     "signature": "3x10fragrance",
-     "shops": [
-      "nicchia-luxury-uk"
      ]
     }
    ]
@@ -12190,38 +12094,6 @@
    ]
   },
   {
-   "canonical": "set-mango-skin-eau-de-parfum-3x10-ml",
-   "absorbed": [
-    "set-mango-skin-eau-de-parfum-3x10ml"
-   ],
-   "members": [
-    {
-     "id": "set-mango-skin-eau-de-parfum-3x10-ml",
-     "brand": "Vilhelm Parfumerie",
-     "name": "Mango Skin Eau de Parfum 3x10 ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "mango skin",
-     "signature": "3x10fragrance",
-     "shops": [
-      "nicchia-luxury-uk"
-     ]
-    },
-    {
-     "id": "set-mango-skin-eau-de-parfum-3x10ml",
-     "brand": "Vilhelm Parfumerie",
-     "name": "Mango Skin Eau de Parfum 3x10ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "mango skin",
-     "signature": "3x10fragrance",
-     "shops": [
-      "liberty-london"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-marc-jacobs-perfect-eau-de-parfum-50ml-fragrance-gift-set",
    "absorbed": [
     "set-marc-jacobs-perfect-gift-set-50ml-edp-10ml-edp"
@@ -12281,38 +12153,6 @@
      "signature": "1x100body|1x100fragrance|1x100wash|1x5fragrance",
      "shops": [
       "the-beauty-store-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-morning-chess-eau-de-parfum-3-x-10ml",
-   "absorbed": [
-    "set-morning-chess-eau-de-parfum-3x10-ml"
-   ],
-   "members": [
-    {
-     "id": "set-morning-chess-eau-de-parfum-3-x-10ml",
-     "brand": "Vilhelm Parfumerie",
-     "name": "Morning Chess Eau de Parfum 3 x 10ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "chess morning",
-     "signature": "3x10fragrance",
-     "shops": [
-      "liberty-london"
-     ]
-    },
-    {
-     "id": "set-morning-chess-eau-de-parfum-3x10-ml",
-     "brand": "Vilhelm Parfumerie",
-     "name": "Morning Chess Eau de Parfum 3x10 ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "chess morning",
-     "signature": "3x10fragrance",
-     "shops": [
-      "nicchia-luxury-uk"
      ]
     }
    ]
@@ -12441,70 +12281,6 @@
      "signature": "3p",
      "shops": [
       "aromique"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-poets-of-berlin-eau-de-parfum-3-x-10ml",
-   "absorbed": [
-    "set-poets-of-berlin-eau-de-parfum-3x10-ml"
-   ],
-   "members": [
-    {
-     "id": "set-poets-of-berlin-eau-de-parfum-3-x-10ml",
-     "brand": "Vilhelm Parfumerie",
-     "name": "Poets of Berlin Eau de Parfum 3 x 10ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "berlin poets",
-     "signature": "3x10fragrance",
-     "shops": [
-      "liberty-london"
-     ]
-    },
-    {
-     "id": "set-poets-of-berlin-eau-de-parfum-3x10-ml",
-     "brand": "Vilhelm Parfumerie",
-     "name": "Poets Of Berlin Eau de Parfum 3x10 ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "berlin poets",
-     "signature": "3x10fragrance",
-     "shops": [
-      "nicchia-luxury-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-sparkling-jo-eau-de-parfum-3-x-10ml",
-   "absorbed": [
-    "set-sparkling-jo-eau-de-parfum-3x10-ml"
-   ],
-   "members": [
-    {
-     "id": "set-sparkling-jo-eau-de-parfum-3-x-10ml",
-     "brand": "Vilhelm Parfumerie",
-     "name": "Sparkling Jo Eau de Parfum 3 x 10ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "jo sparkling",
-     "signature": "3x10fragrance",
-     "shops": [
-      "liberty-london"
-     ]
-    },
-    {
-     "id": "set-sparkling-jo-eau-de-parfum-3x10-ml",
-     "brand": "Vilhelm Parfumerie",
-     "name": "Sparkling Jo Eau de Parfum 3x10 ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "jo sparkling",
-     "signature": "3x10fragrance",
-     "shops": [
-      "nicchia-luxury-uk"
      ]
     }
    ]
@@ -17909,6 +17685,37 @@
      "signature": "1x7fragrance|3x7fragrance",
      "shops": [
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 888066141192, 888066167109"
+   ],
+   "members": [
+    {
+     "id": "set-ean-888066141192",
+     "brand": "Tom Ford",
+     "name": "Oud Wood Eau de Parfum 50ml Spray + 10ml Set",
+     "concentration": "Eau de Parfum",
+     "ean": "888066141192",
+     "scent": "oud wood",
+     "signature": "1x10fragrance|1x50fragrance",
+     "shops": [
+      "paco-perfumerias-uk"
+     ]
+    },
+    {
+     "id": "set-ean-888066167109",
+     "brand": "Tom Ford",
+     "name": "Oud Wood 50ml Eau de Parfum + 10ml Set",
+     "concentration": "Eau de Parfum",
+     "ean": "888066167109",
+     "scent": "oud wood",
+     "signature": "1x10fragrance|1x50fragrance",
+     "shops": [
+      "fragrance-click"
      ]
     }
    ]
