@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-18T09:38:49.838Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-19T09:18:41.673Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -385,6 +385,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "alharamain|amberoudcarbonedition|edp": ["","https://alharamainperfumes.co.uk/products/al-haramain-amber-oud-carbon-edition-60ml-eau-de-parfum"],
   "alharamain|amberouddubainightextraitunisex|edp": ["","https://alharamainperfumes.co.uk/products/amber-oud-dubai-night-100ml-extrait"],
   "alharamain|amberouddubainightunisexperfumegiftset75ml30ml250ml|unstated": ["","https://alharamainperfumes.co.uk/products/amber-oud-dubai-night-perfumery-gift-set-with-75ml-30ml-body-mist"],
+  "alharamain|amberouddubainight|disputed": ["","https://alharamainperfumes.co.uk/products/amber-oud-dubai-night-100ml-extrait"],
   "alharamain|amberouddubainight|extrait": ["","https://alharamainperfumes.co.uk/products/amber-oud-dubai-night-100ml-extrait"],
   "alharamain|amberoudgold9999dubaieditionunisex|extrait": ["","https://alharamainperfumes.co.uk/products/amber-oud-gold-999-9-dubai-edition-75ml-extrait-de-parfum"],
   "alharamain|amberoudgoldedition": ["Al-Haramain-Perfumes/Amber-Oud-Gold-Edition-51816","https://alharamainperfumes.co.uk/products/al-haramain-amber-oud-gold-edition-120ml-spray"],
@@ -2032,6 +2033,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "bellavitauk|devilunisex": ["","https://bellavitaluxury.uk/products/devil-unisex-perfume-100-ml"],
   "bellavitauk|devilunisexb2g1": ["","https://bellavitaluxury.uk/products/devil-unisex-perfume-100-ml-b2g1"],
   "bellavitauk|devilunisexb2g1|unstated": ["","https://bellavitaluxury.uk/products/devil-unisex-perfume-100-ml-b2g1"],
+  "bellavitauk|devilunisexboxingday": ["","https://bellavitaluxury.uk/products/devil-unisex-perfume-100-ml-boxing-day"],
+  "bellavitauk|devilunisexboxingday|unstated": ["","https://bellavitaluxury.uk/products/devil-unisex-perfume-100-ml-boxing-day"],
   "bellavitauk|devilunisexbyob": ["","https://bellavitaluxury.uk/products/devil-unisex-perfume-100-ml-byob"],
   "bellavitauk|devilunisexbyob|unstated": ["","https://bellavitaluxury.uk/products/devil-unisex-perfume-100-ml-byob"],
   "bellavitauk|devilunisex|unstated": ["","https://bellavitaluxury.uk/products/devil-unisex-perfume-100-ml"],
@@ -3407,6 +3410,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "elizabetharden|sunflowershoneydaze|edt": ["","https://www.elizabetharden.co.uk/products/sunflowers-honeydaze-eau-de-toilette"],
   "elizabetharden|sunflowerssunrise|edt": ["","https://www.elizabetharden.co.uk/products/sunflowers-sunrise-eau-de-toilette-spray"],
   "elizabetharden|whitetea": ["Elizabeth-Arden/White-Tea-42439",""],
+  "elizabetharden|whiteteaeaudetoilette2pieceset|edt": ["","https://www.elizabetharden.co.uk/products/elizabeth-arden-white-tea-edt-30ml-2-piece-set"],
   "elizabetharden|whiteteaeauflorale|edt": ["","https://www.elizabetharden.co.uk/products/white-tea-eau-florale-eau-de-toilette"],
   "elizabetharden|whiteteaeaufraiche": ["Elizabeth-Arden/White-Tea-Eau-Fraiche-79933",""],
   "elizabetharden|whiteteaeaufraiche|edt": ["Elizabeth-Arden/White-Tea-Eau-Fraiche-79933","https://www.elizabetharden.co.uk/products/elizabeth-arden-white-tea-eau-de-toilette-spray"],
@@ -8761,6 +8765,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "xerjoff|aurum|parfum": ["","https://www.xerjoff.com/en-uk/products/aurum-parfum"],
   "xerjoff|bluehope|parfum": ["","https://www.xerjoff.com/en-uk/products/blue-hope-parfum"],
   "xerjoff|bouquetideale|edp": ["","https://www.xerjoff.com/en-uk/products/bouquet-ideale-eau-de-parfum"],
+  "xerjoff|casafutura|edp": ["","https://www.xerjoff.com/en-uk/products/casafutura-eau-de-parfum"],
   "xerjoff|ceylon|parfum": ["","https://www.xerjoff.com/en-uk/products/ceylon-parfum"],
   "xerjoff|comandante|edp": ["","https://www.xerjoff.com/en-uk/products/comandante-eau-de-parfum"],
   "xerjoff|coro|edp": ["","https://www.xerjoff.com/en-uk/products/coro-eau-de-parfum"],
@@ -8790,6 +8795,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "xerjoff|granballo|edp": ["","https://www.xerjoff.com/en-uk/products/gran-ballo-eau-de-parfum"],
   "xerjoff|groovexcape|parfum": ["","https://www.xerjoff.com/en-uk/products/groove-xcape-parfum"],
   "xerjoff|hayat|parfum": ["","https://www.xerjoff.com/en-uk/products/hayat-parfum"],
+  "xerjoff|holysm|extrait": ["","https://www.xerjoff.com/en-uk/products/holysm-parfum"],
   "xerjoff|holysm|parfum": ["","https://www.xerjoff.com/en-uk/products/holysm-parfum"],
   "xerjoff|hommeanniversary|parfum": ["","https://www.xerjoff.com/en-uk/products/homme-anniversary-parfum"],
   "xerjoff|ilm|parfum": ["","https://www.xerjoff.com/en-uk/products/ilm-parfum"],
