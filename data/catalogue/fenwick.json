@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-20T13:14:44.724Z",
-  "seenAt": "2026-12-20T13:14:44.724Z",
+  "updatedAt": "2026-12-20T17:17:21.615Z",
+  "seenAt": "2026-12-20T17:17:21.615Z",
   "source": "live",
   "listings": [
     {
@@ -2958,7 +2958,7 @@
       "priceGbp": 120,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The I Will Eau de Parfum 100ml from Giorgio Armani offers a sophisticated addition to your fragrance collection. Designed for those who appreciate contemporary masculine scents, this fragrance is ideal for everyday wear or special occasions. A refined choice for gifting or personal indulgence..",
       "productType": "Men's Fragrances",
@@ -9628,7 +9628,7 @@
       "priceGbp": 87,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Paradigme Eau de Parfum 50ml by PRADA is a refined fragrance blending warm amber and fresh geranium notes. This elegant scent offers a balanced and sophisticated aroma, perfect for everyday wear or special occasions. The 50ml bottle provides a convenient size that fits seamlessly into any collection. Experience the harmonious fusion of vibrant floral and amber tones with Paradigme..",
       "productType": "Men's Fragrances",
@@ -23290,7 +23290,7 @@
       "priceGbp": 189,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The Costa Azzurra Parfum 100ml by Tom Ford is a woody aromatic fragrance inspired by the freshness of the Mediterranean coast. Notes of driftwood, sea air, citrus and oak create depth and warmth with a refined, sunlit character. An evocative scent capturing the sophistication of endless summer..",
       "productType": "Women's Fragrances",

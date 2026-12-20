@@ -1,34 +1,9 @@
 {
   "retailerId": "justmylook",
-  "updatedAt": "2026-12-20T13:14:44.724Z",
-  "seenAt": "2026-12-20T13:14:44.724Z",
+  "updatedAt": "2026-12-20T17:17:21.615Z",
+  "seenAt": "2026-12-20T17:17:21.615Z",
   "source": "live",
   "listings": [
-    {
-      "retailerSku": "PAC0015",
-      "url": "https://www.justmylook.com/products/paco-rabanne-black-xs-pour-homme-eau-de-toilette-100ml",
-      "rawTitle": "Paco Rabanne Black XS Pour Homme Eau De Toilette 100ml",
-      "rawBrand": "Paco Rabanne",
-      "ean": "3349668576111",
-      "imageUrl": "https://www.justmylook.com/cdn/shop/files/PAC0015_785c4756-f1e4-4db6-8529-aa43da8eb4c4.png?v=1769531010",
-      "description": "Paco Rabanne Black XS Pour Homme Eau De Toilette (100ml) is a sensual, seductive, woody EDT for men which is expressly masculine despite its sweet undertones. Sultry and distinctive, it is at once bold and enduring which makes it perfect for evening wear.Opening with a citrus, herby blend of Lemon and Sage, it leads on to a heart of Praline, Cinnamon and Cardamom. This culminates in a woody, earthy dry down of Rosewood, Amber and Patchouli. Top Notes: Lemon and Sage. Heart Notes: Praline, Cin...",
-      "priceGbp": 37.99,
-      "wasPriceGbp": null,
-      "promoEndsAt": "2027-12-31T00:00:00.000Z",
-      "inStock": true,
-      "sectionId": "sitemap",
-      "rating": {
-        "value": 4.89,
-        "count": 38
-      },
-      "retailerId": "justmylook",
-      "firstSeenAt": "2026-08-05T12:50:37.260Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": "2026-12-20T13:14:44.724Z",
-      "eligibleForNewBadge": true,
-      "variantId": null
-    },
     {
       "retailerSku": "LSCO0016",
       "url": "https://www.justmylook.com/products/little-soap-company-eco-warrior-unperfumed-olive-oil-soap-bar-100g",
@@ -193,7 +168,7 @@
       "inStock": false,
       "sectionId": "sitemap",
       "rating": {
-        "value": 4.83,
+        "value": 4.82,
         "count": 109
       },
       "retailerId": "justmylook",
@@ -318,8 +293,8 @@
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {
-        "value": 4.8,
-        "count": 79
+        "value": 4.79,
+        "count": 80
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:32:03.579Z",
@@ -344,7 +319,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.94,
-        "count": 48
+        "count": 49
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:32:03.579Z",
@@ -819,7 +794,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 5,
-        "count": 19
+        "count": 20
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:42:34.212Z",
@@ -993,8 +968,8 @@
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {
-        "value": 4.87,
-        "count": 55
+        "value": 4.88,
+        "count": 57
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:42:34.212Z",
@@ -1076,6 +1051,31 @@
       "status": "active",
       "delistedAt": null,
       "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "PAC0015",
+      "url": "https://www.justmylook.com/products/paco-rabanne-black-xs-pour-homme-eau-de-toilette-100ml",
+      "rawTitle": "Paco Rabanne Black XS Pour Homme Eau De Toilette 100ml",
+      "rawBrand": "Paco Rabanne",
+      "ean": "3349668576111",
+      "imageUrl": "https://www.justmylook.com/cdn/shop/files/PAC0015_785c4756-f1e4-4db6-8529-aa43da8eb4c4.png?v=1769531010",
+      "description": "Paco Rabanne Black XS Pour Homme Eau De Toilette (100ml) is a sensual, seductive, woody EDT for men which is expressly masculine despite its sweet undertones. Sultry and distinctive, it is at once bold and enduring which makes it perfect for evening wear.Opening with a citrus, herby blend of Lemon and Sage, it leads on to a heart of Praline, Cinnamon and Cardamom. This culminates in a woody, earthy dry down of Rosewood, Amber and Patchouli. Top Notes: Lemon and Sage. Heart Notes: Praline, Cin...",
+      "priceGbp": 37.99,
+      "wasPriceGbp": null,
+      "promoEndsAt": "2027-12-31T00:00:00.000Z",
+      "inStock": true,
+      "sectionId": "sitemap",
+      "rating": {
+        "value": 4.89,
+        "count": 38
+      },
+      "retailerId": "justmylook",
+      "firstSeenAt": "2026-08-05T12:50:37.260Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": "2026-12-20T13:14:44.724Z",
       "eligibleForNewBadge": true,
       "variantId": null
     },
@@ -7203,7 +7203,7 @@
       "priceGbp": 15.95,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -7586,7 +7586,7 @@
       "priceGbp": 239.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -14990,7 +14990,7 @@
       "priceGbp": 224.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -25554,7 +25554,7 @@
       "priceGbp": 23.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -32499,7 +32499,7 @@
       "priceGbp": 22.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -32565,7 +32565,7 @@
       "priceGbp": 58.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -38132,7 +38132,7 @@
       "priceGbp": 40.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -44409,7 +44409,7 @@
       "priceGbp": 63.95,
       "wasPriceGbp": null,
       "promoEndsAt": "2027-09-17T00:00:00.000Z",
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": {
         "value": 4.9796,

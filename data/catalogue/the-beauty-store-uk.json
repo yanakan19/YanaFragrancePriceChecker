@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-20T13:14:36.885Z",
-  "seenAt": "2026-12-20T13:14:36.885Z",
+  "updatedAt": "2026-12-20T17:17:56.058Z",
+  "seenAt": "2026-12-20T17:17:56.058Z",
   "source": "live",
   "listings": [
     {
@@ -5738,7 +5738,7 @@
       "rawBrand": "Clinique",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10037280.jpg?v=1795691992",
-      "priceGbp": 12.88,
+      "priceGbp": 13.99,
       "wasPriceGbp": 39,
       "promoEndsAt": null,
       "inStock": true,
@@ -8774,7 +8774,7 @@
       "rawBrand": "Estee Lauder",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/EsteeLauderBronzeGoddessEauFraicheEaudeToiletteSpray100mlUnboxed.png?v=1787577603",
-      "priceGbp": 37.75,
+      "priceGbp": 29.99,
       "wasPriceGbp": 75,
       "promoEndsAt": null,
       "inStock": true,
@@ -37090,7 +37090,7 @@
       "priceGbp": 31.08,
       "wasPriceGbp": 75,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Hugo Boss BOSS Bottled Deodorant Spray. Discover confidence and freshness with Hugo Boss BOSS Bottled Deodorant Spray. This iconic deodorant offers a long-lasting scent, combining fresh apple notes with warm, woody undertones. The perfect choice for the modern man who values sophistication and elegance. Keep yourself feeling fresh throughout the day with this expertly crafted deodorant spray from Hugo Boss. . Long-lasting freshness and confidence . Subtle blend of fresh apple and woody notes . Complements the BOSS Bottled fragrance range . This deodorant spray is designed for those who appreciate timeless sophistication and invigorating freshness. With every spray, the fragrance of Hugo Boss BOSS Bottled Deodorant Spray surrounds you, boosting your confidence for any occasion. Whether you’re heading to an important meeting or a casual outing, you can rely on this deodorant to keep you fresh and comfortable. . The BOSS Bottled collection is renowned for its unique blend of fruity, spicy, and woody scents. Hugo Boss BOSS Bottled Deodorant Spray is no exception, enhancing your grooming routine while delivering the classic charm of the BOSS Bottled fragrance family. . Elevates your daily grooming routine . Ideal for all-day wear, no matter the occasion . A trusted brand renowned for sophistication and luxury .",
       "productType": "Deodorant Spray",

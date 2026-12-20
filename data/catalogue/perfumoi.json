@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-20T13:14:44.724Z",
-  "seenAt": "2026-12-20T13:14:44.724Z",
+  "updatedAt": "2026-12-20T17:17:21.615Z",
+  "seenAt": "2026-12-20T17:17:21.615Z",
   "source": "live",
   "listings": [
     {
@@ -5672,7 +5672,7 @@
       "priceGbp": 47,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Giorgio Armani My Way Intense Eau de Parfum is a floral fragrance created for customers who enjoy an elegant scent. It opens with fresh orange blossom, develops into a balanced heart of tuberose, and settles into a smooth base of vanilla and sandalwood. Suitable for everyday or special occasions, this fragrance feels both refined and warm.. Why customers choose it . Well-suited for year-round wear and special occasions. A great option for gifting or daily wear. Designed for customers who prefer floral and warm scents.",
       "productType": "Eau de Parfum",

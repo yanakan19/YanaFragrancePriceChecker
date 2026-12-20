@@ -1,7 +1,7 @@
 {
   "retailerId": "roullier-white",
-  "updatedAt": "2026-12-20T13:14:44.724Z",
-  "seenAt": "2026-12-20T13:14:44.724Z",
+  "updatedAt": "2026-12-20T17:17:21.615Z",
+  "seenAt": "2026-12-20T17:17:21.615Z",
   "source": "live",
   "listings": [
     {
@@ -2314,7 +2314,7 @@
       "priceGbp": 120,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A fragrance inspired by nature, reminiscent of childhood gardens, brimming with emotion, memories, and delicacy. True to the flower, you'll feel as if you're smelling a real bouquet of roses . Very Parisian, with a light touch of lychee, unisex. Rose Trocadéro is formulated to support sleep quality and promote deep emotional release. Composed of 93.4% naturally derived ingredients and certified vegan, it embodies a soothing and timeless floral elegance. . Fragrance Notes Top: Rose essence, Blackcurrant, Green rose Middle: Rose absolute, Geranium, Clove Base: Musk, Honey. Fragrance House Founded in 1975 by the late, great, Master Perfumer, Yuri Gutsatz, Le Jardin Retrouvé was the very first niche fragrance house to be founded by a 'Nose'. Yuri had quite a life, fleeing both the Russian Revolution and then the rise of the Nazis, arriving in Paris in 1933. He created scents for many brands from Carven to Mary Quant and is credited as the very first perfume critic. The House is still family owned and is currently being steered (rather beautifully) by Yuri's son Michel and his daughter-in-law, the artist Clara Feder. The collection combines original formulae created by Monsieur Gutsatz with contemporary creations by in-house Perfumer, Maxence Moutte. The concept here is that different gardens appeal to different individuals at different times, and so we wander through Japanese gardens and summers gardens, gardens in Paris, Marrakech, Russia, the UK and in India, experiencing the different notes synonymous with these spaces. This is a celebration of nature and the diversity encompassed by each of these vegetal tableaux. .",
       "productType": "Perfume",

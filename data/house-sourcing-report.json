@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T13:19:30.005Z",
+  "checkedAt": "2026-12-20T17:22:24.125Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -76,9 +76,9 @@
       "origin": "https://assaf.ae",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 207,
+      "listings": 208,
       "pricedInGbp": 0,
-      "withPhoto": 207,
+      "withPhoto": 208,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -478,17 +478,18 @@
       "houseId": "sol-de-janeiro",
       "name": "Sol de Janeiro",
       "origin": "https://soldejaneiro.com",
-      "routeUsed": "shopify-products-json",
-      "currency": "USD",
-      "listings": 711,
+      "routeUsed": null,
+      "currency": null,
+      "listings": 0,
       "pricedInGbp": 0,
-      "withPhoto": 711,
-      "errors": [],
+      "withPhoto": 0,
+      "errors": [
+        "robots.txt unreachable at https://soldejaneiro.com and https://www.soldejaneiro.com — holding off rather than guessing we are welcome"
+      ],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
         "their own site states it ships within the United States only — this is likely to stay catalogue-only permanently rather than pending, since there may be no order a UK buyer can place here at all",
-        "already stocked by several UK retailers (Boots, Space NK, Harrods) for anyone wanting a UK price sooner than confirming that",
-        "prices are in USD, not GBP — needs a UK price source before these are comparable"
+        "already stocked by several UK retailers (Boots, Space NK, Harrods) for anyone wanting a UK price sooner than confirming that"
       ]
     },
     {
