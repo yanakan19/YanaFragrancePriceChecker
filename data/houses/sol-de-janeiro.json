@@ -1,9 +1,61 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-20T01:19:24.900Z",
-  "seenAt": "2026-12-20T01:19:24.900Z",
+  "updatedAt": "2026-12-20T05:10:15.770Z",
+  "seenAt": "2026-12-20T05:10:15.770Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "SJ10066000",
+      "url": "https://soldejaneiro.com/products/brazilian-bum-bum-body-butter-vip",
+      "rawTitle": "Brazilian Bum Bum® Body Butter 240ml",
+      "rawBrand": "Sol de Janeiro",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2826/2250/files/Sol_Body_BBBB_240mL_Render_1452x1452_810b9bc3-2347-4b17-b7f0-82997d169542.jpg?v=1797008833",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "A decadent way to visibly firm and deeply moisturize. Bum Bum Body Butter melts into skin with an ultra-rich texture, delivering 72-hour moisture.* This caffeine-rich guaraná extract blend helps visibly firm for results you can see: 100% saw visibly firmer skin after 8 weeks.** Cupuaçu butter deeply nourishes, while bio-lipid ceramides help lock in moisture. . Let your Bum Bum have its moment and leave skin feeling soft, supple, and ready to flaunt. In our irresistible & sunny Cheirosa 62™ scent, with notes of pistachio, salted caramel, and vanilla. Bum Bum just got butter. . *In a clinical study of 30 participants after one use. **In a clinical study of 30 participants when using once daily after 8 weeks.",
+      "productType": "VIP",
+      "nativePrice": {
+        "amount": 48,
+        "currency": "USD"
+      },
+      "retailerId": "sol-de-janeiro",
+      "firstSeenAt": "2026-12-20T05:10:15.770Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "SJ10075000",
+      "url": "https://soldejaneiro.com/products/brazilian-bum-bum-body-butter-vip",
+      "rawTitle": "Brazilian Bum Bum® Body Butter 75ml",
+      "rawBrand": "Sol de Janeiro",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2826/2250/files/Sol_Body_BBBB_240mL_Render_1452x1452_810b9bc3-2347-4b17-b7f0-82997d169542.jpg?v=1797008833",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "A decadent way to visibly firm and deeply moisturize. Bum Bum Body Butter melts into skin with an ultra-rich texture, delivering 72-hour moisture.* This caffeine-rich guaraná extract blend helps visibly firm for results you can see: 100% saw visibly firmer skin after 8 weeks.** Cupuaçu butter deeply nourishes, while bio-lipid ceramides help lock in moisture. . Let your Bum Bum have its moment and leave skin feeling soft, supple, and ready to flaunt. In our irresistible & sunny Cheirosa 62™ scent, with notes of pistachio, salted caramel, and vanilla. Bum Bum just got butter. . *In a clinical study of 30 participants after one use. **In a clinical study of 30 participants when using once daily after 8 weeks.",
+      "productType": "VIP",
+      "nativePrice": {
+        "amount": 24,
+        "currency": "USD"
+      },
+      "retailerId": "sol-de-janeiro",
+      "firstSeenAt": "2026-12-20T05:10:15.770Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "15654389252198-Default Title",
       "url": "https://soldejaneiro.com/products/choose-your-perfume-mist-body-cream-duo",
