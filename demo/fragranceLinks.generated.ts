@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-19T09:18:41.673Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-20T09:25:55.343Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -2104,6 +2104,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "bellavitauk|whiteoudunisextrick": ["","https://bellavitaluxury.uk/products/white-oud-unisex-perfume-20-ml-trick"],
   "bellavitauk|whiteoudunisextrick|unstated": ["","https://bellavitaluxury.uk/products/white-oud-unisex-perfume-20-ml-trick"],
   "bellavitauk|whiteoudunisex|unstated": ["","https://bellavitaluxury.uk/products/white-oud-unisex-perfume"],
+  "bellavitauk|womensluxuryperfumegiftset": ["","https://bellavitaluxury.uk/products/womens-luxury-perfume-gift-set"],
+  "bellavitauk|womensluxuryperfumegiftset|unstated": ["","https://bellavitaluxury.uk/products/womens-luxury-perfume-gift-set"],
   "bellavitauk|womensperfumegiftsetb160": ["","https://bellavitaluxury.uk/products/womens-perfume-gift-set-b160"],
   "bellavitauk|womensperfumegiftsetb160|unstated": ["","https://bellavitaluxury.uk/products/womens-perfume-gift-set-b160"],
   "bellavitauk|womensperfumegiftsetboxingday": ["","https://bellavitaluxury.uk/products/womens-perfume-gift-set-boxing-day"],
@@ -8093,6 +8095,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "sabrinacarpenter|sweettooth75mlgiftset75mledp10mledp": ["","https://fragrancebysabrina.com/products/sweet-tooth-30ml-gift-set"],
   "sabrinacarpenter|sweettooth75mlgiftset75mledp10mledp|edp": ["","https://fragrancebysabrina.com/products/sweet-tooth-30ml-gift-set"],
   "sabrinacarpenter|sweettoothbitesize|edp": ["","https://fragrancebysabrina.com/products/sweet-tooth-eau-de-parfum-bitesize"],
+  "sabrinacarpenter|sweettootheaudeparfum75mlgiftset": ["","https://fragrancebysabrina.com/products/sweet-tooth-30ml-gift-set"],
+  "sabrinacarpenter|sweettootheaudeparfum75mlgiftset|edp": ["","https://fragrancebysabrina.com/products/sweet-tooth-30ml-gift-set"],
   "sabrinacarpenter|sweettoothgiftset75mledp10mledp": ["","https://fragrancebysabrina.com/products/sweet-tooth-30ml-gift-set"],
   "sabrinacarpenter|sweettoothgiftset75mledp10mledp|edp": ["","https://fragrancebysabrina.com/products/sweet-tooth-30ml-gift-set"],
   "sabrinacarpenter|sweettooth|edp": ["","https://fragrancebysabrina.com/products/sweet-tooth-eau-de-parfum"],
