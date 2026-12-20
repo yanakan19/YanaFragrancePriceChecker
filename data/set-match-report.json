@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 413,
+ "folded": 414,
  "groups": [
   {
    "canonical": "set-abercrombie-and-fitch-fierce-gift-set-edc-100ml-edc-10ml",
@@ -9105,6 +9105,39 @@
    ]
   },
   {
+   "canonical": "set-ean-7640496671396",
+   "absorbed": [
+    "set-tommy-hilfiger-tommy-2-piece-gift-set-eau-de-toilette-50ml-body-wash-100ml"
+   ],
+   "members": [
+    {
+     "id": "set-ean-7640496671396",
+     "brand": "Tommy Hilfiger",
+     "name": "Tommy Gift Set 50ml EDT + 100ml Body Wash",
+     "concentration": "Eau de Toilette",
+     "ean": "7640496671396",
+     "scent": "tommy",
+     "signature": "1x100wash|1x50fragrance",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-tommy-hilfiger-tommy-2-piece-gift-set-eau-de-toilette-50ml-body-wash-100ml",
+     "brand": "Tommy Hilfiger",
+     "name": "Tommy 2 Piece Gift Set: Eau de Toilette 50ml - Body Wash 100ml",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "tommy",
+     "signature": "1x100wash|1x50fragrance",
+     "shops": [
+      "mybeauty-boutique",
+      "the-beauty-store-uk"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-7640496671662",
    "absorbed": [
     "set-tommy-hilfiger-tommy-girl-gift-set-100ml-edt-100ml-body-lotion"
@@ -17093,6 +17126,38 @@
   },
   {
    "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "price spread 1.62 is over 1.5"
    ],
    "members": [
@@ -17172,50 +17237,6 @@
      "ean": null,
      "scent": "le lumiere",
      "signature": "1x10fragrance|1x50fragrance",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 2.12 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-7640496671396",
-     "brand": "Tommy Hilfiger",
-     "name": "Tommy Gift Set 50ml EDT + 100ml Body Wash",
-     "concentration": "Eau de Toilette",
-     "ean": "7640496671396",
-     "scent": "tommy",
-     "signature": "1x100wash|1x50fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-tommy-hilfiger-tommy-2-piece-gift-set-eau-de-toilette-50ml-body-wash-100ml",
-     "brand": "Tommy Hilfiger",
-     "name": "Tommy 2 Piece Gift Set: Eau de Toilette 50ml - Body Wash 100ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "tommy",
-     "signature": "1x100wash|1x50fragrance",
-     "shops": [
-      "mybeauty-boutique",
-      "the-beauty-store-uk"
-     ]
-    },
-    {
-     "id": "set-tommy-hilfiger-tommy-gift-set-50ml-edt-100ml-body-wash",
-     "brand": "Tommy Hilfiger",
-     "name": "Tommy Gift Set 50ml EDT + 100ml Body Wash",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "tommy",
-     "signature": "1x100wash|1x50fragrance",
      "shops": [
       "beaute-boulevard"
      ]
