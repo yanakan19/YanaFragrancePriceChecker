@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-20T09:11:40.779Z";
+export const DEALS_GENERATED_AT = "2026-12-20T10:19:52.830Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -11738,6 +11738,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 84,
     "percentOff": 65,
     "retailerId": "perfume-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-783320421327",
+    "price": 61.34,
+    "delivered": true,
+    "wasPrice": 80,
+    "percentOff": 23,
+    "retailerId": "scent-warehouse",
     "kind": "retailer",
     "houseName": null
   },
@@ -29183,11 +29193,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-8411061954331",
-    "price": 38.4,
+    "price": 32.57,
     "delivered": true,
-    "wasPrice": 45,
-    "percentOff": 14,
-    "retailerId": "perfume-click",
+    "wasPrice": 63,
+    "percentOff": 48,
+    "retailerId": "scent-warehouse",
     "kind": "retailer",
     "houseName": null
   },
