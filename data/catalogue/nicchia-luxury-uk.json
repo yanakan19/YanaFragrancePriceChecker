@@ -1,7 +1,7 @@
 {
   "retailerId": "nicchia-luxury-uk",
-  "updatedAt": "2026-12-19T21:11:14.622Z",
-  "seenAt": "2026-12-19T21:11:14.622Z",
+  "updatedAt": "2026-12-20T01:14:54.277Z",
+  "seenAt": "2026-12-20T01:14:54.277Z",
   "source": "live",
   "listings": [
     {
@@ -8340,7 +8340,7 @@
       "priceGbp": 123,
       "wasPriceGbp": 154,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Ombré Leather Reserve di Tom Ford è una fragranza legnosa e cuoiata intensa, ispirata alla natura selvaggia dell’alto deserto americano e ai paesaggi delle Chisos Mountains. . Il Ginepro Argentato ScentTrek™ apre la composizione con sfumature fresche, aromatiche e resinose, accompagnato da Cipresso e Pepe Nero. La Foglia di Violetta aggiunge una luminosità verde e floreale, mentre il Legno di Pinyon e il Sandalo donano calore e profondità. Sul fondo, l’Accordo Cuoio Nero Profondo diventa protagonista, avvolto da legni e sfumature muschiate che rendono la scia intensa, elegante e persistente. . Ombré Leather Reserve è ideale per chi cerca un profumo al Cuoio sofisticato e contemporaneo, con Ginepro, Sandalo e legni resinosi, capace di alternare freschezza aromatica e profondità scura..",
       "productType": "Eau de Parfum",
@@ -19357,7 +19357,7 @@
       "priceGbp": 171,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Musc Nurāsana è un extrait de parfum di Maison Crivelli che reinterpreta il muschio in chiave intensa, luminosa e contemporanea.. Ispirato alla quiete di un mattino sospeso, il profumo si apre con note fresche e vibranti di bergamotto e zenzero, seguite da un cuore speziato e raffinato di cardamomo, incenso e rosa damascena. Sul fondo, fava tonka e cisto labdano donano calore, profondità e una scia avvolgente.. Il risultato è una fragranza muschiata non convenzionale, energizzante ma equilibrata, che alterna freschezza e sensualità lasciando sulla pelle una sensazione intima, elegante e persistente..",
       "productType": "Extrait de Parfum",

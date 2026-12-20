@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-19T21:11:14.622Z",
-  "seenAt": "2026-12-19T21:11:14.622Z",
+  "updatedAt": "2026-12-20T01:14:54.277Z",
+  "seenAt": "2026-12-20T01:14:54.277Z",
   "source": "live",
   "listings": [
     {
@@ -796,7 +796,7 @@
       "priceGbp": 142,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Two ways to scent your home with the crisp, sparkling winter green of Fir Balsam. Our best-selling green, elegant holiday scent, imagined two ways: infused within a luxury scented candle, and an elegant reed diffuser. The fresh nectar glow of Sweet Orange warms into a blend of Forest Green Firewood, with hints of Sandalwood and Clove. The perfect nod to the holiday season..",
       "productType": null,
