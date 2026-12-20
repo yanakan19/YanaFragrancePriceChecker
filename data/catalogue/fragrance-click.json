@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrance-click",
-  "updatedAt": "2026-12-20T09:09:22.806Z",
-  "seenAt": "2026-12-20T09:09:22.806Z",
+  "updatedAt": "2026-12-20T17:10:05.777Z",
+  "seenAt": "2026-12-20T17:10:05.777Z",
   "source": "live",
   "listings": [
     {
@@ -2488,28 +2488,6 @@
       "delistedAt": null,
       "relistedAt": "2026-12-15T03:13:15.338Z",
       "eligibleForNewBadge": true,
-      "variantId": null
-    },
-    {
-      "retailerSku": "8411061026342",
-      "url": "https://www.awin1.com/pclick.php?p=44327960557&a=3026001&m=124166",
-      "merchantUrl": "https://www.fragranceclick.co.uk/carolina-herrera-good-girl-80ml-eau-de-parfum.html",
-      "rawTitle": "Carolina Herrera Good Girl 80ml Eau de Parfum",
-      "rawBrand": "Carolina Herrera",
-      "ean": "8411061026342",
-      "imageUrl": "https://www.fragranceclick.co.uk/media/catalog/product/1/7/171_1.jpg",
-      "priceGbp": 81.95,
-      "wasPriceGbp": 126,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "awin-feed",
-      "description": "This 80ml eau de parfum from Carolina leans into elegant territory while keeping things floral. It's one of those fragrances that finds the sweet spot between wearable and distinctive.Opening with Bergamot, Citrus, the first impression is elegant and immediate. The heart brings in Jasmine, Rose, adding layers that develop nicely over time. By the dry down, you're left with Vanilla, Musk carrying the fragrance forward with good staying power.Whether you're wearing this to work or out for dinner, it adapts fairly well. The 80ml size means you're covered for a while, and the eau de parfum format delivers enough presence without filling a room.Notes:Top: Bergamot, Citrus, Fresh floralsHeart: Jasmine, Rose, Floral bouquetBase: Vanilla, Musk, Woody notes",
-      "retailerId": "fragrance-click",
-      "firstSeenAt": "2026-08-04T07:59:20.292Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
       "variantId": null
     },
     {
@@ -18649,7 +18627,7 @@
       "priceGbp": 23.95,
       "wasPriceGbp": 44,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "awin-feed",
       "description": "#html-body [data-pb-style=Y6I0BC3]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}Clinique Aromatics Elixir Body Lotion envelops the skin in the distinctive floral fragrance of the iconic Aromatics Elixir collection. Combining sensual floral notes with a warm, oriental character, it adds a luxurious touch to your daily body care routine.\n Its rich texture helps moisturise and soften the skin, leaving it feeling smooth and comfortable. The beautifully scented formula complements Aromatics Elixir perfume, allowing you to layer the fragrance for a more enveloping scent experience.\n Ideal for use after a shower or bath, this body lotion combines nourishing skin care with the timeless, sensual character of Aromatics Elixir.",
       "retailerId": "fragrance-click",
@@ -18658,6 +18636,29 @@
       "delistedAt": null,
       "relistedAt": null,
       "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "8411061026342",
+      "url": "https://www.awin1.com/pclick.php?p=44327960557&a=3026001&m=124166",
+      "merchantUrl": "https://www.fragranceclick.co.uk/carolina-herrera-good-girl-80ml-eau-de-parfum.html",
+      "rawTitle": "Carolina Herrera Good Girl 80ml Eau de Parfum",
+      "rawBrand": "Carolina Herrera",
+      "ean": "8411061026342",
+      "imageUrl": "https://www.fragranceclick.co.uk/media/catalog/product/1/7/171_1.jpg",
+      "priceGbp": 81.95,
+      "wasPriceGbp": 126,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "awin-feed",
+      "description": "This 80ml eau de parfum from Carolina leans into elegant territory while keeping things floral. It's one of those fragrances that finds the sweet spot between wearable and distinctive.Opening with Bergamot, Citrus, the first impression is elegant and immediate. The heart brings in Jasmine, Rose, adding layers that develop nicely over time. By the dry down, you're left with Vanilla, Musk carrying the fragrance forward with good staying power.Whether you're wearing this to work or out for dinner, it adapts fairly well. The 80ml size means you're covered for a while, and the eau de parfum format delivers enough presence without filling a room.Notes:Top: Bergamot, Citrus, Fresh floralsHeart: Jasmine, Rose, Floral bouquetBase: Vanilla, Musk, Woody notes",
+      "retailerId": "fragrance-click",
+      "firstSeenAt": "2026-08-04T07:59:20.292Z",
+      "lastSeenAt": "2026-12-20T09:09:22.806Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-20T17:10:05.777Z",
+      "relistedAt": null,
+      "eligibleForNewBadge": false,
       "variantId": null
     },
     {

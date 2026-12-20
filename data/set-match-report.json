@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 413,
+ "folded": 414,
  "groups": [
   {
    "canonical": "set-abercrombie-and-fitch-fierce-gift-set-edc-100ml-edc-10ml",
@@ -11682,6 +11682,38 @@
    ]
   },
   {
+   "canonical": "set-eau-de-parfum-discovery-set-8x1-5-ml",
+   "absorbed": [
+    "set-maison-crivelli-eau-de-parfum-discovery-fragrance-gift-set-8-x-1-5ml"
+   ],
+   "members": [
+    {
+     "id": "set-eau-de-parfum-discovery-set-8x1-5-ml",
+     "brand": "Maison Crivelli",
+     "name": "Eau de Parfum Discovery set 8x1.5 ml",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "discovery",
+     "signature": "8x1.5fragrance",
+     "shops": [
+      "nicchia-luxury-uk"
+     ]
+    },
+    {
+     "id": "set-maison-crivelli-eau-de-parfum-discovery-fragrance-gift-set-8-x-1-5ml",
+     "brand": "Maison Crivelli",
+     "name": "Eau de Parfum Discovery Fragrance Gift Set, 8 x 1.5ml",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "discovery",
+     "signature": "8x1.5fragrance",
+     "shops": [
+      "john-lewis"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-elizabeth-arden-red-door-eau-de-toilette-women-s-gift-set-perfume-spray-100ml-with-100ml-body-lotion-100ml-shower-gel",
    "absorbed": [
     "set-elizabeth-arden-red-door-gift-set-100ml-edt-100ml-shower-gel-100ml-body-lotion"
@@ -17725,50 +17757,6 @@
      "signature": "1x10fragrance|1x50fragrance",
      "shops": [
       "fragrance-click"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "strengths differ: Eau de Parfum, Extrait de Parfum",
-    "a shop lists more than one: john-lewis"
-   ],
-   "members": [
-    {
-     "id": "set-eau-de-parfum-discovery-set-8x1-5-ml",
-     "brand": "Maison Crivelli",
-     "name": "Eau de Parfum Discovery set 8x1.5 ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "discovery",
-     "signature": "8x1.5fragrance",
-     "shops": [
-      "nicchia-luxury-uk"
-     ]
-    },
-    {
-     "id": "set-maison-crivelli-eau-de-parfum-discovery-fragrance-gift-set-8-x-1-5ml",
-     "brand": "Maison Crivelli",
-     "name": "Eau de Parfum Discovery Fragrance Gift Set, 8 x 1.5ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "discovery",
-     "signature": "8x1.5fragrance",
-     "shops": [
-      "john-lewis"
-     ]
-    },
-    {
-     "id": "set-maison-crivelli-extrait-discovery-fragrance-gift-set-8-x-1-5ml",
-     "brand": "Maison Crivelli",
-     "name": "Extrait Discovery Fragrance Gift Set, 8 x 1.5ml",
-     "concentration": "Extrait de Parfum",
-     "ean": null,
-     "scent": "discovery",
-     "signature": "8x1.5fragrance",
-     "shops": [
-      "john-lewis"
      ]
     }
    ]
