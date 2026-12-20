@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-20T05:10:13.242Z",
-  "seenAt": "2026-12-20T05:10:13.242Z",
+  "updatedAt": "2026-12-20T09:14:35.640Z",
+  "seenAt": "2026-12-20T09:14:35.640Z",
   "source": "live",
   "listings": [
     {
@@ -3901,7 +3901,7 @@
       "priceGbp": 15.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Abercrombie & Fitch First Instinct Eau De Toilette Spray is a warm fragrance created for customers who enjoy a modern scent. It opens with a fresh blend of gin, tonic accord, and melon, develops into a balanced heart of spicy Szechuan pepper, violet leaf, and vibrant citruses, and settles into a smooth lasting base of suede, musk, and amber. Suitable for evening and cooler weather, this fragrance is a confident choice for anyone looking for a scent that feels polished and inviting.. Why customers choose it . Well-suited for evening and dressier occasions. A great option for daily wear or special events. Designed for customers who prefer fresh and spicy scents.",
       "productType": "Eau de Toilette",
