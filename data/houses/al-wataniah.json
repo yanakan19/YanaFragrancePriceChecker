@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-20T09:14:55.553Z",
-  "seenAt": "2026-12-20T09:14:55.553Z",
+  "updatedAt": "2026-12-20T13:19:22.224Z",
+  "seenAt": "2026-12-20T13:19:22.224Z",
   "source": "live",
   "listings": [
     {
@@ -2471,7 +2471,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Built around its spicy floral woody character, Ain Emarat reveals a fresh, elegant and refined signature designed to leave a lasting impression..",
       "productType": null,

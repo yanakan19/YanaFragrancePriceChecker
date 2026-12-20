@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-20T09:15:01.279Z",
-  "seenAt": "2026-12-20T09:15:01.279Z",
+  "updatedAt": "2026-12-20T13:19:28.996Z",
+  "seenAt": "2026-12-20T13:19:28.996Z",
   "source": "live",
   "listings": [
     {
@@ -3418,7 +3418,7 @@
       "priceGbp": 39,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Discover the luxurious Cobalt Patchouli & Cedar Bath & Shower Gel, designed to gently cleanse and soothe your skin with Aloe Leaf Juice. Immerse yourself in Jo's story of hope, resilience, and strength captured in this captivating fragrance that features an uplifting blend of Grapefruit, Geranium Bourbon, and Cedarwood Atlas. Find your moment of \"blue sky happiness\" and let Cobalt Patchouli & Cedar transport you to your own carefree, joyful experience.",
       "productType": null,

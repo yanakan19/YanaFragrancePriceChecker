@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-20T09:14:35.640Z",
-  "seenAt": "2026-12-20T09:14:35.640Z",
+  "updatedAt": "2026-12-20T13:14:44.724Z",
+  "seenAt": "2026-12-20T13:14:44.724Z",
   "source": "live",
   "listings": [
     {
@@ -1716,7 +1716,7 @@
       "priceGbp": 19.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Jil Sander Sun Eau de Toilette is a fresh fragrance created for customers who enjoy a clean and uplifting scent. It opens with a light, wearable first impression, develops into a balanced heart, and settles into a smooth, refreshing base. Suitable for everyday use, this fragrance is a strong choice for anyone looking for a scent that feels comfortable and versatile.. Why customers choose it . Well-suited for warmer seasons and daytime wear. A great option for daily wear and work environments. Designed for customers who prefer fresh and clean scents.",
       "productType": "Eau de Toilette",

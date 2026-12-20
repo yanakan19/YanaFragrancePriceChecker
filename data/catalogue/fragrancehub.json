@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-20T09:14:35.640Z",
-  "seenAt": "2026-12-20T09:14:35.640Z",
+  "updatedAt": "2026-12-20T13:14:44.724Z",
+  "seenAt": "2026-12-20T13:14:44.724Z",
   "source": "live",
   "listings": [
     {
@@ -819,7 +819,7 @@
       "priceGbp": 44.99,
       "wasPriceGbp": 55.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Prestige Ruby opens with orange blossom for a soft, sunny start. Amber adds rich, glowing warmth, while cedar provides a dry, woody finish that feels grounded and lasting. Versatile from morning to evening, it wears effortlessly. . Top Notes: Orange Blossom Heart Notes: Amber Base Notes: Cedar.",
       "productType": null,
