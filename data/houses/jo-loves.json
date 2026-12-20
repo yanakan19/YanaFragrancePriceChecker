@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-20T17:22:23.492Z",
-  "seenAt": "2026-12-20T17:22:23.492Z",
+  "updatedAt": "2026-12-20T21:14:56.963Z",
+  "seenAt": "2026-12-20T21:14:56.963Z",
   "source": "live",
   "listings": [
     {
@@ -152,7 +152,7 @@
       "priceGbp": 28,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Fresh rose and crisp lemon in a velvety-soft cream, ideal for weekend escapes and elegant touch-ups anywhere.",
       "productType": null,
@@ -589,7 +589,7 @@
       "priceGbp": 2,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Bring a little Jo Loves magic to your gifts. Our small gift bag is thoughtfully crafted for your most meaningful moments; Elegant in design and perfectly sized to hold a selection of your favourite Jo Loves treasures. Measuring 220mm high, 100mm deep and 270mm wide, it arrives with a signature ribbon for you to tie your own finishing touch, making every present feel truly personal.",
       "productType": null,
@@ -865,7 +865,7 @@
       "priceGbp": 45,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Envelop your home in the quiet luxury of Christmas morning. The Christmas Trees Room Spray blends aromatic pine, encens, and warm clove, wrapped in rich cedar and amber - evoking the elegance of freshly cut evergreens and softly falling snow. A single spritz transforms the air into pure festive sophistication.",
       "productType": null,

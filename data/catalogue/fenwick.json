@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-20T17:17:21.615Z",
-  "seenAt": "2026-12-20T17:17:21.615Z",
+  "updatedAt": "2026-12-20T21:10:08.979Z",
+  "seenAt": "2026-12-20T21:10:08.979Z",
   "source": "live",
   "listings": [
     {
@@ -5005,7 +5005,7 @@
       "priceGbp": 89,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The Bronze Goddess Eau de Parfum 100ml by Estée Lauder is a radiant floral fragrance enriched with creamy coconut and golden amber accords. Warm and luminous, it embodies modern femininity with lasting depth. A captivating scent designed to glow from day into evening..",
       "productType": "Women's Fragrances",
@@ -26280,7 +26280,7 @@
       "priceGbp": 122,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The L’Homme Idéal Cologne Forte Eau de Parfum by Guerlain is a modern, intense fragrance with fresh and woody facets. Crafted for depth and longevity, it delivers a confident, refined scent profile. A sophisticated choice for contemporary fragrance wardrobes..",
       "productType": "Women's Fragrances",
@@ -27821,7 +27821,7 @@
       "priceGbp": 83,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A bold and modern men's fragrance with a rich, long-lasting scent. Blending fresh and warm notes, it creates a confident signature fragrance for day and evening wear..",
       "productType": "Men's Fragrances",

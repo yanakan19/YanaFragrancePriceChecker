@@ -1,7 +1,7 @@
 {
   "retailerId": "justmylook",
-  "updatedAt": "2026-12-20T17:17:21.615Z",
-  "seenAt": "2026-12-20T17:17:21.615Z",
+  "updatedAt": "2026-12-20T21:10:08.979Z",
+  "seenAt": "2026-12-20T21:10:08.979Z",
   "source": "live",
   "listings": [
     {
@@ -243,8 +243,8 @@
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {
-        "value": 4.57,
-        "count": 7
+        "value": 4.63,
+        "count": 8
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:32:03.579Z",
@@ -418,8 +418,8 @@
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {
-        "value": 4.7,
-        "count": 200
+        "value": 4.69,
+        "count": 202
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:32:03.579Z",
@@ -13293,7 +13293,7 @@
       "priceGbp": 49.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -15078,7 +15078,7 @@
       "priceGbp": 169.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -17280,7 +17280,7 @@
       "priceGbp": 215.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -26173,7 +26173,7 @@
       "priceGbp": 129.95,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -34133,7 +34133,7 @@
       "priceGbp": 130.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -36218,7 +36218,7 @@
       "priceGbp": 107.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -36658,7 +36658,7 @@
       "priceGbp": 48.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
