@@ -1,7 +1,7 @@
 {
   "retailerId": "al-haramain",
-  "updatedAt": "2026-12-21T17:16:19.777Z",
-  "seenAt": "2026-12-21T17:16:19.777Z",
+  "updatedAt": "2026-12-21T21:10:14.360Z",
+  "seenAt": "2026-12-21T21:10:14.360Z",
   "source": "live",
   "listings": [
     {
@@ -9490,7 +9490,7 @@
       "priceGbp": 5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "A sumptuous Oudh fragrance that will tickle everyone's fancy. You don't need to be an Oudh lover to like this perfume. A fresh and citric oil with Oudh notes flowing throughout - a truly unique creation. This perfume comes in a beautiful, patterned bottle. .",
       "productType": null,

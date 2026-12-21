@@ -1,7 +1,7 @@
 {
   "retailerId": "beevora",
-  "updatedAt": "2026-12-21T17:15:50.129Z",
-  "seenAt": "2026-12-21T17:15:50.129Z",
+  "updatedAt": "2026-12-21T21:10:19.364Z",
+  "seenAt": "2026-12-21T21:10:19.364Z",
   "source": "live",
   "listings": [
     {
@@ -44634,7 +44634,7 @@
       "priceGbp": 19.99,
       "wasPriceGbp": 24.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Fakhar Lattafa Rose Gold Perfumes is a leading premium luxury perfumery of authentic Arabic fragrances. .",
       "productType": "Perfume",

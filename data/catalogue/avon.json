@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-21T17:16:19.777Z",
-  "seenAt": "2026-12-21T17:16:19.777Z",
+  "updatedAt": "2026-12-21T21:10:14.360Z",
+  "seenAt": "2026-12-21T21:10:14.360Z",
   "source": "live",
   "listings": [
     {
@@ -6339,7 +6339,7 @@
       "priceGbp": 15,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "What is the Maribel Sleep Tee?. A comfortable sleep tee crafted from super-soft brushed cotton-rich fabric.. Finished with delicate lace detailing at the neckline and sleeves, it brings a feminine touch to your nightwear collection.. Why you'll love it. Soft brushed fabric feels gentle against skin.. Lace trim adds an elegant finish.. Relaxed silhouette for easy comfort.. Lightweight design makes it ideal for layering or solo wear.. Perfect for lounging and sleeping.. . Simply slip it on before bed or wear it while relaxing around the house.. Pair it with the Winter Scene 3-Piece Set bottoms for a coordinated sleepwear look.. The essentials:. Materials: 60% cotton, 40% polyester.",
       "productType": "INNERWEAR",
@@ -35963,7 +35963,7 @@
       "priceGbp": 11.5,
       "wasPriceGbp": 14,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover the serenity of truth with the a floral scent journey of our Perceive perfume. About me: Unveil your inner sanctuary and the feeling of calm with uplifting scents of pear, spiritual pink dianthus and beautiful orchid. 50ml. • Top note: Pear • Middle note: Pink dianthus • Base note: Orchid. How to use me: Capture the feeling of calm and relaxation with the floral perfume. For a more powerful, longer-lasting scent pair the perfume with the matching body lotion..",
       "productType": "FRAGRANCE",
