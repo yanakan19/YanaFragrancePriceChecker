@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-21T01:19:25.064Z",
-  "seenAt": "2026-12-21T01:19:25.064Z",
+  "updatedAt": "2026-12-21T05:10:03.446Z",
+  "seenAt": "2026-12-21T05:10:03.446Z",
   "source": "live",
   "listings": [
     {
@@ -6408,7 +6408,7 @@
       "priceGbp": 19.99,
       "wasPriceGbp": 75,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Elemis Dynamic Resurfacing Peel & Reset 30ml.",
       "productType": "Face Peel",
