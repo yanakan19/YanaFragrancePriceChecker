@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-20T21:14:51.330Z",
-  "seenAt": "2026-12-20T21:14:51.330Z",
+  "updatedAt": "2026-12-21T01:24:11.383Z",
+  "seenAt": "2026-12-21T01:24:11.383Z",
   "source": "live",
   "listings": [
     {
@@ -2714,7 +2714,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Built around its fruity floral gourmand. character, Dai'M reveals a fresh, vibrant and elegant signature designed to leave a lasting impression..",
       "productType": null,

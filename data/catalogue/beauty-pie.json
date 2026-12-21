@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-20T21:10:08.979Z",
-  "seenAt": "2026-12-20T21:10:08.979Z",
+  "updatedAt": "2026-12-21T01:19:33.136Z",
+  "seenAt": "2026-12-21T01:19:33.136Z",
   "source": "live",
   "listings": [
     {
@@ -7650,7 +7650,7 @@
       "priceGbp": 190,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "[].",
       "productType": null,

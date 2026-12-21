@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-20T21:14:56.963Z",
-  "seenAt": "2026-12-20T21:14:56.963Z",
+  "updatedAt": "2026-12-21T01:24:17.734Z",
+  "seenAt": "2026-12-21T01:24:17.734Z",
   "source": "live",
   "listings": [
     {
@@ -911,7 +911,7 @@
       "priceGbp": 40,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "A beautifully presented gift set featuring 1 x 15ml Pomelo Fragrance, 1 x 30ml Pomelo Hand Cream and 1 x 50g Pomelo Soap. A bright, uplifting citrus fragrance with sparkling pomelo and rose, balanced by earthy vetiver, warm clove, patchouli and soft suede.",
       "productType": null,
