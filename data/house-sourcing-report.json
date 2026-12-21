@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T09:09:19.331Z",
+  "checkedAt": "2026-12-21T13:19:20.866Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -57,18 +57,17 @@
       "houseId": "pairfum-london",
       "name": "Pairfum London",
       "origin": "https://www.pairfum.com",
-      "routeUsed": null,
+      "routeUsed": "sitemap-jsonld",
       "currency": "USD",
-      "listings": 0,
+      "listings": 487,
       "pricedInGbp": 0,
-      "withPhoto": 0,
+      "withPhoto": 455,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
         "single-brand seller (InovAir Ltd, trading as Pairfum London), so this is a house rather than a retailers.ts entry despite already being UK-based and GBP-priced — no other shop stocks this brand to compare against",
         "delivery threshold conflicts across sources (£50 free-over in one, £120 in another) — read pairfum.com directly before quoting either figure anywhere",
-        "prices are in USD, not GBP — needs a UK price source before these are comparable",
-        "no listings retrieved from the storefront on this run"
+        "prices are in USD, not GBP — needs a UK price source before these are comparable"
       ]
     },
     {
@@ -193,15 +192,13 @@
     {
       "houseId": "paris-corner",
       "name": "Paris Corner",
-      "origin": "https://www.pariscorner.ae",
+      "origin": "https://pariscorner.ae",
       "routeUsed": null,
       "currency": "AED",
       "listings": 0,
       "pricedInGbp": 0,
       "withPhoto": 0,
-      "errors": [
-        "https://pariscorner.ae did not answer; used https://www.pariscorner.ae instead"
-      ],
+      "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
         "their own site states delivery is offered exclusively within the UAE — a UK buyer very likely cannot check out here at all, so this entry may end up catalogue-only permanently rather than pending",
@@ -262,13 +259,13 @@
       "houseId": "maison-alhambra",
       "name": "Maison Alhambra",
       "origin": "https://maisonalhambra.co",
-      "routeUsed": null,
+      "routeUsed": "sitemap-jsonld",
       "currency": null,
-      "listings": 0,
+      "listings": 57,
       "pricedInGbp": 0,
-      "withPhoto": 0,
+      "withPhoto": 57,
       "errors": [
-        "robots.txt unreachable at https://maisonalhambra.co and https://www.maisonalhambra.co — holding off rather than guessing we are welcome"
+        "storefront currency could not be established — no sterling price recorded"
       ],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -415,13 +412,13 @@
       "houseId": "reef",
       "name": "Reef Perfumes",
       "origin": "https://www.reef-parfum.com",
-      "routeUsed": null,
+      "routeUsed": "sitemap-jsonld",
       "currency": null,
-      "listings": 0,
+      "listings": 40,
       "pricedInGbp": 0,
-      "withPhoto": 0,
+      "withPhoto": 40,
       "errors": [
-        "robots.txt unreachable at https://www.reef-parfum.com and https://reef-parfum.com — holding off rather than guessing we are welcome"
+        "storefront currency could not be established — no sterling price recorded"
       ],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -467,9 +464,9 @@
       "origin": "https://bdkparfums.com",
       "routeUsed": "shopify-products-json",
       "currency": "EUR",
-      "listings": 135,
+      "listings": 136,
       "pricedInGbp": 0,
-      "withPhoto": 135,
+      "withPhoto": 136,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -537,9 +534,9 @@
       "origin": "https://www.joloves.com",
       "routeUsed": "shopify-products-json",
       "currency": "GBP",
-      "listings": 163,
-      "pricedInGbp": 163,
-      "withPhoto": 163,
+      "listings": 160,
+      "pricedInGbp": 160,
+      "withPhoto": 160,
       "errors": [],
       "blockers": [
         "UK delivery terms not yet established (currency now is: confirmed 2026-08-12, joloves.com carts in GBP)",

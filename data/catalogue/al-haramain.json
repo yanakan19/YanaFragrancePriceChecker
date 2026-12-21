@@ -1,7 +1,7 @@
 {
   "retailerId": "al-haramain",
-  "updatedAt": "2026-12-21T09:08:59.494Z",
-  "seenAt": "2026-12-21T09:08:59.494Z",
+  "updatedAt": "2026-12-21T13:14:50.664Z",
+  "seenAt": "2026-12-21T13:14:50.664Z",
   "source": "live",
   "listings": [
     {
@@ -9099,7 +9099,7 @@
       "priceGbp": 16,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "An aromatic Oudh Incense that will envelope your surroundings with Oriental flavor. Presented in small Oudh chips that are dipped in a dense and warm Oudh oil, accompanied by Frankincense, Musk and Amber.. Fragrance Notes:. Agarwood. Sandalwood. Oudh perfume oil. Amber. Frankincense. Musk. Geranium.",
       "productType": "BUKHOOR",

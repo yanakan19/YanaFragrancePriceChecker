@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-21T09:09:24.639Z",
-  "seenAt": "2026-12-21T09:09:24.639Z",
+  "updatedAt": "2026-12-21T13:15:20.612Z",
+  "seenAt": "2026-12-21T13:15:20.612Z",
   "source": "live",
   "listings": [
     {
@@ -3050,7 +3050,7 @@
       "priceGbp": 41.99,
       "wasPriceGbp": 49.99,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Experience the luxurious blend of oud, leather, and saffron in Alf Escalo's Extrait de Parfum. With notes of amber and metallic, this fragrance is perfect for both men and women, adding a touch of sophistication to any occasion. Elevate your scent game with Alf Escalo 50ml EDP..",
       "productType": "Extrait De Parfum",

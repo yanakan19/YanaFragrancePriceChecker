@@ -1,9 +1,35 @@
 {
   "retailerId": "bdk-parfums",
-  "updatedAt": "2026-12-21T09:09:15.213Z",
-  "seenAt": "2026-12-21T09:09:15.213Z",
+  "updatedAt": "2026-12-21T13:19:15.319Z",
+  "seenAt": "2026-12-21T13:19:15.319Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "BDKDECC8X2_BEST_2",
+      "url": "https://bdkparfums.com/products/coffret-exploration-signatures-copie",
+      "rawTitle": "Coffret Exploration Signatures",
+      "rawBrand": "BDK Parfums",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0727/5813/3020/files/La_Decouverte_Vanille_Caviar_1440x1800_8b6e7aa2-57ed-4897-aa9a-0d8f471fbd32.jpg?v=1797520696",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "Huit fragrances pour explorer les créations emblématiques de la Maison, chacune avec son propre caractère, son récit et son sillage singulier : Impadia, Gris Charnel, Pas ce Soir, Velvet Tonka, Vanille Leather, Tubéreuse Impériale, Vanille Caviar et Crème de Cuir.. Trouvez la fragrance qui vous ressemble..",
+      "productType": null,
+      "nativePrice": {
+        "amount": 38,
+        "currency": "EUR"
+      },
+      "retailerId": "bdk-parfums",
+      "firstSeenAt": "2026-12-21T13:19:15.319Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "BDKDECC8X2_BEST",
       "url": "https://bdkparfums.com/products/coffret-exploration-bestsellers",

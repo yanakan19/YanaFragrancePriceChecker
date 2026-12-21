@@ -1,7 +1,7 @@
 {
   "retailerId": "sainte-cellier",
-  "updatedAt": "2026-12-21T09:08:59.494Z",
-  "seenAt": "2026-12-21T09:08:59.494Z",
+  "updatedAt": "2026-12-21T13:14:50.664Z",
+  "seenAt": "2026-12-21T13:14:50.664Z",
   "source": "live",
   "listings": [
     {
@@ -4522,7 +4522,7 @@
       "priceGbp": 70,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Eau de Parfum. . Gossamer Musk, Velvet Amber, Silky Cashmere, Milky Vanilla + Satin Skin.. . Composition: . Madeleine Cake, Pink Pepper. Kitten Fur, Cashmeran, Iso E Super. Amber, Vanilla Bean, Ambrette Musk, Tonka Bean. Perfumer: Odette Fontaine, 2023.",
       "productType": "EAU DE PARFUM",

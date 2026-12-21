@@ -1,7 +1,7 @@
 {
   "retailerId": "les-senteurs",
-  "updatedAt": "2026-12-21T09:08:59.494Z",
-  "seenAt": "2026-12-21T09:08:59.494Z",
+  "updatedAt": "2026-12-21T13:14:50.664Z",
+  "seenAt": "2026-12-21T13:14:50.664Z",
   "source": "live",
   "listings": [
     {
@@ -4131,7 +4131,7 @@
       "priceGbp": 310,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Experience untamed elegance with a vetiver expression inspired by an English garden party wandering into the wild.. Wild Vetiver is a fragrance off the beaten path, walking the line between precise refinement and nature. Born from noble roots yet spirited in its freedom, this sculpted composition reveals a vibrant tension between sophistication and wilderness. Opening with the spiced vibrancy of hand-harvested timur berry, the heart unfolds as rose centifolia rambles freely. At the base, vetiver casts a woody trail, grounding the composition with modern elegance.. This is an enchanting journey through an aristocratic garden, where halcyon moments and the joy of missing out drift through the air..",
       "productType": "Fragrance",
@@ -21726,7 +21726,7 @@
       "priceGbp": 60,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Portrait of a Lady is perhaps Dominique Ropion’s most sublime achievement – an overdose of the finest Turkish rose absolute ( 400 flowers per 100ml bottle) , blended with raspberry, cassis, clove, cinnamon, patchouli and amber. Simmering and stunning, profound sillage and mysterious alluring sexuality.. Consider perfume a portrait of its wearer: the sound of her voice, her gaze, the way she plays cards. At once timeless and resonant with today, here is a scent that speaks of her innate sophistication. Charm that emanates from within, boldly depicted without; an expressive portrayal of modern grace.. Top Notes: Rose Heart Notes: Blackcurrant, Raspberry, Clove Base Notes: Patchouli, Sandalwood, Frankincense .",
       "productType": "Fragrance",
