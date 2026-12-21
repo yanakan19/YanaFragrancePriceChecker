@@ -210,7 +210,7 @@ export const RETAILERS: readonly Retailer[] = [
         scheme: 'myDelivery',
         description: '£9.90/year for unlimited free delivery on any service.',
       },
-      verifiedAt: '2026-10-01',
+      verifiedAt: '2026-12-21',
       // Confirmed 2026-10-01. The 2026-08-14 discovery run (commit 47c5356)
       // could only see six "Standard Delivery £X" rows with no country
       // attached, so £3.95 was an inference from it being the only row paired
@@ -225,9 +225,9 @@ export const RETAILERS: readonly Retailer[] = [
       // mentioned on this page; it is a footnote only and never priced in.
       confidence: 'confirmed',
       source: {
-        url: 'https://allbeauty.com/pages/delivery-information',
-        quote: 'Delivery Options for the United Kingdom Tracked Delivery £3.95 charge Free over £25',
-        readAt: '2026-10-01',
+        url: 'https://www.allbeauty.com/policies/shipping-policy',
+        quote: 'GET IT BY CHRISTMAS: FAST DELIVERY NOW £3.95',
+        readAt: '2026-12-21',
       },
       notes: 'Next Day Delivery £5.95 is an upgrade tier and is not modelled.',
     },
@@ -8823,13 +8823,13 @@ export const RETAILERS: readonly Retailer[] = [
       // stored as of 2026-10-01. No pricing effect while standardGbp is null.
       freeOverGbp: 25,
       estimatedDays: [3, 5],
-      verifiedAt: '2026-12-17',
+      verifiedAt: '2026-12-21',
       confidence: 'confirmed',
       standardRateNotPublished: true,
       source: {
         url: 'https://www.spacenk.com/uk/shipping',
         quote: 'FREE UK STANDARD DELIVERY on all orders over £25',
-        readAt: '2026-12-17',
+        readAt: '2026-12-21',
       },
       notes:
         'The £25 threshold is the shop\'s own banner, quoted in source; no rate below it is ' +
