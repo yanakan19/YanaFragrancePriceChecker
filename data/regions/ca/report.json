@@ -1,18 +1,18 @@
 {
   "region": "CA",
   "currency": "CAD",
-  "builtAt": "2026-12-20T11:14:03.577Z",
+  "builtAt": "2026-12-21T13:34:12.340Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /ca/ pages are built from these files at deploy time.",
   "shopsWired": 20,
   "shopsEnabled": 11,
   "shopsPriced": 11,
-  "crawlMinutes": 11.84,
-  "harvestRanAt": "2026-12-20T11:02:12.825Z",
-  "listingsPriced": 49708,
-  "listingsKept": 39079,
+  "crawlMinutes": 6.81,
+  "harvestRanAt": "2026-12-21T13:27:22.924Z",
+  "listingsPriced": 49704,
+  "listingsKept": 39075,
   "staleAfterDays": 7,
-  "products": 28214,
+  "products": 28212,
   "productsWithTwoOrMoreShops": 6622,
   "shareWithTwoOrMoreShops": 0.235,
   "productsWithTwoOrMoreIndependentShops": 6622,
@@ -44,7 +44,7 @@
     },
     {
       "id": "maximum-fragrance",
-      "products": 9710,
+      "products": 9711,
       "shared": 4568
     },
     {
@@ -54,12 +54,12 @@
     },
     {
       "id": "niche-essence",
-      "products": 1219,
-      "shared": 418
+      "products": 1217,
+      "shared": 416
     },
     {
       "id": "parfum-exquis",
-      "products": 3090,
+      "products": 3087,
       "shared": 352
     },
     {
@@ -78,13 +78,13 @@
       "shared": 5499
     }
   ],
-  "productsShown": 28214,
+  "productsShown": 28212,
   "productsWithUkPhoto": 6305,
-  "productsWithUkPhotoByBarcode": 1661,
-  "productsWithUkPhotoByName": 4644,
+  "productsWithUkPhotoByBarcode": 1658,
+  "productsWithUkPhotoByName": 4647,
   "listingsWithReference": 12762,
   "offersWithCorroboratedReference": 3902,
-  "deals": 1174,
+  "deals": 1175,
   "shareWithUkPhoto": 0.223,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
