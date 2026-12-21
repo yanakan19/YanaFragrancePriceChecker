@@ -1,7 +1,7 @@
 {
   "retailerId": "bdk-parfums",
-  "updatedAt": "2026-12-21T13:19:15.319Z",
-  "seenAt": "2026-12-21T13:19:15.319Z",
+  "updatedAt": "2026-12-21T17:15:58.992Z",
+  "seenAt": "2026-12-21T17:15:58.992Z",
   "source": "live",
   "listings": [
     {
@@ -66,7 +66,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Une sélection de quatre extraits de parfum, composée par la Maison. Gris Charnel, Pas ce soir, Rouge Smoking et Velvet Tonka : quatre signatures aux sillages profonds et addictifs, à découvrir..",
       "productType": "Product Bundle",

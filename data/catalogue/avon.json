@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-21T13:14:50.664Z",
-  "seenAt": "2026-12-21T13:14:50.664Z",
+  "updatedAt": "2026-12-21T17:16:19.777Z",
+  "seenAt": "2026-12-21T17:16:19.777Z",
   "source": "live",
   "listings": [
     {
@@ -35963,7 +35963,7 @@
       "priceGbp": 11.5,
       "wasPriceGbp": 14,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Discover the serenity of truth with the a floral scent journey of our Perceive perfume. About me: Unveil your inner sanctuary and the feeling of calm with uplifting scents of pear, spiritual pink dianthus and beautiful orchid. 50ml. • Top note: Pear • Middle note: Pink dianthus • Base note: Orchid. How to use me: Capture the feeling of calm and relaxation with the floral perfume. For a more powerful, longer-lasting scent pair the perfume with the matching body lotion..",
       "productType": "FRAGRANCE",
