@@ -16353,7 +16353,7 @@
    "reasons": [
     "strengths differ: Eau de Toilette, Parfum",
     "two different barcodes: 3616304957628, 3616305265180, 3616305439444, 8005610460598",
-    "a shop lists more than one: fragrance-click, paco-perfumerias-uk"
+    "a shop lists more than one: paco-perfumerias-uk"
    ],
    "members": [
     {
@@ -16396,13 +16396,12 @@
     {
      "id": "set-ean-8005610460598",
      "brand": "Hugo Boss",
-     "name": "Boss Bottled 100ml Eau de Toilette Set",
+     "name": "Boss Bottled Eau de Toilette 100ml Spray 3 Pcs Gift Set",
      "concentration": "Eau de Toilette",
      "ean": "8005610460598",
      "scent": "boss bottled",
      "signature": "1x100fragrance|3p",
      "shops": [
-      "fragrance-click",
       "paco-perfumerias-uk"
      ]
     }
