@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-21T06:07:19.963Z";
+export const DEALS_GENERATED_AT = "2026-12-21T09:04:48.826Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -14832,6 +14832,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-3616304967122",
+    "price": 81.95,
+    "delivered": true,
+    "wasPrice": 145,
+    "percentOff": 43,
+    "retailerId": "fragrance-click",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-3616301838210",
     "price": 43.95,
     "delivered": true,
@@ -19358,6 +19368,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 146,
     "percentOff": 30,
     "retailerId": "beaute-boulevard",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3616306727601",
+    "price": 81.95,
+    "delivered": true,
+    "wasPrice": 154,
+    "percentOff": 46,
+    "retailerId": "fragrance-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -38822,16 +38842,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3355991004665",
-    "price": 43.48,
-    "delivered": true,
-    "wasPrice": 75.99,
-    "percentOff": 42,
-    "retailerId": "mybeauty-boutique",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3355991003019",
     "price": 23.75,
     "delivered": true,
@@ -52692,16 +52702,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-8052464897759",
-    "price": 41.48,
-    "delivered": true,
-    "wasPrice": 62.99,
-    "percentOff": 34,
-    "retailerId": "mybeauty-boutique",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3386460137379",
     "price": 22.45,
     "delivered": true,
@@ -52843,11 +52843,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-6290171075615",
-    "price": 26.48,
-    "delivered": true,
-    "wasPrice": 33.99,
-    "percentOff": 22,
-    "retailerId": "mybeauty-boutique",
+    "price": 29.99,
+    "delivered": false,
+    "wasPrice": 34.99,
+    "percentOff": 14,
+    "retailerId": "soghaat",
     "kind": "retailer",
     "houseName": null
   },
