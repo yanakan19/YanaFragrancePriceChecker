@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-21T05:14:28.701Z",
-  "seenAt": "2026-12-21T05:14:28.701Z",
+  "updatedAt": "2026-12-21T09:09:18.821Z",
+  "seenAt": "2026-12-21T09:09:18.821Z",
   "source": "live",
   "listings": [
     {
@@ -2590,7 +2590,7 @@
       "priceGbp": 175,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Indulge in the enchanting bouquet of porcelain white Norma Jean Rose delicately intertwined with hints of Peppered Citrus. Spoil your loved ones with a collection of their favourite White Rose & Lemon Leaves products thoughtfully presented in an exclusive Jo Loves Hamper. Hamper Contents: 185g Home Candle 190ml Body Crème 275ml Bath & Shower Gel",
       "productType": null,
