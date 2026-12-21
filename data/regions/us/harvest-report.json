@@ -1,13 +1,13 @@
 {
   "region": "US",
   "currency": "USD",
-  "ranAt": "2026-12-20T13:52:51.025Z",
-  "minutes": 57.11,
+  "ranAt": "2026-12-21T17:18:13.310Z",
+  "minutes": 57.09,
   "dryRun": false,
   "shopsWired": 29,
   "shopsEnabled": 26,
   "shopsPriced": 25,
-  "listingsKept": 61587,
+  "listingsKept": 61367,
   "shops": [
     {
       "id": "perfumania",
@@ -46,11 +46,11 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 2571,
-      "priced": 2571,
-      "kept": 2551,
-      "withBarcode": 987,
-      "pagesFetched": 1376,
+      "listingsRead": 2472,
+      "priced": 2472,
+      "kept": 2455,
+      "withBarcode": 1073,
+      "pagesFetched": 1369,
       "seconds": 2101,
       "currency": "JSON-LD offers named: USD",
       "errors": [
@@ -67,7 +67,7 @@
         "https://www.luckyscent.com/products/rio-de-janeiro-midnight-city-series-by-memoirs-of-a-perfume-collector: HTTP 404",
         "https://www.luckyscent.com/products/akatsuki-by-tada-parfumeur: HTTP 404",
         "https://www.luckyscent.com/products/aoud-extraordinaire-by-roja-parfums: HTTP 404",
-        "sitemap: 3454 product address(es) found, first read https://www.luckyscent.com/products/black-dragon-by-byron-parfums"
+        "sitemap: 3453 product address(es) found, first read https://www.luckyscent.com/products/black-dragon-by-byron-parfums"
       ]
     },
     {
@@ -81,7 +81,7 @@
       "kept": 715,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 18,
+      "seconds": 17,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -91,12 +91,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1334,
-      "priced": 1322,
-      "kept": 139,
+      "listingsRead": 1302,
+      "priced": 1295,
+      "kept": 130,
       "withBarcode": 0,
       "pagesFetched": 8,
-      "seconds": 13,
+      "seconds": 12,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -121,12 +121,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 12162,
-      "priced": 12161,
+      "listingsRead": 12165,
+      "priced": 12164,
       "kept": 656,
       "withBarcode": 0,
       "pagesFetched": 26,
-      "seconds": 46,
+      "seconds": 45,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -141,7 +141,7 @@
       "kept": 839,
       "withBarcode": 0,
       "pagesFetched": 28,
-      "seconds": 52,
+      "seconds": 49,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -186,7 +186,7 @@
       "kept": 43,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 6,
+      "seconds": 5,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -226,9 +226,9 @@
       "route": "shopify",
       "singleBrand": true,
       "status": "priced",
-      "listingsRead": 711,
-      "priced": 697,
-      "kept": 354,
+      "listingsRead": 710,
+      "priced": 696,
+      "kept": 353,
       "withBarcode": 0,
       "pagesFetched": 4,
       "seconds": 6,
@@ -243,10 +243,10 @@
       "status": "priced",
       "listingsRead": 9593,
       "priced": 9593,
-      "kept": 5160,
-      "withBarcode": 4546,
+      "kept": 5161,
+      "withBarcode": 4547,
       "pagesFetched": 26,
-      "seconds": 46,
+      "seconds": 43,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -276,7 +276,7 @@
       "kept": 4798,
       "withBarcode": 0,
       "pagesFetched": 22,
-      "seconds": 38,
+      "seconds": 37,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -286,12 +286,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1777,
-      "priced": 521,
-      "kept": 521,
+      "listingsRead": 1776,
+      "priced": 520,
+      "kept": 520,
       "withBarcode": 0,
       "pagesFetched": 11,
-      "seconds": 17,
+      "seconds": 18,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -321,7 +321,7 @@
       "kept": 1640,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 16,
+      "seconds": 15,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -346,12 +346,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1831,
-      "priced": 932,
-      "kept": 900,
-      "withBarcode": 877,
-      "pagesFetched": 966,
-      "seconds": 3300,
+      "listingsRead": 2010,
+      "priced": 853,
+      "kept": 822,
+      "withBarcode": 803,
+      "pagesFetched": 888,
+      "seconds": 3302,
       "currency": "JSON-LD offers named: USD, none",
       "errors": [
         "https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093: HTTP 404",
@@ -367,7 +367,7 @@
         "https://www.ulta.com/p/kimono-yui-eau-de-toilette-mkt77002726?sku=77004845: HTTP 404",
         "https://www.ulta.com/p/kimono-kihin-eau-de-toilette-mkt77002727?sku=77004846: HTTP 404",
         "https://www.ulta.com/p/kimono-urara-eau-de-toilette-mkt77002728?sku=77004847: HTTP 404",
-        "sitemap: 3136 product address(es) found, first read https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093"
+        "sitemap: 3126 product address(es) found, first read https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093"
       ]
     },
     {
@@ -376,12 +376,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 595,
-      "priced": 595,
-      "kept": 595,
-      "withBarcode": 422,
-      "pagesFetched": 1026,
-      "seconds": 1501,
+      "listingsRead": 559,
+      "priced": 559,
+      "kept": 559,
+      "withBarcode": 558,
+      "pagesFetched": 990,
+      "seconds": 1502,
       "currency": "JSON-LD offers named: USD",
       "errors": [
         "https://theperfumespot.com/good-girl-midnight-by-carolina-herrera-2-7-oz-eau-de-parfum-spray-for-women-outlet/: HTTP 404",
@@ -397,7 +397,7 @@
         "https://theperfumespot.com/sweet-like-candy-by-ariana-grande-3-4-oz-eau-de-parfum-spray-for-women-outlet2/: HTTP 404",
         "https://theperfumespot.com/versace-bright-crystal-absolu-by-versace-3-oz-eau-de-parfum-spray-for-women-unboxed-outlet/: HTTP 404",
         "https://theperfumespot.com/baccarat-rouge-540-by-maison-francis-kurkdjian-2-4-oz-extrait-de-parfum-spray-for-unisex-outlet/: HTTP 404",
-        "sitemap: 7798 product address(es) found, first read https://theperfumespot.com/good-girl-midnight-by-carolina-herrera-2-7-oz-eau-de-parfum-spray-for-women-outlet/"
+        "sitemap: 7835 product address(es) found, first read https://theperfumespot.com/good-girl-midnight-by-carolina-herrera-2-7-oz-eau-de-parfum-spray-for-women-outlet/"
       ]
     },
     {
@@ -410,14 +410,14 @@
       "priced": 0,
       "kept": 0,
       "withBarcode": 0,
-      "pagesFetched": 1174,
-      "seconds": 2402,
+      "pagesFetched": 1172,
+      "seconds": 2401,
       "currency": "JSON-LD offers named: nothing read",
       "errors": [
         "stopped early: exceeded this shop's time budget"
       ],
       "diagnostics": [
-        "sitemap: 1646 product address(es) found, first read https://www.dillards.com/p/givenchy-eaudemoiselle-eau-florale-eau-de-toilette/518984263"
+        "sitemap: 1639 product address(es) found, first read https://www.dillards.com/p/givenchy-eaudemoiselle-eau-florale-eau-de-toilette/518984263"
       ]
     },
     {
@@ -458,12 +458,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 8700,
-      "priced": 8700,
-      "kept": 5643,
+      "listingsRead": 8698,
+      "priced": 8698,
+      "kept": 5641,
       "withBarcode": 0,
       "pagesFetched": 37,
-      "seconds": 82,
+      "seconds": 80,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -473,12 +473,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6829,
-      "priced": 6530,
-      "kept": 4747,
+      "listingsRead": 6831,
+      "priced": 6532,
+      "kept": 4749,
       "withBarcode": 0,
       "pagesFetched": 31,
-      "seconds": 82,
+      "seconds": 76,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -488,8 +488,8 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 24944,
-      "priced": 24944,
+      "listingsRead": 24948,
+      "priced": 24948,
       "kept": 17370,
       "withBarcode": 0,
       "pagesFetched": 102,
