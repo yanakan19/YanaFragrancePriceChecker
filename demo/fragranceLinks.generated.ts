@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-20T09:25:55.343Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-21T10:37:00.053Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -7693,6 +7693,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "rance1795|triomphe": ["","https://rance1795.com/products/triomphe"],
   "rance1795|triomphe|edp": ["","https://rance1795.com/products/triomphe"],
   "rasasi|alwisamday|edp": ["","https://www.rasasistore.co.uk/product/al-wisam-day"],
+  "rasasi|boa|edp": ["","https://www.rasasistore.co.uk/product/hawas-boa"],
   "rasasi|fawaar|edp": ["","https://www.rasasistore.co.uk/product/fawaar"],
   "rasasi|fayiz|edp": ["","https://www.rasasistore.co.uk/product/fayiz"],
   "rasasi|hawasatlantisgiftsetedp100ml|edp": ["","https://www.rasasistore.co.uk/product/hawas-atlantis-gift-set"],
@@ -7703,6 +7704,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "rasasi|hawascoastalcoolduoedp100ml|edp": ["","https://www.rasasistore.co.uk/product/hawas-coastal-cool-duo"],
   "rasasi|hawaseclat|edp": ["","https://www.rasasistore.co.uk/product/hawas-eclat"],
   "rasasi|hawaselixir|edp": ["","https://www.rasasistore.co.uk/product/hawas-elixir"],
+  "rasasi|hawasfireforhim|edp": ["","https://www.rasasistore.co.uk/product/hawas-fire"],
+  "rasasi|hawasfiregiftsetedp100ml|edp": ["","https://www.rasasistore.co.uk/product/hawas-fire-gift-set"],
   "rasasi|hawasfiregiftsetedp|edp": ["","https://www.rasasistore.co.uk/product/hawas-fire-gift-set"],
   "rasasi|hawasfireiceduoedp100ml|edp": ["","https://www.rasasistore.co.uk/product/hawas-fire-ice-duo"],
   "rasasi|hawasfire|edp": ["","https://www.rasasistore.co.uk/product/hawas-fire"],
