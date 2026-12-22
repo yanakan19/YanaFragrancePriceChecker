@@ -2891,6 +2891,38 @@
    ]
   },
   {
+   "canonical": "set-ean-3346130025986",
+   "absorbed": [
+    "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3346130025986",
+     "brand": "Hermès",
+     "name": "Hermes Terre d'Hermes Men's Gift Set (100ml EDT + 40ml Shower Gel + 15ml EDT)",
+     "concentration": "Eau de Toilette",
+     "ean": "3346130025986",
+     "scent": "d hermes terre",
+     "signature": "1x100fragrance|1x15fragrance|1x40wash",
+     "shops": [
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-hermes-terre-d-hermes-eau-de-toilette-fragrance-gift-set",
+     "brand": "Hermès",
+     "name": "Terre d’Hermès Eau de Toilette Fragrance Gift Set",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "d hermes terre",
+     "signature": "1x100fragrance|1x15fragrance|1x40wash",
+     "shops": [
+      "john-lewis"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-3346130027942",
    "absorbed": [
     "set-hermes-barenia-pleine-fleur-gift-set-100ml-edp-spray-15ml-edp-spray-25g-perfumed-soap"
@@ -12640,38 +12672,6 @@
    ]
   },
   {
-   "canonical": "set-viktor-rolf-flowerbomb-gift-set-50ml-edp-10ml-edp",
-   "absorbed": [
-    "set-viktor-rolf-flowerbomb-gift-set-50ml-edp-10ml-edp-50ml-edp"
-   ],
-   "members": [
-    {
-     "id": "set-viktor-rolf-flowerbomb-gift-set-50ml-edp-10ml-edp",
-     "brand": "Viktor & Rolf",
-     "name": "FlowerBomb Gift Set 50ml EDP + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "flowerbomb",
-     "signature": "1x10fragrance|1x50fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-viktor-rolf-flowerbomb-gift-set-50ml-edp-10ml-edp-50ml-edp",
-     "brand": "Viktor & Rolf",
-     "name": "FlowerBomb Gift Set 50ml EDP - 10ml EDP 50ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "flowerbomb",
-     "signature": "1x10fragrance|1x50fragrance",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-zadig-voltaire-this-is-her-gift-set-50ml-edp-50ml-body-lotion",
    "absorbed": [
     "set-zadig-voltaire-this-is-her-gift-set-edp-50ml-b-lotion-50ml"
@@ -15581,7 +15581,8 @@
   },
   {
    "reasons": [
-    "two different barcodes: 3386460146289, 3386460167321"
+    "two different barcodes: 3386460146289, 3386460167321",
+    "price spread 1.58 is over 1.5"
    ],
    "members": [
     {
@@ -17406,6 +17407,38 @@
   },
   {
    "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "price spread 1.62 is over 1.5"
    ],
    "members": [
@@ -17801,8 +17834,7 @@
   },
   {
    "reasons": [
-    "two different barcodes: 8435415081269, 8435415092630",
-    "price spread 1.55 is over 1.5"
+    "two different barcodes: 8435415081269, 8435415092630"
    ],
    "members": [
     {
@@ -18775,6 +18807,37 @@
      "signature": "1x100body|1x50fragrance",
      "shops": [
       "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "price spread 1.61 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-viktor-rolf-flowerbomb-gift-set-50ml-edp-10ml-edp",
+     "brand": "Viktor & Rolf",
+     "name": "FlowerBomb Gift Set 50ml EDP + 10ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "flowerbomb",
+     "signature": "1x10fragrance|1x50fragrance",
+     "shops": [
+      "p-eleven"
+     ]
+    },
+    {
+     "id": "set-viktor-rolf-flowerbomb-gift-set-50ml-edp-10ml-edp-50ml-edp",
+     "brand": "Viktor & Rolf",
+     "name": "FlowerBomb Gift Set 50ml EDP - 10ml EDP 50ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "flowerbomb",
+     "signature": "1x10fragrance|1x50fragrance",
+     "shops": [
+      "beaute-boulevard"
      ]
     }
    ]
