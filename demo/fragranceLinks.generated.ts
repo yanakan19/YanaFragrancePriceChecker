@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-21T10:37:00.053Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-22T10:29:48.597Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -3152,6 +3152,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "dior|jadoreinfinissime|edp": ["","https://www.dior.com/es_sam/beauty/products/jadore-eau-de-parfum-infinissime-Y0996116.html"],
   "dior|jadoreintense": ["","https://www.dior.com/en_gb/beauty/products/jadore-intense-Y0000179.html"],
   "dior|jadoreintense|edp": ["","https://www.dior.com/en_gb/beauty/products/jadore-intense-Y0000179.html"],
+  "dior|jadoreintense|parfum": ["","https://www.dior.com/en_gb/beauty/products/jadore-intense-Y0000179.html"],
   "dior|jadoreparfumdeau|disputed": ["","https://www.dior.com/en_gb/beauty/products/jadore-parfum-deau-Y0996491.html"],
   "dior|jadorerollerpearl|edp": ["","https://www.dior.com/en_gb/beauty/products/jadore-eau-de-parfum-roller-pearl-Y0996173.html"],
   "dior|jadorerollerpearl|edt": ["","https://www.dior.com/en_int/beauty/products/jadore-eau-de-toilette-roller-pearl-Y0996038.html"],
@@ -3818,8 +3819,10 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "franckolivier|bella|edp": ["","https://franckolivier.fr/products/bella"],
   "franckolivier|fabulous": ["","https://franckolivier.fr/products/fabulous"],
   "franckolivier|fabulous|edp": ["","https://franckolivier.fr/products/fabulous"],
+  "franckolivier|giorgia": ["","https://franckolivier.fr/products/giorgia"],
   "franckolivier|giorgialimperatrice": ["","https://franckolivier.fr/products/giorgia-limperatrice"],
   "franckolivier|giorgialimperatrice|edp": ["","https://franckolivier.fr/products/giorgia-limperatrice"],
+  "franckolivier|giorgia|edp": ["","https://franckolivier.fr/products/giorgia"],
   "franckolivier|inblack": ["","https://franckolivier.fr/products/in-black"],
   "franckolivier|inblack|edt": ["","https://franckolivier.fr/products/in-black"],
   "franckolivier|inpink": ["","https://franckolivier.fr/products/in-pink"],
@@ -4078,6 +4081,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "fugazzi|vanillahaze|extrait": ["","https://fugazzifragrances.com/products/vanilla-haze-extrait-de-parfum"],
   "fugazzi|workaholic": ["","https://fugazzifragrances.com/products/workaholic"],
   "fugazzi|workaholic|extrait": ["","https://fugazzifragrances.com/products/workaholic"],
+  "geparlys|yesiamthekingnomade": ["","https://geparlys.com/products/fragrance-yes-i-am-the-king-nomade"],
+  "geparlys|yesiamthekingnomade|edp": ["","https://geparlys.com/products/fragrance-yes-i-am-the-king-nomade"],
   "giardiniditoscana|biancolatte|edp": ["","https://www.giardiniditoscana.com/products/bianco-latte-eau-de-parfum-100-ml"],
   "giardiniditoscana|biancooro|edp": ["","https://www.giardiniditoscana.com/products/bianco-oro-eau-de-parfum-100-ml"],
   "giardiniditoscana|bluindaco|edp": ["","https://www.giardiniditoscana.com/products/blu-indaco-eau-de-parfum-100-ml"],
@@ -5183,6 +5188,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "kayali|yumboujeemarshmallow81|edp": ["","https://uk.kayali.com/products/yum-boujee-marshmallow-81"],
   "kayali|yumboujeemarshmallow81|unstated": ["","https://uk.kayali.com/products/yum-boujee-marshmallow-81"],
   "kayali|yumduosetyumpistachiogelato50ml10ml|unstated": ["","https://uk.kayali.com/products/yum-duo-set"],
+  "kayali|yumminiduoboujeemarshmallowvanillacupcake2x5ml|unstated": ["","https://uk.kayali.com/products/yum-mini-duo-boujee-marshmallow-vanilla-cupcake"],
   "kayali|yumminiduopistachiogelatoboujeemarshmallow2x5ml|unstated": ["","https://uk.kayali.com/products/botf-yum-mini-duo"],
   "kayali|yummygelatokissset|unstated": ["","https://uk.kayali.com/products/yummy-gelato-kiss-set"],
   "kayali|yummymarshmallowkissset|unstated": ["","https://uk.kayali.com/products/yummy-marshmallow-kiss-set"],
@@ -5994,6 +6000,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "loewe|7cobalt|edp": ["","https://www.perfumesloewe.com/int/es_AR/regalos/gift-set-fragrancia-50ml-x2/loewe-7-cobalt-50ml-LW66358.html"],
   "loewe|7|edt": ["","https://www.perfumesloewe.com/int/es_AR/regalos/gift-set-fragrancia-50ml-x2/loewe-7-eau-de-toilette-50ml-LW66839.html"],
   "loewe|aguamardecoral": ["","https://www.perfumesloewe.com/int/es_AR/regalos/gift-set-fragrancia-50ml-x2/loewe-agua-mar-de-coral-50ml-LW66495.html"],
+  "loewe|aguamardecoral|edp": ["","https://www.perfumesloewe.com/int/es_AR/regalos/gift-set-fragrancia-50ml-x2/loewe-agua-mar-de-coral-50ml-LW66495.html"],
   "loewe|aguamardecoral|edt": ["","https://www.perfumesloewe.com/int/es_AR/regalos/gift-set-fragrancia-50ml-x2/loewe-agua-mar-de-coral-50ml-LW66495.html"],
   "loewe|agua|edt": ["","https://www.perfumesloewe.com/int/es_AR/regalos/gift-set-fragrancia-50ml-x2/loewe-agua-eau-de-toilette-50ml-LW66433.html"],
   "loewe|airesutileza": ["","https://www.perfumesloewe.com/int/es_AR/regalos/gift-set-fragrancia-50ml-x2/loewe-aire-sutileza-50ml-LW70379.html"],
@@ -6576,6 +6583,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "millerharris|lairderienunisex|edp": ["","https://www.millerharris.com/products/lair-de-rien-eau-de-parfum"],
   "millerharris|leatherrouge|edp": ["","https://www.millerharris.com/products/leather-rouge-eau-de-parfum"],
   "millerharris|lecedreunisex|edp": ["","https://www.millerharris.com/products/le-cedre-eau-de-parfum"],
+  "millerharris|lecedre|edp": ["","https://www.millerharris.com/products/le-cedre-eau-de-parfum"],
   "millerharris|legato|edp": ["","https://www.millerharris.com/products/legato-eau-de-parfum"],
   "millerharris|lumieredoreeunisex|edp": ["","https://www.millerharris.com/products/lumiere-doree-eau-de-parfum"],
   "millerharris|lumieredoree|edp": ["","https://www.millerharris.com/products/lumiere-doree-eau-de-parfum"],
@@ -8819,6 +8827,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "xerjoff|layla|parfum": ["","https://www.xerjoff.com/en-uk/products/layla-parfum"],
   "xerjoff|lira|edp": ["","https://www.xerjoff.com/en-uk/products/lira-eau-de-parfum"],
   "xerjoff|louisxvperfumeunisex|parfum": ["","https://www.xerjoff.com/en-uk/products/louis-xv-parfum"],
+  "xerjoff|louisxv|parfum": ["","https://www.xerjoff.com/en-uk/products/louis-xv-parfum"],
   "xerjoff|lua|parfum": ["","https://www.xerjoff.com/en-uk/products/lua-parfum"],
   "xerjoff|luna|parfum": ["","https://www.xerjoff.com/en-uk/products/luna-parfum"],
   "xerjoff|luxor|parfum": ["","https://www.xerjoff.com/en-uk/products/luxor-parfum"],
