@@ -1,7 +1,7 @@
 {
   "retailerId": "rowlands-pharmacy",
-  "updatedAt": "2026-12-22T05:10:46.150Z",
-  "seenAt": "2026-12-22T05:10:46.150Z",
+  "updatedAt": "2026-12-22T09:07:10.750Z",
+  "seenAt": "2026-12-22T09:07:10.750Z",
   "source": "live",
   "listings": [
     {
@@ -198,7 +198,7 @@
       "priceGbp": 28.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Marc Jacobs Dot Eau de Parfum 100ml. Key Features. ##features##. Vibrant floral fruity fragrance for women.. Features red berries, dragonfruit and honeysuckle.. Floral heart of jasmine and orange blossom.. Soft vanilla, musk and driftwood base.. Presented in the iconic spotted bottle.. Cheerful, feminine fragrance for everyday wear.. ##end-features##. ##accordion-start##. ##accordion-item-start##. Product Details. Marc Jacobs Dot Eau de Parfum is a playful and uplifting fragrance that combines juicy fruits with elegant florals and warm musky notes. Inspired by creativity and individuality, Dot delivers a fresh and feminine scent that is perfect for adding a touch of optimism to every day.. ##accordion-item-end##. ##accordion-item-start##. How To Use. Spray onto pulse points such as wrists, neck and behind the ears. Reapply as desired.. ##accordion-item-end##. ##accordion-item-start##. Safety Information. For external use only. Avoid contact with eyes. Keep away from heat, sparks and open flames. Do not spray onto irritated or broken skin. Keep out of reach of children.. ##accordion-item-end##. ##accordion-item-start##. Ingredients. Alcohol Denat., Aqua/Water, Parfum/Fragrance, Limonene, Linalool, Citronellol, Geraniol, Benzyl Salicylate, Citral.. ##accordion-item-end##. ##accordion-end##.",
       "productType": "Fragrance",

@@ -1,7 +1,7 @@
 {
   "retailerId": "sainte-cellier",
-  "updatedAt": "2026-12-22T05:10:46.150Z",
-  "seenAt": "2026-12-22T05:10:46.150Z",
+  "updatedAt": "2026-12-22T09:07:10.750Z",
+  "seenAt": "2026-12-22T09:07:10.750Z",
   "source": "live",
   "listings": [
     {
@@ -1900,7 +1900,7 @@
       "priceGbp": 165,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Eau de Parfum. Frisson D’Hiver, or Thrill of Winter, opens coldly with a dramatic whoosh of unexpected acerbic frost adorning citrus orchards. A snap frost that glitters in early morning sun.. This is not a winter perfume however, it smells of transition, the beautiful starkness of winter, segueing into the burgeoning brighter low-light of spring. Accompanied by the inevitable thaw of soil and water, foliage craves sunlight and trees adorn themselves in green. Plants, sleepy with chlorophyll dreams unfurl.. The buzzy sensuality of orange blossom illuminates a heart rich with lily of the valley, rose and jasmine. The ice accord that opened Frisson D’Hiver melts away and the flowers revel in resins, vanilla and a skyful of white musks.. It is the movement of glacial suspension to solar glow that makes this clever composition such a joy to wear.. Composition: . Ice, Bergamot, Orange Blossom. Lily of the Valley, Rose, Jasmine. Labdanum, Vanilla, White Musk. Perfumer: Trey Taylor, 2025. inci list: Alcohol Denat., Fragrance (parfum), Benzyl Salicylate, Linalool, Geraniol, Benzyl Benzoate, Hydroxycitronellal, Benzyl Alcohol, Citronellol, Limonene, Citral, Eugenol, Farnesol, Cinnamic Alcohol, Isoeugenol .",
       "productType": "EAU DE PARFUM",
