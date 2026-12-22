@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-22T16:58:16.925Z",
-  "seenAt": "2026-12-22T16:58:16.925Z",
+  "updatedAt": "2026-12-22T21:10:40.370Z",
+  "seenAt": "2026-12-22T21:10:40.370Z",
   "source": "live",
   "listings": [
     {
@@ -6546,7 +6546,7 @@
       "priceGbp": 27.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Davidoff Cool Water for Men Reborn is a fresh aquatic fragrance created for customers who enjoy a clean and uplifting scent. It opens with a distinctive first impression, develops into a balanced heart, and settles into a smooth lasting base. Suitable for daytime and everyday wear, this fragrance is a strong choice for anyone looking for a scent that feels modern and revitalizing.. Why customers choose it . Well-suited for warmer seasons and casual occasions. A great option for daily wear and daytime use. Designed for customers who prefer fresh and subtly spicy scents.",
       "productType": "Eau de Toilette",

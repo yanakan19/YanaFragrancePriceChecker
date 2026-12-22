@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-22T16:58:37.897Z",
-  "seenAt": "2026-12-22T16:58:37.897Z",
+  "updatedAt": "2026-12-22T21:10:09.069Z",
+  "seenAt": "2026-12-22T21:10:09.069Z",
   "source": "live",
   "listings": [
     {
@@ -32927,7 +32927,7 @@
       "priceGbp": 11.5,
       "wasPriceGbp": 14,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About me: . Escape and to enrich your senses with the beauty of nature with the floral and aqua perfume of Perceive Dew Eau de Parfum. Discover the dawn of a new era with beautiful freesia, fresh marine mist and vivid golden amber.. Product specification: . • Top note: freesia. • Middle note: marine mist. • Base note: golden amber. • 50ml.. How to wear me: . Spritz the floral and aqua fragrance onto your pulse points and enjoy the peaceful scent throughout the day..",
       "productType": "FRAGRANCE",
