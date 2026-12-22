@@ -1,9 +1,36 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2026-12-22T13:15:15.991Z",
-  "seenAt": "2026-12-22T13:15:15.991Z",
+  "updatedAt": "2026-12-22T16:58:27.306Z",
+  "seenAt": "2026-12-22T16:58:27.306Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "PKG-ARP-ON-55000",
+      "url": "https://assaf.ae/products/arrogate-pink-collection-1",
+      "rawTitle": "Arrogate Pink Collection Best Selling – Suitable for Gifting",
+      "rawBrand": "Assaf Trading LLC",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/62b5dc89-0060-4d1c-b18e-474278182860-1000x1000-TxuSjU122kbqjylVsreyUstiI1AH1Gjo2gSaIqk1.webp?v=1771341745",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "house-direct",
+      "description": ". أروقيت بينك عطر يتقدّم المشهد بثقة، . لا يمرّ مرورًا عابرًا، بل يفرض وجوده منذ اللحظة الأولى.. . فوحانه واضح، محيط، يسبقك بخطوة ويعلن عنك دون مبالغة.. ليس فوحانًا صاخبًا، بل مدروس، أنيق، يبقى في نطاقه الصحيح ويشد الانتباه لمن يقترب.. . أما الثبات، فهو وعد يُنفَّذ. . ساعات طويلة يحتفظ العطر بهويته، لا يضعف، لا يتلاشى،. ويبقى حاضرًا على البشرة والملابس كتوقيع يعرف متى يظهر ومتى يهدأ.. هو عطر لمن تبحث عن: حضور قوي،فوحان ملحوظ، ثبات طويل وشخصية لا تتكرر.. . . ويأتي ضمن تجربة إهداء متكاملة، . بوكس أنيق جاهز للتقديم،. مع عينات عطور مجانية بحجم 10 مل. وأكياس إهداء صغيرة تضيف لمسة نهائية تليق بالهدية.. . صُمم أروقيت بينك على يد غيوم فيلاني، . بعقلية تجعل العطر يتسيد المكان. . . .",
+      "productType": "Gift Set",
+      "nativePrice": {
+        "amount": 199,
+        "currency": "AED"
+      },
+      "nativeWasPrice": 375,
+      "retailerId": "assaf",
+      "firstSeenAt": "2026-08-05T11:07:47.821Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": "2026-12-22T16:58:27.306Z",
+      "eligibleForNewBadge": false,
+      "variantId": null
+    },
     {
       "retailerSku": "HN7-50-ON-0048",
       "url": "https://assaf.ae/products/hand-cream-no-7-50-gm",
@@ -8741,34 +8768,6 @@
         "currency": "AED"
       },
       "nativeWasPrice": 250,
-      "retailerId": "assaf",
-      "firstSeenAt": "2026-08-05T11:07:47.821Z",
-      "lastSeenAt": "2026-10-24T10:39:50.607Z",
-      "status": "delisted",
-      "delistedAt": "2026-10-24T14:21:19.119Z",
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
-      "retailerSku": "PKG-ARP-ON-55000",
-      "url": "https://assaf.ae/products/arrogate-pink-collection-1",
-      "rawTitle": "Arrogate Pink Collection Best Selling – Suitable for Gifting",
-      "rawBrand": "Assaf Trading LLC",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/8774fbf4-5533-4e90-882c-8fcdab35d78e-1000x1000-b3moZvUAqc9tgpS7iCLqQENulP8nuJ5DPcfMJ8WL.webp?v=1773110958",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "house-direct",
-      "description": ". أروقيت بينك عطر يتقدّم المشهد بثقة، . لا يمرّ مرورًا عابرًا، بل يفرض وجوده منذ اللحظة الأولى.. . فوحانه واضح، محيط، يسبقك بخطوة ويعلن عنك دون مبالغة.. ليس فوحانًا صاخبًا، بل مدروس، أنيق، يبقى في نطاقه الصحيح ويشد الانتباه لمن يقترب.. . أما الثبات، فهو وعد يُنفَّذ. . ساعات طويلة يحتفظ العطر بهويته، لا يضعف، لا يتلاشى،. ويبقى حاضرًا على البشرة والملابس كتوقيع يعرف متى يظهر ومتى يهدأ.. هو عطر لمن تبحث عن: حضور قوي،فوحان ملحوظ، ثبات طويل وشخصية لا تتكرر.. . . ويأتي ضمن تجربة إهداء متكاملة، . بوكس أنيق جاهز للتقديم،. مع عينات عطور مجانية بحجم 10 مل. وأكياس إهداء صغيرة تضيف لمسة نهائية تليق بالهدية.. . صُمم أروقيت بينك على يد غيوم فيلاني، . بعقلية تجعل العطر يتسيد المكان. . . .",
-      "productType": "women",
-      "nativePrice": {
-        "amount": 199,
-        "currency": "AED"
-      },
-      "nativeWasPrice": 375,
       "retailerId": "assaf",
       "firstSeenAt": "2026-08-05T11:07:47.821Z",
       "lastSeenAt": "2026-10-24T10:39:50.607Z",

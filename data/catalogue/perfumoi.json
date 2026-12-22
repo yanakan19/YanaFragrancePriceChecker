@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-22T13:13:35.613Z",
-  "seenAt": "2026-12-22T13:13:35.613Z",
+  "updatedAt": "2026-12-22T16:58:16.925Z",
+  "seenAt": "2026-12-22T16:58:16.925Z",
   "source": "live",
   "listings": [
     {
@@ -6937,7 +6937,7 @@
       "priceGbp": 27.88,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Burberry Original Women is a floral and fruity eau de parfum designed for customers who enjoy a soft, elegant scent. It opens with a fresh impression, develops into a graceful floral heart, and settles into a smooth lasting base. Suitable for daily wear and special occasions, this fragrance feels polished and approachable.. Why customers choose it Well-suited for daily wear and special occasions. A great option for gifting or adding to a fragrance collection. Designed for customers who prefer floral and fruity scents.",
       "productType": "Eau de Parfum",
