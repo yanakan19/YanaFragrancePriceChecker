@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-22T01:19:54.207Z",
-  "seenAt": "2026-12-22T01:19:54.207Z",
+  "updatedAt": "2026-12-22T05:10:24.199Z",
+  "seenAt": "2026-12-22T05:10:24.199Z",
   "source": "live",
   "listings": [
     {
@@ -1785,7 +1785,7 @@
       "priceGbp": 33.99,
       "wasPriceGbp": 34.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Indulge in the intoxicating warmth of Azhrance Spiced, a 100ml EDP perfume. This unique blend of cinnamon, nutmeg, and cognac is perfectly complemented by notes of plum, vanilla, and patchouli. Add a touch of richness to any occasion with this inviting fragrance..",
       "productType": "Eau De Parfum",
@@ -1854,7 +1854,7 @@
       "priceGbp": 34.99,
       "wasPriceGbp": 49.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Liquid Brun French Avenue 100ml Eau de Parfum features a complex scent profile, beginning with top notes of Cinnamon, Orange Blossom, Cardamom, and Bergamot. The heart reveals Bourbon Vanilla and Elemi, leading to a rich base of Praline, Ambroxan, Guaiac Wood, and Musk. This composition offers an elegant, long-lasting fragrance experience. .",
       "productType": null,

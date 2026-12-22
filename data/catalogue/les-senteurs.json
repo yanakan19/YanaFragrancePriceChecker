@@ -1,7 +1,7 @@
 {
   "retailerId": "les-senteurs",
-  "updatedAt": "2026-12-22T01:20:07.034Z",
-  "seenAt": "2026-12-22T01:20:07.034Z",
+  "updatedAt": "2026-12-22T05:10:46.150Z",
+  "seenAt": "2026-12-22T05:10:46.150Z",
   "source": "live",
   "listings": [
     {
@@ -29914,7 +29914,7 @@
       "priceGbp": 22.5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "An elegant diffuser which imbues linens and spaces with a serene natural fragrance, to help promote a tranquil mind and restful sleep, essential for maintaining mood, metabolism and memory.. Olverum Pillow Mist expertly blends essential oils prized for their soothing qualities, and is designed to evoke sensations of comfort, calm and cleanliness. The sweet citrus notes of bergamot, the warm, rich woodiness of amyris, and the full-bodied fruitiness of potent high-altitude lavender combine to create a uniquely sumptuous and somniferous scent.. Olverum Pillow Mist is vegan and cruelty-free, free from artificial preservatives, fragrance and colourants, Silicone, Mineral Oil, Petrolatum, Sulphates, Phthalates, Parabens, Triclosan and animal derived ingredients..",
       "productType": "Linen Spray",

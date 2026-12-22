@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-22T01:19:54.207Z",
-  "seenAt": "2026-12-22T01:19:54.207Z",
+  "updatedAt": "2026-12-22T05:10:24.199Z",
+  "seenAt": "2026-12-22T05:10:24.199Z",
   "source": "live",
   "listings": [
     {
@@ -17323,7 +17323,7 @@
       "priceGbp": 22.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: . Let imaginations take flight with the LEGO Technic 42198 Bush Plane. This detailed build features a spinning propeller, adjustable wings and a visible piston engine for realistic movement. Designed to introduce young builders to engineering concepts, it offers an engaging and rewarding experience. With its bold design and interactive features, it’s perfect for play and display, delivering hands-on fun for aviation fans. . . Age: . 8+ . . Pieces: . 333 . . Dimensions: . 14cm x 25cm x 29cm .",
       "productType": "LEGO",
