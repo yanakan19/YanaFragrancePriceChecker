@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrance-click",
-  "updatedAt": "2026-12-22T01:14:17.411Z",
-  "seenAt": "2026-12-22T01:14:17.411Z",
+  "updatedAt": "2026-12-22T16:52:51.507Z",
+  "seenAt": "2026-12-22T16:52:51.507Z",
   "source": "live",
   "listings": [
     {
@@ -8405,28 +8405,6 @@
       "status": "active",
       "delistedAt": null,
       "relistedAt": "2026-12-10T23:09:47.350Z",
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
-      "retailerSku": "3386460071727",
-      "url": "https://www.awin1.com/pclick.php?p=44089042078&a=3026001&m=124166",
-      "merchantUrl": "https://www.fragranceclick.co.uk/jimmy-choo-illicit-100ml-eau-de-parfum.html",
-      "rawTitle": "Jimmy Choo Illicit 100ml Eau de Parfum",
-      "rawBrand": "Jimmy Choo",
-      "ean": "3386460071727",
-      "imageUrl": "https://www.fragranceclick.co.uk/media/catalog/product/8/5/858.jpg",
-      "priceGbp": 39.95,
-      "wasPriceGbp": 95,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "awin-feed",
-      "description": "Since its release, Jimmy Choo Illicit has become known for its elegant character. The 100ml bottle offers an elegant fragrance that combines fresh floral notes with a warm, sophisticated base.The composition starts with Bergamot, Citrus up front, then settles into Jasmine, Rose as it warms on skin. The base of Vanilla, Musk anchors everything and gives it longevity worth noting.This eau de parfum suits different occasions pretty well. The 100ml bottle is substantial enough for daily wear while still being manageable if you're traveling or want to keep it in a gym bag.Notes:Top: Bergamot, Citrus, Fresh floralsHeart: Jasmine, Rose, Floral bouquetBase: Vanilla, Musk, Woody notes",
-      "retailerId": "fragrance-click",
-      "firstSeenAt": "2026-08-04T07:59:20.292Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": "2026-12-08T00:37:52.295Z",
       "eligibleForNewBadge": false,
       "variantId": null
     },
@@ -18680,6 +18658,29 @@
       "delistedAt": null,
       "relistedAt": null,
       "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "3386460071727",
+      "url": "https://www.awin1.com/pclick.php?p=44089042078&a=3026001&m=124166",
+      "merchantUrl": "https://www.fragranceclick.co.uk/jimmy-choo-illicit-100ml-eau-de-parfum.html",
+      "rawTitle": "Jimmy Choo Illicit 100ml Eau de Parfum",
+      "rawBrand": "Jimmy Choo",
+      "ean": "3386460071727",
+      "imageUrl": "https://www.fragranceclick.co.uk/media/catalog/product/8/5/858.jpg",
+      "priceGbp": 39.95,
+      "wasPriceGbp": 95,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "awin-feed",
+      "description": "Since its release, Jimmy Choo Illicit has become known for its elegant character. The 100ml bottle offers an elegant fragrance that combines fresh floral notes with a warm, sophisticated base.The composition starts with Bergamot, Citrus up front, then settles into Jasmine, Rose as it warms on skin. The base of Vanilla, Musk anchors everything and gives it longevity worth noting.This eau de parfum suits different occasions pretty well. The 100ml bottle is substantial enough for daily wear while still being manageable if you're traveling or want to keep it in a gym bag.Notes:Top: Bergamot, Citrus, Fresh floralsHeart: Jasmine, Rose, Floral bouquetBase: Vanilla, Musk, Woody notes",
+      "retailerId": "fragrance-click",
+      "firstSeenAt": "2026-08-04T07:59:20.292Z",
+      "lastSeenAt": "2026-12-22T01:14:17.411Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-22T16:52:51.507Z",
+      "relistedAt": "2026-12-08T00:37:52.295Z",
+      "eligibleForNewBadge": false,
       "variantId": null
     },
     {
