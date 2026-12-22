@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 428,
+ "folded": 426,
  "groups": [
   {
    "canonical": "set-abercrombie-and-fitch-fierce-gift-set-edc-100ml-edc-10ml",
@@ -28,38 +28,6 @@
      "ean": null,
      "scent": "abercrombie fierce fitch",
      "signature": "1x100fragrance|1x10fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-antonio-banderas-power-of-seduction-gift-set-100ml-eau-de-toilette-150ml-deodorant-spray-100ml",
-   "absorbed": [
-    "set-antonio-banderas-power-of-seduction-gift-set-100ml-edt-150ml-deodorant-spray"
-   ],
-   "members": [
-    {
-     "id": "set-antonio-banderas-power-of-seduction-gift-set-100ml-eau-de-toilette-150ml-deodorant-spray-100ml",
-     "brand": "Antonio Banderas",
-     "name": "Power of Seduction Gift Set 100ml Eau de Toilette - 150ml Deodorant Spray 100ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "power seduction",
-     "signature": "1x100fragrance|1x150deo",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    },
-    {
-     "id": "set-antonio-banderas-power-of-seduction-gift-set-100ml-edt-150ml-deodorant-spray",
-     "brand": "Antonio Banderas",
-     "name": "Power of Seduction Gift Set 100ml EDT + 150ml Deodorant Spray",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "power seduction",
-     "signature": "1x100fragrance|1x150deo",
      "shops": [
       "mybeauty-boutique"
      ]
@@ -863,7 +831,6 @@
      "scent": "be delicious",
      "signature": "1x100fragrance|1x150wash|1x15fragrance",
      "shops": [
-      "beaute-boulevard",
       "p-eleven"
      ]
     }
@@ -896,7 +863,6 @@
      "scent": "be blossom delicious fresh",
      "signature": "1x100fragrance|1x125body|1x?other",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -1491,6 +1457,38 @@
    ]
   },
   {
+   "canonical": "set-ean-0815940026887",
+   "absorbed": [
+    "set-whatever-it-takes-kesha-gift-set-100ml-edp-100ml-body-lotion-100ml-shower-gel"
+   ],
+   "members": [
+    {
+     "id": "set-ean-0815940026887",
+     "brand": "Whatever It Takes",
+     "name": "Kesha Gift Set 100ml EDP + 100ml Body Lotion + 100ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": "0815940026887",
+     "scent": "kesha",
+     "signature": "1x100body|1x100fragrance|1x100wash",
+     "shops": [
+      "perfume-click"
+     ]
+    },
+    {
+     "id": "set-whatever-it-takes-kesha-gift-set-100ml-edp-100ml-body-lotion-100ml-shower-gel",
+     "brand": "Whatever It Takes",
+     "name": "Kesha Gift Set 100ml EDP + 100ml Body Lotion + 100ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "kesha",
+     "signature": "1x100body|1x100fragrance|1x100wash",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
    "canonical": "set-ean-0849017005963",
    "absorbed": [
     "set-mustang-ford-mustang-gift-set-100ml-edt-100ml-aftershave-balm-100ml-shower-gel"
@@ -1582,7 +1580,6 @@
      "scent": "izod",
      "signature": "1x125fragrance|1x15fragrance|1x200body",
      "shops": [
-      "beaute-boulevard",
       "p-eleven"
      ]
     }
@@ -2387,38 +2384,6 @@
      "concentration": "Eau de Parfum",
      "ean": null,
      "scent": "amalfi blend chine d de rose roses russie",
-     "signature": "3x10fragrance",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-0888066150538",
-   "absorbed": [
-    "set-tom-ford-private-blend-cherry-collection-gift-set-10ml-electric-cherry-edp-10ml-lost-cherry-edp-10ml-cherry-smoke-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0888066150538",
-     "brand": "Tom Ford",
-     "name": "Private Blend Cherry Collection Gift Set 10ml Electric Cherry EDP + 10ml Lost Cherry EDP + 10ml Cherry Smoke EDP",
-     "concentration": "Eau de Parfum",
-     "ean": "0888066150538",
-     "scent": "blend cherry collection electric lost private smoke",
-     "signature": "3x10fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-tom-ford-private-blend-cherry-collection-gift-set-10ml-electric-cherry-edp-10ml-lost-cherry-edp-10ml-cherry-smoke-edp",
-     "brand": "Tom Ford",
-     "name": "Private Blend Cherry Collection Gift Set 10ml Electric Cherry Edp + 10ml Lost Cherry Edp + 10ml Cherry Smoke Edp",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "blend cherry collection electric lost private smoke",
      "signature": "3x10fragrance",
      "shops": [
       "beaute-boulevard"
@@ -4234,13 +4199,12 @@
     {
      "id": "set-jimmy-choo-jimmy-choo-gift-set-100ml-edp-100ml-body-lotion-7-5ml-edp",
      "brand": "Jimmy Choo",
-     "name": "Jimmy Choo Gift Set 100ml Edp + 100ml Body Lotion + 7.5ml Edp",
+     "name": "Jimmy Choo Gift Set 100ml EDP + 100ml Body Lotion + 7.5ml EDP",
      "concentration": "Eau de Parfum",
      "ean": null,
      "scent": "choo jimmy",
      "signature": "1x100body|1x100fragrance|1x7.5fragrance",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -6612,39 +6576,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3660732559572",
-   "absorbed": [
-    "set-lancome-best-of-lancome-minuature-fragrances-gift-set-5ml-edp-idole-4ml-edp-la-vie-est-belle-7-5ml-edp-tresor-5ml-edp-miracle"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3660732559572",
-     "brand": "Lancôme",
-     "name": "Best of Lancôme Minuature Fragrances Gift Set 5ml EDP Idôle + 4ml EDP La Vie Est Belle + 7.5ml EDP Trésor + 5ml EDP Miracle",
-     "concentration": "Eau de Parfum",
-     "ean": "3660732559572",
-     "scent": "belle best est fragrances idole la lancome minuature miracle tresor vie",
-     "signature": "1x4fragrance|1x5fragrance|1x5fragrance|1x7.5fragrance",
-     "shops": [
-      "perfume-click",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-lancome-best-of-lancome-minuature-fragrances-gift-set-5ml-edp-idole-4ml-edp-la-vie-est-belle-7-5ml-edp-tresor-5ml-edp-miracle",
-     "brand": "Lancôme",
-     "name": "Best of Lancôme Minuature Fragrances Gift Set 5ml EDP Idôle + 4ml EDP La Vie Est Belle + 7.5ml EDP Trésor + 5ml EDP Miracle",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "belle best est fragrances idole la lancome minuature miracle tresor vie",
-     "signature": "1x4fragrance|1x5fragrance|1x5fragrance|1x7.5fragrance",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3660732588428",
    "absorbed": [
     "set-yves-saint-laurent-libre-gift-set-50ml-edp-50ml-shower-gel"
@@ -6801,7 +6732,6 @@
      "scent": "bad by clutch girl gone good kilian refillable",
      "signature": "1x50fragrance|1x?other",
      "shops": [
-      "beaute-boulevard",
       "p-eleven"
      ]
     }
@@ -7053,13 +6983,12 @@
     {
      "id": "set-sillage-d-orient-signature-opal-gift-set-100ml-edp-15ml-edp",
      "brand": "Sillage D'Orient",
-     "name": "Signature Opal Gift Set 100ml Edp + 15ml Edp",
+     "name": "Signature Opal Gift Set 100ml EDP + 15ml EDP",
      "concentration": "Eau de Parfum",
      "ean": null,
      "scent": "opal signature",
      "signature": "1x100fragrance|1x15fragrance",
      "shops": [
-      "beaute-boulevard",
       "p-eleven"
      ]
     }
@@ -8226,7 +8155,6 @@
      "scent": "fleur",
      "signature": "1x100body|1x100fragrance",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -8405,7 +8333,6 @@
      "scent": "britologne collection discovery",
      "signature": "3x10fragrance",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -9116,7 +9043,6 @@
      "scent": "ambassador",
      "signature": "1x100wash|1x50fragrance",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique"
      ]
     },
@@ -11036,7 +10962,6 @@
      "scent": "bad boy cobalt",
      "signature": "1x100fragrance|1x100wash",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -14823,49 +14748,6 @@
   },
   {
    "reasons": [
-    "price spread 1.57 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-0815940026887",
-     "brand": "Whatever It Takes",
-     "name": "Kesha Gift Set 100ml EDP + 100ml Body Lotion + 100ml Shower Gel",
-     "concentration": "Eau de Parfum",
-     "ean": "0815940026887",
-     "scent": "kesha",
-     "signature": "1x100body|1x100fragrance|1x100wash",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-whatever-it-takes-kesha-gift-set-100ml-edp-100ml-body-lotion-100ml-shower-gel",
-     "brand": "Whatever It Takes",
-     "name": "Kesha Gift Set 100ml EDP + 100ml Body Lotion + 100ml Shower Gel",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "kesha",
-     "signature": "1x100body|1x100fragrance|1x100wash",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    },
-    {
-     "id": "set-whatever-it-takes-kesha-gift-set-100ml-edp-100ml-body-lotion-100ml-shower-gel-100ml-edp",
-     "brand": "Whatever It Takes",
-     "name": "Kesha Gift Set 100ml EDP + 100ml Body Lotion + 100ml Shower Gel 100ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "kesha",
-     "signature": "1x100body|1x100fragrance|1x100wash",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "price spread 1.89 is over 1.5"
    ],
    "members": [
@@ -15955,13 +15837,12 @@
     {
      "id": "set-narciso-rodriguez-all-of-me-gift-set-30ml-edp-50ml-body-lotion",
      "brand": "Narciso Rodriguez",
-     "name": "All Of Me Gift Set 30ml EDP - 50ml Body Lotion",
+     "name": "All Of Me Gift Set 30ml EDP + 50ml Body Lotion",
      "concentration": "Eau de Parfum",
      "ean": null,
      "scent": "all me",
      "signature": "1x30fragrance|1x50body",
      "shops": [
-      "beaute-boulevard",
       "p-eleven"
      ]
     }
@@ -17834,7 +17715,8 @@
   },
   {
    "reasons": [
-    "two different barcodes: 8435415081269, 8435415092630"
+    "two different barcodes: 8435415081269, 8435415092630",
+    "price spread 1.55 is over 1.5"
    ],
    "members": [
     {
@@ -17870,7 +17752,6 @@
      "scent": "homme pour scandal",
      "signature": "1x50fragrance|1x75wash",
      "shops": [
-      "beaute-boulevard",
       "p-eleven"
      ]
     }
@@ -17961,6 +17842,18 @@
      "shops": [
       "fragrance-click",
       "perfume-click"
+     ]
+    },
+    {
+     "id": "set-jean-paul-gaultier-le-male-elixir-gift-set-125ml-edp-75ml-shower-gel",
+     "brand": "Jean Paul Gaultier",
+     "name": "Le Male Elixir Gift Set 125ml Edp + 75ml Shower Gel",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "elixir le male",
+     "signature": "1x125fragrance|1x75wash",
+     "shops": [
+      "beaute-boulevard"
      ]
     }
    ]
@@ -18807,37 +18700,6 @@
      "signature": "1x100body|1x50fragrance",
      "shops": [
       "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.61 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-viktor-rolf-flowerbomb-gift-set-50ml-edp-10ml-edp",
-     "brand": "Viktor & Rolf",
-     "name": "FlowerBomb Gift Set 50ml EDP + 10ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "flowerbomb",
-     "signature": "1x10fragrance|1x50fragrance",
-     "shops": [
-      "p-eleven"
-     ]
-    },
-    {
-     "id": "set-viktor-rolf-flowerbomb-gift-set-50ml-edp-10ml-edp-50ml-edp",
-     "brand": "Viktor & Rolf",
-     "name": "FlowerBomb Gift Set 50ml EDP - 10ml EDP 50ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "flowerbomb",
-     "signature": "1x10fragrance|1x50fragrance",
-     "shops": [
-      "beaute-boulevard"
      ]
     }
    ]
