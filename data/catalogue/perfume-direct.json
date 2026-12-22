@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-21T21:10:19.364Z",
-  "seenAt": "2026-12-21T21:10:19.364Z",
+  "updatedAt": "2026-12-22T01:19:54.207Z",
+  "seenAt": "2026-12-22T01:19:54.207Z",
   "source": "live",
   "listings": [
     {
@@ -17323,7 +17323,7 @@
       "priceGbp": 22.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "About The Product: . Let imaginations take flight with the LEGO Technic 42198 Bush Plane. This detailed build features a spinning propeller, adjustable wings and a visible piston engine for realistic movement. Designed to introduce young builders to engineering concepts, it offers an engaging and rewarding experience. With its bold design and interactive features, it’s perfect for play and display, delivering hands-on fun for aviation fans. . . Age: . 8+ . . Pieces: . 333 . . Dimensions: . 14cm x 25cm x 29cm .",
       "productType": "LEGO",
@@ -30742,7 +30742,7 @@
       "priceGbp": 84.99,
       "wasPriceGbp": 89.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Products: Bring the elegance of a tuxedo cat to your home with this LEGO Ideas set. With 1,710 pieces , it recreates the classic black-and-white feline in stunning detail, standing over 32 cm tall . Adjustable features let you pose the head, ears, paws, and tail, while optional yellow or blue eyes and an open or closed mouth let you customise its expression. Designed for adult builders, it’s a display-focused set that combines creative construction with aesthetic appeal. Perfect for cat lovers and LEGO enthusiasts, it makes a striking decorative piece or a standout addition to any LEGO collection.. Age Restrictions: 18+. No. of Pieces: 1710. Dimensions: H 32cm x W 18cm x D 17cm.",
       "productType": "LEGO",

@@ -1,7 +1,7 @@
 {
   "retailerId": "bujairami",
-  "updatedAt": "2026-12-21T21:10:22.648Z",
-  "seenAt": "2026-12-21T21:10:22.648Z",
+  "updatedAt": "2026-12-22T01:21:26.705Z",
+  "seenAt": "2026-12-22T01:21:26.705Z",
   "source": "live",
   "listings": [
     {
@@ -248,7 +248,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "A luxurious and enchanting fragrance that opens with the exotic warmth of saffron and the subtle spice of pink pepper. The heart unfolds into an elegant floral bouquet of Bulgarian rose, jasmine absolute, and ylang-ylang, creating a rich and captivating character. Vanilla, white musk, olibanum, and patchouli bring depth and warmth, leaving a smooth, sensual, and sophisticated finish. . Fragrance Notes . Top: Saffron, Pink Pepper . . Heart: Bulgarian Rose, Jasmine Absolute, Ylang-Ylang . . Base: Vanilla, White Musk, Olibanum, Patchouli . . Profile: Floral • Spicy • Sweet • Musky • Woody • Resinous • Warm .",
       "productType": "Perfume",

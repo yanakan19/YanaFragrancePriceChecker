@@ -1,9 +1,35 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2026-12-21T21:10:14.988Z",
-  "seenAt": "2026-12-21T21:10:14.988Z",
+  "updatedAt": "2026-12-22T01:21:15.807Z",
+  "seenAt": "2026-12-22T01:21:15.807Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "HN7-50-ON-0048",
+      "url": "https://assaf.ae/products/hand-cream-no-7-50-gm",
+      "rawTitle": "Hand Cream",
+      "rawBrand": "Assaf Trading LLC",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/hand-cream-no7-50.jpg?v=1797867600",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "كريم اليدين رقم 7 – 50 جرام . كريم يدين من عساف يمنح يديك ترطيبًا ونعومة تدوم، بتركيبة خفيفة سريعة الامتصاص لا تترك أثرًا دهنيًا، مع لمسة عطرية ناعمة ترافقك طوال اليوم.. الحجم: 50 جرام اللون: أوف وايت. طريقة الاستخدام: ضع كمية مناسبة على اليدين ودلّكها بلطف حتى تمام الامتصاص..",
+      "productType": "Hand Cream",
+      "nativePrice": {
+        "amount": 39,
+        "currency": "AED"
+      },
+      "retailerId": "assaf",
+      "firstSeenAt": "2026-12-22T01:21:15.807Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "PKG-EIDA-ON-0020",
       "url": "https://assaf.ae/products/discovery-arrogate-5x10ml",
@@ -123,12 +149,13 @@
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "house-direct",
-      "description": "Attacks X by Assaf – Eau de Parfum 125ML..",
+      "description": "Attacks X by Assaf – Eau de Parfum 125ML.. . . أتاكس إكس . أفضل عطر شتوي في العالم . . عطر شتوي للجنسين من عساف بنفحات الزعفران والعود، . وثبات يستمر حتى ٣ أيام. . . . الصحراء تشتعل شتاءً . مع أول رشّة، تبدأ التوابل هجومها، . ويشتعل في قلب العطر خيطٌ من الزعفران، . تمتدّ ناره بين الأخشاب الشقراء والعود، . لتغمر ليل الصحراء بدفء العنبر. . . وحين يطلع الفجر وتخمد آخر جمرة، . تُغادر الصحراء وفي طيّات معطفك ليلةٌ كاملة من شتائها. . . ما الذي يجعل عطرًا يستحق اسم أتاكس؟ . في عساف، لا نمنح اسم أتاكس إلا لعطرٍ نراهن عليه. . بدأت الحكاية مع أتاكس، أعلى عطر رجالي سعودي تقييمًا على فرغرنتكا: 4.7 من 5 من أكثر من 1,300 صوت . . لهذا جرّبنا أكثر من 452 عينة قبل أن نختار العطر الذي يحمل اسم أتاكس هذا الشتاء.. . أتاكس إكس، بتوقيع العطّار العالمي جيل مونتيرو. . . إذا كنت تبحث عن عطر شتوي فخم للمناسبات وليالي البرد، . فستجد في أتاكس إكس دفء الزعفران أول المساء، . وأثر العود في معطفك صباح اليوم التالي. . . نوتات عطر أتاكس إكس . المكونات العليا: التوابل . مكونات القلب: الزعفران . مكونات القاعدة: الأخشاب الشقراء، العنبر، العود . . حجم العطر: 125 مل . الفئة: للجنسين . الثبات: 3 أيام . . أتاكس إكس . أفضل عطر شتوي في العالم . .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 325,
+        "amount": 155,
         "currency": "AED"
       },
+      "nativeWasPrice": 325,
       "retailerId": "assaf",
       "firstSeenAt": "2026-12-16T14:46:40.996Z",
       "status": "active",
@@ -311,7 +338,7 @@
       "description": "This set includes:. Risk Comete perfume (125 ml); Risk X perfume (125 ml); Pink Body Powder; Pink Cream.. . . Risk Powder . Two Risks, One Elegant Set . Risk Powder brings together two fragrances from the Risk collection, one of Assaf's best-selling lines, alongside Pink Body Powder and Pink Cream. Two distinct characters and a complete self-care routine in one set.. . Risk Powder contains: . . Risk Comete - 125 ml . Bold without being loud. Bright pear and warm nuts open the fragrance, creamy coconut softens a floral heart of rose and lily of the valley, and musk and sandalwood leave a smooth, warm finish.. Top Notes: Pear | Nuts. Heart Notes: Rose | Coconut | Lily of the Valley. Base Notes: Musk | Sandalwood. . Risk X - 125 ml . The latest release from the Risk collection. A bold floral fragrance that opens with linden blossom and jasmine sambac, softens into orange blossom and heliotrope, and settles into a warm woody amber base. Long-lasting, with balanced projection.. Top Notes: Linden Blossom | Jasmine Sambac | Broom Flower. Heart Notes: Orange Blossom | Heliotrope | Vetiver. Base Notes: Ambery Woods (Ambrofix | Georgywood). . Pink Body Powder . A scented body powder that leaves your skin silky smooth, with a beautiful feminine fragrance. The perfect finishing touch after your shower.. Top Notes: Bergamot | Peach. Heart Notes: Jasmine | Ylang-Ylang | Damask Rose. Base Notes: Musk. . Pink Cream . A body cream that moisturises and softens your skin while adding a delicate scent that complements the rest of the set.. . Made for Gifting . Four products that complement each other, ready to gift for birthdays, anniversaries and every special occasion, or to treat yourself.. Why Choose Risk Powder? . Two Risk fragrances to switch between: sweet, creamy Risk Comete and bold, floral Risk X, plus a scented powder and cream that complete your routine. More choice, more care, in one set.. Risk Powder by Assaf. Twice the daring, all the softness. .",
       "productType": "Gift Set",
       "nativePrice": {
-        "amount": 225,
+        "amount": 250,
         "currency": "AED"
       },
       "nativeWasPrice": 450,

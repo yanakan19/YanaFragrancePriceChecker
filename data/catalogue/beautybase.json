@@ -1,7 +1,7 @@
 {
   "retailerId": "beautybase",
-  "updatedAt": "2026-12-21T21:10:14.360Z",
-  "seenAt": "2026-12-21T21:10:14.360Z",
+  "updatedAt": "2026-12-22T01:20:07.034Z",
+  "seenAt": "2026-12-22T01:20:07.034Z",
   "source": "live",
   "listings": [
     {
@@ -4921,7 +4921,7 @@
       "priceGbp": 14.5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "beautybase",
@@ -8287,7 +8287,7 @@
       "priceGbp": 55,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "beautybase",
