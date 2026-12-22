@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-22T09:07:11.555Z",
-  "seenAt": "2026-12-22T09:07:11.555Z",
+  "updatedAt": "2026-12-22T13:18:30.472Z",
+  "seenAt": "2026-12-22T13:18:30.472Z",
   "source": "live",
   "listings": [
     {
@@ -3272,33 +3272,6 @@
       "variantId": null
     },
     {
-      "retailerSku": "7792094675013-Default Title",
-      "url": "https://www.alwataniah.com/products/kayaan-classic",
-      "rawTitle": "Kayaan Classic",
-      "rawBrand": "Alwatniah",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0679/9871/1877/files/kayaan-classic.png?v=1759668825",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "house-direct",
-      "description": "Built around its floral woody leather character, Kayaan Classic reveals a fresh, elegant and refined signature designed to leave a lasting impression..",
-      "productType": null,
-      "nativePrice": {
-        "amount": 93.75,
-        "currency": "AED"
-      },
-      "nativeWasPrice": 125,
-      "retailerId": "al-wataniah",
-      "firstSeenAt": "2026-08-05T18:12:04.652Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
       "retailerSku": "7792094347333-Default Title",
       "url": "https://www.alwataniah.com/products/kayaan-gold",
       "rawTitle": "Kayaan Gold",
@@ -3375,6 +3348,34 @@
       "firstSeenAt": "2026-08-05T18:12:04.652Z",
       "status": "active",
       "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
+      "retailerSku": "7792094675013-Default Title",
+      "url": "https://www.alwataniah.com/products/kayaan-classic",
+      "rawTitle": "Kayaan Classic",
+      "rawBrand": "Alwatniah",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0679/9871/1877/files/kayaan-classic.png?v=1759668825",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "Built around its floral woody leather character, Kayaan Classic reveals a fresh, elegant and refined signature designed to leave a lasting impression..",
+      "productType": null,
+      "nativePrice": {
+        "amount": 93.75,
+        "currency": "AED"
+      },
+      "nativeWasPrice": 125,
+      "retailerId": "al-wataniah",
+      "firstSeenAt": "2026-08-05T18:12:04.652Z",
+      "lastSeenAt": "2026-12-22T09:07:11.555Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-22T13:18:30.472Z",
       "relistedAt": null,
       "eligibleForNewBadge": false,
       "variantId": null

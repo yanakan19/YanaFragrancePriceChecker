@@ -1,7 +1,7 @@
 {
   "retailerId": "escentric-molecules",
-  "updatedAt": "2026-12-22T09:07:00.047Z",
-  "seenAt": "2026-12-22T09:07:00.047Z",
+  "updatedAt": "2026-12-22T13:13:35.613Z",
+  "seenAt": "2026-12-22T13:13:35.613Z",
   "source": "live",
   "listings": [
     {
@@ -237,7 +237,7 @@
     {
       "retailerSku": "MPCLARYS-100ML-UNIT",
       "url": "https://escentric.com/products/molecule-01-clary-sage",
-      "rawTitle": "Molecule 01 + Clary Sage 100ml",
+      "rawTitle": "Molecule 01 + Clary Sage 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M01_Champaca_100ml_Solo_St_On_Bottle_OnBaseLine_1892686e-7cc3-42e7-acf4-3cb33ec7afbc.jpg?v=1778664720",
@@ -260,7 +260,7 @@
     {
       "retailerSku": "COL1-100ML-UNIT",
       "url": "https://escentric.com/products/cologne-one",
-      "rawTitle": "Cologne One 100ml",
+      "rawTitle": "Cologne One 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/Cologne-one_bottle.jpg?v=1768832787",
@@ -283,7 +283,7 @@
     {
       "retailerSku": "MPCHAMP-100ML-UNIT",
       "url": "https://escentric.com/products/molecule-01-champaca",
-      "rawTitle": "Molecule 01 + Champaca 100ml",
+      "rawTitle": "Molecule 01 + Champaca 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M01_Champaca_100ml_Solo_St_On_Bottle_OnBaseLine.jpg?v=1762356623",
@@ -467,7 +467,7 @@
     {
       "retailerSku": "E01-200ML-UNIT",
       "url": "https://escentric.com/products/escentric-01-200ml",
-      "rawTitle": "Escentric 01 200ml",
+      "rawTitle": "Escentric 01 200ml 200ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E01_200ml_Solo_St_On_Bottle_OnBaseLine.jpg?v=1752682070",
@@ -490,7 +490,7 @@
     {
       "retailerSku": "M01-200ML-UNIT",
       "url": "https://escentric.com/products/molecule-01-200ml",
-      "rawTitle": "Molecule 01 200ml",
+      "rawTitle": "Molecule 01 200ml 200ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M01_200ml_Solo_St_On_Bottle_OnBaseLine.jpg?v=1752681903",
@@ -651,7 +651,7 @@
     {
       "retailerSku": "MPCIST-100ML-UNIT",
       "url": "https://escentric.com/products/molecule-01-cistus",
-      "rawTitle": "Molecule 01 + Cistus 100ml",
+      "rawTitle": "Molecule 01 + Cistus 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M01_Cistus_100ml_Solo_St_On_Bottle_OnBaseLine.jpg?v=1755850821",
@@ -674,7 +674,7 @@
     {
       "retailerSku": "E02-EDP-100ML-UNIT",
       "url": "https://escentric.com/products/escentric-02-extrait-de-parfum",
-      "rawTitle": "Escentric 02 Extrait de Parfum 100ml",
+      "rawTitle": "Escentric 02 Extrait de Parfum 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E02_EDP_100ml_Bottle.jpg?v=1750843750",
@@ -1456,7 +1456,7 @@
     {
       "retailerSku": "E05-BL",
       "url": "https://escentric.com/products/escentric-05-body-lotion",
-      "rawTitle": "Escentric 05 Body Lotion 200ml",
+      "rawTitle": "Escentric 05 Body Lotion 200ml Body Lotion 200ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E05_Body_Lotion_Tube_Solo.jpg?v=1739883077",
@@ -1479,7 +1479,7 @@
     {
       "retailerSku": "E05-BW",
       "url": "https://escentric.com/products/escentric-05-body-wash",
-      "rawTitle": "Escentric 05 Body Wash 200ml",
+      "rawTitle": "Escentric 05 Body Wash 200ml Body Wash 200ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E05_Bottle_Solo_Ret_New_Bg.jpg?v=1739882956",
@@ -1502,7 +1502,7 @@
     {
       "retailerSku": "E04-BL",
       "url": "https://escentric.com/products/escentric-04-body-lotion",
-      "rawTitle": "Escentric 04 Body Lotion 200ml",
+      "rawTitle": "Escentric 04 Body Lotion 200ml Body Lotion 200ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E04_Body_Lotion_Tube_Solo.jpg?v=1739882749",
@@ -1525,7 +1525,7 @@
     {
       "retailerSku": "E04-BW",
       "url": "https://escentric.com/products/escentric-04-body-wash",
-      "rawTitle": "Escentric 04 Body Wash 200ml",
+      "rawTitle": "Escentric 04 Body Wash 200ml Body Wash 200ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E04_Bottle_Solo_Ret_New_Bg.jpg?v=1739882735",
@@ -1548,7 +1548,7 @@
     {
       "retailerSku": "E03-BL",
       "url": "https://escentric.com/products/escentric-03-body-lotion",
-      "rawTitle": "Escentric 03 Body Lotion 200ml",
+      "rawTitle": "Escentric 03 Body Lotion 200ml Body Lotion 200ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E03_Body_Lotion_Tube_Solo.jpg?v=1739881947",
@@ -1571,7 +1571,7 @@
     {
       "retailerSku": "E03-BW",
       "url": "https://escentric.com/products/escentric-03-body-wash",
-      "rawTitle": "Escentric 03 Body Wash 200ml",
+      "rawTitle": "Escentric 03 Body Wash 200ml Body Wash 200ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E03_Bottle_Solo_Ret_New_Bg.jpg?v=1739882212",
@@ -1594,7 +1594,7 @@
     {
       "retailerSku": "E02-BL",
       "url": "https://escentric.com/products/escentric-02-body-lotion",
-      "rawTitle": "Escentric 02 Body Lotion 200ml",
+      "rawTitle": "Escentric 02 Body Lotion 200ml Body Lotion 200ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E02_Body_Lotion_Tube_Solo.jpg?v=1739881408",
@@ -1617,7 +1617,7 @@
     {
       "retailerSku": "E02-BW",
       "url": "https://escentric.com/products/escentric-02-body-wash",
-      "rawTitle": "Escentric 02 Body Wash 200ml",
+      "rawTitle": "Escentric 02 Body Wash 200ml Body Wash 200ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E02_Bottle_Solo_Ret_New_Bg.jpg?v=1739881582",
@@ -1640,7 +1640,7 @@
     {
       "retailerSku": "E01-BW",
       "url": "https://escentric.com/products/escentric-01-body-wash",
-      "rawTitle": "Escentric 01 Body Wash 200ml",
+      "rawTitle": "Escentric 01 Body Wash 200ml Body Wash 200ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E01_Bottle_Solo_Ret_New_Bg_OnBaseLine_2_77774a7d-4da2-4eeb-aa11-eba69fd4697f.jpg?v=1739642294",
@@ -1663,7 +1663,7 @@
     {
       "retailerSku": "E01-BL",
       "url": "https://escentric.com/products/escentric-01-body-lotion",
-      "rawTitle": "Escentric 01 Body Lotion 200ml",
+      "rawTitle": "Escentric 01 Body Lotion 200ml Body Lotion 200ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E01_Body_Lotion_Tube_Solo_OnBaseLine.jpg?v=1739642300",
@@ -1732,7 +1732,7 @@
     {
       "retailerSku": "MPBTEA-100ML-EDT",
       "url": "https://escentric.com/products/molecule-01-black-tea",
-      "rawTitle": "Molecule 01 + Black Tea 100ml",
+      "rawTitle": "Molecule 01 + Black Tea 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M_01_Black_Tea_100ml_Solo_St_On_Bottle_OnBaseLine.jpg?v=1740485124",
@@ -1755,7 +1755,7 @@
     {
       "retailerSku": "MPGIN-100ML-EDT",
       "url": "https://escentric.com/products/molecule-01-ginger",
-      "rawTitle": "Molecule 01 + Ginger 100ml",
+      "rawTitle": "Molecule 01 + Ginger 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M_01_Ginger_100ml_Solo_St_On_Bottle_OnBaseLine.jpg?v=1740485127",
@@ -1778,7 +1778,7 @@
     {
       "retailerSku": "MPGWO-100ML-EDT",
       "url": "https://escentric.com/products/molecule-01-guaiac-wood",
-      "rawTitle": "Molecule 01 + Guaiac Wood 100ml",
+      "rawTitle": "Molecule 01 + Guaiac Wood 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M_01_Guaiac_Wood_100ml_Solo_St_On_Bottle_OnBaseLine.jpg?v=1740485131",
@@ -1801,7 +1801,7 @@
     {
       "retailerSku": "M01-100ML-UNIT",
       "url": "https://escentric.com/products/molecule-01-100ml",
-      "rawTitle": "Molecule 01 100ml",
+      "rawTitle": "Molecule 01 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M01_100ml_Solo_St_On_Bottle_OnBaseLine.jpg?v=1740485184",
@@ -1824,7 +1824,7 @@
     {
       "retailerSku": "E01-100ML-UNIT",
       "url": "https://escentric.com/products/escentric-01-100ml",
-      "rawTitle": "Escentric 01 100ml",
+      "rawTitle": "Escentric 01 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E01_100ml_Solo_St_On_Bottle_OnBaseLine_2_1.jpg?v=1739883443",
@@ -1847,7 +1847,7 @@
     {
       "retailerSku": "MPPAT-30ML-REFIL-UNIT",
       "url": "https://escentric.com/products/molecule-01-patchouli",
-      "rawTitle": "Molecule 01 + Patchouli 30ml",
+      "rawTitle": "Molecule 01 + Patchouli 30ml 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M_01_Patchouli_30ml_Solo_Bottle.jpg?v=1740485140",
@@ -1857,7 +1857,7 @@
       "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "The most minimal fragrance is a single aroma-molecule: Molecule 01. The next most minimal adds 1 to 01: 01 + 1. This is Molecule +. . The M+ line adds +1 to Iso E Super, the super aroma-molecule that turned the cloistered world of perfumery upside down. . Molecule 01 + Patchouli consists of Iso E Super + Patchouli. . Iso E Super is an abstract synthetic molecule characterised as a cedarwood note with a warm, velvety cocooning sensation. . Patchouli is a natural extract from the leaves of the patchouli plant. . A minimal fragrance for maximum impact. Let M+ Patchouli take you for a whiff of the wild side of modern perfumery that will keep admirers second-guessing what you're thinking and wearing. M+ Patchouli is an innovative reimagining of the classic patchouli note enlivened with Molecule 01 with bewitching notes of cedarwood intermingled with the softness of Patchouli Coeur. . \"Patchouli is a unique natural. Unlike 99% of perfume ingredients, we associate it with a particular period, the sixties and seventies and that bohemian spirit. It has a cool, rather aloof woodiness to it, and I love it for its moody beauty. . I've used two qualities of patchouli here. The biggest chunk is Patchouli Coeur, a very clean, soft patchouli oil fraction with the camphor-like topnote removed. I have also included a patchouli oil from Indonesia to round it out with a little bit of a topnote. The result is a sophisticated, clean patchouli that pairs fantastically well with Molecule 01,\" says Geza Schoen. . This dark, moody beauty, with a musky-earthy aroma profile, blends two qualities of patchouli with the seductive insouciance of Iso E Super, wrapping you in warmth and hovering around you the whole day. . Molecule 01 + Patchouli is available in a travel-friendly 30ml edition to satiate all your spritz-on-the-go needs. .",
-      "productType": "Refill",
+      "productType": "Portable",
       "nativePrice": null,
       "retailerId": "escentric-molecules",
       "firstSeenAt": "2026-08-12T12:55:07.912Z",
@@ -1870,7 +1870,7 @@
     {
       "retailerSku": "MPMAN-30ML-REFIL-UNIT",
       "url": "https://escentric.com/products/molecule-01-mandarin",
-      "rawTitle": "Molecule 01 + Mandarin 30ml",
+      "rawTitle": "Molecule 01 + Mandarin 30ml 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M_01_Mandarin_30ml_Solo_Bottle.jpg?v=1740485136",
@@ -1880,7 +1880,7 @@
       "inStock": true,
       "sectionId": "shopify-products-json",
       "description": ". The most minimal fragrance is a single aroma-molecule: Molecule 01. The next most minimal adds 1 to 01: 01 + 1. This is Molecule +. . The M+ line adds +1 to Iso E Super, the super aroma-molecule that turned the cloistered world of perfumery upside down. . Our M+ range is all about the best of the naturals + the best of the artificial. Morphing, intermingling, breaking apart, to rejoin in the dance that symbolises the relentless mechanism of modern existence. Molecule 01 + Mandarin consists of Iso E Super + Mandarin. . Iso E Super is an abstract synthetic molecule characterised as a cedarwood note with a warm, velvety cocooning sensation.. Mandarin is a natural extracted from the mandarin orange. . Fruity and aromatic M+ Mandarin is all about the instant hit. The way it radiates off the skin with the citrus zestiness makes it a perfect scent for the sultry summer air. . M+ Mandarin is a fragrance with a narrative that twists and turns. In the first act, Mandarin's hearty twang hits instantly and all at once. As the effervescent note starts to fade away, the second act sees Iso E Super sync in, intermingling with the freshness of citrus. In the final scene, Mandarin slowly departs the stage, giving the limelight to the erogenous solo number offered by Molecule 01. . \"That's unusual for a topnote ingredient like Mandarin and a base note like Iso E Super to dance together naked like this, without other notes coming between them. That's what I love about Molecule 01 + Mandarin; it may be a dance of two, but the story changes completely from beginning to middle to end,\" says Geza Schoen. . Molecule 01 + Mandarin is available in a travel-friendly 30ml edition to satiate all your spritz-on-the-go needs..",
-      "productType": "Refill",
+      "productType": "Portable",
       "nativePrice": null,
       "retailerId": "escentric-molecules",
       "firstSeenAt": "2026-08-12T12:55:07.912Z",
@@ -1893,7 +1893,7 @@
     {
       "retailerSku": "MPIRIS-30ML-REFIL-UNIT",
       "url": "https://escentric.com/products/molecule-01-iris",
-      "rawTitle": "Molecule 01 + Iris 30ml",
+      "rawTitle": "Molecule 01 + Iris 30ml 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M_01_Iris_30ml_Solo_Bottle.jpg?v=1740485135",
@@ -1903,7 +1903,7 @@
       "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Molecule 01 + Iris 30ml Fragrance consists of Iso E Super + Iris.. Take your favourite perfume everywhere you go with our travel-sized M+ 30ml perfumes. These smaller fragrances are perfect for popping in your bag to give you that extra pick-me-up no matter where you are or for trying a new favourite fragrance. So be sure to purchase one for your bag, one for your pocket and one for good measure. . Iso E Super is an abstract synthetic molecule characterised as a cedarwood note with a warm, velvety cocooning sensation. . Iris is a natural extracted from the root of several varieties of iris. . Geza Schoen: \" It's not easy to describe iris' smell as such, but if you smell a fragrance without it, and then with it, you understand immediately what it does. It adds a creamy powderiness. It brings a physical dimension to a fragrance.. I have had a long-standing love affair with iris. Every Escentric fragrance has an iris note somewhere in there. To me, iris is luxury. The iris pallida absolue I've used here is one of the most expensive ingredients in perfumery. You can find iris extracts for way less than that. But they do not have the great and subtle beauty of this absolue. It's radical to put this much in a fragrance. The sillage is fantastic. This is a bomb, but a subtle bomb.\".",
-      "productType": "Refill",
+      "productType": "Portable",
       "nativePrice": null,
       "retailerId": "escentric-molecules",
       "firstSeenAt": "2026-08-12T12:55:07.912Z",
@@ -1916,7 +1916,7 @@
     {
       "retailerSku": "MPPAT-100ML-UNIT",
       "url": "https://escentric.com/products/molecule-01-plus-patchouli-100ml",
-      "rawTitle": "Molecule 01 + Patchouli 100ml",
+      "rawTitle": "Molecule 01 + Patchouli 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M_01_Patchouli_100ml_Solo_St_On_Bottle_OnBaseLine.jpg?v=1740485147",
@@ -1939,7 +1939,7 @@
     {
       "retailerSku": "MPIRIS-100ML-UNIT",
       "url": "https://escentric.com/products/molecule-01-plus-iris-100ml",
-      "rawTitle": "Molecule 01 + Iris 100ml",
+      "rawTitle": "Molecule 01 + Iris 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M_01_Iris_100ml_Solo_St_On_Bottle_OnBaseLine.jpg?v=1740485148",
@@ -1962,7 +1962,7 @@
     {
       "retailerSku": "MPMAN-100ML-UNIT",
       "url": "https://escentric.com/products/molecule-01-plus-mandarin-100ml",
-      "rawTitle": "Molecule 01 + Mandarin 100ml",
+      "rawTitle": "Molecule 01 + Mandarin 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M_01_Mandarin_100ml_Solo_St_On_Bottle_OnBaseLine.jpg?v=1740485144",
@@ -1985,7 +1985,7 @@
     {
       "retailerSku": "M05-30C-UNIT",
       "url": "https://escentric.com/products/molecule-05-portable-30ml",
-      "rawTitle": "Molecule 05 Portable 30ml",
+      "rawTitle": "Molecule 05 Portable 30ml Portable 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M05_30ml_Bottle_Ocard_Casing_OnBaseLine.jpg?v=1740485152",
@@ -2008,7 +2008,7 @@
     {
       "retailerSku": "M05-30R-UNIT",
       "url": "https://escentric.com/products/molecule-05-refill-30ml",
-      "rawTitle": "Molecule 05 30ml",
+      "rawTitle": "Molecule 05 Refill 30ml 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M05_30ml_Solo_Bottle_OnBaseLine.jpg?v=1740485155",
@@ -2031,7 +2031,7 @@
     {
       "retailerSku": "E05-30C-UNIT",
       "url": "https://escentric.com/products/escentric-05-portable-30ml",
-      "rawTitle": "Escentric 05 Portable 30ml",
+      "rawTitle": "Escentric 05 Portable 30ml Portable 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E05_30ml_Bottle_Ocard_Casing.jpg?v=1739883017",
@@ -2054,7 +2054,7 @@
     {
       "retailerSku": "E05-30R-UNIT",
       "url": "https://escentric.com/products/escentric-05-refill-30ml",
-      "rawTitle": "Escentric 05 30ml",
+      "rawTitle": "Escentric 05 Refill 30ml 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E05_30ml_Solo_Bottle.jpg?v=1739882994",
@@ -2077,7 +2077,7 @@
     {
       "retailerSku": "E05-100ML-UNIT",
       "url": "https://escentric.com/products/escentric-05-100ml",
-      "rawTitle": "Escentric 05 100ml",
+      "rawTitle": "Escentric 05 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E05_100ml_Solo_St_On_Bottle.jpg?v=1739882956",
@@ -2100,7 +2100,7 @@
     {
       "retailerSku": "M05-100ML-UNIT",
       "url": "https://escentric.com/products/molecule-05-100ml",
-      "rawTitle": "Molecule 05 100ml",
+      "rawTitle": "Molecule 05 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M05_100ml_Solo_St_On_Bottle_OnBaseLine.jpg?v=1740485165",
@@ -2192,7 +2192,7 @@
     {
       "retailerSku": "M04-100ML-UNIT",
       "url": "https://escentric.com/products/molecule-04-100ml",
-      "rawTitle": "Molecule 04 100ml",
+      "rawTitle": "Molecule 04 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M04_100ml_Solo_St_On_Bottle_OnBaseLine.jpg?v=1740485167",
@@ -2215,7 +2215,7 @@
     {
       "retailerSku": "E04-100ML-UNIT",
       "url": "https://escentric.com/products/escentric-04-100ml",
-      "rawTitle": "Escentric 04 100ml",
+      "rawTitle": "Escentric 04 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E04_100ml_Solo_St_On_Bottle.jpg?v=1739882715",
@@ -2238,7 +2238,7 @@
     {
       "retailerSku": "M03-100ML-UNIT",
       "url": "https://escentric.com/products/molecule-03-100ml",
-      "rawTitle": "Molecule 03 100ml",
+      "rawTitle": "Molecule 03 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M03_100ml_Solo_St_On_Bottle_OnBaseLine.jpg?v=1740485171",
@@ -2261,7 +2261,7 @@
     {
       "retailerSku": "E03-100ML-UNIT",
       "url": "https://escentric.com/products/escentric-03-100ml",
-      "rawTitle": "Escentric 03 100ml",
+      "rawTitle": "Escentric 03 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E03_100ml_Solo_St_On_Bottle.jpg?v=1739882195",
@@ -2284,7 +2284,7 @@
     {
       "retailerSku": "M02-100ML-UNIT",
       "url": "https://escentric.com/products/molecule-02-100ml",
-      "rawTitle": "Molecule 02 100ml",
+      "rawTitle": "Molecule 02 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M02_100ml_Solo_St_On_Bottle_OnBaseLine.jpg?v=1740485177",
@@ -2307,7 +2307,7 @@
     {
       "retailerSku": "E02-100ML-UNIT",
       "url": "https://escentric.com/products/escentric-02-100ml",
-      "rawTitle": "Escentric 02 100ml",
+      "rawTitle": "Escentric 02 100ml 100ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E02_100ml_Solo_St_On_Bottle.jpg?v=1739881566",
@@ -2330,7 +2330,7 @@
     {
       "retailerSku": "M04-30R-UNIT",
       "url": "https://escentric.com/products/molecule-04-30ml-refill",
-      "rawTitle": "Molecule 04 30ml",
+      "rawTitle": "Molecule 04 Refill 30ml 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M04_30ml_Solo_Bottle_OnBaseLine.jpg?v=1740485183",
@@ -2353,7 +2353,7 @@
     {
       "retailerSku": "M04-30C-UNIT",
       "url": "https://escentric.com/products/molecule-04-30ml-cased",
-      "rawTitle": "Molecule 04 Portable 30ml",
+      "rawTitle": "Molecule 04 Portable 30ml Portable 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M04_30ml_Bottle_Ocard_Casing_OnBaseLine.jpg?v=1740485187",
@@ -2376,7 +2376,7 @@
     {
       "retailerSku": "E04-30R-UNIT",
       "url": "https://escentric.com/products/escentric-04-30ml-refill",
-      "rawTitle": "Escentric 04 30ml",
+      "rawTitle": "Escentric 04 Refill 30ml 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E04_30ml_Solo_Bottle.jpg?v=1739882578",
@@ -2399,7 +2399,7 @@
     {
       "retailerSku": "E04-30C-UNIT",
       "url": "https://escentric.com/products/escentric-04-30ml-cased",
-      "rawTitle": "Escentric 04 Portable 30ml",
+      "rawTitle": "Escentric 04 Portable 30ml Portable 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E04_30ml_Bottle_Ocard_Casing.jpg?v=1739882608",
@@ -2422,7 +2422,7 @@
     {
       "retailerSku": "M03-30R-UNIT",
       "url": "https://escentric.com/products/molecule-03-30ml-refill",
-      "rawTitle": "Molecule 03 30ml",
+      "rawTitle": "Molecule 03 Refill 30ml 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M03_30ml_Solo_Bottle_OnBaseLine.jpg?v=1740485196",
@@ -2445,7 +2445,7 @@
     {
       "retailerSku": "M03-30C-UNIT",
       "url": "https://escentric.com/products/molecule-03-30ml-cased",
-      "rawTitle": "Molecule 03 Portable 30ml",
+      "rawTitle": "Molecule 03 Portable 30ml Portable 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M03_30ml_Bottle_Ocard_Casing_OnBaseLine.jpg?v=1740485195",
@@ -2468,7 +2468,7 @@
     {
       "retailerSku": "E03-30R-UNIT",
       "url": "https://escentric.com/products/escentric-03-30ml-refill",
-      "rawTitle": "Escentric 03 30ml",
+      "rawTitle": "Escentric 03 Refill 30ml 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E03_30ml_Solo_Bottle.jpg?v=1739881946",
@@ -2491,7 +2491,7 @@
     {
       "retailerSku": "E03-30C-UNIT",
       "url": "https://escentric.com/products/escentric-03-30ml-cased",
-      "rawTitle": "Escentric 03 Portable 30ml",
+      "rawTitle": "Escentric 03 Portable 30ml Portable 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E03_30ml_Bottle_Ocard_Casing.jpg?v=1739882028",
@@ -2514,7 +2514,7 @@
     {
       "retailerSku": "M02-30R-UNIT",
       "url": "https://escentric.com/products/molecule-02-30ml-refill",
-      "rawTitle": "Molecule 02 30ml",
+      "rawTitle": "Molecule 02 Refill 30ml 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M02_30ml_Solo_Bottle_OnBaseLine.jpg?v=1740485206",
@@ -2537,7 +2537,7 @@
     {
       "retailerSku": "M02-30C-UNIT",
       "url": "https://escentric.com/products/molecule-02-30ml-cased",
-      "rawTitle": "Molecule 02 Portable 30ml",
+      "rawTitle": "Molecule 02 Portable 30ml Portable 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M02_30ml_Bottle_Ocard_Casing_OnBaseLine.jpg?v=1740485207",
@@ -2560,7 +2560,7 @@
     {
       "retailerSku": "E02-30R-UNIT",
       "url": "https://escentric.com/products/escentric-02-30ml-refill",
-      "rawTitle": "Escentric 02 30ml",
+      "rawTitle": "Escentric 02 Refill 30ml 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E02_30ml_Solo_Bottle.jpg?v=1739881408",
@@ -2583,7 +2583,7 @@
     {
       "retailerSku": "E02-30C-UNIT",
       "url": "https://escentric.com/products/escentric-02-30ml-cased",
-      "rawTitle": "Escentric 02 Portable 30ml",
+      "rawTitle": "Escentric 02 Portable 30ml Portable 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E02_30ml_Bottle_Ocard_Casing.jpg?v=1739881410",
@@ -2606,7 +2606,7 @@
     {
       "retailerSku": "M01-30R-UNIT",
       "url": "https://escentric.com/products/molecule-01-30ml-refill",
-      "rawTitle": "Molecule 01 30ml",
+      "rawTitle": "Molecule 01 Refill 30ml 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M01_30ml_Solo_Bottle_OnBaseLine.jpg?v=1740485214",
@@ -2629,7 +2629,7 @@
     {
       "retailerSku": "M01-30C-UNIT",
       "url": "https://escentric.com/products/molecule-01-30ml-cased",
-      "rawTitle": "Molecule 01 Portable 30ml",
+      "rawTitle": "Molecule 01 Portable 30ml Portable 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/M01_30ml_Bottle_Ocard_Casing_OnBaseLine.jpg?v=1740485216",
@@ -2652,7 +2652,7 @@
     {
       "retailerSku": "E01-30R-UNIT",
       "url": "https://escentric.com/products/escentric-01-30ml-refill",
-      "rawTitle": "Escentric 01 30ml",
+      "rawTitle": "Escentric 01 Refill 30ml 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E01_30ml_Solo_Bottle_OnBaseLine_2_1.jpg?v=1739883443",
@@ -2675,7 +2675,7 @@
     {
       "retailerSku": "E01-30C-UNIT",
       "url": "https://escentric.com/products/escentric-01-30ml",
-      "rawTitle": "Escentric 01 Portable 30ml",
+      "rawTitle": "Escentric 01 Portable 30ml Portable 30ml",
       "rawBrand": "Escentric Molecules",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0855/9220/files/E01_30ml_Bottle_Ocard_Casing_OnBaseLine_2_2.jpg?v=1739883444",

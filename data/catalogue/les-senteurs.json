@@ -1,7 +1,7 @@
 {
   "retailerId": "les-senteurs",
-  "updatedAt": "2026-12-22T09:07:10.750Z",
-  "seenAt": "2026-12-22T09:07:10.750Z",
+  "updatedAt": "2026-12-22T13:13:30.355Z",
+  "seenAt": "2026-12-22T13:13:30.355Z",
   "source": "live",
   "listings": [
     {
@@ -24233,7 +24233,7 @@
       "priceGbp": 310,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A delicious, exotic and refreshing cocktail of limes from the Antilles, coconut, ginger, sugar cane, white rum and jasmine. A wave of glass-green tropical splendour.. The enticing scent of paradise all year around, Virgin Island Water Eau de Parfum is a fresh and warm fragrance that emulates the exotic sea breeze and clear blue water of the dazzling Caribbean Islands. This refreshing fruity perfume opens with tantalising notes of bergamot, crisp Mexican lime and tangy tropical fruits. Capturing the charm of an invigorating summer cocktail, a heart of exotic white florals and jasmine mingle with rich and milky coconut layers that step into a lasting base of tonka bean and white musk that conjure up an irresistible warmth and serenity - perfect for those high sunshine tropical adventures.. Top Notes: Bergamot, Jamaican Lime, Sicilian Mandarin Heart Notes: Hibiscus, Ylang-Ylang, Indian Jasmine Base Notes: Tonkin musk, Tropical Woods, Coconut .",
       "productType": "Fragrance",

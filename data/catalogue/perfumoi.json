@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-22T09:07:00.047Z",
-  "seenAt": "2026-12-22T09:07:00.047Z",
+  "updatedAt": "2026-12-22T13:13:35.613Z",
+  "seenAt": "2026-12-22T13:13:35.613Z",
   "source": "live",
   "listings": [
     {
@@ -3234,7 +3234,7 @@
       "priceGbp": 21.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Davidoff Hot Water Eau De Toilette Spray is a warm fragrance created for customers who enjoy a confident scent. It opens with a distinctive first impression, develops into a balanced heart, and settles into a smooth lasting base. Suitable for evening and cooler weather, this fragrance is a strong choice for anyone looking for a scent that feels polished and captivating.. Why customers choose it . Well-suited for evenings and cooler seasons. A great option for dressier occasions and special events. Designed for customers who prefer warm and expressive scents.",
       "productType": "Eau de Toilette",
