@@ -1,7 +1,7 @@
 {
   "retailerId": "lloyds-pharmacy",
-  "updatedAt": "2026-12-23T05:11:01.984Z",
-  "seenAt": "2026-12-23T05:11:01.984Z",
+  "updatedAt": "2026-12-23T09:18:06.652Z",
+  "seenAt": "2026-12-23T09:18:06.652Z",
   "source": "live",
   "listings": [
     {
@@ -1667,8 +1667,8 @@
       "rawBrand": "Elizabeth Arden",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0257/1046/0991/files/Elizabeth-Arden-5th-Avenue-NYC-Vibe-Eau-de-Parfum-Spray-125ml-65029193629964.jpg?v=1781198380",
-      "priceGbp": 10,
-      "wasPriceGbp": null,
+      "priceGbp": 13.5,
+      "wasPriceGbp": 55,
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "shopify-products-json",
