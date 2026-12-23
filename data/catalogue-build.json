@@ -1,6 +1,6 @@
 {
  "note": "Written by npm run catalogue:demo. The catalogue modules are built from exactly these data inputs (git blob ids), with this clock, wherever they are read (scripts/catalogueBuild.ts); never edit by hand.",
- "builtAt": "2026-12-23T13:56:14.756Z",
+ "builtAt": "2026-12-23T16:41:04.377Z",
  "files": {
   "data/better-photos.json": "2b1d444a22c4a7ef5db164a8f1d146e2c5881c04",
   "data/catalogue/al-haramain.json": "6daec2d219b55111f888a0f3b3568c31e881c293",
@@ -24,7 +24,7 @@
   "data/catalogue/escentric-molecules.json": "3daa1f126d9e056ca4a0f412edd9dcc69efd9b9d",
   "data/catalogue/escentual.json": "79a4e7d46740fc8e5c332d2f3a496f04e8598d82",
   "data/catalogue/fenwick.json": "b2130cbd696b27157ea86691d2307a230fe2df68",
-  "data/catalogue/fragrance-click.json": "c4a3e13deafdfb34a3f274ca9cb12b21ea7bf073",
+  "data/catalogue/fragrance-click.json": "812b69d4d75315f8a9b5b15a377cfcea5ca3294c",
   "data/catalogue/fragrancehub.json": "4e29c9924bae9a2618431946d053f6f86f4e118f",
   "data/catalogue/french-avenue.json": "ab4d78846dedc4e71b0833616b7a8f5cbaed89cd",
   "data/catalogue/glorious-beauty.json": "85dbe2273e91a6722072e93bffa8e0bf72a821fd",
@@ -42,7 +42,7 @@
   "data/catalogue/lookfantastic.json": "fe8996f073591072b035fb240272fc5f60e91141",
   "data/catalogue/manchester-ouds.json": "844fe0e41bc3f02959b8ab28d4473d0b137ba2d7",
   "data/catalogue/marks-and-spencer.json": "60f781879fd1438ba91ba5f84bfe30074ab0dbb8",
-  "data/catalogue/mybeauty-boutique.json": "d35bf27dc006df79f796765ed17bcd79e7236a3e",
+  "data/catalogue/mybeauty-boutique.json": "f84ea8ab177cf36c832cd0539310f296241e06e3",
   "data/catalogue/nicchia-luxury-uk.json": "3f8b7ff4be361b42481fd7f8009eb4493aa381e4",
   "data/catalogue/niche-beauty-uk.json": "d0897575d1d3f4a3f9f9986a67c3d716abe91066",
   "data/catalogue/notino-uk.json": "6351e2d0a69449b72e0e949ec539454c187ec519",

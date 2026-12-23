@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrance-click",
-  "updatedAt": "2026-12-23T01:14:14.408Z",
-  "seenAt": "2026-12-23T01:14:14.408Z",
+  "updatedAt": "2026-12-23T16:39:36.304Z",
+  "seenAt": "2026-12-23T16:39:36.304Z",
   "source": "live",
   "listings": [
     {
@@ -4644,6 +4644,28 @@
       "delistedAt": null,
       "relistedAt": null,
       "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "3614271994844",
+      "url": "https://www.awin1.com/pclick.php?p=47275139003&a=3026001&m=124166",
+      "merchantUrl": "https://www.fragranceclick.co.uk/giorgio-armani-si-passione-100ml-eau-de-parfum.html",
+      "rawTitle": "Giorgio Armani Si Passione 100ml Eau de Parfum",
+      "rawBrand": "Giorgio Armani",
+      "ean": "3614271994844",
+      "imageUrl": "https://www.fragranceclick.co.uk/media/catalog/product/3/6/3614271994844.png",
+      "priceGbp": 75.95,
+      "wasPriceGbp": 110,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "awin-feed",
+      "description": "Giorgio Armani Si Passione has built a reputation as a elegant eau de parfum that stands out in Giorgio's collection. An elegant fragrance that combines fresh floral notes with a warm, sophisticated base.Expect Bergamot, Citrus leading off, with Jasmine, Rose following as the heart notes take over. The foundation of Vanilla, Musk provides that lasting element that carries through the wear.Performance-wise, expect moderate to good longevity depending on your skin chemistry. The 100ml format is a sweet spot between value and practicality, especially if you're planning to make this your signature.Notes:Top: Bergamot, Citrus, Fresh floralsHeart: Jasmine, Rose, Floral bouquetBase: Vanilla, Musk, Woody notes",
+      "retailerId": "fragrance-click",
+      "firstSeenAt": "2026-08-04T07:59:20.292Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": "2026-12-23T16:39:36.304Z",
+      "eligibleForNewBadge": false,
       "variantId": null
     },
     {
@@ -24938,29 +24960,6 @@
       "status": "delisted",
       "delistedAt": "2026-11-21T22:30:43.307Z",
       "relistedAt": "2026-11-17T16:07:49.587Z",
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
-      "retailerSku": "3614271994844",
-      "url": "https://www.awin1.com/pclick.php?p=44677427244&a=3026001&m=124166",
-      "merchantUrl": "https://www.fragranceclick.co.uk/giorgio-armani-si-passione-100ml-eau-de-parfum.html",
-      "rawTitle": "Giorgio Armani Si Passione 100ml Eau de Parfum",
-      "rawBrand": "Giorgio Armani",
-      "ean": "3614271994844",
-      "imageUrl": "https://www.fragranceclick.co.uk/media/catalog/product/3/6/3614271994844.png",
-      "priceGbp": 75.95,
-      "wasPriceGbp": 110,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "awin-feed",
-      "description": "Giorgio Armani Si Passione has built a reputation as a elegant eau de parfum that stands out in Giorgio's collection. An elegant fragrance that combines fresh floral notes with a warm, sophisticated base.Expect Bergamot, Citrus leading off, with Jasmine, Rose following as the heart notes take over. The foundation of Vanilla, Musk provides that lasting element that carries through the wear.Performance-wise, expect moderate to good longevity depending on your skin chemistry. The 100ml format is a sweet spot between value and practicality, especially if you're planning to make this your signature.Notes:Top: Bergamot, Citrus, Fresh floralsHeart: Jasmine, Rose, Floral bouquetBase: Vanilla, Musk, Woody notes",
-      "retailerId": "fragrance-click",
-      "firstSeenAt": "2026-08-04T07:59:20.292Z",
-      "lastSeenAt": "2026-11-21T15:08:46.038Z",
-      "status": "delisted",
-      "delistedAt": "2026-11-21T22:30:43.307Z",
-      "relistedAt": null,
       "eligibleForNewBadge": false,
       "variantId": null
     },
