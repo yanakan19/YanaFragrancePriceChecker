@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-23T01:20:03.650Z",
-  "seenAt": "2026-12-23T01:20:03.650Z",
+  "updatedAt": "2026-12-23T05:15:54.522Z",
+  "seenAt": "2026-12-23T05:15:54.522Z",
   "source": "live",
   "listings": [
     {
@@ -241,8 +241,8 @@
       "rawBrand": "The Body Shop",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0840/6679/5785/files/BUNDLE_TRAVEL-PACK.jpg?v=1796984688",
-      "priceGbp": 36.5,
-      "wasPriceGbp": null,
+      "priceGbp": 15,
+      "wasPriceGbp": 36.5,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
