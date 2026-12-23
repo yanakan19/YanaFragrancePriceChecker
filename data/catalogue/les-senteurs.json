@@ -1,7 +1,7 @@
 {
   "retailerId": "les-senteurs",
-  "updatedAt": "2026-12-22T21:10:09.069Z",
-  "seenAt": "2026-12-22T21:10:09.069Z",
+  "updatedAt": "2026-12-23T01:20:02.090Z",
+  "seenAt": "2026-12-23T01:20:02.090Z",
   "source": "live",
   "listings": [
     {
@@ -16068,7 +16068,7 @@
       "priceGbp": 310,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A majestic rich homage to oud, one of oriental perfumery's greatest treasures. This oleoresin derived from the agar tree is here presented like a jewel in a spicy, earthy setting of cedar, angelica and galbanum. The warm, sensual base is superbly tenacious. Cedar, Angelica and Galbanum.. Top Notes: Pink Pepper, Lime, Galbanum & Bergamot . Heart Notes: Angelica Seed, Cedarwood, Cardamon, Clove . Base Notes: Musk, Ambroxan, Frankincense, Guaiac Wood, Oud .",
       "productType": "Fragrance",
@@ -21289,7 +21289,7 @@
       "priceGbp": 140,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "A unique and irresistible blend of spices & herbs including peppermint, black and white pepper, nutmeg, cloves, dill, aniseed and fennel. The richly aromatic and soft powdery base contains amber, cedar, myrrh, and incense oils.. Top Notes: Watercress, Star Anise, Mint, Green Notes, Citruses, Fennel Heart Notes: Pepper, Nutmeg, Olibanum, Petitgrain, Clove, Rosemary, Spices, Elemi, Oregano Base Notes: Amber, Styrax, Benzoin, Peru Balsam, Myrrh, Virginia Cedar .",
       "productType": "Fragrance",

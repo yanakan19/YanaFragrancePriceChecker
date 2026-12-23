@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-22T21:10:40.370Z",
-  "seenAt": "2026-12-22T21:10:40.370Z",
+  "updatedAt": "2026-12-23T01:19:49.136Z",
+  "seenAt": "2026-12-23T01:19:49.136Z",
   "source": "live",
   "listings": [
     {
@@ -13184,7 +13184,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": 64,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Rewrite the rules with Zadig Eau de Parfum by Zadig & Voltaire, a daring fragrance created for fearless women. Unexpected sesame accords meet radiant orange blossom before melting into creamy sandalwood and roasted vanilla for an irresistibly addictive trail. Confident, contemporary and effortlessly chic, this refillable Eau de Parfum captures a free-spirited attitude, making it the perfect signature scent for those who embrace individuality and self-expression every day.. Fragrance Type: White Floral, Vanilla. Fragrance Notes: Top Notes: Ginger, Sesame, White Pepper, Black Pepper Middle Notes: Orange Blossom, Neroli Essence Base Notes: Chantilly Cream, Vanilla, Sandalwood. Launched: 2025.",
       "productType": "Women's Perfume",
@@ -94755,7 +94755,7 @@
       "priceGbp": 33.99,
       "wasPriceGbp": 78,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Azzaro pour Homme by Azzaro is an aromatic fougere fragrance for men. A fragrance that celebrates life containing raw ingredients adding a vibrant and opulent touch to the classic fragrance. A timeless woody scent with a lively and powerful trail. The man who wears this scent is charismatic and youthful in his demeanour. A man who practices self-care, keeps fit and looks well for his age. Fragrance Type: Aromatic, Fougere Fragrance Notes: - Top notes: Lavender, Anise, Lemon, Caraway, Basil, Bergamot, Clary Sage, Iris - Middle notes: Vetiver, Sandalwood, Patchouli, Cedar, Juniper Berries, Cardamom - Base notes: Oakmoss, Leather, Amber, Musk, Tonka Bean Launched: 1978.",
       "productType": "Men's Aftershave",
