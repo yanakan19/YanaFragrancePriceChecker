@@ -1,7 +1,7 @@
 {
   "retailerId": "kayali",
-  "updatedAt": "2026-12-23T05:11:01.984Z",
-  "seenAt": "2026-12-23T05:11:01.984Z",
+  "updatedAt": "2026-12-23T09:18:06.652Z",
+  "seenAt": "2026-12-23T09:18:06.652Z",
   "source": "live",
   "listings": [
     {
@@ -4177,7 +4177,7 @@
       "priceGbp": 3,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Feel like the diamond that you are with our warm floral masterpiece, Fleur Majesty Rose Royale | 31. Timeless, romantic and sensual, this gem is a glorious symphony of juicy pear, sweet peach, enchanting rose, pink peony, violet wood and purple musk. Perfect for any season, wear alone or layer with your favorite fragrance to create your own unique mood..",
       "productType": "Fragrances",

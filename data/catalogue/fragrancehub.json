@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-23T05:11:01.984Z",
-  "seenAt": "2026-12-23T05:11:01.984Z",
+  "updatedAt": "2026-12-23T09:18:06.652Z",
+  "seenAt": "2026-12-23T09:18:06.652Z",
   "source": "live",
   "listings": [
     {
@@ -3533,7 +3533,7 @@
       "priceGbp": 50,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The fragrance opens with a vibrant burst of litchi, rhubarb, and grapefruit, delivering a fresh, slightly tart and juicy sweetness that feels bright, feminine, and instantly attention-grabbing.. At the heart, Bulgarian rose, freesia, and vanilla create a soft floral elegance. The rose takes centre stage with a luxurious, romantic character, while vanilla adds a subtle, creamy warmth.. As the scent settles, the base of orris root, musk, akigalawood, and vetiver creates a smooth, powdery and long-lasting finish. This combination gives the fragrance depth, softness, and a refined modern edge.. Perfect for those who love rose-based fragrances with fruity freshness and a clean musky base.. Top Notes: Litchi, Rhubarb, Grapefruit Middle Notes: Bulgarian Rose, Freesia, Vanilla Base Notes: Orris Root, Musk, Akigalawood, Vetiver.",
       "productType": null,
