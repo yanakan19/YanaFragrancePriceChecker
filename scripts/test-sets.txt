@@ -355,3 +355,4 @@ data tests/regionLeafPages.test.ts
 code tests/socialLaunchVideosSites.test.ts
 data tests/socialLaunchVideosSitesData.test.ts
 code tests/slowShopValve.test.ts
+code tests/yanaChessAnalysis.test.ts
