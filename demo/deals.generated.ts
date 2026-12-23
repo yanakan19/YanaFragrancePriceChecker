@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-23T06:21:15.237Z";
+export const DEALS_GENERATED_AT = "2026-12-23T09:13:56.206Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
