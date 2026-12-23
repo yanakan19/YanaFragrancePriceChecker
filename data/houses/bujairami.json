@@ -1,7 +1,7 @@
 {
   "retailerId": "bujairami",
-  "updatedAt": "2026-12-23T09:19:50.823Z",
-  "seenAt": "2026-12-23T09:19:50.823Z",
+  "updatedAt": "2026-12-23T13:15:32.203Z",
+  "seenAt": "2026-12-23T13:15:32.203Z",
   "source": "live",
   "listings": [
     {
@@ -248,7 +248,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "A luxurious and enchanting fragrance that opens with the exotic warmth of saffron and the subtle spice of pink pepper. The heart unfolds into an elegant floral bouquet of Bulgarian rose, jasmine absolute, and ylang-ylang, creating a rich and captivating character. Vanilla, white musk, olibanum, and patchouli bring depth and warmth, leaving a smooth, sensual, and sophisticated finish. . Fragrance Notes . Top: Saffron, Pink Pepper . . Heart: Bulgarian Rose, Jasmine Absolute, Ylang-Ylang . . Base: Vanilla, White Musk, Olibanum, Patchouli . . Profile: Floral • Spicy • Sweet • Musky • Woody • Resinous • Warm .",
       "productType": "Perfume",
@@ -3056,7 +3056,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "A bright citrus fragrance that captures the feeling of a warm, glowing sunset. It opens with juicy mandarin orange and pear, creating an airy and uplifting freshness. The heart reveals soft musky and ambrette nuances, while the base settles into warm benzoin and smooth woods for a soft, radiant trail. . Fragrance Notes . Top: Mandarin Orange, Pear . Heart: Ambrette, Musk . Base: Benzoin, Soft Woods . Profile: Citrus • Musky • Fruity • Warm • Clean . Light, radiant, and effortlessly elegant with a sunset-inspired feel. .",
       "productType": "Perfume",

@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-23T09:18:12.800Z",
-  "seenAt": "2026-12-23T09:18:12.800Z",
+  "updatedAt": "2026-12-23T13:14:07.525Z",
+  "seenAt": "2026-12-23T13:14:07.525Z",
   "source": "live",
   "listings": [
     {
@@ -934,7 +934,7 @@
       "priceGbp": 182.55,
       "wasPriceGbp": 230,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Gritti Beyond The Wall Extrait de Parfum 100ml.",
       "productType": "Eau de Parfum",
@@ -138129,7 +138129,7 @@
       "priceGbp": 3.9,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover the Designer French Collection Happy Days Gift Set , a charming women's fragrance duo featuring a 100ml Eau de Parfum and 90ml Body Lotion. Combining a floral fragrance with complementary scented body care, this two-piece collection makes a lovely gift for birthdays, special occasions or everyday indulgence.. Happy Days offers a feminine fragrance experience with fresh citrus accents, delicate floral notes and a warm, comforting base. The matching body lotion provides a convenient way to enjoy the fragrance as part of your daily skincare routine.. Designer French Collection Happy Days Gift Set Contents. Happy Days Eau de Parfum 100ml: A feminine floral fragrance with refreshing citrus accents and warm undertones.. Happy Days Body Lotion 90ml: A complementary perfumed body lotion for delicately scented skin.. Happy Days Fragrance Profile. Opening: Fresh citrus accords.. Heart: Delicate floral notes.. Base: Soft, warm accords.. Fragrance Family: Floral.. Concentration: Eau de Parfum.. Gift Set: 2 pieces.. How to Use. Massage the body lotion gently onto clean, dry skin. Apply the Eau de Parfum to pulse points, including the wrists and neck. Allow the fragrance to dry naturally without rubbing. Avoid contact with eyes and irritated skin.. Whether treating yourself or surprising someone special, the Designer French Collection Happy Days Perfume Gift Set brings fragrance and body care together in one convenient collection. Explore this delightful two-piece set at The Beauty Store..",
       "productType": "Gift Set",
@@ -152271,7 +152271,7 @@
       "rawBrand": "Viktor and Rolf",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/Viktor-Rolf-Flowerbomb-Eau-de-Parfum-Spray-20ml.jpg?v=1704233872",
-      "priceGbp": 19.95,
+      "priceGbp": 29.99,
       "wasPriceGbp": 62,
       "promoEndsAt": null,
       "inStock": true,

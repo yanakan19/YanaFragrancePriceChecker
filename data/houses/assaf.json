@@ -1,9 +1,36 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2026-12-23T09:19:43.523Z",
-  "seenAt": "2026-12-23T09:19:43.523Z",
+  "updatedAt": "2026-12-23T13:15:24.380Z",
+  "seenAt": "2026-12-23T13:15:24.380Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "PKG-PHAP-SF-00097",
+      "url": "https://assaf.ae/products/pink-box",
+      "rawTitle": "PINK BOX",
+      "rawBrand": "Assaf Trading LLC",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/pink-box.png?v=1797897692",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": null,
+      "productType": "Gift Set",
+      "nativePrice": {
+        "amount": 195,
+        "currency": "AED"
+      },
+      "nativeWasPrice": 499,
+      "retailerId": "assaf",
+      "firstSeenAt": "2026-12-23T13:15:24.380Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "PKG-ARP-ON-55000",
       "url": "https://assaf.ae/products/arrogate-pink-collection-1",

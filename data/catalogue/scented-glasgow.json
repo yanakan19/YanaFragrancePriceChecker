@@ -1,7 +1,7 @@
 {
   "retailerId": "scented-glasgow",
-  "updatedAt": "2026-12-23T09:18:06.652Z",
-  "seenAt": "2026-12-23T09:18:06.652Z",
+  "updatedAt": "2026-12-23T13:14:24.185Z",
+  "seenAt": "2026-12-23T13:14:24.185Z",
   "source": "live",
   "listings": [
     {
@@ -6661,7 +6661,7 @@
       "priceGbp": 195,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Balsamic - Musky, Green mandarin oil Italy 4,9% Benzoin gum resinoid Laos 0,7% Tonka beans absolute Venezuela 0,35%.",
       "productType": "Perfume",

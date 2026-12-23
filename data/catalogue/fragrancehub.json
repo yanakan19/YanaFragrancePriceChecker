@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-23T09:18:06.652Z",
-  "seenAt": "2026-12-23T09:18:06.652Z",
+  "updatedAt": "2026-12-23T13:14:24.185Z",
+  "seenAt": "2026-12-23T13:14:24.185Z",
   "source": "live",
   "listings": [
     {
@@ -589,7 +589,7 @@
       "priceGbp": 29.99,
       "wasPriceGbp": 39.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Kahilan is a 100ml unisex fragrance blending bright bergamot and red berries with earthy vetiver. White oud, amber, and caramel create a rich, warm base with addictive sweetness. Premium, memorable, and effortlessly comforting, it makes an inviting shared signature for anyone seeking distinctive character and lasting presence with every single spray.. Top Notes: Bergamot and Red Berries Heart Notes : Vetiver Base Notes: White Oud, Amber and Caramel.",
       "productType": null,
