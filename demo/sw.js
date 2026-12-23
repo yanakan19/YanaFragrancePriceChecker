@@ -170,6 +170,8 @@ self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   // /ironsledger/ is a separate small app: never keep it as a country's offline document.
   if (new URL(event.request.url).pathname.startsWith(`${new URL(self.registration.scope).pathname}ironsledger`)) return;
+  // Likewise /yanachessanalysis/, the chess game review tool.
+  if (new URL(event.request.url).pathname.startsWith(`${new URL(self.registration.scope).pathname}yanachessanalysis`)) return;
 
   if (event.request.mode === 'navigate') {
     event.respondWith(
