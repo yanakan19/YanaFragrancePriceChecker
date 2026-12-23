@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T13:18:41.260Z",
+  "checkedAt": "2026-12-23T16:50:36.352Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -59,9 +59,9 @@
       "origin": "https://www.pairfum.com",
       "routeUsed": "sitemap-jsonld",
       "currency": "USD",
-      "listings": 487,
+      "listings": 555,
       "pricedInGbp": 0,
-      "withPhoto": 455,
+      "withPhoto": 536,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -76,9 +76,9 @@
       "origin": "https://assaf.ae",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 212,
+      "listings": 213,
       "pricedInGbp": 0,
-      "withPhoto": 212,
+      "withPhoto": 213,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -163,9 +163,9 @@
       "origin": "https://surrati.ae",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 108,
+      "listings": 109,
       "pricedInGbp": 0,
-      "withPhoto": 108,
+      "withPhoto": 109,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -480,9 +480,9 @@
       "origin": "https://soldejaneiro.com",
       "routeUsed": "shopify-products-json",
       "currency": "USD",
-      "listings": 708,
+      "listings": 707,
       "pricedInGbp": 0,
-      "withPhoto": 708,
+      "withPhoto": 707,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -534,9 +534,9 @@
       "origin": "https://www.joloves.com",
       "routeUsed": "shopify-products-json",
       "currency": "GBP",
-      "listings": 160,
-      "pricedInGbp": 160,
-      "withPhoto": 160,
+      "listings": 161,
+      "pricedInGbp": 161,
+      "withPhoto": 161,
       "errors": [],
       "blockers": [
         "UK delivery terms not yet established (currency now is: confirmed 2026-08-12, joloves.com carts in GBP)",

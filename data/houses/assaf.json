@@ -1,9 +1,35 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2026-12-23T13:15:24.380Z",
-  "seenAt": "2026-12-23T13:15:24.380Z",
+  "updatedAt": "2026-12-23T16:47:14.098Z",
+  "seenAt": "2026-12-23T16:47:14.098Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "11469621854375-Default Title",
+      "url": "https://assaf.ae/products/مليون-أروقيت-million-arrogate",
+      "rawTitle": "مليون أروقيت | Million Arrogate",
+      "rawBrand": "Assaf Trading LLC",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/IMG_8591.png?v=1798035794",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "Million Arrogate Collection. Three men's fragrances from ASSAF, combining fresh, fruity and citrus notes with warm woody and amber bases. The collection contains one of each:. Hook Blue – 200 ml. A refreshing fruity and spicy opening, an aromatic heart, and a rich woody finish.. Top: Cardamom, bergamot, pear. Heart: Lavender, patchouli, cumin. Base: Vetiver, cedarwood, sandalwood. Boom Blue – 200 ml. A fresh, energetic blend of pear and apple with patchouli, amber and sandalwood.. Top: Pear, apple, cumin. Heart: Labdanum, orange blossom, patchouli. Base: Vetiver, amber, sandalwood. Addict Blue – 125 ml. An elegant fragrance blending bright citrus and a floral heart with dry amber and tonka beans, ideal for evenings and special occasions.. Top: Bergamot, orange. Heart: Geranium, orange blossom. Base: Dry amber, tonka beans.",
+      "productType": "Perfume",
+      "nativePrice": {
+        "amount": 199,
+        "currency": "AED"
+      },
+      "retailerId": "assaf",
+      "firstSeenAt": "2026-12-23T16:47:14.098Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "PKG-PHAP-SF-00097",
       "url": "https://assaf.ae/products/pink-box",
@@ -19,7 +45,7 @@
       "description": null,
       "productType": "Gift Set",
       "nativePrice": {
-        "amount": 195,
+        "amount": 165,
         "currency": "AED"
       },
       "nativeWasPrice": 499,
@@ -99,7 +125,7 @@
       "description": "This set includes 5 perfumes:. Arrogate Comete (10 ml). Dangerous Arrogate (10 ml). Miss Arrogate (10 ml). Arrogate Blue (10 ml). Arrogate Girl (10 ml). . . Discovery Arrogate . A fragrance to give, a memory to keep. . A gift is more than a perfume; it is a feeling planted in the memory. Discovery Arrogate by ASSAF is more than a luxurious touch: it is five stories of attraction, each with its own note, coming together in one elegant box. Perfect for giveaways, occasions and gifting.. . Arrogate Comete . The fragrance that breaks the pattern and leaves an unforgettable presence.. Top Notes: Saffron. Heart Notes: Orange Blossom, Red Rose. Base Notes: Cedarwood, Amber. Dangerous Arrogate . Captivating without effort, like a silent call for attention.. Top Notes: Orange, Bergamot, Pink Pepper, Peach. Heart Notes: Lemon Blossom, Sandalwood. Base Notes: Amber, Vanilla, Musk, Cedarwood. Miss Arrogate . A femininity that needs no explanation, like moments that stay in the memory forever.. Top Notes: Grapefruit, Bergamot. Heart Notes: Ylang-Ylang, Indian Sambac Jasmine. Base Notes: Turkish Damask Rose. Arrogate Blue . A summer breeze, like a fresh morning that wakes you up and starts your day clean.. Top Notes: Bergamot, Ginger Root. Heart Notes: Sandalwood, Jasmine. Base Notes: Patchouli, Musk. Arrogate Girl . A fragrance for a free spirit: simple in its softness, deep in its trail.. Top Notes: Grapefruit, Italian Bergamot, Orange, Mandarin. Heart Notes: Caramel, Spanish Cedar, Jasmine, Orange Blossom, Gardenia, Lily of the Valley. Base Notes: Ambrox, Haitian Vetiver, Sandalwood, Musk, Cedarwood, Vanilla. . Presenting . Discovery Arrogate comes in a calm, elegant design where boldness meets refinement, with every detail woven with care. Every bottle is an invitation to a new story, a keepsake that gives a moment and leaves a trace that lasts.. .",
       "productType": "Gift Set",
       "nativePrice": {
-        "amount": 99,
+        "amount": 85,
         "currency": "AED"
       },
       "nativeWasPrice": 159,
@@ -126,7 +152,7 @@
       "description": "This set includes 5 perfumes:. Arrogate Pink (10 ml). Dangerous Arrogate (10 ml). Miss Arrogate (10 ml). Arrogate Comete (10 ml). Arrogate Blue (10 ml). . Arrogate Collection . Five fragrances from ASSAF's Arrogate line in one elegant box. Try the whole collection, find your favourite, or carry them with you wherever you go. A great choice for personal use or as a gift.. Arrogate Pink . A soft, elegant floral for women with strong projection and long wear.. Top Notes: Neroli, Orange Blossom, Almond. Heart Notes: Jasmine, Apricot, Violet. Base Notes: Musk, Jasmine, Sandalwood. Dangerous Arrogate . A bold, warm unisex scent that opens fresh and settles deep.. Top Notes: Orange, Bergamot, Pink Pepper, Peach. Heart Notes: Lemon Blossom, Sandalwood. Base Notes: Amber, Vanilla, Musk, Cedarwood. Miss Arrogate . A fresh, confident floral for women who like to stand out.. Top Notes: Grapefruit, Bergamot. Heart Notes: Ylang-Ylang, Indian Sambac Jasmine. Base Notes: Turkish Damask Rose. Arrogate Comete . A fresh oriental unisex fragrance with the warmth of saffron and amber.. Top Notes: Saffron. Heart Notes: Orange Blossom, Red Rose. Base Notes: Cedarwood, Amber. Arrogate Blue . A fresh, woody fragrance for men.. Top Notes: Bergamot, Ginger Root. Heart Notes: Sandalwood, Jasmine. Base Notes: Patchouli, Musk.",
       "productType": "Gift Set",
       "nativePrice": {
-        "amount": 75,
+        "amount": 65,
         "currency": "AED"
       },
       "nativeWasPrice": 259,
@@ -180,9 +206,10 @@
       "description": "Wild Colt Outlast by Assaf – Eau de Parfum 125ML..",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 325,
+        "amount": 130,
         "currency": "AED"
       },
+      "nativeWasPrice": 325,
       "retailerId": "assaf",
       "firstSeenAt": "2026-12-16T14:46:40.996Z",
       "status": "active",
@@ -464,7 +491,7 @@
       "rawTitle": "Miss Powder Collection",
       "rawBrand": "Assaf Trading LLC",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/Gemini_Generated_Image_ftonojftonojfton.jpg?v=1797353059",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/miss_arrogate_bowder_box.png?v=1798034031",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
@@ -580,7 +607,7 @@
       "description": "This set includes:. Arrogate Pink (200 ml); Pink body powder; Pink Cream.. . Arrogate Pink (200 ml). . Arrogate Pink: A Perfume That Walks In With Confidence . Lots of perfumes smell nice for ten minutes and then disappear. Arrogate Pink sticks around. It’s one of the best women’s perfumes if you like being noticed, because people pick it up the second you spray. It’s a women’s perfume you can smell from across a room, and it’s still on you at the end of the day.. What It Smells Like . It opens bright and soft. It’s fresh, but nothing about it is sharp. After a few minutes the florals come in, and that’s when it starts to feel properly feminine. Later the base takes over, warm and smooth, and it settles into your skin. When you leave a room, a little of it stays behind. The last hour smells as good as the first, maybe better.. Guillaume Villani made it with three things in mind: projection, staying power and elegance. It’s a pink perfume with real personality. If you’re looking for the best women’s perfume that actually lasts, put this one on your list.. . Fragrance Notes . Top: Neroli, orange blossom and almond. Bright and soft.. Heart: Jasmine, apricot and violet. This is where the floral depth comes from, and it’s why this counts as a proper jasmine perfume.. Base: Musk, jasmine and sandalwood. Soft, and it’s still there hours later.. How Long Does It Last on Skin? . Many hours. You’ll notice it, and so will the people near you, but it doesn’t crowd them. It’s fine for a normal Tuesday and just as good for a night out. If you want a women’s perfume for every day, or one people remember, this does both.. . How to Apply . Small things make a perfume last longer:. Spray right after your shower, while your skin is still a bit damp.. One spray on each wrist and one behind the ear. Don’t rub them together, because it flattens the scent.. Moisturize first. The perfume needs something to cling to.. Conclusion . Arrogate Pink is a luxurious women’s perfume with strong projection, long wear and a soft floral side. You can put it on in the morning and forget about it. Whether you want a women’s perfume for your usual routine or one people ask you about, this is it.. . Frequently Asked Questions . What type of perfume is Arrogate Pink? . It’s a floral. Orange blossom, jasmine and violet sit over a soft base of musk and sandalwood. The result feels elegant and feminine, and it’s a charming jasmine perfume.. Is Arrogate Pink a jasmine perfume? . Yes. Jasmine is in both the heart and the base, so the floral side is strong. If you love jasmine perfume, you’ll like this.. Is Arrogate Pink a good gift? . Yes. It smells elegant and the bottle looks good too, so it’s an easy gift for anyone who likes nice perfume.. Is Arrogate Pink strong? . Yes. You can smell it clearly without it being too much, and it lasts a long time. It suits anyone who wants a perfume with presence.. . Pink Body Powder & Pink Cream. Pink Body Powder & Pink Cream . Softness in Two Perfect Touches . Make your skincare routine even more enjoyable with Pink Body Powder and Pink Cream. Two products that combine soft, smooth skin with a beautiful feminine fragrance, making them a lovely addition to your daily self-care routine. . . Pink Body Powder | A Soft Touch with a Beautiful Scent . Add a touch of softness to your routine with Pink Scented Body Powder, designed to leave your skin feeling silky smooth while surrounding you with a beautiful feminine fragrance. . Apply it to dry skin after showering as the perfect finishing touch before heading out, or whenever you want to treat yourself to a little extra care. . Top Notes: Bergamot | Peach . Heart Notes: Jasmine | Ylang-Ylang | Damask Rose . Base Notes: Musk . . Pink Cream | The Care Your Skin Deserves . Give your skin the moisture and softness it deserves with Pink Cream, combining everyday skincare with a beautiful feminine fragrance. . Its gentle texture makes it a pleasant addition to your routine, whether you're starting your day or applying it after a shower. . . Two Touches That Complete Each Other . Pink Cream and Pink Body Powder work together to create a complete skincare experience. The cream helps moisturize and soften your skin, while the powder adds a silky finish and a beautiful fragrance. . A lovely choice for anyone who appreciates the little details that make everyday self-care feel special. . . How to Use . Pink Cream: Apply a suitable amount to clean skin and massage gently until fully absorbed. . Pink Body Powder: Apply a suitable amount to dry skin and spread gently for a soft, smooth feel and a beautiful fragrance. . . Beautiful Details Worth Having . A body powder and cream that bring together skincare, softness, and fragrance. A lovely addition to your daily routine or a thoughtful gift for someone special. .",
       "productType": "Gift Set",
       "nativePrice": {
-        "amount": 160.55,
+        "amount": 160,
         "currency": "AED"
       },
       "nativeWasPrice": 499,
@@ -902,7 +929,7 @@
       "description": "Order your Sea Waves perfume and you can try it for two years with Asaf's special guarantee , which allows you to return the bottle if you do not like it, regardless of the quantity used, if necessary , and get the money back. . . Waves of the sea in one package . . Sources of inspiration and naming . Sea Waves perfume invites you to go out and enjoy moments that make us forget time and transport us to the world of dreams in a magical haven that we dream of living in forever. This fragrant perfume sends out an aromatic bouquet that reflects a very modern character, with a new, contemporary and sharp look that is fragrant with marine notes with a mixture of aromatic concentrates and a marine woody scent that returns to the sea. It comes in an elegant bottle in light blue to celebrate the color of the blue sea waves. . . Size: 75 ml . Fragrance type: Unisex . . The composition . The dominant marine notes of Sea Waves are crowned with a unique modern touch, as they are enhanced with the advanced aquatic molecule Aquozone, which gives it a dynamic touch that refreshes the senses. It also includes a distinctive blend of bergamot and green Brazilian mandarin, shining with a captivating, explosive and vibrant note. The fragrance is not complete without being adorned with a modern amber mineral note, simulating the saltiness of the depths of the sea, and soon caresses it with a soft note with captivating patchouli from Guatemala and fragrant musk. . . . Warranty and the art of applying perfume: . For a more lasting and intense fragrance and to fully enjoy the rich notes of the fragrance, it is best to spray the fragrance directly onto the warmer areas of the skin (neck and wrists). . .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 99,
+        "amount": 65,
         "currency": "AED"
       },
       "retailerId": "assaf",
@@ -1252,7 +1279,7 @@
       "description": "Rebel – 100ml More than just a fragrance, Rebel is a statement — a declaration of freedom and defiance. It’s made for those unafraid to stand out, for the bold souls who seek to break away from the ordinary with a scent that dares to be different. The scent opens with the crisp freshness of Apple and Mandarin, creating a perfectly balanced blend of sweetness and tartness that evokes energy and vibrance — the perfect start to a rebellious journey. At the heart, Cardamom meets Caramel, striking a harmony between warm spice and rich sweetness. This blend offers an inviting warmth and a refined, luxurious touch — a sweet heat with an oriental soul. Size: 100ml For: Men.",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 99,
+        "amount": 85,
         "currency": "AED"
       },
       "nativeWasPrice": 259,
@@ -1495,7 +1522,7 @@
       "description": ". . . . . .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 129,
+        "amount": 85,
         "currency": "AED"
       },
       "retailerId": "assaf",
@@ -1655,7 +1682,7 @@
       "description": ". Gris Erik . Celebrate every moment, and leave a mark that won’t be forgotten.. Gris Erik is not just a perfume. It’s an expression of celebrations and the loud, special days in your life. The blend is inspired by moments that deserve to stay in memory. It has a lot of ingredients and different scents, and it gives a perfume experience with many sides.. The perfume mixes jasmine, bergamot and moist woody notes. It gives you a feeling of energy and elegance, without trying too hard. Creamy sandalwood adds a velvety touch to the scent, and patchouli goes with oakmoss to make it warmer and stronger.. If you’re looking for a patchouli perfume that mixes a woody character with warm touches, Gris Erik gives you a balanced blend. It’s a unisex perfume for people who look for elegance.. Size: 200 ml Gender: Unisex. Gris Erik Notes . Ingredients: Sandalwood, amber, cedarwood, bergamot, patchouli, oakmoss and rose.. Creamy sandalwood comes together with the warmth of amber and patchouli. The blend is finished with bergamot, oakmoss and a rose perfume touch, and this gives a woody perfume with many sides. Sandalwood gives the blend a velvety feel, and patchouli adds its own depth and warmth.. Gris Erik Performance . Gris Erik is built on the harmony of woody and warm ingredients. Patchouli and oakmoss meet sandalwood and amber, and together they give the scent a rich, balanced personality. It’s for people who love unisex perfumes, and scents that mix elegance with warmth.. How to Use Gris Erik . Apply it right after a shower, while your pores are still open.. Spray once on each wrist and once behind the ear. Avoid rubbing, since it breaks down the scent before it has a chance to develop naturally.. It also helps to moisturize your skin first, as this makes the scent last longer.. Gris Erik Conclusion . Gris Erik is a special choice for anyone looking for a patchouli perfume that mixes creamy woods with the warm side of amber, with touches of bergamot and rose.. Maybe you like a sandalwood perfume for its velvety feel, or maybe you like a rich, warm amber perfume. Either way, Gris Erik mixes these things in one experience that suits both men and women.. Frequently Asked Questions . Is Gris Erik a men’s or a women’s perfume? Gris Erik is a unisex perfume. It suits men and women who look for a warm woody blend with many sides.. What are the main notes of Gris Erik? It has sandalwood, amber, cedarwood, bergamot, patchouli, oakmoss and rose.. Is Gris Erik mostly woody? Yes. This woody perfume has a clear woody character because of sandalwood, cedarwood and oakmoss, with the warmth of patchouli and amber.. What makes Gris Erik different from other perfumes? It has a mix of ingredients that work well together. It brings the softness of sandalwood, the warmth of amber and the depth of patchouli in one woody perfume with many sides, and it suits different occasions..",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 145,
+        "amount": 115,
         "currency": "AED"
       },
       "nativeWasPrice": 275,
@@ -2004,7 +2031,7 @@
       "description": ". Exclusive 200 ml edition—for a limited time only—will not be repeated . . . . . . . . . THE MOST COMPLIMENTED ATTACK . Attacks Blue was Created as the latest release in the famous Attacks series, which has achieved great success and exceptional ratings from perfume lovers. . This perfume was created to celebrate the first anniversary of the launch of the first \"Attacks\" perfume, and it was designed to be the most complimented perfume in our collection. . . . . . . . It achieves the difficult balance by maintaining the strength of Attacks and adds a refreshing summer touch . . . . . . . It comes in a special 200ml edition, a unique edition that will not be repeated due to its high production cost. . Enjoy a refreshing summer journey. . . . . . . . . Aromatic Composition . Top Notes: Bergamot, Linden Blossom . Heart Notes: Jasmine, Orange flower . Base Notes: Vetiver, Patchouli, Amber . An aromatic blend that gives you freshness and a cool breeze, with a high level of longevity and sillage. . . Attacks Blue Performance Level . The performance of Attacks Blue lasts for long hours, with an aromatic composition that gives it high longevity and sillage. . . How to Use . Apply it immediately after showering, when the pores are still open. . Spray it on your wrists and behind your ears. Avoid rubbing, as it breaks the scent before it develops naturally. . It is preferable to use a moisturizer on the skin before spraying the perfume, which helps the perfume last longer. . . Conclusion . Attacks Blue is a refreshing men's perfume, produced to mark the one-year anniversary of the famous Attacks series and redefining Freshness . . . . Frequently Asked Questions . Is Attacks Blue for men? . Yes, Attacks Blue is for men. . Is Attacks Blue an autumn fragrance? . Yes, Attacks Blue is an autumn fragrance, with a scent that exudes an air of luxury wherever it goes. . Is Attacks Blue suitable for gifting? . Yes, Attacks Blue is suitable for gifting, with an aromatic composition that suits everyone and an attractive bottle design. . What is the Assaf Gold Guarantee? . Because we at Assaf trust that our perfume will stay in your memory and we respect your taste above all else, we give you the strongest guarantee: \"Use the perfume as you like. If it does not meet your expectations, return it to us and get your money back within 7 days of receiving the product.\" . No questions. . No complications. . Because our confidence in our quality is limitless. .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 130,
+        "amount": 115,
         "currency": "AED"
       },
       "nativeWasPrice": 299,
@@ -2328,7 +2355,7 @@
       "description": "Risk Comete, 125 ml. Bold without being loud, Risk Comete opens with bright pear and warm nuts. Creamy coconut softens the floral heart of rose and lily of the valley, while musk and sandalwood give the fragrance a smooth, warm finish.. A distinctive scent for anyone who enjoys a balance of soft sweetness and warm woods, whether for everyday wear or an evening out.. Fragrance Notes. Top: Pear and nuts. Heart: Rose, coconut and lily of the valley. Base: Musk and sandalwood. What’s Inside. One 125 ml bottle of Risk Comete (spray)..",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 149,
+        "amount": 129,
         "currency": "AED"
       },
       "nativeWasPrice": 400,
@@ -2570,7 +2597,7 @@
       "description": ". Arrogate Pink: A Perfume That Walks In With Confidence . Lots of perfumes smell nice for ten minutes and then disappear. Arrogate Pink sticks around. It’s one of the best women’s perfumes if you like being noticed, because people pick it up the second you spray. It’s a women’s perfume you can smell from across a room, and it’s still on you at the end of the day.. What It Smells Like . It opens bright and soft. It’s fresh, but nothing about it is sharp. After a few minutes the florals come in, and that’s when it starts to feel properly feminine. Later the base takes over, warm and smooth, and it settles into your skin. When you leave a room, a little of it stays behind. The last hour smells as good as the first, maybe better.. Guillaume Villani made it with three things in mind: projection, staying power and elegance. It’s a pink perfume with real personality. If you’re looking for the best women’s perfume that actually lasts, put this one on your list.. . Fragrance Notes . Top: Neroli, orange blossom and almond. Bright and soft.. Heart: Jasmine, apricot and violet. This is where the floral depth comes from, and it’s why this counts as a proper jasmine perfume.. Base: Musk, jasmine and sandalwood. Soft, and it’s still there hours later.. How Long Does It Last on Skin? . Many hours. You’ll notice it, and so will the people near you, but it doesn’t crowd them. It’s fine for a normal Tuesday and just as good for a night out. If you want a women’s perfume for every day, or one people remember, this does both.. . How to Apply . Small things make a perfume last longer:. Spray right after your shower, while your skin is still a bit damp.. One spray on each wrist and one behind the ear. Don’t rub them together, because it flattens the scent.. Moisturize first. The perfume needs something to cling to.. Conclusion . Arrogate Pink is a luxurious women’s perfume with strong projection, long wear and a soft floral side. You can put it on in the morning and forget about it. Whether you want a women’s perfume for your usual routine or one people ask you about, this is it.. . Frequently Asked Questions . What type of perfume is Arrogate Pink? . It’s a floral. Orange blossom, jasmine and violet sit over a soft base of musk and sandalwood. The result feels elegant and feminine, and it’s a charming jasmine perfume.. Is Arrogate Pink a jasmine perfume? . Yes. Jasmine is in both the heart and the base, so the floral side is strong. If you love jasmine perfume, you’ll like this.. Is Arrogate Pink a good gift? . Yes. It smells elegant and the bottle looks good too, so it’s an easy gift for anyone who likes nice perfume.. Is Arrogate Pink strong? . Yes. You can smell it clearly without it being too much, and it lasts a long time. It suits anyone who wants a perfume with presence.. .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 145.99,
+        "amount": 119,
         "currency": "AED"
       },
       "nativeWasPrice": 433.91,
@@ -2597,7 +2624,7 @@
       "description": "Garden Rose perfume - 200 ml . . Garden Rose is a fragrance that takes you on a journey into a flowering garden early in the morning, where the pleasant and refreshing scents of roses are spreading..This fragrance is distinguished by its unique composition that combines the freshness of fruits and the sweetness of flowers . The perfume begins with the scent of bergamot and lemon to create that refreshing scent for the most beautiful beginning, and is characterized by roses and cedarwood to form that wooden mixture and the feminine scent of flowers, and ends with the scent of musk and patchouli to combine that elegant, creamy scent . . Top notes: bergamot, lemon, pink pepper . Middle notes: cedarwood, roses . Base notes: vanilla, musk, patchouli, sandalwood .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 135,
+        "amount": 115,
         "currency": "AED"
       },
       "nativeWasPrice": 299,
@@ -2624,7 +2651,7 @@
       "description": "Order your Happy Moment Perfume with Assaf’s exclusive guarantee, which allows you to return the bottle if you do not like it — regardless of the quantity used. If necessary, you’ll receive a full refund.. Create Your Happy Moments. A fragrance designed to accompany your most beautiful moments and fill them with elegance and joy.. The Composition. Happy Moments is a fragrance crafted to create unforgettable memories with its effortlessly charming composition.. The scent opens with a fresh and radiant blend of Italian bergamot and black currant.. At the heart of the fragrance lies a captivating floral bouquet of ylang-ylang and jasmine blossoms, adding softness and femininity.. The base settles beautifully with warm vanilla and soft musk, leaving an elegant and attractive impression.. Perfume Size: 200 ml Fragrance Type: Women. Warranty & The Art of Applying Perfume. For a longer-lasting and more intense fragrance experience, and to fully enjoy the rich notes of the fragrance, it is best to spray the perfume directly onto warmer areas of the skin, such as the neck and wrists..",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 129,
+        "amount": 115,
         "currency": "AED"
       },
       "nativeWasPrice": 249,
@@ -3243,7 +3270,7 @@
       "description": "Arrogate Dangerous . In a world full of secrets and challenges, Dangerous Arrogate steps in like a piece of art inspired by the legendary racehorse Arrogate. It’s a unisex perfume for people who want to stand apart, and if you’ve been looking for the best unisex perfume with a bit of danger in it, this one earns the name.. Fragrance Notes . Top: You start out bold and sure of yourself, with bright orange, sparkling bergamot, hot pink pepper and a splash of fresh peach. It feels like the dawn of a new day at the racetrack, with the scents swirling around you and your pulse picking up, as if you’re getting ready to face a challenge head-on.. Heart: As it develops, the rich heart opens up. Lemon blossom and sandalwood come together in something luxurious and refined, like walking through quiet green meadows after a hard race. The lemon blossom gives a feeling of calm, and the sandalwood adds depth and pull.. Base: The story peaks in the base, where the strength shows in every last breath of it. Amber, vanilla, musk and cedarwood make a warm, deep finish, like watching an epic win on the track. There’s some mystery and power in it, and it leaves a feeling of staying power, the same way Arrogate left his mark in every race.. The juicy peach perfume note at the start softens the pepper, and the base is a warm musk and amber perfume blend that feels rich without being heavy. That amber perfume warmth is what holds the whole scent together.. Dangerous Arrogate is more than a fragrance. It’s the strength and mysterious pull of Arrogate in a bottle. Wear it when you want some boldness in your day, and get ready for a scent adventure that goes past what you’d imagine.. Size: 200 ml Gender: Unisex. Arrogate Dangerous Longevity . It lasts for many hours. The warm base mixes a rich amber touch with soft musk and the depth of cedarwood, so it stays with you all day and carries well.. How to Apply . Spray right after a shower, while your pores are still open. It lasts longer that way.. Wrists and behind the ears. Don’t rub, because it breaks the scent down.. Moisturize first. It helps the perfume hold on.. Conclusion . Arrogate Dangerous is a unisex scent inspired by the legendary racehorse Arrogate. It starts with citrus and peach, moves through lemon blossom and warm sandalwood, and settles on a base of amber and vanilla. You get boldness, staying power and a presence people notice.. Frequently Asked Questions . Is Arrogate Dangerous a unisex perfume? Yes. Arrogate Dangerous is made for men and women who want a bold, different presence.. What is the character of Arrogate Dangerous? It starts fresh and citrusy, with some heat from the pink pepper, then settles into a warm, deep mix of woods, amber and vanilla.. Is Arrogate Dangerous a good gift? Yes. It suits both men and women, and it gets noticed, so it’s a good gift for someone who likes to stand out.. What is Assaf’s Golden Guarantee? At Assaf, we trust that our perfume will stay in your memory, and we put your taste first, so we offer our strongest promise:. “Enjoy the fragrance however you like. If it doesn’t live up to what you hoped for, send it back and get back what you paid within 7 days of receiving it.”. No questions. No hassle. Because our confidence in our quality knows no limits..",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 115,
+        "amount": 135,
         "currency": "AED"
       },
       "nativeWasPrice": 499,
@@ -4724,7 +4751,7 @@
       "description": "Attacks Perfume by Assaf | Long-Lasting Performance and Unforgettable Projection . A men’s perfume made with niche-level concentration, built to land like a planned attack. . It arrives quietly. Then it takes over, and it stays far longer than you’d expect. . People around you will catch it and wonder where it’s coming from.. This is a luxurious men’s perfume that doesn’t tiptoe in. The opening notes push forward toward the heart of the scent and fill the air around you. People notice it straight away and start asking questions. The answer is in the base, where the fragrance finally shows its full strength and keeps going for hours.. Fragrance Notes . Top Notes: Thai Basil, Timut Pepper, Haitian Vetiver, Freesia.. Heart Notes: Akigalawood Patchouli, Georgian Wood, Petalia Flowers.. Base Notes: Indonesian Patchouli, Ambrofix.. It gives you a bit of an energy boost and makes you feel like you’re the one running the room.. Every ingredient was picked with care, and the quality shows. It’s easily one of the most beautiful patchouli perfumes out there, with warm touches and the distinctive character of a vetiver perfume that gives it depth and a smooth, elegant finish.. Attacks Perfume Longevity . Attacks lasts for hours. It stays on you, it stays on your jacket, and it’s still hanging in the room after you’ve left.. If you want men’s perfumes that match a strong personality and have a bold character of their own, Attacks is the one to get.. How to Apply . Spray it right after a shower, while your skin is still warm and open. It helps the scent last.. Put it on your wrists and behind your ears. Don’t rub it in, because rubbing breaks the fragrance down faster.. Moisturize first. Fragrance clings to hydrated skin much better than dry skin.. Conclusion . Attacks is for men who are comfortable being noticed. From the first spray you get strong projection, serious staying power and a composition that’s hard to ignore.. If you want a luxurious men’s perfume that makes you stand out, or a strong men’s perfume that people remember, Attacks does both.. Frequently Asked Questions . Does Attacks Perfume Really Last More Than Two Days? . Attacks is made with a high, niche-level concentration of pure fragrance oils, chosen personally under the owner’s supervision.. So two days is the minimum. After that, the scent still hangs around in a room long after you’ve gone, and people remember it.. At Assaf, we don’t make promises we can’t keep. Try it and see for yourself.. What Does “Projection Beyond All Expectations” Mean for Attacks? . People notice you before you’ve even walked into the room, and they still smell you after you’ve left.. Attacks isn’t an ordinary perfume. It’s a planned “fragrance attack,” with bergamot and saffron molecules designed to spread through the air the moment you spray. You become the center of attention without saying a word.. Why Should I Choose Attacks Over Hundreds of International Fragrances? . Most people assume a fragrance can’t have both powerful projection and long longevity. Attacks proves otherwise.. Some of the world’s best perfumers worked with Assaf to get there. It opens sharp and fresh, grabs your attention at once, and then drops into a deep, woody oud base that holds the scent in place for hours.. With Attacks you’re not just buying a bottle. You’re buying a presence people recognize anywhere.. Is Attacks Suitable for Everyday Wear or Special Occasions? . Attacks is about taking control of a room.. Wear it any time you want to say “I’m here” without having to say it. It’s a natural pick for leaders and anyone who doesn’t like going unnoticed.. What Is the Secret Behind the Strength of Attacks Perfume? . It comes down to the raw ingredients, and how pure they are.. At Assaf, we age and filter the oils so the fragrance molecules become heavier and more stable. That’s what keeps the scent strong for so long.. Attacks comes from the five brothers’ obsession with getting it right, and their goal of standing next to some of the oldest perfume houses in Paris.. And behind all of it is a golden guarantee that few other brands would dare to offer.. .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 175,
+        "amount": 139,
         "currency": "AED"
       },
       "nativeWasPrice": 400,
@@ -4751,7 +4778,7 @@
       "description": ". It’s not just a scent for men. It’s a flat-out declaration of rebellion, a dare that lets a free spirit off the leash. It was made for the man who isn’t scared of being different, and who wants his smell to show his rebel streak every time. A bold fragrance experience that breaks the usual rules.. A men’s perfume from world-famous perfumers Hamid Merati and Nathalie Lorson.. . Fragrance Notes . Top: Italian bergamot, frankincense, mandarin oil, apple. Heart: Orange blossom, rose, caramel, cinnamon, cardamom. Base: Vanilla extract, Ambrox Super, guaiac wood, Norlimbanol, Cedramber, musk. The blend runs on rebellion and proving yourself, with notes that don’t smell like anything else. That puts it at the front of men’s perfumes , and it feels nothing like the usual unisex perfumes .. Rebel Enable Longevity . The rebellion in Rebel Enable sticks around for many hours. It clings to whatever it touches and announces itself with strong projection. This is a black men’s perfume that never walks by unnoticed.. . How to Apply . Wear it after a shower, when your pores are open, and it’ll last longer.. Spray your wrists and behind your ears. Don’t rub, so the fragrance molecules stay intact.. Moisturize before you spray. It helps the scent hold.. Conclusion . Rebel Enable is a black perfume that turns rebellion into a scent and catches eyes with its presence. It lasts many hours, with high longevity and projection. It’s one of the luxury perfumes made for a man who wants to stand apart, and a perfect gift for any guy.. Frequently Asked Questions . Is Rebel Enable a men’s perfume? . Yes. Rebel Enable is made for men, with a rebellious blend that sets you apart from everyone else.. How long does Rebel Enable last? . It lasts for many hours, with high longevity and projection.. Is Rebel Enable a good gift? . Yes. It’s a great gift pick, with a blend that won everyone over.. What is Assaf’s Golden Guarantee? . At Assaf, we trust that our perfume will stay in your memory, and we put your taste first, so we offer our strongest promise:. “Enjoy the fragrance however you like. If it doesn’t live up to what you hoped for, send it back and get back what you paid within 7 days of receiving it.”. No questions. No hassle. Because our confidence in our quality knows no limits..",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 145,
+        "amount": 99,
         "currency": "AED"
       },
       "nativeWasPrice": 250,
@@ -4913,7 +4940,7 @@
       "description": ".",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 159,
+        "amount": 99,
         "currency": "AED"
       },
       "nativeWasPrice": 350,
@@ -5021,7 +5048,7 @@
       "description": "Order your Greatness perfume now, as you can try any of our perfumes for Seven days with Assaf's special guarantee, which allows you to return the bottle if you do not like it, regardless of the quantity used, if necessary, and we will refund you . . . . . A fragrance that is not just inhaled, but told as a story created from passion and fire. . It opens with top notes of jasmine, blended with orange, like the first flash of glory at the dawn of the story. . Then the heart slips into the orange blossom, where majesty pulsates in every drop, whispering that majesty is not worn but born from within. . At the bottom, the fragrance rests on a base of vanilla and musk, like a throne only fitting for those created to inspire, not to follow. . . The composition . Top notes: orange, jasmine . Middle notes: orange blossom, lily of the valley . Main ingredients: musk, vanilla . . Size: 200 ml . Fragrance gender: unisex .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 125,
+        "amount": 99,
         "currency": "AED"
       },
       "nativeWasPrice": 499,
@@ -5291,7 +5318,7 @@
       "description": "اطلب عطر بيقاسوس ريفليكشن الخاص بك حيث انه يمكنك تجربته لمدة سبع أيام بضمان عساف الخاص، مما يتيح لك إعادة الزجاجة في حال لم تنال اعجابك مهما كانت الكمية المستخدمة إذا لزم الأمر، وإعادة المبلغ لك. . . بيقاسوس ريفليكشن – 150 مل . انعكاس أسطورة يسطع في المرآة، حيث يتجلى الحصان المجنّح في أبهى صوره… عطر يأسر الأنفاس كوميض برقٍ في سماء صافية، يترك خلفه هالة من النقاء والقوة معًا.. . هو صدى الحرية حين تتحوّل إلى شذى، ورقصة الضوء حين تنعكس على جناحي بيقاسوس وهو يحلّق بعيدًا… كل رشة منه نافذة على عالم يفيض بالجلال والسكينة، عالم لا يعرف الحدود.. . بيقاسوس ريفليكشن ليس مجرد عطر… بل هو مرآة الروح، يرافقك كظلٍ نقي، ويذكّرك أن العظمة ليست في الوصول، بل في الانطلاق دومًا نحو ما هو أبعد. .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 125,
+        "amount": 99,
         "currency": "AED"
       },
       "nativeWasPrice": 255,
@@ -5584,7 +5611,7 @@
       "description": ". Noble: A New Morning . Noble was born from the feeling of those first romantic beginnings. It’s made for confident people who aren’t happy unless they’re in the spotlight, and it takes its place among unisex perfumes with real presence. In the first minutes it behaves like an iris perfume and a jasmine perfume, and once it settles it becomes a white musk perfume.. The Fragrance Notes . Each morning Noble starts your day with iris and jasmine meeting in a very delicate opening. Vanilla steps into the middle and gives those flowers a warmth that’s easy to like. White musk closes the whole thing with a clean touch, so your morning feels different from the last one.. Top notes: iris and jasmine.. Heart notes: vanilla.. Base notes: white musk.. Noble brings together the softness of a jasmine perfume, the warmth of vanilla and the cleanness of a musk perfume. What comes out is balanced and gentle, and it suits bright mornings and bolder outfits equally well.. How Long Does Noble Last? . The base gives it the character of a pure white musk perfume, and that’s why the flowers and the vanilla stay on your skin for hours. Fabric holds the scent for even longer.. How to Apply . Spray it on clean skin right after a shower.. Wrists, neck and behind the ears. Let it dry, and don’t rub it in.. Start with an unscented moisturizer if you want the scent to last longer.. In Short . Noble is for bright beginnings to the day: soft flowers, vanilla warmth and a clean finish. It’s a musk perfume that gives you a bold presence people notice in the first hours of the day.. FAQ . Is Noble suitable for mornings? Yes, it was made to go with morning hours. Its soft floral notes and the cleanness of the musk give you a fresh start to the day.. What’s the general character of Noble? Warm and floral. The iris and jasmine lead, the vanilla adds a little sweetness, and the white musk finishes it. If an iris perfume is usually your pick, Noble will feel familiar.. Is Noble good for work and everyday errands? Yes. It’s elegant without being over the top, so it suits work and meetings. The bold touch is what sets you apart from everyone else.. What is Assaf’s Golden Guarantee? At Assaf we’re sure our perfume will stay in your memory, and your taste comes first, so we give you our strongest guarantee:. “Enjoy the perfume however you like.. and if it doesn’t reach what you were hoping for, return it to us and get back what you paid within 7 days of receiving the product.”. No questions. No complications. Because our confidence in our quality has no limits..",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 139,
+        "amount": 95,
         "currency": "AED"
       },
       "nativeWasPrice": 499,
@@ -5611,7 +5638,7 @@
       "description": "Order your FRANKEL SILVER perfume and you can try it for Seven days with Assaf’s special guarantee , which allows you to return the bottle if you do not like it, regardless of the quantity used if necessary , and get the amount back to you. . . This fragrance is made for a strong desire for strength and attraction, preparing fresh external scents for the perfume. . Available in larger size due to customer demand. . . Composition: . Its story begins with the acidic touch of orange and sweet lemon. This refreshing scent takes you to a heart scent of green tea and black raisins to dazzle everyone with its pure fragrance, to discover its creamy and herbal base of petit grain, jasmine, sandalwood and musk. When this combination comes together, it creates endless confidence at all times of the day.. . Size 200 ml . . Warranty and the art of applying perfume: . For a more lasting and intense fragrance and to fully enjoy the rich notes of the fragrance, it is best to spray the perfume directly onto the warmer areas of the skin (neck and wrists). .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 149,
+        "amount": 125,
         "currency": "AED"
       },
       "nativeWasPrice": 275,

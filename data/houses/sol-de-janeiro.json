@@ -1,7 +1,7 @@
 {
   "retailerId": "sol-de-janeiro",
-  "updatedAt": "2026-12-23T13:18:37.258Z",
-  "seenAt": "2026-12-23T13:18:37.258Z",
+  "updatedAt": "2026-12-23T16:50:31.264Z",
+  "seenAt": "2026-12-23T16:50:31.264Z",
   "source": "live",
   "listings": [
     {
@@ -258,32 +258,6 @@
       },
       "retailerId": "sol-de-janeiro",
       "firstSeenAt": "2026-11-18T15:51:59.940Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": true,
-      "variantId": null
-    },
-    {
-      "retailerSku": "SJ99086200",
-      "url": "https://soldejaneiro.com/products/sol-passport-splash-of-sol",
-      "rawTitle": "Sol Passport - Splash of Sol",
-      "rawBrand": "Sol de Janeiro",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/2826/2250/files/sol-de-janeiro.png?v=1797527260",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "house-direct",
-      "description": null,
-      "productType": "Passport Reward-dg",
-      "nativePrice": {
-        "amount": 42,
-        "currency": "USD"
-      },
-      "retailerId": "sol-de-janeiro",
-      "firstSeenAt": "2026-11-17T23:58:02.638Z",
       "status": "active",
       "delistedAt": null,
       "relistedAt": null,
@@ -18410,6 +18384,33 @@
       "firstSeenAt": "2026-10-01T20:12:33.185Z",
       "status": "active",
       "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "SJ99086200",
+      "url": "https://soldejaneiro.com/products/sol-passport-splash-of-sol",
+      "rawTitle": "Sol Passport - Splash of Sol",
+      "rawBrand": "Sol de Janeiro",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/2826/2250/files/sol-de-janeiro.png?v=1797527260",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "house-direct",
+      "description": null,
+      "productType": "Passport Reward-dg",
+      "nativePrice": {
+        "amount": 42,
+        "currency": "USD"
+      },
+      "retailerId": "sol-de-janeiro",
+      "firstSeenAt": "2026-11-17T23:58:02.638Z",
+      "lastSeenAt": "2026-12-23T13:18:37.258Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-23T16:50:31.264Z",
       "relistedAt": null,
       "eligibleForNewBadge": true,
       "variantId": null

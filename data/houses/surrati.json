@@ -1,9 +1,35 @@
 {
   "retailerId": "surrati",
-  "updatedAt": "2026-12-23T13:15:28.198Z",
-  "seenAt": "2026-12-23T13:15:28.198Z",
+  "updatedAt": "2026-12-23T16:47:19.774Z",
+  "seenAt": "2026-12-23T16:47:19.774Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "101044362",
+      "url": "https://surrati.ae/products/cuban-latte",
+      "rawTitle": "Cuban Latte",
+      "rawBrand": "Surrati Perfumes",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0910/6935/0197/files/download_4.png?v=1778672833",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "Experience the rich elegance of Cuban Latte, a luxurious unisex fragrance crafted for lovers of warm oriental floral and gourmand scents. The fragrance opens with a vibrant blend of fresh orange and roasted coffee beans, creating an addictive and energizing first impression. At its heart, delicate Turkish rose and soft mimosa add a refined floral touch that perfectly balances the deep gourmand character. The scent settles into a long-lasting base of patchouli, creamy tonka bean, and earthy vetiver, leaving behind a smooth, sophisticated trail.. Cuban Latte is designed for those who appreciate bold yet elegant fragrances with a comforting coffee-inspired warmth. Perfect for both day and evening wear, this 150ml perfume delivers a unique blend of sweetness, florals, and woody depth that makes every moment memorable..",
+      "productType": "Men's Perfume",
+      "nativePrice": {
+        "amount": 149.99,
+        "currency": "AED"
+      },
+      "retailerId": "surrati",
+      "firstSeenAt": "2026-08-05T11:07:58.528Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": "2026-12-23T16:47:19.774Z",
+      "eligibleForNewBadge": false,
+      "variantId": null
+    },
     {
       "retailerSku": "101024009",
       "url": "https://surrati.ae/products/niche-fragrance-love-dose-500-ml",
@@ -125,10 +151,9 @@
       "description": "Discover an unforgettable journey with this fruity floral / gourmand fragrance. The scent begins with fresh strawberry, passion fruit, revealing a beautiful core of pink rose, violet rose, before settling into a warm base of vanilla sugar, musky. A perfectly balanced unisex fragrance.. Fragrance profile: Fruity Floral / Gourmand. Top notes: Strawberry, Passion Fruit. Heart notes: Pink Rose, Violet Rose. Base notes: Vanilla Sugar, Musky. For: Unisex.",
       "productType": null,
       "nativePrice": {
-        "amount": 150,
+        "amount": 149.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 337.99,
       "retailerId": "surrati",
       "firstSeenAt": "2026-08-05T11:07:58.528Z",
       "status": "active",
@@ -152,10 +177,9 @@
       "description": "Discover an unforgettable journey with this leather / woody amber fragrance. The scent begins with fresh leather, haitian vetiver, revealing a beautiful core of white amber, vanilla, before settling into a warm base of musk, woody. A perfectly balanced unisex fragrance.. Fragrance profile: Leather / Woody Amber. Top notes: Leather, Haitian Vetiver. Heart notes: White Amber, Vanilla. Base notes: Musk, Woody. For: Unisex.",
       "productType": "Unisex Perfume",
       "nativePrice": {
-        "amount": 150,
+        "amount": 149.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 337.99,
       "retailerId": "surrati",
       "firstSeenAt": "2026-08-05T11:07:58.528Z",
       "status": "active",
@@ -179,10 +203,9 @@
       "description": "Experience a captivating blend with this sweet, warm spicy, and oud fragrance. It opens with inviting notes of sweet, vanilla, transitions into a rich heart of cinnamon, citrus, and finishes with a lasting base of fresh spicy. A truly sophisticated unisex scent.. Fragrance profile: Sweet, Warm Spicy, And Oud. Top notes: Sweet, Vanilla. Heart notes: Cinnamon, Citrus. Base notes: Fresh Spicy. For: Unisex.",
       "productType": "Unisex Perfume",
       "nativePrice": {
-        "amount": 84,
+        "amount": 83.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 168,
       "retailerId": "surrati",
       "firstSeenAt": "2026-08-05T11:07:58.528Z",
       "status": "active",
@@ -206,10 +229,9 @@
       "description": "Indulge in the luxurious essence of this oriental leather / woody fragrance. It introduces itself with passion fruit, saffron, blooming into an elegant mix of agarwood (oud), patchouli, and leaves a memorable trail of leather, amber, labdanum. An exceptional unisex choice for any occasion.. Fragrance profile: Oriental Leather / Woody. Top notes: Passion Fruit, Saffron. Heart notes: Agarwood (Oud), Patchouli. Base notes: Leather, Amber, Labdanum. For: Unisex.",
       "productType": "Unisex Perfume",
       "nativePrice": {
-        "amount": 150,
+        "amount": 149.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 337.99,
       "retailerId": "surrati",
       "firstSeenAt": "2026-08-05T11:07:58.528Z",
       "status": "active",
@@ -391,7 +413,7 @@
       "description": "Embrace pure sophistication. A luminous scent opening with fresh white florals, a powdery amber and musk heart, and a decadent base of vanilla, oud, and lactonic notes.. Fragrance profile: Floral, Rose. Top notes: White Floral,Fresh. Heart notes: Amber,Musky,Powdery. Base notes: Vanilla, Oud,Lactonic. For: Women And Men.",
       "productType": "Unisex Perfume",
       "nativePrice": {
-        "amount": 175,
+        "amount": 174.99,
         "currency": "AED"
       },
       "retailerId": "surrati",
@@ -417,7 +439,7 @@
       "description": "Dive into the depths of elegance. A mesmerizing fragrance featuring woody white florals, a romantic rose heart, and a sweet, fresh spicy base, elevated by rich fruity oud.. Fragrance profile: Fruity, Oud. Top notes: Woody,White Floral. Heart notes: Rose, Floral. Base notes: Sweet, Fresh Spicy. For: Women And Men.",
       "productType": "Unisex Perfume",
       "nativePrice": {
-        "amount": 175,
+        "amount": 174.99,
         "currency": "AED"
       },
       "retailerId": "surrati",
@@ -496,10 +518,9 @@
       "description": "Indulge in the luxurious essence of this fruity floral / gourmand fragrance. It introduces itself with pear, orange, strawberry, blooming into an elegant mix of jasmine, rose, praline, peach, and leaves a memorable trail of vanilla, moss, ambergris. An exceptional unisex choice for any occasion.. Fragrance profile: Fruity Floral / Gourmand. Top notes: Pear, Orange, Strawberry. Heart notes: Jasmine, Rose, Praline, Peach. Base notes: Vanilla, Moss, Ambergris. For: Unisex.",
       "productType": "Unisex Perfume",
       "nativePrice": {
-        "amount": 150,
+        "amount": 149.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 337.99,
       "retailerId": "surrati",
       "firstSeenAt": "2026-10-28T14:43:30.825Z",
       "status": "active",
@@ -549,10 +570,9 @@
       "description": "Discover an unforgettable journey with this woody, spicy, and smoky fragrance. The scent begins with fresh woody, revealing a beautiful core of spicy, musky, before settling into a warm base of smoky. A perfectly balanced unisex fragrance.. Fragrance profile: Woody, Spicy, And Smoky. Top notes: Woody. Heart notes: Spicy, Musky. Base notes: Smoky. For: Unisex.",
       "productType": "Unisex Perfume",
       "nativePrice": {
-        "amount": 84,
+        "amount": 83.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 168,
       "retailerId": "surrati",
       "firstSeenAt": "2026-10-01T20:07:49.344Z",
       "status": "active",
@@ -576,10 +596,9 @@
       "description": "Experience a captivating blend with this leather-woody / amber fragrance. It opens with inviting notes of leather, woody, transitions into a rich heart of amber, animalic, and finishes with a lasting base of fresh spicy. A truly sophisticated masculine / unisex scent.. Fragrance profile: Leather-Woody / Amber. Top notes: Leather, Woody. Heart notes: Amber, Animalic. Base notes: Fresh Spicy. For: Masculine / Unisex.",
       "productType": "Unisex Perfume",
       "nativePrice": {
-        "amount": 84,
+        "amount": 83.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 168,
       "retailerId": "surrati",
       "firstSeenAt": "2026-08-05T11:07:58.528Z",
       "status": "active",
@@ -655,10 +674,9 @@
       "description": "Discover an unforgettable journey with this fruity gourmand / woody musk fragrance. The scent begins with fresh bergamot, green, revealing a beautiful core of melon, pineapple, gourmand accord, before settling into a warm base of woody accord, vanilla, white musk. A perfectly balanced unisex fragrance.. Fragrance profile: Fruity Gourmand / Woody Musk. Top notes: Bergamot, Green. Heart notes: Melon, Pineapple, Gourmand Accord. Base notes: Woody Accord, Vanilla, White Musk. For: Unisex.",
       "productType": "Unisex Perfume",
       "nativePrice": {
-        "amount": 150,
+        "amount": 149.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 337.99,
       "retailerId": "surrati",
       "firstSeenAt": "2026-08-05T11:07:58.528Z",
       "status": "active",
@@ -1178,10 +1196,9 @@
       "description": "Indulge in the luxurious essence of this oriental floral / gourmand fragrance. It introduces itself with orange, coffee beans, blooming into an elegant mix of turkish rose, mimosa, and leaves a memorable trail of patchouli, tonka bean, vetiver. An exceptional unisex choice for any occasion.. Fragrance profile: Oriental Floral / Gourmand. Top notes: Orange, Coffee Beans. Heart notes: Turkish Rose, Mimosa. Base notes: Patchouli, Tonka Bean, Vetiver. For: Unisex.",
       "productType": "Unisex Perfume",
       "nativePrice": {
-        "amount": 150,
+        "amount": 149.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 337.99,
       "retailerId": "surrati",
       "firstSeenAt": "2026-08-05T11:07:58.528Z",
       "status": "active",
@@ -1205,10 +1222,9 @@
       "description": "Experience a captivating blend with this citrus gourmand / woody fragrance. It opens with inviting notes of lemon, strawberry, transitions into a rich heart of guaiacwood, and finishes with a lasting base of vanilla, dry amber, caramel. A truly sophisticated unisex scent.. Fragrance profile: Citrus Gourmand / Woody. Top notes: Lemon, Strawberry. Heart notes: Guaiacwood. Base notes: Vanilla, Dry Amber, Caramel. For: Unisex.",
       "productType": "Unisex Perfume",
       "nativePrice": {
-        "amount": 150,
+        "amount": 149.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 337.99,
       "retailerId": "surrati",
       "firstSeenAt": "2026-08-05T11:07:58.528Z",
       "status": "active",
@@ -1232,10 +1248,9 @@
       "description": "Experience a captivating blend with this floral / fruity musk fragrance. It opens with inviting notes of peach, bergamot, transitions into a rich heart of lilly, jasmine, and finishes with a lasting base of musk, nutty. A truly sophisticated unisex scent.. Fragrance profile: Floral / Fruity Musk. Top notes: Peach, Bergamot. Heart notes: Lilly, Jasmine. Base notes: Musk, Nutty. For: Unisex.",
       "productType": "Unisex Perfume",
       "nativePrice": {
-        "amount": 150,
+        "amount": 149.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 337.99,
       "retailerId": "surrati",
       "firstSeenAt": "2026-08-05T11:07:58.528Z",
       "status": "active",
@@ -1259,10 +1274,9 @@
       "description": "Experience a captivating blend with this fruity floral / gourmand fragrance. It opens with inviting notes of strawberry, passion fruit, transitions into a rich heart of pink rose, violet rose, and finishes with a lasting base of vanilla sugar, musky. A truly sophisticated unisex scent.. Fragrance profile: Fruity Floral / Gourmand. Top notes: Strawberry, Passion Fruit. Heart notes: Pink Rose, Violet Rose. Base notes: Vanilla Sugar, Musky. For: Unisex.",
       "productType": "Unisex Perfume",
       "nativePrice": {
-        "amount": 150,
+        "amount": 149.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 337.99,
       "retailerId": "surrati",
       "firstSeenAt": "2026-08-05T11:07:58.528Z",
       "status": "active",
@@ -1365,10 +1379,9 @@
       "description": "Discover an unforgettable journey with this floral, sweet, and aromatic fragrance. The scent begins with fresh lavender, sweet, revealing a beautiful core of vanilla, before settling into a warm base of white floral. A perfectly balanced unisex fragrance.. Fragrance profile: Floral, Sweet, And Aromatic. Top notes: Lavender, Sweet. Heart notes: Vanilla. Base notes: White Floral. For: Unisex.",
       "productType": "Unisex Perfume",
       "nativePrice": {
-        "amount": 84,
+        "amount": 83.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 168,
       "retailerId": "surrati",
       "firstSeenAt": "2026-08-05T11:07:58.528Z",
       "status": "active",
@@ -1886,10 +1899,9 @@
       "description": "Indulge in the luxurious essence of this fruity, sweet, and floral fragrance. It introduces itself with muski, blooming into an elegant mix of fruity, and leaves a memorable trail of sweet, floral. An exceptional feminine choice for any occasion.. Fragrance profile: Fruity, Sweet, And Floral. Top notes: Muski. Heart notes: Fruity. Base notes: Sweet, Floral. For: Feminine.",
       "productType": "Unisex Perfume",
       "nativePrice": {
-        "amount": 84,
+        "amount": 83.99,
         "currency": "AED"
       },
-      "nativeWasPrice": 168,
       "retailerId": "surrati",
       "firstSeenAt": "2026-08-05T11:07:58.528Z",
       "status": "active",
@@ -3102,33 +3114,6 @@
       "lastSeenAt": "2026-10-29T09:17:38.458Z",
       "status": "delisted",
       "delistedAt": "2026-10-29T13:15:43.276Z",
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
-      "retailerSku": "101044362",
-      "url": "https://surrati.ae/products/cuban-latte",
-      "rawTitle": "Cuban Latte",
-      "rawBrand": "Surrati Perfumes",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0910/6935/0197/files/download_4.png?v=1778672833",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "house-direct",
-      "description": "Experience the rich elegance of Cuban Latte, a luxurious unisex fragrance crafted for lovers of warm oriental floral and gourmand scents. The fragrance opens with a vibrant blend of fresh orange and roasted coffee beans, creating an addictive and energizing first impression. At its heart, delicate Turkish rose and soft mimosa add a refined floral touch that perfectly balances the deep gourmand character. The scent settles into a long-lasting base of patchouli, creamy tonka bean, and earthy vetiver, leaving behind a smooth, sophisticated trail.. Cuban Latte is designed for those who appreciate bold yet elegant fragrances with a comforting coffee-inspired warmth. Perfect for both day and evening wear, this 150ml perfume delivers a unique blend of sweetness, florals, and woody depth that makes every moment memorable..",
-      "productType": "Men's Perfume",
-      "nativePrice": {
-        "amount": 150,
-        "currency": "AED"
-      },
-      "retailerId": "surrati",
-      "firstSeenAt": "2026-08-05T11:07:58.528Z",
-      "lastSeenAt": "2026-10-25T08:41:52.821Z",
-      "status": "delisted",
-      "delistedAt": "2026-10-25T12:17:37.288Z",
       "relistedAt": null,
       "eligibleForNewBadge": false,
       "variantId": null
