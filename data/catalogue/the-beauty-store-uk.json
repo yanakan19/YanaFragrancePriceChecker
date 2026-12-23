@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-23T16:45:50.300Z",
-  "seenAt": "2026-12-23T16:45:50.300Z",
+  "updatedAt": "2026-12-23T20:40:21.428Z",
+  "seenAt": "2026-12-23T20:40:21.428Z",
   "source": "live",
   "listings": [
     {
@@ -54524,7 +54524,7 @@
       "priceGbp": 7.75,
       "wasPriceGbp": 24,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Rituals The Ritual of Karma Hair & Body Mist 50ml Scuffed Bottle.",
       "productType": "Body Mist",
@@ -67634,7 +67634,7 @@
       "priceGbp": 54.92,
       "wasPriceGbp": 90,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": ". Paco Rabanne Invictus Eau de Toilette Spray 100ml Tester.",
       "productType": "Eau de Toilette",
@@ -92382,7 +92382,7 @@
       "priceGbp": 89.76,
       "wasPriceGbp": 125,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Maison Margiela Replica Lazy Sunday Morning Eau de Toilette 100ml.",
       "productType": "Eau de Toilette",

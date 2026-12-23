@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-23T16:45:55.085Z",
-  "seenAt": "2026-12-23T16:45:55.085Z",
+  "updatedAt": "2026-12-23T20:40:10.251Z",
+  "seenAt": "2026-12-23T20:40:10.251Z",
   "source": "live",
   "listings": [
     {
@@ -17264,7 +17264,7 @@
       "priceGbp": 97,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Angel Stellar Eau de Parfum 50ml by Mugler is a captivating women's fragrance that blends warm amber with fresh bergamot. This elegant scent offers a harmonious balance of vibrant citrus and deep, comforting notes, perfect for adding a radiant touch to your daily routine. Packaged in a sleek 50ml bottle, it delivers a long-lasting aroma that enhances your presence with sophistication and charm..",
       "productType": "Women's Fragrances",
@@ -22439,7 +22439,7 @@
       "priceGbp": 188,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The Lost Cherry Eau de Parfum by Tom Ford layers black cherry and bitter almond with warm tonka and balsam. Lush, textured and irresistible, it captures a duality of sweetness and depth in signature Tom Ford style..",
       "productType": "Women's Fragrances",
