@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 413,
+ "folded": 411,
  "groups": [
   {
    "canonical": "set-abercrombie-and-fitch-fierce-gift-set-edc-100ml-edc-10ml",
@@ -5971,38 +5971,6 @@
    ]
   },
   {
-   "canonical": "set-ean-3616305439420",
-   "absorbed": [
-    "set-hugo-boss-boss-bottled-gift-set-50ml-edt-100ml-shower-gel"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3616305439420",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Gift Set 50ml EDT + 100ml Shower Gel",
-     "concentration": "Eau de Toilette",
-     "ean": "3616305439420",
-     "scent": "boss bottled",
-     "signature": "1x100wash|1x50fragrance",
-     "shops": [
-      "perfume-click"
-     ]
-    },
-    {
-     "id": "set-hugo-boss-boss-bottled-gift-set-50ml-edt-100ml-shower-gel",
-     "brand": "Hugo Boss",
-     "name": "Boss Bottled Gift Set 50ml EDT + 100ml Shower Gel",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "boss bottled",
-     "signature": "1x100wash|1x50fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-ean-3616305629166",
    "absorbed": [
     "set-burberry-hero-gift-set-100ml-edt-75ml-deodorant-stick"
@@ -6209,38 +6177,6 @@
       "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3616306131651",
-   "absorbed": [
-    "set-marc-jacobs-daisy-eau-so-fresh-gift-set-75ml-edt-75ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3616306131651",
-     "brand": "Marc Jacobs",
-     "name": "Daisy Eau So Fresh Eau De Toilette 75ml & Body Lotion 75ml Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": "3616306131651",
-     "scent": "daisy eau fresh so",
-     "signature": "1x75body|1x75fragrance",
-     "shops": [
-      "beautybase"
-     ]
-    },
-    {
-     "id": "set-marc-jacobs-daisy-eau-so-fresh-gift-set-75ml-edt-75ml-body-lotion",
-     "brand": "Marc Jacobs",
-     "name": "Daisy Eau So Fresh Gift Set 75ml EDT + 75ml Body Lotion",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "daisy eau fresh so",
-     "signature": "1x75body|1x75fragrance",
-     "shops": [
-      "mybeauty-boutique"
      ]
     }
    ]
@@ -16762,6 +16698,38 @@
      "shops": [
       "beaute-boulevard",
       "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
      ]
     }
    ]
