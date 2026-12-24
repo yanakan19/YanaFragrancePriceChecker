@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 158,
+ "folded": 157,
  "groups": [
   {
    "canonical": "set-abercrombie-and-fitch-fierce-gift-set-edc-100ml-edc-10ml",
@@ -3900,38 +3900,6 @@
      "ean": null,
      "scent": "duo festive london",
      "signature": "2p",
-     "shops": [
-      "john-lewis"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-jo-malone-london-veggies-travel-cologne-trio",
-   "absorbed": [
-    "set-jo-malone-london-veggies-travel-cologne-trio-fragrance-gift-set"
-   ],
-   "members": [
-    {
-     "id": "set-jo-malone-london-veggies-travel-cologne-trio",
-     "brand": "Jo Malone",
-     "name": "London Veggies Travel Cologne Trio",
-     "concentration": "Eau de Cologne",
-     "ean": null,
-     "scent": "london travel trio veggies",
-     "signature": "3p",
-     "shops": [
-      "lookfantastic"
-     ]
-    },
-    {
-     "id": "set-jo-malone-london-veggies-travel-cologne-trio-fragrance-gift-set",
-     "brand": "Jo Malone",
-     "name": "London Veggies Travel Cologne Trio Fragrance Gift Set",
-     "concentration": "Eau de Cologne",
-     "ean": null,
-     "scent": "london travel trio veggies",
-     "signature": "3p",
      "shops": [
       "john-lewis"
      ]
