@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-24T12:14:42.751Z",
-  "seenAt": "2026-12-24T12:14:42.751Z",
+  "updatedAt": "2026-12-24T16:14:58.879Z",
+  "seenAt": "2026-12-24T16:14:58.879Z",
   "source": "live",
   "listings": [
     {
@@ -65357,7 +65357,7 @@
       "priceGbp": 31.25,
       "wasPriceGbp": 145,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover Valentino Valentina Eau de Parfum 100ml Tester , an elegant women’s fragrance blending delicate white florals, fruity sweetness and warm woody notes. Originally launched in 2011, this sophisticated perfume captures the romantic spirit of Rome with a distinctive combination of bergamot, white truffle, jasmine and amber.. Valentina opens with sparkling Calabrian bergamot and an intriguing white truffle accord. At its heart, wild strawberries mingle with jasmine, tuberose and orange blossom, creating a beautifully balanced floral bouquet. The fragrance settles into a warm base of cedarwood and amber, complemented by a soft vanilla sweetness.. Valentino Valentina Eau de Parfum Fragrance Notes. Top Notes: Bergamot and White Truffle.. Heart Notes: Wild Strawberry, Jasmine, Tuberose and Orange Blossom.. Base Notes: Cedarwood, Amber and Vanilla.. Fragrance Family: Floral Amber.. Concentration: Eau de Parfum.. Size: 100ml.. Product Type: Tester fragrance.. About This Valentino Valentina Tester. This is a 100ml tester edition of Valentino Valentina Eau de Parfum. Tester fragrances may come in plain or alternative packaging, and presentation details can differ from standard retail editions.. How to Use. Spray lightly onto pulse points, including the wrists and neck. Allow the fragrance to settle naturally without rubbing.. Explore this distinctive floral perfume at The Beauty Store, ideal for those who appreciate elegant white florals with a warm, sophisticated finish..",
       "productType": "Eau de Parfum",
@@ -65633,7 +65633,7 @@
       "priceGbp": 17.5,
       "wasPriceGbp": 60,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Hugo Boss BOSS In Motion Eau de Toilette Spray 100ml Tester NO LID.",
       "productType": "Eau de Toilette",
@@ -68393,7 +68393,7 @@
       "priceGbp": 5.56,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Isadora Perfect Matt Lipstick 4.5g - 03 Red Carpet.",
       "productType": "Lipstick",

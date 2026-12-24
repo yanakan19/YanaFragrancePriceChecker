@@ -1,7 +1,7 @@
 {
   "retailerId": "bdk-parfums",
-  "updatedAt": "2026-12-24T12:19:50.871Z",
-  "seenAt": "2026-12-24T12:19:50.871Z",
+  "updatedAt": "2026-12-24T16:20:02.449Z",
+  "seenAt": "2026-12-24T16:20:02.449Z",
   "source": "live",
   "listings": [
     {
@@ -1470,7 +1470,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Absolu de Parfum.",
       "productType": "absolu de parfum",

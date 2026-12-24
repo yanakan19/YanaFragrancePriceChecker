@@ -1,9 +1,61 @@
 {
   "retailerId": "bujairami",
-  "updatedAt": "2026-12-24T12:16:17.300Z",
-  "seenAt": "2026-12-24T12:16:17.300Z",
+  "updatedAt": "2026-12-24T16:17:04.407Z",
+  "seenAt": "2026-12-24T16:17:04.407Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "11208459682103-Default Title",
+      "url": "https://bujairami.ae/products/notorious-inspired-by-dior-sauvage",
+      "rawTitle": "Notorious Inspired by Dior Sauvage",
+      "rawBrand": "Bujairami UAE",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1005/1957/5863/files/BujairamiNotorioushoneycombperfume_1.webp?v=1798115965",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "A bold and dynamic fragrance that opens with the sparkling freshness of Calabrian bergamot and the sharp spice of pepper. The heart unfolds with an aromatic blend of Sichuan pepper, lavender, pink pepper, vetiver, patchouli, geranium, and elemi, creating a fresh yet intensely spicy character. Ambroxan, cedar, and labdanum bring depth and warmth, leaving a smooth, woody, and long-lasting finish. . Fragrance Notes . Top: Calabrian Bergamot, Pepper . . Heart: Sichuan Pepper, Lavender, Pink Pepper, Vetiver, Patchouli, Geranium, Elemi . . Base: Ambroxan, Cedar, Labdanum . . Profile: Citrus • Fresh • Spicy • Aromatic • Woody • Earthy • Ambery .",
+      "productType": "Perfume",
+      "nativePrice": {
+        "amount": 150,
+        "currency": "AED"
+      },
+      "retailerId": "bujairami",
+      "firstSeenAt": "2026-12-24T16:17:04.407Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "11208458109239-Default Title",
+      "url": "https://bujairami.ae/products/noble-beast-inspired-by-lucius-maximus-fragrance-du-bois-extrait",
+      "rawTitle": "Noble Beast Inspired By Lucius Maximus Fragrance Du Bois - Extrait",
+      "rawBrand": "Bujairami UAE",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1005/1957/5863/files/Amber_lattice_bottle_in_studio_ae648136-6680-4e3b-a600-fb37b0465a66.webp?v=1798115791",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "A sophisticated and captivating fragrance that opens with a vibrant blend of pink pepper, sparkling bergamot, juicy mandarin, and bitter orange. The heart reveals a rich combination of aromatic coffee, delicate orange blossom, cedarwood, Mahonial, and Georgywood, creating a distinctive floral-woody character. Madagascar vanilla, tonka bean, cypriol, Haitian vetiver, and Akigalawood bring depth and warmth, leaving a smooth, creamy, and sensual finish. . Fragrance Notes . Top: Pink Pepper, Bergamot, Mandarin, Bitter Orange . . Heart: Coffee, Orange Blossom, Cedarwood, Mahonial, Georgywood . . Base: Madagascar Vanilla, Tonka Bean, Cypriol, Haitian Vetiver, Akigalawood . . Profile: Citrus • Spicy • Floral • Coffee • Sweet • Woody • Earthy . . . . Make my description more concise. . . . . . .",
+      "productType": "Perfume",
+      "nativePrice": {
+        "amount": 170,
+        "currency": "AED"
+      },
+      "retailerId": "bujairami",
+      "firstSeenAt": "2026-12-24T16:17:04.407Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "11188551713079-Default Title",
       "url": "https://bujairami.ae/products/resolution-42-inspired-by-amouage-decision-42-extrait",

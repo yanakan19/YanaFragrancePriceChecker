@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-24T12:14:41.346Z",
-  "seenAt": "2026-12-24T12:14:41.346Z",
+  "updatedAt": "2026-12-24T16:14:34.503Z",
+  "seenAt": "2026-12-24T16:14:34.503Z",
   "source": "live",
   "listings": [
     {
@@ -10617,7 +10617,7 @@
       "priceGbp": 25,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "It can be slightly addictive. Could be the creaminess. The blendability. The buildability. The blur. Or that it erases imperfections with the dab of a wand and a bit of a blend. Illuminates. Nontours. Highlights. With nourishing Shea Butter, Olive Fruits and Hyaluronic Acid. Matte finish. Vegan. Cruelty-free..",
       "productType": "Makeup",

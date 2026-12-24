@@ -1,7 +1,7 @@
 {
   "retailerId": "french-avenue",
-  "updatedAt": "2026-12-24T12:14:42.751Z",
-  "seenAt": "2026-12-24T12:14:42.751Z",
+  "updatedAt": "2026-12-24T16:14:58.879Z",
+  "seenAt": "2026-12-24T16:14:58.879Z",
   "source": "live",
   "listings": [
     {
@@ -3372,7 +3372,7 @@
       "priceGbp": 36,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Liquid Brun is our creative take on the most popular Woody note of Vanilla, where the essence of Vanilla is taken up a notch higher with a blend of spicy citrus and cinnamon. The right balance of sweet and spice. .",
       "productType": "Storable Product",
