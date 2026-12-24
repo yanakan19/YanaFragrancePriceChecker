@@ -1,7 +1,7 @@
 {
   "retailerId": "mykonos",
-  "updatedAt": "2026-12-24T16:17:03.647Z",
-  "seenAt": "2026-12-24T16:17:03.647Z",
+  "updatedAt": "2026-12-24T20:11:52.457Z",
+  "seenAt": "2026-12-24T20:11:52.457Z",
   "source": "live",
   "listings": [
     {
@@ -1700,7 +1700,7 @@
       "rawTitle": "Mykonos - Monaco Royale Extrait de Parfum 50ml & 100ml Monaco Royale 50Ml",
       "rawBrand": "MYKONOS",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/monaco_royale_100ml_sku_2.jpg?v=1791442836",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/monaco_royale_50ml_sku_1.jpg?v=1778043196",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
@@ -1709,9 +1709,10 @@
       "description": "Mykonos - Monaco Royale Extrait de Parfum 50ml & 100ml Monaco Royale is a fragrance of contrasts—fresh and breezy yet deep and sensual. It opens with fresh and crisp notes of melon, pear, and green accords, evoking the breezy elegance of the French Riviera. The heart reveals warm cedarwood, adding depth and refinement. It dries down to a luxurious blend of caramel, musk, and moss, exuding sophistication of a romantic night in Monaco. A perfect balance of radiant freshness and sensual allure. Top Notes: Pear, Melon, Green Notes Middle Notes: Soft Wood, Cedarwood Base Notes: Moss, Caramel, Musk No. BPOM: NA18240609900, NA18240609900 .",
       "productType": null,
       "nativePrice": {
-        "amount": 449000,
+        "amount": 185000,
         "currency": "IDR"
       },
+      "nativeWasPrice": 449000,
       "retailerId": "mykonos",
       "firstSeenAt": "2026-08-05T11:11:16.884Z",
       "status": "active",
@@ -1726,7 +1727,7 @@
       "rawTitle": "Mykonos - Monaco Royale Extrait de Parfum 50ml & 100ml Monaco Royale 100ml",
       "rawBrand": "MYKONOS",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/monaco_royale_100ml_sku_2.jpg?v=1791442836",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0637/6325/1275/files/monaco_royale_50ml_sku_1.jpg?v=1778043196",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
@@ -1761,9 +1762,10 @@
       "description": "Inception Extrait de Parfum 50ml & 100ml The fragrance begins with the sharp clarity of Bergamot, Ginger, and bright citrus notes, instantly awakening the senses. . A warm fusion of Neroli, Cinnamon, Black Tea, and Biga Flower forms the heart, blending spice, florals, and tea into a modern aromatic core. . In the dry down, Guaiac, Musk, Cedarwood, and Lorenox™ create a deep, woody finish that feels grounded, smooth, and confidently refined. . Top Notes : Bergamot, Ginger, Orange, Lemon Middle Notes : Neroli, Cinnamon, Black Tea, Biga Flower Base Notes : Guaiac, Musk, Cedarwood, LorenoxTM No BPOM : NA18250611824 .",
       "productType": null,
       "nativePrice": {
-        "amount": 449000,
+        "amount": 213000,
         "currency": "IDR"
       },
+      "nativeWasPrice": 449000,
       "retailerId": "mykonos",
       "firstSeenAt": "2026-08-05T11:11:16.884Z",
       "status": "active",
@@ -2047,9 +2049,10 @@
       "description": "Conquer Extrait de Parfum 100ml. Conquer opens with a surge of bergamot, sharpened by ginger and cardamom a fresh, electrifying beginning that sets everything in motion. As the intensity unfolds, orris and orange blossom rise at the core, bringing a refined floral depth that feels composed, deliberate, and quietly powerful.. The story deepens as earthy patchouli merges with clean musks, modern amber, and a subtle touch of vanilla, setting into a warm, frounded trail that lingers long after the moment has passed.. This is a fragrance built on momentum confident, controlled, and unwavering. This fragrance was never meant to be loud. it was meant to Conquer.. . Notes :. Top Notes : Bergamot, Ginger, Cardamom. Middle Notes : Orris, Orange Blossom. Base Notes : Patchouli, Musk, Modern Amber, Vanilla. . No BPOM : NA18260600178.",
       "productType": null,
       "nativePrice": {
-        "amount": 449000,
+        "amount": 213000,
         "currency": "IDR"
       },
+      "nativeWasPrice": 449000,
       "retailerId": "mykonos",
       "firstSeenAt": "2026-08-05T11:11:16.884Z",
       "status": "active",

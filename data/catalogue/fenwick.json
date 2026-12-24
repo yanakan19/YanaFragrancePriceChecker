@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-24T16:14:34.503Z",
-  "seenAt": "2026-12-24T16:14:34.503Z",
+  "updatedAt": "2026-12-24T20:10:43.512Z",
+  "seenAt": "2026-12-24T20:10:43.512Z",
   "source": "live",
   "listings": [
     {
@@ -14872,7 +14872,7 @@
       "priceGbp": 91,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover the feminine character of Marc Jacobs Just Perfect Eau De Parfum, a polished fragrance with an expressive and contemporary presence. Designed to bring a distinctive finishing touch to the everyday beauty ritual, it makes an elegant addition to a fragrance collection..",
       "productType": "Women's Fragrances",

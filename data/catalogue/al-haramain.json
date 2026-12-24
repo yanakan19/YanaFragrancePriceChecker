@@ -1,7 +1,7 @@
 {
   "retailerId": "al-haramain",
-  "updatedAt": "2026-12-24T16:14:58.879Z",
-  "seenAt": "2026-12-24T16:14:58.879Z",
+  "updatedAt": "2026-12-24T20:10:20.213Z",
+  "seenAt": "2026-12-24T20:10:20.213Z",
   "source": "live",
   "listings": [
     {
@@ -474,7 +474,7 @@
       "priceGbp": 30,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Haramain Cacau begins with a rich and indulgent burst of cacao chocolate, beautifully softened by a delicate powdery veil. The scent develops into a delicious and sweet heart of creamy vanilla and golden caramel, creating a warm and mouth-watering aura. It finishes with a sophisticated base of sensual musk and luxurious cashmere, leaving a velvety, long-lasting impression. Cacau is a fragrance that feels deeply comforting, decadent, and elegant. .",
       "productType": "EAU DE PARFUM",
