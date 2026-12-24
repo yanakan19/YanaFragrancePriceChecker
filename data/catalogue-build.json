@@ -1,6 +1,6 @@
 {
  "note": "Written by npm run catalogue:demo. The catalogue modules are built from exactly these data inputs (git blob ids), with this clock, wherever they are read (scripts/catalogueBuild.ts); never edit by hand.",
- "builtAt": "2026-12-23T21:45:25.629Z",
+ "builtAt": "2026-12-24T00:46:19.145Z",
  "files": {
   "data/better-photos.json": "2b1d444a22c4a7ef5db164a8f1d146e2c5881c04",
   "data/catalogue/al-haramain.json": "1e44b3b36d7e38f2f07a9be57111e0150db528e3",
@@ -24,7 +24,7 @@
   "data/catalogue/escentric-molecules.json": "0eb7ebd95b22506d5860e46e4cc32ce16062ab61",
   "data/catalogue/escentual.json": "9d6d25b40049211d5bd33da14b26237dacd43251",
   "data/catalogue/fenwick.json": "9d5d7dce4f316ea5c78e2547228dfde7db444dc2",
-  "data/catalogue/fragrance-click.json": "812b69d4d75315f8a9b5b15a377cfcea5ca3294c",
+  "data/catalogue/fragrance-click.json": "d2e0d69a9849ee3d88e3a229044719832ca40098",
   "data/catalogue/fragrancehub.json": "4622cffbc46a49695102bb85b3ffbe2354eec648",
   "data/catalogue/french-avenue.json": "dc890351307c535d3f67bb4246e1689386cdcec3",
   "data/catalogue/glorious-beauty.json": "6ccdd0cf0182010eff64f81f3e3bd08cde348e10",
@@ -42,7 +42,7 @@
   "data/catalogue/lookfantastic.json": "9674bc4d50e79deddd2208f737ac6d9df42de50c",
   "data/catalogue/manchester-ouds.json": "d92395f66493d3964b70f26d50d2b93cedab0457",
   "data/catalogue/marks-and-spencer.json": "0dedab9dbc9e2a2fc3511a207df15c91e867bc92",
-  "data/catalogue/mybeauty-boutique.json": "f84ea8ab177cf36c832cd0539310f296241e06e3",
+  "data/catalogue/mybeauty-boutique.json": "925817c1b7ea8581693cba385fef3f96dfbf64f3",
   "data/catalogue/nicchia-luxury-uk.json": "f73a76fef0b2a91cba5c21ad76de002393ed8aeb",
   "data/catalogue/niche-beauty-uk.json": "c7ee4002ba65f7a5b39a5bbb4b22812b10b1df27",
   "data/catalogue/notino-uk.json": "6351e2d0a69449b72e0e949ec539454c187ec519",
@@ -106,6 +106,6 @@
   "data/image-box-verdicts.json": "51f4687469687461433dfbf0f47c35b2521cf860",
   "data/note-aliases.json": "7fc4b8f4ba71c29993580bd732815fe7a2d0b6b8",
   "data/note-not-a-note.json": "1aea87ea989e063c380cb00796ff5f3305a93294",
-  "data/product-slugs.json": "021ffc82e06a0f7e9c97871a6724ae21c07fe869"
+  "data/product-slugs.json": "eaedc9bb8e3fbaea629d99053643f58de5652a8b"
  }
 }
