@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-23T20:40:10.251Z",
-  "seenAt": "2026-12-23T20:40:10.251Z",
+  "updatedAt": "2026-12-24T00:51:22.330Z",
+  "seenAt": "2026-12-24T00:51:22.330Z",
   "source": "live",
   "listings": [
     {
@@ -8547,7 +8547,7 @@
       "priceGbp": 25.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Calvin Klein Ck IN2U Her Eau de Toilette is a fresh fragrance created for customers who enjoy a light, wearable scent. It opens with lively notes of redcurrant leaves, Sicilian bergamot, and pink grapefruit fizz, develops a balanced heart of sugar orchid and white cactus, and settles into a smooth base of red cedar, neon amber, and vanilla souffle. Suitable for everyday use, this fragrance feels modern and approachable.. Why customers choose it . Well-suited for warmer seasons and daytime wear. A great option for daily wear and work settings. Designed for customers who prefer fresh and floral scents.",
       "productType": "Eau de Toilette",
