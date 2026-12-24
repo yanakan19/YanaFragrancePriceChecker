@@ -1792,6 +1792,17 @@
     "swf": 0.542,
     "shf": 0.86
   },
+  "https://allbeauty.com/cdn/shop/files/1118370.jpg?v=1755872802&width=1920": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:36.508Z",
+    "width": 1600,
+    "height": 1600,
+    "sxf": 0.175,
+    "syf": 0.08,
+    "swf": 0.708,
+    "shf": 0.907
+  },
   "https://allbeauty.com/cdn/shop/files/1119007.jpg?v=1755872801&width=1920": {
     "verdict": "boxed",
     "score": 0.779,
@@ -5378,6 +5389,17 @@
     "swf": 0.403,
     "shf": 0.843
   },
+  "https://allbeauty.com/cdn/shop/files/1185539.jpg?v=1755872093&width=1920": {
+    "verdict": "bottle-only",
+    "score": 0.822,
+    "checkedAt": "2026-12-24T11:58:18.291Z",
+    "width": 1920,
+    "height": 1920,
+    "sxf": 0.242,
+    "syf": 0.062,
+    "swf": 0.515,
+    "shf": 0.925
+  },
   "https://allbeauty.com/cdn/shop/files/1185690_b70b269f-47c6-4328-b994-38b8b4e0f271.jpg?v=1770306743&width=1920": {
     "verdict": "bottle-only",
     "score": 0.817,
@@ -5509,6 +5531,17 @@
     "syf": 0.087,
     "swf": 0.562,
     "shf": 0.9
+  },
+  "https://allbeauty.com/cdn/shop/files/1187445.jpg?v=1797582020&width=1920": {
+    "verdict": "bottle-only",
+    "score": 0.784,
+    "checkedAt": "2026-12-24T11:58:37.241Z",
+    "width": 1600,
+    "height": 1600,
+    "sxf": 0.195,
+    "syf": 0.037,
+    "swf": 0.6,
+    "shf": 0.95
   },
   "https://allbeauty.com/cdn/shop/files/1187733.jpg?v=1764332827&width=1920": {
     "verdict": "bottle-only",
@@ -6703,6 +6736,17 @@
     "swf": 0.375,
     "shf": 0.978
   },
+  "https://allbeauty.com/cdn/shop/files/1197401.jpg?v=1797582019&width=1920": {
+    "verdict": "bottle-only",
+    "score": 0.774,
+    "checkedAt": "2026-12-24T11:58:36.919Z",
+    "width": 1600,
+    "height": 1600,
+    "sxf": 0.215,
+    "syf": 0.125,
+    "swf": 0.562,
+    "shf": 0.863
+  },
   "https://allbeauty.com/cdn/shop/files/1197511.jpg?v=1755864833&width=1920": {
     "verdict": "bottle-only",
     "score": 0.796,
@@ -7450,6 +7494,17 @@
     "syf": 0.055,
     "swf": 0.537,
     "shf": 0.927
+  },
+  "https://allbeauty.com/cdn/shop/files/1203081.jpg?v=1797582019&width=1920": {
+    "verdict": "bottle-only",
+    "score": 0.781,
+    "checkedAt": "2026-12-24T11:58:37.506Z",
+    "width": 1600,
+    "height": 1600,
+    "sxf": 0.19,
+    "syf": 0.022,
+    "swf": 0.615,
+    "shf": 0.965
   },
   "https://allbeauty.com/cdn/shop/files/1203082.jpg?v=1782723199&width=1920": {
     "verdict": "bottle-only",
@@ -13600,6 +13655,17 @@
     "swf": 0.56,
     "shf": 0.935
   },
+  "https://allbeauty.com/cdn/shop/files/1256636.jpg?v=1755870083&width=1920": {
+    "verdict": "bottle-only",
+    "score": 0.867,
+    "checkedAt": "2026-12-24T11:58:17.839Z",
+    "width": 1600,
+    "height": 1600,
+    "sxf": 0.273,
+    "syf": 0.013,
+    "swf": 0.453,
+    "shf": 0.973
+  },
   "https://allbeauty.com/cdn/shop/files/1256684.jpg?v=1755870076&width=1920": {
     "verdict": "bottle-only",
     "score": 0.775,
@@ -14523,6 +14589,17 @@
     "syf": 0.013,
     "swf": 0.63,
     "shf": 0.973
+  },
+  "https://allbeauty.com/cdn/shop/files/1260158.jpg?v=1755863811&width=1920": {
+    "verdict": "bottle-only",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:37.369Z",
+    "width": 1600,
+    "height": 1600,
+    "sxf": 0.407,
+    "syf": 0.048,
+    "swf": 0.16,
+    "shf": 0.938
   },
   "https://allbeauty.com/cdn/shop/files/1260496.jpg?v=1755869876&width=1920": {
     "verdict": "bottle-only",
@@ -16251,6 +16328,17 @@
     "swf": 0.2,
     "shf": 0.902
   },
+  "https://allbeauty.com/cdn/shop/files/1269326.jpg?v=1755869546&width=1920": {
+    "verdict": "bottle-only",
+    "score": 0.987,
+    "checkedAt": "2026-12-24T11:58:17.987Z",
+    "width": 1920,
+    "height": 1920,
+    "sxf": 0.398,
+    "syf": 0.087,
+    "swf": 0.203,
+    "shf": 0.895
+  },
   "https://allbeauty.com/cdn/shop/files/1269328.jpg?v=1755869545&width=1920": {
     "verdict": "bottle-only",
     "score": 0.986,
@@ -17505,6 +17593,17 @@
     "swf": 0.33,
     "shf": 0.828
   },
+  "https://allbeauty.com/cdn/shop/files/1273428.jpg?v=1755869212&width=1920": {
+    "verdict": "bottle-only",
+    "score": 0.789,
+    "checkedAt": "2026-12-24T11:58:37.641Z",
+    "width": 1600,
+    "height": 1600,
+    "sxf": 0.21,
+    "syf": 0.08,
+    "swf": 0.565,
+    "shf": 0.907
+  },
   "https://allbeauty.com/cdn/shop/files/1273430.jpg?v=1755869212&width=1920": {
     "verdict": "bottle-only",
     "score": 0.801,
@@ -17647,6 +17746,17 @@
     "syf": 0.015,
     "swf": 0.398,
     "shf": 0.973
+  },
+  "https://allbeauty.com/cdn/shop/files/1274694.jpg?v=1755869186&width=1920": {
+    "verdict": "bottle-only",
+    "score": 0.986,
+    "checkedAt": "2026-12-24T11:58:18.134Z",
+    "width": 1920,
+    "height": 1920,
+    "sxf": 0.4,
+    "syf": 0.083,
+    "swf": 0.205,
+    "shf": 0.902
   },
   "https://allbeauty.com/cdn/shop/files/1275128.jpg?v=1762853253&width=1920": {
     "verdict": "unsure",
@@ -28494,6 +28604,17 @@
     "swf": 0.312,
     "shf": 0.95
   },
+  "https://allbeauty.com/cdn/shop/files/1304560.jpg?v=1796894239&width=1920": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:19.366Z",
+    "width": 1920,
+    "height": 1920,
+    "sxf": 0.17,
+    "syf": 0.145,
+    "swf": 0.65,
+    "shf": 0.828
+  },
   "https://allbeauty.com/cdn/shop/files/1304572.jpg?v=1755866169&width=1920": {
     "verdict": "boxed",
     "score": 0.953,
@@ -33719,6 +33840,17 @@
     "swf": 0.522,
     "shf": 0.968
   },
+  "https://allbeauty.com/cdn/shop/files/1316828.jpg?v=1796894239&width=1920": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:18.747Z",
+    "width": 1920,
+    "height": 1920,
+    "sxf": 0.128,
+    "syf": 0.013,
+    "swf": 0.745,
+    "shf": 0.975
+  },
   "https://allbeauty.com/cdn/shop/files/1316840.jpg?v=1761830230&width=1920": {
     "verdict": "unsure",
     "score": 0.5,
@@ -33926,6 +34058,17 @@
     "sxf": 0.122,
     "syf": 0.02,
     "swf": 0.755,
+    "shf": 0.96
+  },
+  "https://allbeauty.com/cdn/shop/files/1316932.jpg?v=1796894239&width=1920": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:18.905Z",
+    "width": 1920,
+    "height": 1920,
+    "sxf": 0.115,
+    "syf": 0.022,
+    "swf": 0.76,
     "shf": 0.96
   },
   "https://allbeauty.com/cdn/shop/files/1316934.jpg?v=1782723288&width=1920": {
@@ -34159,6 +34302,17 @@
     "swf": 0.305,
     "shf": 0.677
   },
+  "https://allbeauty.com/cdn/shop/files/1317102.jpg?v=1797411858&width=1920": {
+    "verdict": "bottle-only",
+    "score": 0.878,
+    "checkedAt": "2026-12-24T11:58:18.591Z",
+    "width": 1920,
+    "height": 1920,
+    "sxf": 0.335,
+    "syf": 0.155,
+    "swf": 0.318,
+    "shf": 0.715
+  },
   "https://allbeauty.com/cdn/shop/files/1317104.jpg?v=1787574254&width=1920": {
     "verdict": "bottle-only",
     "score": 0.875,
@@ -34202,6 +34356,17 @@
     "syf": 0.095,
     "swf": 0.36,
     "shf": 0.79
+  },
+  "https://allbeauty.com/cdn/shop/files/1317718.jpg?v=1797326779&width=1920": {
+    "verdict": "boxed",
+    "score": 0.798,
+    "checkedAt": "2026-12-24T11:58:19.214Z",
+    "width": 1920,
+    "height": 1920,
+    "sxf": 0.117,
+    "syf": 0.095,
+    "swf": 0.765,
+    "shf": 0.792
   },
   "https://allbeauty.com/cdn/shop/files/1317776.jpg?v=1764076688&width=1920": {
     "verdict": "bottle-only",
@@ -36414,6 +36579,17 @@
     "swf": 0.552,
     "shf": 0.887
   },
+  "https://allbeauty.com/cdn/shop/files/1319402.jpg?v=1797411919&width=1920": {
+    "verdict": "bottle-only",
+    "score": 0.878,
+    "checkedAt": "2026-12-24T11:58:18.437Z",
+    "width": 400,
+    "height": 400,
+    "sxf": 0.29,
+    "syf": 0.02,
+    "swf": 0.427,
+    "shf": 0.965
+  },
   "https://allbeauty.com/cdn/shop/files/1319406.jpg?v=1789722179&width=1920": {
     "verdict": "boxed",
     "score": 0.761,
@@ -36556,6 +36732,17 @@
     "syf": 0.16,
     "swf": 0.59,
     "shf": 0.828
+  },
+  "https://allbeauty.com/cdn/shop/files/1319434.jpg?v=1796894239&width=1920": {
+    "verdict": "bottle-only",
+    "score": 0.829,
+    "checkedAt": "2026-12-24T11:58:19.059Z",
+    "width": 1920,
+    "height": 1920,
+    "sxf": 0.237,
+    "syf": 0.013,
+    "swf": 0.527,
+    "shf": 0.975
   },
   "https://allbeauty.com/cdn/shop/files/1319435.jpg?v=1789722265&width=1920": {
     "verdict": "bottle-only",
@@ -496882,6 +497069,17 @@
     "swf": 0.603,
     "shf": 0.745
   },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/192136_SUPER_HEALTHY_SKIN_GENTLE_FOAMY_FACE_WASH_PDP_ECOM_HORIZON_1X1_2026_01.jpg?v=1798019808": {
+    "verdict": "boxed",
+    "score": 0.825,
+    "checkedAt": "2026-12-24T11:58:38.115Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 0.98
+  },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/192877_WONDERCOLOUR_SHADOW_STICK_HUNTRESS_PDP__PACKSHOT_WEB.jpg?v=1795438867": {
     "verdict": "bottle-only",
     "score": 0.965,
@@ -496925,6 +497123,28 @@
     "syf": 0.185,
     "swf": 0.345,
     "shf": 0.695
+  },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/197179_SMOOTH_AHEAD_INTENSIVE_LIP_BALM_PDP_ECOM_HORIZON_1X1_2026_01.jpg?v=1798020304": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:38.542Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.292,
+    "syf": 0,
+    "swf": 0.708,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/197889_THE_PERFECT_COPPER_ION_INFUSED_HAIR_DRYING_WRAP_PDP_MODEL_1X1_2026_02.jpg?v=1798034502": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-24T11:58:39.861Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
   },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/197889_The-Perfect-Copper-Ion-Infused-Hair-Drying-Wrap_PDP_MODEL_PLUS_1X1_01.jpg?v=1795607121": {
     "verdict": "boxed",
@@ -496981,6 +497201,17 @@
     "swf": 0.15,
     "shf": 0.693
   },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/61582_SUPERDROPS_BRIGHTENING_NIACINAMIDE_10_TRAVEL_PDP_ECOM_PACKSHOT_1X1_2026_01.jpg?v=1798020505": {
+    "verdict": "bottle-only",
+    "score": 0.765,
+    "checkedAt": "2026-12-24T11:58:38.352Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.407,
+    "syf": 0,
+    "swf": 0.593,
+    "shf": 0.885
+  },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/62350_Orris_Florentina_50ml_PDP_VIDEO_STILL_1X1_01.jpg?v=1790326886": {
     "verdict": "boxed",
     "score": 0.802,
@@ -497003,6 +497234,17 @@
     "swf": 0.552,
     "shf": 0.75
   },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/62466_YOUTHBOMB_RADIANCE_CONCENTRATE_SERUM_360_PDP_ECOM_PACKSHOT_1X1_2026_01.jpg?v=1798034950": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:38.708Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0.4,
+    "syf": 0.25,
+    "swf": 0.45,
+    "shf": 0.627
+  },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/63166_YouthbombBiologicCollagenPeptideCream_PDP_ECOM_PACKSHOT_1X1_01_c4dacc26-8e54-4eb5-bbea-46e53d4a39b0.jpg?v=1789736483": {
     "verdict": "boxed",
     "score": 0.954,
@@ -497024,6 +497266,17 @@
     "syf": 0.388,
     "swf": 0.8,
     "shf": 0.492
+  },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/63302_SUPER_HEALTHY_SKIN_DELUXE_MOISTURE_BODY_CREME_PDP_ECOM_HARDSHADOW_1X1_2026_01.jpg?v=1798019878": {
+    "verdict": "boxed",
+    "score": 0.768,
+    "checkedAt": "2026-12-24T11:58:39.001Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.14,
+    "syf": 0,
+    "swf": 0.86,
+    "shf": 0.95
   },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/63562_Bahia_De_Miel_PDP_1X1_ECOM_PACKSHOT_2026_WEB.jpg?v=1795686321": {
     "verdict": "boxed",
@@ -497091,6 +497344,17 @@
     "swf": 0.662,
     "shf": 0.69
   },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/66525_UBER_YOUTH_NECK_AND_CHEST_SUPER_LIFT_SERUM-SPRAY_PDP_ECOM_PACKSHOT_1X1_2026_01.jpg?v=1798020148": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:38.851Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.405,
+    "syf": 0.13,
+    "swf": 0.542,
+    "shf": 0.745
+  },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/66525_UberYouthNeck_ChestSuperLiftSerumSpray_PDP_ECOM_PACKSHOT_DIMS_01.jpg?v=1789746333": {
     "verdict": "unsure",
     "score": 0.5,
@@ -497112,6 +497376,17 @@
     "syf": 0.48,
     "swf": 0.868,
     "shf": 0.372
+  },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/67119_SUPER_HEALTHY_SKIN_ULTIMATE_ANTI-AGING_VITAMIN_CREAM_V_2.0_PDP_ECOM_HARDSHADOW_1X1_2026_01.jpg?v=1798019754": {
+    "verdict": "boxed",
+    "score": 0.777,
+    "checkedAt": "2026-12-24T11:58:39.499Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.077,
+    "syf": 0,
+    "swf": 0.922,
+    "shf": 0.998
   },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/67126_10th_BIRTHDAY_PDP_ECOM_ECOM__1X1_01.jpg?v=1796823923": {
     "verdict": "boxed",
@@ -497146,6 +497421,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/67713_ORRIS_FLORENTINA_CREAM_PDP_ECOM_PACKSHOT_1X1_2026_02.jpg?v=1798035941": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:39.339Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0.235,
+    "syf": 0.502,
+    "swf": 0.745,
+    "shf": 0.37
+  },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/67713_ORRIS_FLORENTINA_CREAM_SKU_PDP_1X1_ECOM_PACKSHOT_2026_WEB.jpg?v=1788451292": {
     "verdict": "boxed",
     "score": 1,
@@ -497168,6 +497454,17 @@
     "swf": 0.445,
     "shf": 0.823
   },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/68376_SUPERLUMINOUS_UNDER_EYE_GENIUS_LIGHT_MEDIUM_PDP_ECOM_PACKSHOT_1X1_2026_02.jpg?v=1798035922": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:39.171Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0.2,
+    "syf": 0.5,
+    "swf": 0.718,
+    "shf": 0.375
+  },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/68826_10th_BIRTHDAY_PDP_ECOM_ECOM__1X1_01.jpg?v=1796823920": {
     "verdict": "boxed",
     "score": 0.815,
@@ -497178,6 +497475,17 @@
     "syf": 0,
     "swf": 1,
     "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/68826_SOUL_PROVIDERS_BODY_WASH_PDP_ECOM_PACKSHOT_1X1_2026_01.jpg?v=1798041682": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:39.676Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0.362,
+    "syf": 0.13,
+    "swf": 0.632,
+    "shf": 0.743
   },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/68888_HAPPY_FACE_CLEANSER_PDP_ECOM_PACKSHOT_1X1_01.jpg?v=1795093278": {
     "verdict": "unsure",
@@ -497211,6 +497519,17 @@
     "syf": 0.25,
     "swf": 0.367,
     "shf": 0.625
+  },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/69496_PURE_CERAMIDES_EYE_ROLLER_PDP_ECOM_PACKSHOT_1X1_2026_01.jpg?v=1798034674": {
+    "verdict": "bottle-only",
+    "score": 0.764,
+    "checkedAt": "2026-12-24T11:58:40.032Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0.453,
+    "syf": 0.13,
+    "swf": 0.507,
+    "shf": 0.755
   },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/69496_PURE_CERAMIDES_PDP_ECOM_PACKSHOT_1X1_01.jpg?v=1795093276": {
     "verdict": "bottle-only",
@@ -497256,6 +497575,17 @@
     "swf": 0.662,
     "shf": 0.927
   },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/74744_SUPER_HEALTHY_HAIR_ALWAYS_ON_LEAVE_IN_CONDITIONER_TREATMENT_CONDITIONING_PDP_ECOM_PACKSHOT_1X1_f47c1f62-ef8b-4e96-86e2-2dc2d558e873.jpg?v=1798035872": {
+    "verdict": "bottle-only",
+    "score": 0.778,
+    "checkedAt": "2026-12-24T11:58:40.238Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0.415,
+    "syf": 0.13,
+    "swf": 0.477,
+    "shf": 0.743
+  },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/74744_SuperHealthyHair_AlwaysOnLeaveInConditioningTreatment_PDP_ECOM_PACKSHOT_DIMS_01.jpg?v=1789746332": {
     "verdict": "bottle-only",
     "score": 0.778,
@@ -497267,6 +497597,17 @@
     "swf": 0.477,
     "shf": 0.743
   },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/75147_SUPER_RETINOL_ANTI_WRINKLE_EYE_CREAM_PDP_ECOM_HORIZON_1X1_2026_01.jpg?v=1798020453": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-24T11:58:40.627Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/76427_she-brought-peonie-edp_PDP_VIDEO_STILL_1X1_01.jpg?v=1790326894": {
     "verdict": "boxed",
     "score": 0.799,
@@ -497277,6 +497618,17 @@
     "syf": 0.177,
     "swf": 0.688,
     "shf": 0.71
+  },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/76533_SUPER_RETINAL_REJUVENATING_SERUM_PDP_ECOM_HORIZON_1X1_2026_01.jpg?v=1798020402": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-24T11:58:40.472Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
   },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/79145_NEW_PDP_UBER_YOUTH_EYE_PDP_1x1_ECOM_2026_WEB_01.jpg?v=1792601121": {
     "verdict": "unsure",
@@ -497432,6 +497784,17 @@
     "swf": 0.802,
     "shf": 0.545
   },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/83011_FIR_BALSAM_DIFFUSER_PDP_ECOM_PACKSHOT_1X1_2026_02.jpg?v=1798035538": {
+    "verdict": "bottle-only",
+    "score": 0.773,
+    "checkedAt": "2026-12-24T11:58:41.305Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0.312,
+    "syf": 0.098,
+    "swf": 0.507,
+    "shf": 0.775
+  },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/83011_FIR_BALSAM_DIFFUSER_PDP_PACKSHOT_1X1_01.jpg?v=1791971179": {
     "verdict": "bottle-only",
     "score": 0.771,
@@ -497469,6 +497832,17 @@
     "verdict": "boxed",
     "score": 0.814,
     "checkedAt": "2026-11-13T12:42:28.041Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0.003,
+    "syf": 0,
+    "swf": 0.998,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/83042_FIR_BALSAM_CANDLE_PDP_ECOM_PLUS_1X1_2026_02.jpg?v=1798035542": {
+    "verdict": "boxed",
+    "score": 0.814,
+    "checkedAt": "2026-12-24T11:58:42.718Z",
     "width": 2500,
     "height": 2500,
     "sxf": 0.003,
@@ -497542,6 +497916,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/83639_ROSE_LIBERTINE_DIFFUSER_PDP_ECOM_PACKSHOT_1X1_2026_03.jpg?v=1798035476": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-24T11:58:41.665Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/84131_ROSE_LIBERTINE_CANDLEROSE_LIBERTINE_CANDLE_PDP_PACKSHOT_1X1_01.jpg?v=1791971163": {
     "verdict": "boxed",
     "score": 0.831,
@@ -497551,6 +497936,17 @@
     "sxf": 0.268,
     "syf": 0.185,
     "swf": 0.713,
+    "shf": 0.69
+  },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/84131_ROSE_LIBERTINE_CANDLE_PDP_ECOM_PACKSHOT_1X1_2026_02.jpg?v=1798035479": {
+    "verdict": "boxed",
+    "score": 0.828,
+    "checkedAt": "2026-12-24T11:58:41.481Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0.268,
+    "syf": 0.185,
+    "swf": 0.708,
     "shf": 0.69
   },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/84483_FIR_BALSAM_KIT_PDP_ECOM_PLUS_1X1_02.jpg?v=1791971171": {
@@ -497563,6 +497959,28 @@
     "syf": 0,
     "swf": 1,
     "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/84483_FIR_BALSAM_KIT_PDP_ECOM_PLUS_1X1_2026_01.jpg?v=1798035485": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-24T11:58:42.029Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/84490_ROSE_LIBERTINE_DUO_PDP_ECOM_PACKSHOT_1X1_2026_01.jpg?v=1798035474": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:41.838Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0.043,
+    "syf": 0.26,
+    "swf": 0.935,
+    "shf": 0.532
   },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/84490_ROSE_LIBERTINE_DUO_PDP_PACKSHOT_1X1_01.jpg?v=1791971158": {
     "verdict": "boxed",
@@ -497585,6 +498003,28 @@
     "syf": 0,
     "swf": 1,
     "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/84506_CANDLE_TRIO_PDP_ECOM_PLUS_1X1_2026_01.jpg?v=1798035551": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-24T11:58:42.210Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/84513_CANDLE_DUO_PDP_ECOM_PACKSHOT_1X1_2026_02.jpg?v=1798035549": {
+    "verdict": "boxed",
+    "score": 0.795,
+    "checkedAt": "2026-12-24T11:58:42.431Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0,
+    "syf": 0.08,
+    "swf": 0.882,
+    "shf": 0.92
   },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/84513_CANDLE_DUO_PDP_PACKSHOT_1X1_01.jpg?v=1791971193": {
     "verdict": "boxed",
@@ -497618,6 +498058,28 @@
     "syf": 0.228,
     "swf": 0.8,
     "shf": 0.68
+  },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/85787_SEXY_BERRY_KIT_PDP_ECOM_PACKSHOT_1X1_2026_01.jpg?v=1798034754": {
+    "verdict": "boxed",
+    "score": 0.903,
+    "checkedAt": "2026-12-24T11:58:43.663Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0.122,
+    "syf": 0.228,
+    "swf": 0.8,
+    "shf": 0.68
+  },
+  "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/85909_TOTAL_BEAUTY_ICONS_05_UK_PDP_ECOM_PACKSHOT_1X1_2026_01.jpg?v=1798034768": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-24T11:58:44.021Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
   },
   "https://cdn.shopify.com/s/files/1/0732/6475/8967/files/85909_TOTAL_BEAUTY_ICONS_PDP_ECOM_PACKSHOT_1X1_01_UK.jpg?v=1795002331": {
     "verdict": "boxed",
@@ -525277,6 +525739,17 @@
     "verdict": "boxed",
     "score": 0.982,
     "checkedAt": "2026-12-22T12:09:42.072Z",
+    "width": 160,
+    "height": 120,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cXhwdTc4ZWRsNWhCVzI3a1hCR3BKalJIRTBxaTJ4cDI_3D_8428e793-3933-45a2-852a-3d555e4079cb.jpg?v=1798092243": {
+    "verdict": "boxed",
+    "score": 0.982,
+    "checkedAt": "2026-12-24T11:58:19.808Z",
     "width": 160,
     "height": 120,
     "sxf": 0,
@@ -581560,6 +582033,17 @@
     "swf": 0.275,
     "shf": 0.995
   },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Eucerin_DermoCapillaire_Calming_Urea_Scalp_Treatment_-_5_Urea_100ml.png?v=1798035251": {
+    "verdict": "bottle-only",
+    "score": 0.932,
+    "checkedAt": "2026-12-24T11:58:42.921Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.357,
+    "syf": 0.152,
+    "swf": 0.285,
+    "shf": 0.848
+  },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Eucerin_Dermopure_Correcting_Cleanser_400ml.png?v=1764576798": {
     "verdict": "bottle-only",
     "score": 0.97,
@@ -592186,6 +592670,17 @@
     "swf": 0.983,
     "shf": 0.767
   },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Nuxe_The_Iconics_Beauty_Essentials_Gift_Set.png?v=1798030450": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:43.109Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0,
+    "syf": 0.302,
+    "swf": 1,
+    "shf": 0.698
+  },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Nuxe_The_Icons_Gift_Set_2025.png?v=1757686858": {
     "verdict": "boxed",
     "score": 0.812,
@@ -594187,6 +594682,17 @@
     "syf": 0.052,
     "swf": 0.892,
     "shf": 0.892
+  },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Prada_Paradoxe_Triple_Care_Hand_Cream_50ml.png?v=1797937211": {
+    "verdict": "boxed",
+    "score": 0.781,
+    "checkedAt": "2026-12-24T11:58:44.192Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.105,
+    "syf": 0.15,
+    "swf": 0.792,
+    "shf": 0.85
   },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/Prada_Paradoxe_Triple_Care_Hand_Cream_Lifestyle.jpg?v=1798017183": {
     "verdict": "boxed",
@@ -603900,6 +604406,17 @@
     "syf": 0.04,
     "swf": 0.205,
     "shf": 0.922
+  },
+  "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/bd66ab4712c674a94fbd9ec8cd3eb19d.png?v=1798035836": {
+    "verdict": "bottle-only",
+    "score": 0.861,
+    "checkedAt": "2026-12-24T11:58:43.468Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.263,
+    "syf": 0.003,
+    "swf": 0.477,
+    "shf": 0.998
   },
   "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/bdd0de083c426e39dd21479db73c41c4.png?v=1796826690": {
     "verdict": "bottle-only",
@@ -642532,6 +643049,17 @@
     "syf": 0.168,
     "swf": 0.473,
     "shf": 0.68
+  },
+  "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A934640_000_001.jpg?v=1798028628": {
+    "verdict": "bottle-only",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:19.716Z",
+    "width": 1350,
+    "height": 1800,
+    "sxf": 0.413,
+    "syf": 0.168,
+    "swf": 0.173,
+    "shf": 0.677
   },
   "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A934641_000_001.jpg?v=1790246892": {
     "verdict": "bottle-only",
@@ -766052,6 +766580,17 @@
     "swf": 0.688,
     "shf": 0.75
   },
+  "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/29-bujairami-extrait-de-parfum-box.webp?v=1798030910": {
+    "verdict": "boxed",
+    "score": 0.88,
+    "checkedAt": "2026-12-24T11:58:43.297Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.058,
+    "syf": 0.17,
+    "swf": 0.807,
+    "shf": 0.715
+  },
   "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/31rR5sWZPKL._AC_SX425_-1.jpg?v=1777397138": {
     "verdict": "boxed",
     "score": 0.77,
@@ -785764,6 +786303,17 @@
     "swf": 0.525,
     "shf": 0.698
   },
+  "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/bujairami-final-boss-bottle-and-box.webp?v=1797964464": {
+    "verdict": "boxed",
+    "score": 0.87,
+    "checkedAt": "2026-12-24T11:58:44.312Z",
+    "width": 1254,
+    "height": 1254,
+    "sxf": 0.045,
+    "syf": 0.182,
+    "swf": 0.782,
+    "shf": 0.705
+  },
   "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/bujairami-first-class-100ml.jpg?v=1784458524": {
     "verdict": "boxed",
     "score": 0.888,
@@ -786490,6 +787040,17 @@
     "swf": 0.57,
     "shf": 0.723
   },
+  "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/endless-road-bujairami-perfume-box-and-bottle.webp?v=1798027599": {
+    "verdict": "boxed",
+    "score": 0.874,
+    "checkedAt": "2026-12-24T11:58:19.936Z",
+    "width": 1254,
+    "height": 1254,
+    "sxf": 0.037,
+    "syf": 0.163,
+    "swf": 0.805,
+    "shf": 0.72
+  },
   "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/eternal-oud-eau-de-parfum-100ml-lattafa-pride-perfume-2.webp?v=1777398217": {
     "verdict": "boxed",
     "score": 0.938,
@@ -786511,6 +787072,17 @@
     "syf": 0.2,
     "swf": 0.708,
     "shf": 0.7
+  },
+  "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/exclusif-bujairami-perfume-box-and-bottle.webp?v=1798042045": {
+    "verdict": "boxed",
+    "score": 0.824,
+    "checkedAt": "2026-12-24T11:58:43.847Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.12,
+    "syf": 0.17,
+    "swf": 0.725,
+    "shf": 0.713
   },
   "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/fRAGRANCEWORLDPERFUME_0003_download-2022-11-04T142015.958.webp?v=1777397333": {
     "verdict": "boxed",
@@ -787479,6 +788051,17 @@
     "syf": 0.175,
     "swf": 0.797,
     "shf": 0.703
+  },
+  "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/loco-bujairami-100ml-perfume-box-and-bottle.webp?v=1798040250": {
+    "verdict": "boxed",
+    "score": 0.791,
+    "checkedAt": "2026-12-24T11:58:44.460Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.138,
+    "syf": 0.165,
+    "swf": 0.685,
+    "shf": 0.72
   },
   "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/lucid-dream-bujairami-box.jpg?v=1784459510": {
     "verdict": "boxed",
@@ -791924,6 +792507,17 @@
     "swf": 0.752,
     "shf": 0.81
   },
+  "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/splendor-bujairami-perfume-box-and-bottle.webp?v=1798029566": {
+    "verdict": "boxed",
+    "score": 0.852,
+    "checkedAt": "2026-12-24T11:58:20.374Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.07,
+    "syf": 0.175,
+    "swf": 0.762,
+    "shf": 0.71
+  },
   "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/sugar-mallow-atralia-bottle-box.jpg?v=1788185388": {
     "verdict": "boxed",
     "score": 0.761,
@@ -792176,6 +792770,17 @@
     "syf": 0.125,
     "swf": 0.823,
     "shf": 0.728
+  },
+  "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/wild-one-bujairami-100ml-perfume-box-and-bottle.webp?v=1798037108": {
+    "verdict": "boxed",
+    "score": 0.906,
+    "checkedAt": "2026-12-24T11:58:45.222Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.033,
+    "syf": 0.17,
+    "swf": 0.848,
+    "shf": 0.718
   },
   "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/winners-trophy-gold-eau-de-parfum-100ml-lattafa-pride-perfume.webp?v=1777398176": {
     "verdict": "boxed",
@@ -813032,6 +813637,17 @@
     "syf": 0.193,
     "swf": 0.71,
     "shf": 0.657
+  },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/lattafa-ejaazi-for-women-perfume-100ml-edp-bottle.jpg?v=1798081118": {
+    "verdict": "bottle-only",
+    "score": 0.835,
+    "checkedAt": "2026-12-24T11:58:20.220Z",
+    "width": 4096,
+    "height": 4096,
+    "sxf": 0.333,
+    "syf": 0.122,
+    "swf": 0.407,
+    "shf": 0.767
   },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/lattafa-emaan-perfume.jpg?v=1782569437": {
     "verdict": "unsure",
@@ -892332,6 +892948,28 @@
     "swf": 0.88,
     "shf": 0.927
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/07_Orris_Cacao.jpg?v=1798025214": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:20.523Z",
+    "width": 1607,
+    "height": 2077,
+    "sxf": 0.039,
+    "syf": 0.022,
+    "swf": 0.919,
+    "shf": 0.955
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/08_Labdanum_Oak.jpg?v=1798025251": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:20.674Z",
+    "width": 1607,
+    "height": 2077,
+    "sxf": 0.039,
+    "syf": 0.022,
+    "swf": 0.919,
+    "shf": 0.955
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/1.Reserve_en_Afrique_Afrique_en_Fleurs_100ml_Bottle.png?v=1754905382": {
     "verdict": "bottle-only",
     "score": 0.925,
@@ -892882,6 +893520,17 @@
     "swf": 0.86,
     "shf": 0.93
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/4PM_Matinee.jpg?v=1798020336": {
+    "verdict": "bottle-only",
+    "score": 0.852,
+    "checkedAt": "2026-12-24T11:58:21.363Z",
+    "width": 928,
+    "height": 1794,
+    "sxf": 0.039,
+    "syf": 0.025,
+    "swf": 0.917,
+    "shf": 0.953
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/4pm-LARGEBOTTLE.jpg?v=1708442551": {
     "verdict": "bottle-only",
     "score": 0.851,
@@ -893410,6 +894059,17 @@
     "swf": 0.885,
     "shf": 0.905
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Amnesia.jpg?v=1798024226": {
+    "verdict": "bottle-only",
+    "score": 0.913,
+    "checkedAt": "2026-12-24T11:58:21.017Z",
+    "width": 565,
+    "height": 1400,
+    "sxf": 0.062,
+    "syf": 0.028,
+    "swf": 0.876,
+    "shf": 0.945
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Annacamento-pure-white-bkg.jpg?v=1719083506": {
     "verdict": "unsure",
     "score": 0.5,
@@ -893519,6 +894179,17 @@
     "syf": 0.023,
     "swf": 0.861,
     "shf": 0.952
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Bambini_Soap_bd005339-db26-43eb-baa8-681621e1117c.jpg?v=1798022590": {
+    "verdict": "bottle-only",
+    "score": 0.854,
+    "checkedAt": "2026-12-24T11:58:20.802Z",
+    "width": 967,
+    "height": 1875,
+    "sxf": 0.044,
+    "syf": 0.025,
+    "swf": 0.908,
+    "shf": 0.95
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Bel_Air.jpg?v=1797941648": {
     "verdict": "unsure",
@@ -894169,6 +894840,17 @@
     "swf": 0.787,
     "shf": 0.958
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Dodo.jpg?v=1798024643": {
+    "verdict": "bottle-only",
+    "score": 0.845,
+    "checkedAt": "2026-12-24T11:58:20.911Z",
+    "width": 718,
+    "height": 1322,
+    "sxf": 0.051,
+    "syf": 0.022,
+    "swf": 0.894,
+    "shf": 0.95
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Donglin_Temple.jpg?v=1793477250": {
     "verdict": "bottle-only",
     "score": 0.967,
@@ -894190,6 +894872,17 @@
     "syf": 0.022,
     "swf": 0.918,
     "shf": 0.955
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Dracula_6cb04ade-3e14-4df4-88c4-35466dcfa7b8.jpg?v=1798023815": {
+    "verdict": "bottle-only",
+    "score": 0.862,
+    "checkedAt": "2026-12-24T11:58:21.126Z",
+    "width": 714,
+    "height": 1380,
+    "sxf": 0.053,
+    "syf": 0.018,
+    "swf": 0.888,
+    "shf": 0.96
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Dunhuang.jpg?v=1797949623": {
     "verdict": "bottle-only",
@@ -894367,6 +895060,17 @@
     "swf": 0.885,
     "shf": 0.95
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Full_Moon_7ea3f16f-bcf7-4341-b845-3ee7d3ee9762.jpg?v=1798023905": {
+    "verdict": "bottle-only",
+    "score": 0.857,
+    "checkedAt": "2026-12-24T11:58:21.235Z",
+    "width": 620,
+    "height": 1210,
+    "sxf": 0.044,
+    "syf": 0.02,
+    "swf": 0.912,
+    "shf": 0.955
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/GOld_b68dbf50-e636-4905-9bec-9ec7ac9a6b43.png?v=1740650427": {
     "verdict": "bottle-only",
     "score": 0.876,
@@ -894377,6 +895081,17 @@
     "syf": 0.025,
     "swf": 0.88,
     "shf": 0.943
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Ganja_Kasturi.jpg?v=1798020997": {
+    "verdict": "bottle-only",
+    "score": 0.807,
+    "checkedAt": "2026-12-24T11:58:21.712Z",
+    "width": 896,
+    "height": 1467,
+    "sxf": 0.041,
+    "syf": 0.022,
+    "swf": 0.918,
+    "shf": 0.955
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Geisha.jpg?v=1781197703": {
     "verdict": "bottle-only",
@@ -894466,6 +895181,17 @@
     "swf": 0.866,
     "shf": 0.922
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Green_Grape_Beer.jpg?v=1798022823": {
+    "verdict": "bottle-only",
+    "score": 0.853,
+    "checkedAt": "2026-12-24T11:58:21.594Z",
+    "width": 807,
+    "height": 1559,
+    "sxf": 0.043,
+    "syf": 0.022,
+    "swf": 0.908,
+    "shf": 0.953
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Gueule-de-Bois.jpg?v=1790357195": {
     "verdict": "bottle-only",
     "score": 0.869,
@@ -894553,6 +895279,17 @@
     "syf": 0.05,
     "swf": 0.8,
     "shf": 0.922
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Hotel_Lobby.jpg?v=1798020392": {
+    "verdict": "bottle-only",
+    "score": 0.85,
+    "checkedAt": "2026-12-24T11:58:21.819Z",
+    "width": 632,
+    "height": 1212,
+    "sxf": 0.043,
+    "syf": 0.022,
+    "swf": 0.918,
+    "shf": 0.955
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/IA_WebShop_Images__BB_Front_3000x_7bdcb749-3d13-41ab-b2c1-b92e616e6a25.png?v=1700156213": {
     "verdict": "bottle-only",
@@ -894828,6 +895565,17 @@
     "syf": 0.028,
     "swf": 0.935,
     "shf": 0.945
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Limonsitano.jpg?v=1798022421": {
+    "verdict": "bottle-only",
+    "score": 0.812,
+    "checkedAt": "2026-12-24T11:58:21.482Z",
+    "width": 555,
+    "height": 884,
+    "sxf": 0.072,
+    "syf": 0.045,
+    "swf": 0.853,
+    "shf": 0.93
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Loup-white-bg_7c616dfd-9fd9-4706-84c5-89de278f05db.jpg?v=1689917412": {
     "verdict": "bottle-only",
@@ -895114,6 +895862,17 @@
     "syf": 0.022,
     "swf": 0.881,
     "shf": 0.975
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Merry_Mary_77ee0208-b9f0-48af-a010-aecd605a2750.jpg?v=1798022773": {
+    "verdict": "bottle-only",
+    "score": 0.852,
+    "checkedAt": "2026-12-24T11:58:21.934Z",
+    "width": 813,
+    "height": 1560,
+    "sxf": 0.043,
+    "syf": 0.023,
+    "swf": 0.909,
+    "shf": 0.955
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Milk.png?v=1740650974": {
     "verdict": "bottle-only",
@@ -895577,6 +896336,28 @@
     "swf": 0.812,
     "shf": 0.9
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Pillow_Talk.jpg?v=1798020439": {
+    "verdict": "bottle-only",
+    "score": 0.85,
+    "checkedAt": "2026-12-24T11:58:22.165Z",
+    "width": 921,
+    "height": 1779,
+    "sxf": 0.039,
+    "syf": 0.025,
+    "swf": 0.918,
+    "shf": 0.95
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Pivoine_Souveraine.jpg?v=1798027747": {
+    "verdict": "bottle-only",
+    "score": 0.906,
+    "checkedAt": "2026-12-24T11:58:44.723Z",
+    "width": 774,
+    "height": 1858,
+    "sxf": 0.054,
+    "syf": 0.022,
+    "swf": 0.892,
+    "shf": 0.953
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/PlaceDesLices_Seychelles_Perfume.jpg?v=1703061863": {
     "verdict": "bottle-only",
     "score": 0.866,
@@ -895621,6 +896402,17 @@
     "swf": 0.907,
     "shf": 0.91
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Raer_02_Cade_Frankincense.jpg?v=1798025170": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:22.570Z",
+    "width": 1607,
+    "height": 2077,
+    "sxf": 0.039,
+    "syf": 0.022,
+    "swf": 0.922,
+    "shf": 0.955
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Relique_d_Amour_071a39de-f145-42dd-98d9-3a9af76bee00.jpg?v=1797944791": {
     "verdict": "bottle-only",
     "score": 0.768,
@@ -895654,6 +896446,17 @@
     "swf": 0.879,
     "shf": 0.948
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Rice_Makgeolli.jpg?v=1798022909": {
+    "verdict": "bottle-only",
+    "score": 0.854,
+    "checkedAt": "2026-12-24T11:58:22.046Z",
+    "width": 807,
+    "height": 1558,
+    "sxf": 0.043,
+    "syf": 0.022,
+    "swf": 0.908,
+    "shf": 0.955
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Road-LARGEBOTTLE_feeb3328-8035-4850-a9d8-1429f6c01987.jpg?v=1708442100": {
     "verdict": "bottle-only",
     "score": 0.851,
@@ -895664,6 +896467,17 @@
     "syf": 0.042,
     "swf": 0.8,
     "shf": 0.927
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Road_Trip.jpg?v=1798020519": {
+    "verdict": "bottle-only",
+    "score": 0.85,
+    "checkedAt": "2026-12-24T11:58:22.283Z",
+    "width": 931,
+    "height": 1779,
+    "sxf": 0.043,
+    "syf": 0.022,
+    "swf": 0.914,
+    "shf": 0.955
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Rose-Emois.jpg?v=1797942282": {
     "verdict": "bottle-only",
@@ -895918,6 +896732,17 @@
     "swf": 0.851,
     "shf": 0.93
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Special_Edition_Neroli_Cannabis.jpg?v=1798025109": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:22.943Z",
+    "width": 1607,
+    "height": 2077,
+    "sxf": 0.039,
+    "syf": 0.022,
+    "swf": 0.919,
+    "shf": 0.955
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Spring-Ambience-W-BG-with-shadow_7dfeebda-4996-4ada-b4c0-e46a30f4b552.jpg?v=1682966296": {
     "verdict": "bottle-only",
     "score": 0.807,
@@ -896016,6 +896841,28 @@
     "syf": 0.041,
     "swf": 0.802,
     "shf": 0.918
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Sunday_Service.jpg?v=1798020563": {
+    "verdict": "bottle-only",
+    "score": 0.849,
+    "checkedAt": "2026-12-24T11:58:22.412Z",
+    "width": 949,
+    "height": 1816,
+    "sxf": 0.038,
+    "syf": 0.022,
+    "swf": 0.919,
+    "shf": 0.955
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Sweet_Farewell.jpg?v=1798022304": {
+    "verdict": "bottle-only",
+    "score": 0.812,
+    "checkedAt": "2026-12-24T11:58:22.683Z",
+    "width": 876,
+    "height": 1460,
+    "sxf": 0.042,
+    "syf": 0.022,
+    "swf": 0.917,
+    "shf": 0.955
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/T-CHARRED-WOOD_b7e0987f-6c20-4470-a10a-026b4ca36e89.jpg?v=1789403436": {
     "verdict": "bottle-only",
@@ -896138,6 +896985,17 @@
     "swf": 0.799,
     "shf": 0.902
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Third_Date.jpg?v=1798020638": {
+    "verdict": "bottle-only",
+    "score": 0.845,
+    "checkedAt": "2026-12-24T11:58:22.800Z",
+    "width": 921,
+    "height": 1726,
+    "sxf": 0.042,
+    "syf": 0.022,
+    "swf": 0.915,
+    "shf": 0.955
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Throne.jpg?v=1793477282": {
     "verdict": "bottle-only",
     "score": 0.965,
@@ -896247,6 +897105,17 @@
     "syf": 0.018,
     "swf": 0.908,
     "shf": 0.965
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/Varuek.jpg?v=1798020928": {
+    "verdict": "bottle-only",
+    "score": 0.81,
+    "checkedAt": "2026-12-24T11:58:23.240Z",
+    "width": 1080,
+    "height": 1788,
+    "sxf": 0.041,
+    "syf": 0.022,
+    "swf": 0.917,
+    "shf": 0.953
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/Velvet.png?v=1740648640": {
     "verdict": "bottle-only",
@@ -936200,6 +937069,17 @@
     "swf": 0.52,
     "shf": 1
   },
+  "https://cdn2.parfumdreams.de/image/product/13216-180228-0-32.webp": {
+    "verdict": "bottle-only",
+    "score": 0.842,
+    "checkedAt": "2026-12-24T11:58:23.777Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.34,
+    "syf": 0.19,
+    "swf": 0.32,
+    "shf": 0.62
+  },
   "https://cdn2.parfumdreams.de/image/product/13216-180229-1-27.webp": {
     "verdict": "bottle-only",
     "score": 0.9,
@@ -936211,6 +937091,28 @@
     "swf": 0.4,
     "shf": 1
   },
+  "https://cdn2.parfumdreams.de/image/product/13216-180229-2-34.webp": {
+    "verdict": "bottle-only",
+    "score": 0.9,
+    "checkedAt": "2026-12-24T11:58:24.120Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.338,
+    "syf": 0.092,
+    "swf": 0.325,
+    "shf": 0.812
+  },
+  "https://cdn2.parfumdreams.de/image/product/13223-212681-1-45.webp": {
+    "verdict": "bottle-only",
+    "score": 0.902,
+    "checkedAt": "2026-12-24T11:58:24.007Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.302,
+    "syf": 0.003,
+    "swf": 0.395,
+    "shf": 0.998
+  },
   "https://cdn2.parfumdreams.de/image/product/13223-212681-4-38.webp": {
     "verdict": "bottle-only",
     "score": 0.9,
@@ -936221,6 +937123,17 @@
     "syf": 0,
     "swf": 0.4,
     "shf": 1
+  },
+  "https://cdn2.parfumdreams.de/image/product/13223-218101-2-46.webp": {
+    "verdict": "bottle-only",
+    "score": 0.93,
+    "checkedAt": "2026-12-24T11:58:45.596Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.33,
+    "syf": 0.003,
+    "swf": 0.34,
+    "shf": 0.998
   },
   "https://cdn2.parfumdreams.de/image/product/13223-218101-8-42.webp": {
     "verdict": "bottle-only",
@@ -936243,6 +937156,17 @@
     "syf": 0.003,
     "swf": 0.51,
     "shf": 0.998
+  },
+  "https://cdn2.parfumdreams.de/image/product/13223-224949-0-44.webp": {
+    "verdict": "bottle-only",
+    "score": 0.843,
+    "checkedAt": "2026-12-24T11:58:23.894Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.245,
+    "syf": 0.007,
+    "swf": 0.51,
+    "shf": 0.993
   },
   "https://cdn2.parfumdreams.de/image/product/132250-212694-0-0.webp": {
     "verdict": "boxed",
@@ -1018667,6 +1019591,17 @@
     "swf": 0.467,
     "shf": 0.605
   },
+  "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/15356946-2035178187540641.jpg&format=webp&width=1500&height=1500&fit=cover": {
+    "verdict": "bottle-only",
+    "score": 0.862,
+    "checkedAt": "2026-12-24T11:58:45.073Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.292,
+    "syf": 0.125,
+    "swf": 0.412,
+    "shf": 0.865
+  },
   "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/15356948-2105317075817958.jpg&format=webp&width=1500&height=1500&fit=cover": {
     "verdict": "bottle-only",
     "score": 0.777,
@@ -1077726,6 +1078661,17 @@
     "swf": 0.527,
     "shf": 0.598
   },
+  "https://media.johnlewiscontent.com/i/JohnLewis/115812688": {
+    "verdict": "bottle-only",
+    "score": 0.786,
+    "checkedAt": "2026-12-24T11:58:44.943Z",
+    "width": 825,
+    "height": 1100,
+    "sxf": 0.25,
+    "syf": 0.302,
+    "swf": 0.5,
+    "shf": 0.598
+  },
   "https://media.johnlewiscontent.com/i/JohnLewis/115812689": {
     "verdict": "bottle-only",
     "score": 0.801,
@@ -1090948,6 +1091894,17 @@
     "swf": 0.937,
     "shf": 0.958
   },
+  "https://media.niche-beauty.com/images/generated/rdet/11/79/biodance-collagen-peptide-eye-patches.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:46.040Z",
+    "width": 700,
+    "height": 380,
+    "sxf": 0.02,
+    "syf": 0.051,
+    "swf": 0.953,
+    "shf": 0.926
+  },
   "https://media.niche-beauty.com/images/generated/rdet/11/8/bondi-wash-baby-wash-blue-cypress-petitgrain.jpg": {
     "verdict": "bottle-only",
     "score": 0.898,
@@ -1092377,6 +1093334,17 @@
     "syf": 0.018,
     "swf": 0.911,
     "shf": 0.963
+  },
+  "https://media.niche-beauty.com/images/generated/rdet/13/53/puori-v-multi-vitamin-mineral.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.831,
+    "checkedAt": "2026-12-24T11:58:46.113Z",
+    "width": 400,
+    "height": 700,
+    "sxf": 0.048,
+    "syf": 0.015,
+    "swf": 0.917,
+    "shf": 0.97
   },
   "https://media.niche-beauty.com/images/generated/rdet/13/55/pixi-dream-y-eye-patches.jpg": {
     "verdict": "boxed",
@@ -1162216,6 +1163184,17 @@
     "syf": 0,
     "swf": 1,
     "shf": 1
+  },
+  "https://media.niche-beauty.com/images/generated/rdet/93/19/claus-porto-scented-bars.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:46.236Z",
+    "width": 596,
+    "height": 700,
+    "sxf": 0.018,
+    "syf": 0.015,
+    "swf": 0.962,
+    "shf": 0.97
   },
   "https://media.niche-beauty.com/images/generated/rdet/93/19/nood-no-show-adhesive-and-reusable-round-nipple-covers.jpg": {
     "verdict": "boxed",
@@ -1240966,6 +1241945,17 @@
     "swf": 0.5,
     "shf": 0.963
   },
+  "https://www.beautybase.com/cdn/shop/files/1380195011-70803200.jpg?v=1763388845&width=1200": {
+    "verdict": "bottle-only",
+    "score": 0.863,
+    "checkedAt": "2026-12-24T11:58:45.371Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.27,
+    "syf": 0.007,
+    "swf": 0.468,
+    "shf": 0.985
+  },
   "https://www.beautybase.com/cdn/shop/files/1380195011-70803200.jpg?v=1763388845&width=1920": {
     "verdict": "bottle-only",
     "score": 0.863,
@@ -1241482,6 +1242472,17 @@
     "syf": 0.163,
     "swf": 0.54,
     "shf": 0.69
+  },
+  "https://www.beautybase.com/cdn/shop/files/1478_9cc55536-7741-4af0-a1d4-96320ad6ee3d.jpg?v=1798023972&width=1200": {
+    "verdict": "bottle-only",
+    "score": 0.858,
+    "checkedAt": "2026-12-24T11:58:23.538Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.335,
+    "syf": 0.165,
+    "swf": 0.338,
+    "shf": 0.698
   },
   "https://www.beautybase.com/cdn/shop/files/1479144365-93891500.jpg?v=1763393418&width=1920": {
     "verdict": "bottle-only",
@@ -1243825,6 +1244826,17 @@
     "syf": 0.145,
     "swf": 0.282,
     "shf": 0.713
+  },
+  "https://www.beautybase.com/cdn/shop/files/1579603964-50813200.jpg?v=1763388817&width=1200": {
+    "verdict": "bottle-only",
+    "score": 0.901,
+    "checkedAt": "2026-12-24T11:58:45.488Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.357,
+    "syf": 0.142,
+    "swf": 0.285,
+    "shf": 0.715
   },
   "https://www.beautybase.com/cdn/shop/files/1579603964-50813200.jpg?v=1763388817&width=1920": {
     "verdict": "bottle-only",
@@ -1269708,6 +1270720,17 @@
     "syf": 0.18,
     "swf": 0.367,
     "shf": 0.655
+  },
+  "https://www.beautybase.com/cdn/shop/files/741_2658d2cd-6a70-4ec2-906d-52b4fcd21634.jpg?v=1798024633&width=1200": {
+    "verdict": "boxed",
+    "score": 0.845,
+    "checkedAt": "2026-12-24T11:58:23.663Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.13,
+    "syf": 0.16,
+    "swf": 0.713,
+    "shf": 0.672
   },
   "https://www.beautybase.com/cdn/shop/files/741_e6e3546f-798d-45bd-8975-4ac1545e74c9.jpg?v=1783677412&width=1920": {
     "verdict": "bottle-only",
@@ -1308729,7 +1309752,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/0/4/041.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:30.524Z",
+    "checkedAt": "2026-12-24T11:58:46.612Z",
     "width": 262,
     "height": 262
   },
@@ -1311486,7 +1312509,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/1/6/168_2.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:30.740Z",
+    "checkedAt": "2026-12-24T11:58:46.549Z",
     "width": 262,
     "height": 262
   },
@@ -1311724,7 +1312747,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/0/202506131549yfyx.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:30.811Z",
+    "checkedAt": "2026-12-24T11:58:46.679Z",
     "width": 262,
     "height": 262
   },
@@ -1312072,14 +1313095,14 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/252.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:30.666Z",
+    "checkedAt": "2026-12-24T11:58:46.991Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/254.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:31.028Z",
+    "checkedAt": "2026-12-24T11:58:46.864Z",
     "width": 262,
     "height": 262
   },
@@ -1312097,7 +1313120,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/256.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:30.881Z",
+    "checkedAt": "2026-12-24T11:58:47.057Z",
     "width": 262,
     "height": 262
   },
@@ -1312126,7 +1313149,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/6/265.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:30.956Z",
+    "checkedAt": "2026-12-24T11:58:46.928Z",
     "width": 262,
     "height": 262
   },
@@ -1312155,14 +1313178,14 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/7/277_1.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:31.101Z",
+    "checkedAt": "2026-12-24T11:58:46.801Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/2/8/280.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:31.247Z",
+    "checkedAt": "2026-12-24T11:58:47.121Z",
     "width": 262,
     "height": 262
   },
@@ -1313742,7 +1314765,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/3/6/3614273356053.png": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:31.323Z",
+    "checkedAt": "2026-12-24T11:58:47.189Z",
     "width": 262,
     "height": 262
   },
@@ -1319546,7 +1320569,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/d/-/d-by-diesel-eau-de-toilette_1.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:31.175Z",
+    "checkedAt": "2026-12-24T11:58:47.386Z",
     "width": 262,
     "height": 262
   },
@@ -1319630,35 +1320653,35 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-loverdose-edp-75ml.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:31.467Z",
+    "checkedAt": "2026-12-24T11:58:47.321Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-only-the-brave-eau-de-parfum.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:31.395Z",
+    "checkedAt": "2026-12-24T11:58:47.256Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-unisex-d-red-edp-spray-34-oz-fragrances-3614273924450_2.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:31.540Z",
+    "checkedAt": "2026-12-24T11:58:47.450Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-zero-plus-feminine.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:31.686Z",
+    "checkedAt": "2026-12-24T11:58:47.516Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel_bad_eau_de_toilette_50ml_spray_.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:31.758Z",
+    "checkedAt": "2026-12-24T11:58:47.582Z",
     "width": 262,
     "height": 262
   },
@@ -1322448,7 +1323471,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/r/a/ralph_lauren_polo_big_pony_2_100ml_eau_de_toilette.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-23T11:53:31.615Z",
+    "checkedAt": "2026-12-24T11:58:47.651Z",
     "width": 262,
     "height": 262
   },
@@ -1342526,6 +1343549,17 @@
     "syf": 0.03,
     "swf": 0.512,
     "shf": 0.96
+  },
+  "https://www.justmylook.com/cdn/shop/files/INIT0021.png?v=1798043442": {
+    "verdict": "boxed",
+    "score": 0.98,
+    "checkedAt": "2026-12-24T11:58:47.941Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.325,
+    "syf": 0.367,
+    "swf": 0.352,
+    "shf": 0.265
   },
   "https://www.justmylook.com/cdn/shop/files/ISS0012.jpg?v=1730717531&width=1000": {
     "verdict": "bottle-only",
@@ -1421804,6 +1422838,17 @@
     "swf": 0.493,
     "shf": 0.967
   },
+  "https://www.scentstore.com/wp-content/uploads/2017/07/112831-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.797,
+    "checkedAt": "2026-12-24T11:58:48.953Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.26,
+    "syf": 0.087,
+    "swf": 0.493,
+    "shf": 0.813
+  },
   "https://www.scentstore.com/wp-content/uploads/2017/07/112897-150x150.jpg": {
     "verdict": "bottle-only",
     "score": 0.755,
@@ -1422144,6 +1423189,39 @@
     "syf": 0.147,
     "swf": 0.8,
     "shf": 0.76
+  },
+  "https://www.scentstore.com/wp-content/uploads/2017/07/114444-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.827,
+    "checkedAt": "2026-12-24T11:58:49.171Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.233,
+    "syf": 0.053,
+    "swf": 0.467,
+    "shf": 0.853
+  },
+  "https://www.scentstore.com/wp-content/uploads/2017/07/114445-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.834,
+    "checkedAt": "2026-12-24T11:58:49.232Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.247,
+    "syf": 0.053,
+    "swf": 0.453,
+    "shf": 0.853
+  },
+  "https://www.scentstore.com/wp-content/uploads/2017/07/114446-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.834,
+    "checkedAt": "2026-12-24T11:58:49.575Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.247,
+    "syf": 0.053,
+    "swf": 0.453,
+    "shf": 0.853
   },
   "https://www.scentstore.com/wp-content/uploads/2017/07/114527-150x150.jpg": {
     "verdict": "bottle-only",
@@ -1423674,6 +1424752,17 @@
     "swf": 0.907,
     "shf": 0.613
   },
+  "https://www.scentstore.com/wp-content/uploads/2018/07/Man-Wood-Essence-100ml-600x600-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.823,
+    "checkedAt": "2026-12-24T11:58:49.297Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.24,
+    "syf": 0.107,
+    "swf": 0.473,
+    "shf": 0.853
+  },
   "https://www.scentstore.com/wp-content/uploads/2018/08/fever-eau-de-parfum-100ml-150x150.jpg": {
     "verdict": "bottle-only",
     "score": 0.787,
@@ -1424410,6 +1425499,28 @@
     "syf": 0.167,
     "swf": 0.333,
     "shf": 0.653
+  },
+  "https://www.scentstore.com/wp-content/uploads/2020/02/La-Vie-Est-Belle-Intensement-30ml-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:24.659Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.253,
+    "syf": 0.153,
+    "swf": 0.633,
+    "shf": 0.78
+  },
+  "https://www.scentstore.com/wp-content/uploads/2020/02/La-Vie-Est-Belle-Intensement-50ml-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:49.636Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.24,
+    "syf": 0.113,
+    "swf": 0.653,
+    "shf": 0.84
   },
   "https://www.scentstore.com/wp-content/uploads/2020/03/Sedley-EDP-125ml-Single-150x150.jpg": {
     "verdict": "bottle-only",
@@ -1425346,6 +1426457,28 @@
     "swf": 0.343,
     "shf": 0.82
   },
+  "https://www.scentstore.com/wp-content/uploads/2021/02/LVEB-Soleil-Cristal-Bottle-2-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.817,
+    "checkedAt": "2026-12-24T11:58:49.393Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.307,
+    "syf": 0.153,
+    "swf": 0.427,
+    "shf": 0.753
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/02/Lancome-La-Vie-Est-Belle-Soleil-Cristal-50ml-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.755,
+    "checkedAt": "2026-12-24T11:58:49.454Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.307,
+    "syf": 0.113,
+    "swf": 0.547,
+    "shf": 0.793
+  },
   "https://www.scentstore.com/wp-content/uploads/2021/02/Parfums-de-Marly-Cassili-Eau-de-Parfum.jpg": {
     "verdict": "bottle-only",
     "score": 0.86,
@@ -1425489,6 +1426622,17 @@
     "swf": 0.727,
     "shf": 0.867
   },
+  "https://www.scentstore.com/wp-content/uploads/2021/03/Hermes-H24-125ml-Refill-Bottle-2.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.803,
+    "checkedAt": "2026-12-24T11:58:49.809Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.158,
+    "syf": 0.113,
+    "swf": 0.448,
+    "shf": 0.752
+  },
   "https://www.scentstore.com/wp-content/uploads/2021/03/Hermes-H24-EDT-100ml-150x150.jpg": {
     "verdict": "boxed",
     "score": 0.792,
@@ -1425511,6 +1426655,39 @@
     "swf": 0.733,
     "shf": 0.76
   },
+  "https://www.scentstore.com/wp-content/uploads/2021/03/L.12.12-bottle-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:49.515Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.16,
+    "syf": 0.047,
+    "swf": 0.687,
+    "shf": 0.933
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/03/L.12.12-rose-bottle-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:49.883Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.16,
+    "syf": 0.027,
+    "swf": 0.693,
+    "shf": 0.947
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/03/Lacoste-Rose-EDP-50ml-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.759,
+    "checkedAt": "2026-12-24T11:58:24.728Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.253,
+    "syf": 0.12,
+    "swf": 0.5,
+    "shf": 0.733
+  },
   "https://www.scentstore.com/wp-content/uploads/2021/03/Mon-Guerlain-Sparkling-100-150x150.jpg": {
     "verdict": "bottle-only",
     "score": 0.756,
@@ -1425532,6 +1426709,72 @@
     "syf": 0.067,
     "swf": 0.6,
     "shf": 0.887
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/03/Narciso-Musc-Noir-100-single-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.864,
+    "checkedAt": "2026-12-24T11:58:49.698Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.313,
+    "syf": 0.08,
+    "swf": 0.407,
+    "shf": 0.86
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/03/Narciso-Musc-Noir-30-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.819,
+    "checkedAt": "2026-12-24T11:58:50.013Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.307,
+    "syf": 0.133,
+    "swf": 0.427,
+    "shf": 0.76
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/03/Narciso-Musc-Noir-50-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.834,
+    "checkedAt": "2026-12-24T11:58:50.136Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.293,
+    "syf": 0.107,
+    "swf": 0.433,
+    "shf": 0.813
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/03/Rose-Arabia-Almond-EDP-100ml.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.911,
+    "checkedAt": "2026-12-24T11:58:25.035Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.355,
+    "syf": 0.105,
+    "swf": 0.32,
+    "shf": 0.845
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/03/Rose-Arabia-Lily-EDP-100ml.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.929,
+    "checkedAt": "2026-12-24T11:58:24.944Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.355,
+    "syf": 0.085,
+    "swf": 0.287,
+    "shf": 0.84
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/03/Rose-Arabia-Taifi-EDP-100ml.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.911,
+    "checkedAt": "2026-12-24T11:58:25.129Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.367,
+    "syf": 0.102,
+    "swf": 0.315,
+    "shf": 0.835
   },
   "https://www.scentstore.com/wp-content/uploads/2021/03/Tommy-Hilfiger-Tommy-EDT-100.jpg": {
     "verdict": "bottle-only",
@@ -1425588,6 +1426831,17 @@
     "swf": 0.807,
     "shf": 0.627
   },
+  "https://www.scentstore.com/wp-content/uploads/2021/03/Versace-Dylan-Turquoise-Body-Gel-200ml.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.897,
+    "checkedAt": "2026-12-24T11:58:50.349Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.338,
+    "syf": 0.113,
+    "swf": 0.333,
+    "shf": 0.82
+  },
   "https://www.scentstore.com/wp-content/uploads/2021/04/Absolute-Aphrodisiac-EDP-90ml.jpg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1425632,6 +1426886,17 @@
     "swf": 0.375,
     "shf": 0.89
   },
+  "https://www.scentstore.com/wp-content/uploads/2021/04/Azzaro-Wanted-Tonic-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.807,
+    "checkedAt": "2026-12-24T11:58:50.261Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.24,
+    "syf": 0.073,
+    "swf": 0.52,
+    "shf": 0.887
+  },
   "https://www.scentstore.com/wp-content/uploads/2021/04/Blessed-Baraka-EDP-90ml.jpg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1425653,6 +1426918,17 @@
     "syf": 0.06,
     "swf": 0.433,
     "shf": 0.893
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/04/Givenchy-Irresistible-Eau-de-Toilette-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.756,
+    "checkedAt": "2026-12-24T11:58:24.796Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.227,
+    "syf": 0.08,
+    "swf": 0.573,
+    "shf": 0.833
   },
   "https://www.scentstore.com/wp-content/uploads/2021/04/Initio-Atomic-Rose-Eau-de-Parfum-90ml-Boxed-150x150.jpg": {
     "verdict": "unsure",
@@ -1425686,6 +1426962,17 @@
     "syf": 0.08,
     "swf": 0.707,
     "shf": 0.853
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/04/Moschino-Toy2-Bubblegum-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.834,
+    "checkedAt": "2026-12-24T11:58:25.200Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.253,
+    "syf": 0.06,
+    "swf": 0.487,
+    "shf": 0.913
   },
   "https://www.scentstore.com/wp-content/uploads/2021/04/Paco-Rabanne-Lady-Million-Fabulous-150x150.jpg": {
     "verdict": "boxed",
@@ -1425742,6 +1427029,17 @@
     "swf": 0.72,
     "shf": 0.91
   },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Bvlgari-Splendida-Patchouli-Tentation-Eau-de-Parfum-1-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.852,
+    "checkedAt": "2026-12-24T11:58:25.268Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.36,
+    "syf": 0.133,
+    "swf": 0.367,
+    "shf": 0.74
+  },
   "https://www.scentstore.com/wp-content/uploads/2021/05/Carolina-Herrera-Very-Good-Girl-Eau-de-Parfum-2-150x150.jpg": {
     "verdict": "bottle-only",
     "score": 0.85,
@@ -1425753,6 +1427051,39 @@
     "swf": 0.453,
     "shf": 0.907
   },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/DG-Light-Blue-Forever-Pour-Femme-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.905,
+    "checkedAt": "2026-12-24T11:58:25.335Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.32,
+    "syf": 0.053,
+    "swf": 0.353,
+    "shf": 0.907
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Diesel-Sound-of-the-Brave-Eau-de-Toilette-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:50.075Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.22,
+    "syf": 0.167,
+    "swf": 0.533,
+    "shf": 0.687
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Dylan-Blue-200ml-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.829,
+    "checkedAt": "2026-12-24T11:58:50.199Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.24,
+    "syf": 0.02,
+    "swf": 0.527,
+    "shf": 0.973
+  },
   "https://www.scentstore.com/wp-content/uploads/2021/05/Estee-Lauder-Beautiful-Magnolia-Eau-de-Parfum-150x150.jpg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1425763,6 +1427094,72 @@
     "syf": 0.107,
     "swf": 0.68,
     "shf": 0.82
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Estee-Lauder-Youth-Dew-Body-Lotion.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.944,
+    "checkedAt": "2026-12-24T11:58:50.560Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.372,
+    "syf": 0.08,
+    "swf": 0.265,
+    "shf": 0.848
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Estee-Lauder-Youth-Dew-Body-Powder.jpg": {
+    "verdict": "boxed",
+    "score": 0.903,
+    "checkedAt": "2026-12-24T11:58:50.951Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.15,
+    "syf": 0.2,
+    "swf": 0.703,
+    "shf": 0.598
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Furla-Favolosa-100ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.762,
+    "checkedAt": "2026-12-24T11:58:25.435Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.133,
+    "syf": 0.087,
+    "swf": 0.78,
+    "shf": 0.873
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Furla-Favolosa-30ml-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:25.567Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.193,
+    "syf": 0.1,
+    "swf": 0.633,
+    "shf": 0.86
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Furla-Irresistibile-100ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.757,
+    "checkedAt": "2026-12-24T11:58:25.632Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.14,
+    "syf": 0.1,
+    "swf": 0.767,
+    "shf": 0.867
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Furla-Irresistibile-30ml-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:50.414Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.213,
+    "syf": 0.087,
+    "swf": 0.64,
+    "shf": 0.88
   },
   "https://www.scentstore.com/wp-content/uploads/2021/05/Furla-Magnifica-100ml-150x150.jpg": {
     "verdict": "boxed",
@@ -1425785,6 +1427182,61 @@
     "syf": 0.067,
     "swf": 0.667,
     "shf": 0.907
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Furla-Preziosa-100ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.759,
+    "checkedAt": "2026-12-24T11:58:50.475Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.12,
+    "syf": 0.073,
+    "swf": 0.793,
+    "shf": 0.893
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Furla-Preziosa-30ml-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:50.752Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.193,
+    "syf": 0.08,
+    "swf": 0.66,
+    "shf": 0.893
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Furla-Romantica-100ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.762,
+    "checkedAt": "2026-12-24T11:58:50.869Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.127,
+    "syf": 0.087,
+    "swf": 0.78,
+    "shf": 0.873
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Furla-Romantica-30ml-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:25.715Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.193,
+    "syf": 0.08,
+    "swf": 0.647,
+    "shf": 0.873
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Gentleman-Givenchy-Eau-de-Toilette-Intense-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.846,
+    "checkedAt": "2026-12-24T11:58:25.782Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.28,
+    "syf": 0.067,
+    "swf": 0.447,
+    "shf": 0.88
   },
   "https://www.scentstore.com/wp-content/uploads/2021/05/Guerlain-LHomme-Extreme-EDP-100-150x150.jpg": {
     "verdict": "unsure",
@@ -1425828,6 +1427280,17 @@
     "sxf": 0.133,
     "syf": 0.08,
     "swf": 0.727,
+    "shf": 0.84
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Jean-Paul-Gaultier-La-Belle-Intense-Eau-de-Parfum-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.902,
+    "checkedAt": "2026-12-24T11:58:25.857Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.34,
+    "syf": 0.067,
+    "swf": 0.333,
     "shf": 0.84
   },
   "https://www.scentstore.com/wp-content/uploads/2021/05/Le-male-parfum-200ml-150x150.jpg": {
@@ -1425885,6 +1427348,28 @@
     "swf": 1,
     "shf": 1
   },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Ralph-Lauren-Polo-Cologne-Intense-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.808,
+    "checkedAt": "2026-12-24T11:58:25.942Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.247,
+    "syf": 0.073,
+    "swf": 0.507,
+    "shf": 0.867
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/Toy-2-Bubblegum-Hair-Mist-Single.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.829,
+    "checkedAt": "2026-12-24T11:58:51.095Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.297,
+    "syf": 0.16,
+    "swf": 0.388,
+    "shf": 0.715
+  },
   "https://www.scentstore.com/wp-content/uploads/2021/05/VCA-Orchid-Leather.jpg": {
     "verdict": "bottle-only",
     "score": 0.876,
@@ -1425896,6 +1427381,17 @@
     "swf": 0.403,
     "shf": 0.9
   },
+  "https://www.scentstore.com/wp-content/uploads/2021/05/ViktorRolf-Spicebomb-Infrared-2-1-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.801,
+    "checkedAt": "2026-12-24T11:58:50.691Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.287,
+    "syf": 0.127,
+    "swf": 0.507,
+    "shf": 0.847
+  },
   "https://www.scentstore.com/wp-content/uploads/2021/06/Aramis-Eau-de-Toilette-1.jpg": {
     "verdict": "bottle-only",
     "score": 0.844,
@@ -1425906,6 +1427402,17 @@
     "syf": 0.072,
     "swf": 0.438,
     "shf": 0.855
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/06/Nomade-Absolu-30ml.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:26.245Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.23,
+    "syf": 0.105,
+    "swf": 0.67,
+    "shf": 0.78
   },
   "https://www.scentstore.com/wp-content/uploads/2021/07/Calvin-Klein-Defy-Eau-de-Toilette-150x150.jpg": {
     "verdict": "bottle-only",
@@ -1425929,6 +1427436,94 @@
     "swf": 0.773,
     "shf": 0.667
   },
+  "https://www.scentstore.com/wp-content/uploads/2021/07/Donna-Karan-Cashmere-Mist-Eau-de-Toilette-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.933,
+    "checkedAt": "2026-12-24T11:58:26.155Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.36,
+    "syf": 0.08,
+    "swf": 0.28,
+    "shf": 0.84
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/07/Ghost-Orb-of-Night-Eau-de-Parfum-1-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.754,
+    "checkedAt": "2026-12-24T11:58:26.010Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.147,
+    "syf": 0.12,
+    "swf": 0.713,
+    "shf": 0.813
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/07/Issey-Miyake-A-Drop-dIssey-Eau-de-Parfum-30ml-3-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:26.338Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.073,
+    "syf": 0.293,
+    "swf": 0.847,
+    "shf": 0.407
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/07/Issey-Miyake-A-Drop-dIssey-Eau-de-Parfum-50ml-2-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:26.415Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.073,
+    "syf": 0.313,
+    "swf": 0.847,
+    "shf": 0.4
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/07/Issey-Miyake-A-Drop-dIssey-Eau-de-Parfum-90ml-4-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:26.483Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.08,
+    "syf": 0.307,
+    "swf": 0.847,
+    "shf": 0.42
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/07/Issey-Miyake-Fusion-dIssey-Extreme-100ml-2-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:26.549Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.167,
+    "syf": 0.073,
+    "swf": 0.68,
+    "shf": 0.853
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/07/Issey-Miyake-Fusion-dIssey-Extreme-50ml-3-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.831,
+    "checkedAt": "2026-12-24T11:58:26.662Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.073,
+    "syf": 0.1,
+    "swf": 0.853,
+    "shf": 0.827
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/07/Michael-Kors-Wonderlust-Eau-de-Parfum-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.797,
+    "checkedAt": "2026-12-24T11:58:26.738Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.267,
+    "syf": 0.133,
+    "swf": 0.473,
+    "shf": 0.78
+  },
   "https://www.scentstore.com/wp-content/uploads/2021/07/Tommy-Hilfiger-Impact-Eau-de-Toilette-150x150.jpg": {
     "verdict": "bottle-only",
     "score": 0.814,
@@ -1425939,6 +1427534,94 @@
     "syf": 0.16,
     "swf": 0.447,
     "shf": 0.78
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/07/Tommy-Hilfiger-Impact-Intense-Eau-de-Parfum-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.815,
+    "checkedAt": "2026-12-24T11:58:50.810Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.26,
+    "syf": 0.073,
+    "swf": 0.487,
+    "shf": 0.853
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/08/Anna-Sui-Sky-Eau-de-Toilette-30ml-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.871,
+    "checkedAt": "2026-12-24T11:58:26.855Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.313,
+    "syf": 0.1,
+    "swf": 0.393,
+    "shf": 0.86
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/08/Anna-Sui-Sky-Eau-de-Toilette-50ml-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.861,
+    "checkedAt": "2026-12-24T11:58:26.930Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.287,
+    "syf": 0.093,
+    "swf": 0.427,
+    "shf": 0.893
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/08/Anna-Sui-Sky-Eau-de-Toilette-75ml-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.868,
+    "checkedAt": "2026-12-24T11:58:51.174Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.3,
+    "syf": 0.06,
+    "swf": 0.433,
+    "shf": 0.933
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/08/Jean-Paul-Gaultier-So-Scandal-Eau-de-Parfum-30ml-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:26.999Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.287,
+    "syf": 0.127,
+    "swf": 0.56,
+    "shf": 0.773
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/08/Jean-Paul-Gaultier-So-Scandal-Eau-de-Parfum-50ml-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.907,
+    "checkedAt": "2026-12-24T11:58:27.068Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.327,
+    "syf": 0.067,
+    "swf": 0.347,
+    "shf": 0.9
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/08/Jean-Paul-Gaultier-So-Scandal-Eau-de-Parfum-80ml-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.899,
+    "checkedAt": "2026-12-24T11:58:51.013Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.32,
+    "syf": 0.06,
+    "swf": 0.36,
+    "shf": 0.893
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/08/Jean-Paul-Gualtier-Scandal-Pour-Homme-Eau-de-Toilette-Refill.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.935,
+    "checkedAt": "2026-12-24T11:58:51.605Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.35,
+    "syf": 0.04,
+    "swf": 0.302,
+    "shf": 0.917
   },
   "https://www.scentstore.com/wp-content/uploads/2021/08/Lancome-Idole-Aura-Eau-de-Parfum-1-150x150.jpg": {
     "verdict": "bottle-only",
@@ -1426028,6 +1427711,72 @@
     "swf": 0.425,
     "shf": 0.912
   },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/4151810_LP-Lumiere-30ml-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.843,
+    "checkedAt": "2026-12-24T11:58:51.386Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.273,
+    "syf": 0.08,
+    "swf": 0.46,
+    "shf": 0.893
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/4152110_LP-Lumiere-50ml-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.833,
+    "checkedAt": "2026-12-24T11:58:51.456Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.273,
+    "syf": 0.087,
+    "swf": 0.473,
+    "shf": 0.887
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/4152510_LP-Lumiere-90ml-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.829,
+    "checkedAt": "2026-12-24T11:58:51.518Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.247,
+    "syf": 0.067,
+    "swf": 0.507,
+    "shf": 0.933
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/Bvlgari-Man-Terrae-Essence-Eau-de-Parfum-4-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.814,
+    "checkedAt": "2026-12-24T11:58:51.667Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.267,
+    "syf": 0.16,
+    "swf": 0.447,
+    "shf": 0.78
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/Calvin-Klein-Defy-50ml-EDT-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:27.467Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.015,
+    "syf": 0.177,
+    "swf": 0.97,
+    "shf": 0.637
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/DKNY-MYNY-50-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.81,
+    "checkedAt": "2026-12-24T11:58:27.247Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.133,
+    "syf": 0.153,
+    "swf": 0.72,
+    "shf": 0.727
+  },
   "https://www.scentstore.com/wp-content/uploads/2021/09/DKNY-Woman-EDP-50ml-150x150.jpg": {
     "verdict": "bottle-only",
     "score": 0.986,
@@ -1426038,6 +1427787,61 @@
     "syf": 0.067,
     "swf": 0.2,
     "shf": 0.88
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/Givenchy-Lintredit-Eau-de-Parfum-Rouge-35ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.965,
+    "checkedAt": "2026-12-24T11:58:51.857Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.033,
+    "syf": 0.193,
+    "swf": 0.927,
+    "shf": 0.713
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/Givenchy-Lintredit-Eau-de-Parfum-Rouge-50ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.898,
+    "checkedAt": "2026-12-24T11:58:51.918Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.027,
+    "syf": 0.14,
+    "swf": 0.94,
+    "shf": 0.807
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/Givenchy-Lintredit-Eau-de-Parfum-Rouge-80ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.891,
+    "checkedAt": "2026-12-24T11:58:51.795Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.047,
+    "syf": 0.16,
+    "swf": 0.907,
+    "shf": 0.787
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/Lacoste-Match-Point-for-Him-50ml-EDT-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 0.987,
+    "checkedAt": "2026-12-24T11:58:27.661Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.013,
+    "syf": 0.12,
+    "swf": 0.978,
+    "shf": 0.728
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/Mont-Blanc-Legend-Eau-de-Parfum-5-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.761,
+    "checkedAt": "2026-12-24T11:58:51.731Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.24,
+    "syf": 0.14,
+    "swf": 0.533,
+    "shf": 0.787
   },
   "https://www.scentstore.com/wp-content/uploads/2021/09/Mugler-Alien-Goddess-Eau-de-Parfum-30ml-150x150.jpg": {
     "verdict": "boxed",
@@ -1426071,6 +1427875,17 @@
     "syf": 0.093,
     "swf": 0.787,
     "shf": 0.84
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/Mugler-Alien-Goddess-Eau-de-Parfum-Refill-Bottle.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.979,
+    "checkedAt": "2026-12-24T11:58:52.130Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.407,
+    "syf": 0.08,
+    "swf": 0.205,
+    "shf": 0.85
   },
   "https://www.scentstore.com/wp-content/uploads/2021/09/Nectar-Love-100ml-150x150.jpg": {
     "verdict": "unsure",
@@ -1426116,6 +1427931,39 @@
     "swf": 0.42,
     "shf": 0.873
   },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/Perfect-Intense-100-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.856,
+    "checkedAt": "2026-12-24T11:58:52.193Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.28,
+    "syf": 0.053,
+    "swf": 0.433,
+    "shf": 0.887
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/Perfect-Intense-30-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.834,
+    "checkedAt": "2026-12-24T11:58:51.981Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.307,
+    "syf": 0.147,
+    "swf": 0.38,
+    "shf": 0.713
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/Perfect-Intense-50-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.833,
+    "checkedAt": "2026-12-24T11:58:52.044Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.287,
+    "syf": 0.12,
+    "swf": 0.413,
+    "shf": 0.773
+  },
   "https://www.scentstore.com/wp-content/uploads/2021/09/Ted-Skinwear-100.jpg": {
     "verdict": "bottle-only",
     "score": 0.88,
@@ -1426126,6 +1427974,17 @@
     "syf": 0.075,
     "swf": 0.37,
     "shf": 0.843
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/TedBaker_ChristmasGifts21_Mia_Comp.jpg": {
+    "verdict": "boxed",
+    "score": 0.973,
+    "checkedAt": "2026-12-24T11:58:27.753Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.05,
+    "syf": 0.155,
+    "swf": 0.907,
+    "shf": 0.69
   },
   "https://www.scentstore.com/wp-content/uploads/2021/09/VV_INTENSA_100ML-150x150.jpg": {
     "verdict": "unsure",
@@ -1426159,6 +1428018,61 @@
     "syf": 0.127,
     "swf": 0.6,
     "shf": 0.767
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/09/Versace-Oud-Oriental-100.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:52.637Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.147,
+    "syf": 0.09,
+    "swf": 0.645,
+    "shf": 0.825
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/10/0783320418693.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:27.555Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.052,
+    "syf": 0.255,
+    "swf": 0.905,
+    "shf": 0.62
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/10/3386460140867_00.jpg": {
+    "verdict": "boxed",
+    "score": 0.988,
+    "checkedAt": "2026-12-24T11:58:27.873Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.075,
+    "syf": 0.24,
+    "swf": 0.845,
+    "shf": 0.627
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/10/Bubblegum-100ml-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:27.962Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.043,
+    "syf": 0.24,
+    "swf": 0.925,
+    "shf": 0.578
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/10/Bvlgari-Man-In-Black-60ml-Gift-Set-2022.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:28.049Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.062,
+    "syf": 0.245,
+    "swf": 0.877,
+    "shf": 0.56
   },
   "https://www.scentstore.com/wp-content/uploads/2021/10/Chloe-Signature-Eau-de-Parfum-Naturelle-100ml-150x150.jpg": {
     "verdict": "boxed",
@@ -1426490,6 +1428404,17 @@
     "swf": 0.445,
     "shf": 0.965
   },
+  "https://www.scentstore.com/wp-content/uploads/2021/11/Good-Girl-80ml-Gold-Fantasy-2022.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.851,
+    "checkedAt": "2026-12-24T11:58:28.213Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.275,
+    "syf": 0.055,
+    "swf": 0.45,
+    "shf": 0.905
+  },
   "https://www.scentstore.com/wp-content/uploads/2021/11/Hermes-H24-EDP-50ml-Gift-Set-2023.jpg": {
     "verdict": "boxed",
     "score": 1,
@@ -1426588,6 +1428513,17 @@
     "syf": 0.15,
     "swf": 0.57,
     "shf": 0.748
+  },
+  "https://www.scentstore.com/wp-content/uploads/2021/12/ted-baker-amelia-50ml-gift-set-2022.jpg": {
+    "verdict": "boxed",
+    "score": 0.955,
+    "checkedAt": "2026-12-24T11:58:28.372Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.025,
+    "syf": 0.217,
+    "swf": 0.927,
+    "shf": 0.725
   },
   "https://www.scentstore.com/wp-content/uploads/2022/01/Atkinsons-Robinson-Bear-100ml.jpg": {
     "verdict": "bottle-only",
@@ -1426743,6 +1428679,17 @@
     "swf": 0.355,
     "shf": 0.86
   },
+  "https://www.scentstore.com/wp-content/uploads/2022/03/Michael-Kors-Wonderlust-Eau-de-Voyage-Eau-de-Parfum-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.805,
+    "checkedAt": "2026-12-24T11:58:28.282Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.28,
+    "syf": 0.18,
+    "swf": 0.44,
+    "shf": 0.747
+  },
   "https://www.scentstore.com/wp-content/uploads/2022/03/Tommy-Hilfiger-Impact-Spark-Eau-de-Toilette-150x150.jpg": {
     "verdict": "bottle-only",
     "score": 0.837,
@@ -1426775,6 +1428722,17 @@
     "syf": 0.075,
     "swf": 0.43,
     "shf": 0.912
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/04/Kate-Spade-New-York-Eau-de-Parfum-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.819,
+    "checkedAt": "2026-12-24T11:58:52.254Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.26,
+    "syf": 0.073,
+    "swf": 0.48,
+    "shf": 0.853
   },
   "https://www.scentstore.com/wp-content/uploads/2022/05/Carolina-Herrera-Bad-Boy-Cobalt-100ml-150x150.jpg": {
     "verdict": "boxed",
@@ -1426809,6 +1428767,39 @@
     "swf": 0.94,
     "shf": 0.88
   },
+  "https://www.scentstore.com/wp-content/uploads/2022/05/Elie-Saab-Girl-of-Now-Lovely-100ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:52.315Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.04,
+    "syf": 0.36,
+    "swf": 0.92,
+    "shf": 0.553
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/05/Elie-Saab-Girl-of-Now-Lovely-30ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:52.374Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.04,
+    "syf": 0.407,
+    "swf": 0.933,
+    "shf": 0.533
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/05/Elie-Saab-Girl-of-Now-Lovely-50ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:52.704Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.04,
+    "syf": 0.367,
+    "swf": 0.927,
+    "shf": 0.553
+  },
   "https://www.scentstore.com/wp-content/uploads/2022/05/Estee-Lauder-Beautiful-Magnolia-Intense-Eau-de-Parfum-150x150.jpg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1426841,6 +1428832,17 @@
     "syf": 0.473,
     "swf": 0.913,
     "shf": 0.42
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/05/Invictus-Platinum-100ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:52.438Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.047,
+    "syf": 0.247,
+    "swf": 0.9,
+    "shf": 0.6
   },
   "https://www.scentstore.com/wp-content/uploads/2022/05/JPG-Le-Beau-Parfum-150x150.jpg": {
     "verdict": "bottle-only",
@@ -1426929,6 +1428931,28 @@
     "syf": 0.24,
     "swf": 0.927,
     "shf": 0.6
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/05/Paco-Rabanne-Invictus-Platinum-Eau-de-Parfum-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.754,
+    "checkedAt": "2026-12-24T11:58:52.864Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.193,
+    "syf": 0.08,
+    "swf": 0.627,
+    "shf": 0.907
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/05/Paco-Rabanne-Invictus-Platinum-Eau-de-Parfum-50ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:52.991Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.053,
+    "syf": 0.347,
+    "swf": 0.907,
+    "shf": 0.593
   },
   "https://www.scentstore.com/wp-content/uploads/2022/05/Parfums-de-Marly-Haltane-150x150.jpg": {
     "verdict": "bottle-only",
@@ -1427040,6 +1429064,50 @@
     "swf": 0.352,
     "shf": 0.858
   },
+  "https://www.scentstore.com/wp-content/uploads/2022/06/Japser-Conran-Nightshade.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:28.535Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.022,
+    "syf": 0.225,
+    "swf": 0.94,
+    "shf": 0.565
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/06/La-Vie-Est-Belle-Intensment-15ml-Happiness-Drop-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.787,
+    "checkedAt": "2026-12-24T11:58:28.442Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.38,
+    "syf": 0.08,
+    "swf": 0.547,
+    "shf": 0.873
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/06/La-Vie-Est-Belle-Soleil-Cristal-15ml-Happiness-Drop-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.769,
+    "checkedAt": "2026-12-24T11:58:28.604Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.373,
+    "syf": 0.08,
+    "swf": 0.587,
+    "shf": 0.887
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/06/ViktorRolf-Good-Fortune-Eau-de-Parfum-100ml-Refill-Bottle.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.833,
+    "checkedAt": "2026-12-24T11:58:53.203Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.273,
+    "syf": 0.068,
+    "swf": 0.487,
+    "shf": 0.912
+  },
   "https://www.scentstore.com/wp-content/uploads/2022/06/ViktorRolf-Good-Fortune-Eau-de-Parfum-30ml-150x150.jpg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1427073,6 +1429141,39 @@
     "swf": 0.74,
     "shf": 0.907
   },
+  "https://www.scentstore.com/wp-content/uploads/2022/06/terre-dhermes-givree-bottle-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:28.743Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.133,
+    "syf": 0.16,
+    "swf": 0.573,
+    "shf": 0.8
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/07/100ml-Idole-Nectar-Box-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:28.813Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.18,
+    "syf": 0.107,
+    "swf": 0.573,
+    "shf": 0.807
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/07/25ml-Idole-Nectar-Box-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.782,
+    "checkedAt": "2026-12-24T11:58:52.766Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.193,
+    "syf": 0.187,
+    "swf": 0.667,
+    "shf": 0.713
+  },
   "https://www.scentstore.com/wp-content/uploads/2022/07/50ml-150x150.jpg": {
     "verdict": "boxed",
     "score": 1,
@@ -1427083,6 +1429184,17 @@
     "syf": 0.313,
     "swf": 0.953,
     "shf": 0.467
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/07/50ml-Idole-Nectar-Box-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:28.673Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.253,
+    "syf": 0.147,
+    "swf": 0.54,
+    "shf": 0.753
   },
   "https://www.scentstore.com/wp-content/uploads/2022/07/90ml-150x150.jpg": {
     "verdict": "boxed",
@@ -1427105,6 +1429217,39 @@
     "syf": 0.1,
     "swf": 0.82,
     "shf": 0.82
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/07/Diesel-D-by-Diesel-Eau-de-Toilette-100ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.786,
+    "checkedAt": "2026-12-24T11:58:52.931Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.14,
+    "syf": 0.12,
+    "swf": 0.753,
+    "shf": 0.8
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/07/Diesel-D-by-Diesel-Eau-de-Toilette-30ml-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:53.393Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.173,
+    "syf": 0.147,
+    "swf": 0.687,
+    "shf": 0.813
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/07/Diesel-D-by-Diesel-Eau-de-Toilette-50ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.777,
+    "checkedAt": "2026-12-24T11:58:53.053Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.127,
+    "syf": 0.093,
+    "swf": 0.8,
+    "shf": 0.867
   },
   "https://www.scentstore.com/wp-content/uploads/2022/07/Furla-Authentica-Eau-de-Parfum-100ml-150x150.jpg": {
     "verdict": "boxed",
@@ -1427172,6 +1429317,39 @@
     "swf": 0.388,
     "shf": 0.892
   },
+  "https://www.scentstore.com/wp-content/uploads/2022/07/Narciso-Rodriguez-NARCISO-Eau-de-Parfum-Cristal-30ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:53.119Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.02,
+    "syf": 0.44,
+    "swf": 0.947,
+    "shf": 0.54
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/07/Narciso-Rodriguez-NARCISO-Eau-de-Parfum-Cristal-50ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:53.269Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.027,
+    "syf": 0.433,
+    "swf": 0.953,
+    "shf": 0.547
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/07/Narciso-Rodriguez-NARCISO-Eau-de-Parfum-Cristal-90ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:53.333Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.027,
+    "syf": 0.427,
+    "swf": 0.96,
+    "shf": 0.54
+  },
   "https://www.scentstore.com/wp-content/uploads/2022/07/Paco-Rabanne-Phantom-Eau-de-Toilette-150ml-150x150.jpg": {
     "verdict": "boxed",
     "score": 0.961,
@@ -1427182,6 +1429360,61 @@
     "syf": 0.267,
     "swf": 0.887,
     "shf": 0.687
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/07/Paco-Rabanne-Phantom-Eau-de-Toilette-Refill-Bottle-200ml-2.jpg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-24T11:58:53.558Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/07/Tuscan-Emotion-100ml-box-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.889,
+    "checkedAt": "2026-12-24T11:58:29.031Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.027,
+    "syf": 0.153,
+    "swf": 0.927,
+    "shf": 0.807
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/07/Tuscan-Emotion-30ml-box-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.857,
+    "checkedAt": "2026-12-24T11:58:29.099Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.173,
+    "syf": 0.293,
+    "swf": 0.693,
+    "shf": 0.64
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/07/Tuscan-Emotion-50ml-box-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.901,
+    "checkedAt": "2026-12-24T11:58:29.256Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.093,
+    "syf": 0.26,
+    "swf": 0.82,
+    "shf": 0.7
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/07/britney-spears-fantasy-30ml-gift-set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:29.185Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.065,
+    "syf": 0.182,
+    "swf": 0.873,
+    "shf": 0.627
   },
   "https://www.scentstore.com/wp-content/uploads/2022/07/ermanno-scervino-Box-100ml-2-150x150.jpg": {
     "verdict": "boxed",
@@ -1427282,6 +1429515,17 @@
     "swf": 0.9,
     "shf": 0.633
   },
+  "https://www.scentstore.com/wp-content/uploads/2022/08/Giorgio-Armani-Acqua-di-Gio-Eau-de-Parfum-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.81,
+    "checkedAt": "2026-12-24T11:58:28.963Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.287,
+    "syf": 0.12,
+    "swf": 0.46,
+    "shf": 0.793
+  },
   "https://www.scentstore.com/wp-content/uploads/2022/08/Guerlain-Homme-EDP-100ml.jpg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1427303,6 +1429547,28 @@
     "syf": 0.07,
     "swf": 0.512,
     "shf": 0.86
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/08/Leau-dIssey-Pour-Homme-Eau-Cedre-Eau-de-Toilette-Intense-100ml-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:53.460Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.127,
+    "syf": 0.107,
+    "swf": 0.747,
+    "shf": 0.88
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/08/Leau-dIssey-Pour-Homme-Eau-Cedre-Eau-de-Toilette-Intense-50ml-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:53.751Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.107,
+    "syf": 0.1,
+    "swf": 0.747,
+    "shf": 0.893
   },
   "https://www.scentstore.com/wp-content/uploads/2022/08/Mugler-Alien-Goddess-Eau-de-Parfum-Intense-30ml-150x150.jpg": {
     "verdict": "boxed",
@@ -1427370,6 +1429636,127 @@
     "swf": 0.893,
     "shf": 0.44
   },
+  "https://www.scentstore.com/wp-content/uploads/2022/08/Ralph-Lauren-Ralphs-Club-Parfum-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:53.621Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.22,
+    "syf": 0.047,
+    "swf": 0.78,
+    "shf": 0.92
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/08/Ralph-Lauren-Ralphs-Club-Parfum-50ml-150x150.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:53.882Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.227,
+    "syf": 0.087,
+    "swf": 0.733,
+    "shf": 0.867
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/08/Salvatore-Ferragamo-Bright-Leather-100ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.777,
+    "checkedAt": "2026-12-24T11:58:54.010Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.093,
+    "syf": 0.06,
+    "swf": 0.813,
+    "shf": 0.88
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/08/Salvatore-Ferragamo-Bright-Leather-50ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.777,
+    "checkedAt": "2026-12-24T11:58:29.406Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.147,
+    "syf": 0.12,
+    "swf": 0.72,
+    "shf": 0.78
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/08/Salvatore-Ferragamo-Intense-Leather-100ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.771,
+    "checkedAt": "2026-12-24T11:58:29.333Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.087,
+    "syf": 0.06,
+    "swf": 0.82,
+    "shf": 0.9
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/08/Salvatore-Ferragamo-Intense-Leather-50ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.784,
+    "checkedAt": "2026-12-24T11:58:29.529Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.14,
+    "syf": 0.147,
+    "swf": 0.713,
+    "shf": 0.76
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/08/Salvatore-Ferragamo-Man-Eau-de-Toilette-100ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.773,
+    "checkedAt": "2026-12-24T11:58:29.603Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.107,
+    "syf": 0.06,
+    "swf": 0.793,
+    "shf": 0.867
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/08/Salvatore-Ferragamo-Man-Eau-de-Toilette-50ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.781,
+    "checkedAt": "2026-12-24T11:58:29.714Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.127,
+    "syf": 0.133,
+    "swf": 0.72,
+    "shf": 0.773
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/09/Carolina-Herrera-Very-Good-Girl-Glam-Parfum-30ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.769,
+    "checkedAt": "2026-12-24T11:58:53.685Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.06,
+    "syf": 0.053,
+    "swf": 0.86,
+    "shf": 0.947
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/09/Carolina-Herrera-Very-Good-Girl-Glam-Parfum-50ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.767,
+    "checkedAt": "2026-12-24T11:58:53.817Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.06,
+    "syf": 0,
+    "swf": 0.88,
+    "shf": 0.973
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/09/Carolina-Herrera-Very-Good-Girl-Glam-Parfum-80ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.782,
+    "checkedAt": "2026-12-24T11:58:53.946Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.067,
+    "syf": 0.06,
+    "swf": 0.84,
+    "shf": 0.9
+  },
   "https://www.scentstore.com/wp-content/uploads/2022/09/Delina-Rosee-30ml-150x150.jpg": {
     "verdict": "bottle-only",
     "score": 0.858,
@@ -1427380,6 +1429767,28 @@
     "syf": 0.073,
     "swf": 0.413,
     "shf": 0.853
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/09/Furla-Incantevole-Eau-de-Parfum-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.898,
+    "checkedAt": "2026-12-24T11:58:54.257Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.367,
+    "syf": 0.12,
+    "swf": 0.28,
+    "shf": 0.693
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/09/Furla-Incantevole-Eau-de-Parfum-30ml-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.979,
+    "checkedAt": "2026-12-24T11:58:54.074Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.413,
+    "syf": 0.107,
+    "swf": 0.18,
+    "shf": 0.747
   },
   "https://www.scentstore.com/wp-content/uploads/2022/09/Furla-Meravigliosa-Eau-de-Parfum-150x150.jpg": {
     "verdict": "bottle-only",
@@ -1427413,6 +1429822,17 @@
     "syf": 0.028,
     "swf": 0.28,
     "shf": 0.945
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/09/Jean-Paul-Gualtier-Scandal-Pour-Homme-Le-Parfum-Refill-Bottle-2.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:54.343Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.125,
+    "syf": 0.055,
+    "swf": 0.762,
+    "shf": 0.932
   },
   "https://www.scentstore.com/wp-content/uploads/2022/09/Jimmy-Choo-I-want-Choo-Forever-Eau-de-Parfum-100ml-150x150.jpg": {
     "verdict": "unsure",
@@ -1427513,6 +1429933,61 @@
     "swf": 0.21,
     "shf": 0.853
   },
+  "https://www.scentstore.com/wp-content/uploads/2022/09/Ted-Baker-Mia-50ml-Gift-Set-2022.jpg": {
+    "verdict": "boxed",
+    "score": 0.952,
+    "checkedAt": "2026-12-24T11:58:29.989Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.037,
+    "syf": 0.212,
+    "swf": 0.93,
+    "shf": 0.73
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/3274872449381_-P111115_-GG_EDPB_100ML_TRAVEL-SPRAY_125ML_XMAS22.jpg": {
+    "verdict": "boxed",
+    "score": 0.935,
+    "checkedAt": "2026-12-24T11:58:29.895Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.05,
+    "syf": 0.133,
+    "swf": 0.915,
+    "shf": 0.738
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/3614273854115_1.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:29.806Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.098,
+    "syf": 0.228,
+    "swf": 0.807,
+    "shf": 0.588
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/8052464892495-0.jpg": {
+    "verdict": "boxed",
+    "score": 0.982,
+    "checkedAt": "2026-12-24T11:58:30.320Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.065,
+    "syf": 0.205,
+    "swf": 0.848,
+    "shf": 0.635
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/8052464892679-0.jpg": {
+    "verdict": "boxed",
+    "score": 0.982,
+    "checkedAt": "2026-12-24T11:58:30.588Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.077,
+    "syf": 0.2,
+    "swf": 0.86,
+    "shf": 0.645
+  },
   "https://www.scentstore.com/wp-content/uploads/2022/10/Ariana-Ari-30ml-Set-2023.jpg": {
     "verdict": "boxed",
     "score": 1,
@@ -1427523,6 +1429998,83 @@
     "syf": 0.27,
     "swf": 0.89,
     "shf": 0.505
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/Boss-Bottled-2024-EDT-100ml-gift-set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:30.500Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.052,
+    "syf": 0.28,
+    "swf": 0.887,
+    "shf": 0.527
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/Bvlgari-Rose-Goldea-Blossom-Delight-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:30.677Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.06,
+    "syf": 0.235,
+    "swf": 0.88,
+    "shf": 0.525
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/CK-Eternity-Man-30ml-Gift-Set-2022.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:30.407Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.037,
+    "syf": 0.255,
+    "swf": 0.927,
+    "shf": 0.603
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/CK-Eternity-Woman-30ml-Gift-Set-2022.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:30.795Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.037,
+    "syf": 0.21,
+    "swf": 0.925,
+    "shf": 0.613
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/DG-K-Men-100ml-Gift-Set-2022.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:31.135Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.02,
+    "syf": 0.22,
+    "swf": 0.965,
+    "shf": 0.595
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/DG-Light-Blue-100ml-Gift-Set-2022.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:30.919Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.03,
+    "syf": 0.23,
+    "swf": 0.943,
+    "shf": 0.59
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/DG-Light-Blue-Homme-75ml-Gift-Set-2022.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:31.010Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.022,
+    "syf": 0.215,
+    "swf": 0.943,
+    "shf": 0.642
   },
   "https://www.scentstore.com/wp-content/uploads/2022/10/DG-Q-EDP-50ml-Gift-Set-2023.jpg": {
     "verdict": "boxed",
@@ -1427535,6 +1430087,39 @@
     "swf": 0.885,
     "shf": 0.705
   },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/DG-The-Only-One-50ml-Gift-Set-2022.jpg": {
+    "verdict": "boxed",
+    "score": 0.956,
+    "checkedAt": "2026-12-24T11:58:31.557Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.022,
+    "syf": 0.147,
+    "swf": 0.945,
+    "shf": 0.738
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/Davidoff-Cool-Water-Woman-Gift-Set-2022.jpg": {
+    "verdict": "boxed",
+    "score": 0.848,
+    "checkedAt": "2026-12-24T11:58:31.378Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.068,
+    "syf": 0.122,
+    "swf": 0.86,
+    "shf": 0.807
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/Diesel-OTB-Gift-Set-2023.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:31.470Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.033,
+    "syf": 0.282,
+    "swf": 0.917,
+    "shf": 0.497
+  },
   "https://www.scentstore.com/wp-content/uploads/2022/10/G030482_3346470304826_HABIT-ROUGE-22-EDT-VAPO-100ML.jpg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1427545,6 +1430130,28 @@
     "syf": 0.095,
     "swf": 0.642,
     "shf": 0.875
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/Gentleman-Givenchy-EDP-100ml-Gift-Set-2023.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:31.291Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.105,
+    "syf": 0.205,
+    "swf": 0.855,
+    "shf": 0.603
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/Givenchy-lrresistible-50ml-Gift-Set-2023.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:31.792Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.045,
+    "syf": 0.217,
+    "swf": 0.922,
+    "shf": 0.647
   },
   "https://www.scentstore.com/wp-content/uploads/2022/10/Guerlain-Aqua-Allegoria-Mandarin-Basillic-Gift-Set-2023.jpg": {
     "verdict": "boxed",
@@ -1427557,6 +1430164,17 @@
     "swf": 0.945,
     "shf": 0.657
   },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/HB-The-Scent-Her-50ml-Christmas-Set-2023.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:32.349Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.03,
+    "syf": 0.193,
+    "swf": 0.935,
+    "shf": 0.645
+  },
   "https://www.scentstore.com/wp-content/uploads/2022/10/Initio-Parfum-Prives-Paragon-Eau-de-Parfum-90ml.jpg": {
     "verdict": "boxed",
     "score": 0.752,
@@ -1427567,6 +1430185,17 @@
     "syf": 0.083,
     "swf": 0.745,
     "shf": 0.853
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/Issey-Miyake-Leau-dIssey-EDT-50ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:31.981Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.04,
+    "syf": 0.207,
+    "swf": 0.88,
+    "shf": 0.63
   },
   "https://www.scentstore.com/wp-content/uploads/2022/10/Jean-Paul-Gaultier-Scandal-Homme-100ml-Gift-Set-24.jpg": {
     "verdict": "boxed",
@@ -1427623,6 +1430252,50 @@
     "swf": 0.553,
     "shf": 0.927
   },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/La-Perla-Signature-30ml-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.834,
+    "checkedAt": "2026-12-24T11:58:54.135Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.267,
+    "syf": 0.073,
+    "swf": 0.447,
+    "shf": 0.84
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/La-Perla-Signature-50ml-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.812,
+    "checkedAt": "2026-12-24T11:58:54.194Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.227,
+    "syf": 0.04,
+    "swf": 0.527,
+    "shf": 0.913
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/La-Perla-Signature-90ml-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.8,
+    "checkedAt": "2026-12-24T11:58:54.544Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.207,
+    "syf": 0.013,
+    "swf": 0.58,
+    "shf": 0.967
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/Narciso-for-Her-EDT-50ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:32.068Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.04,
+    "syf": 0.315,
+    "swf": 0.915,
+    "shf": 0.448
+  },
   "https://www.scentstore.com/wp-content/uploads/2022/10/PR-Olympea-50ml-Gift-Set-2023.jpg": {
     "verdict": "boxed",
     "score": 0.901,
@@ -1427633,6 +1430306,28 @@
     "syf": 0.135,
     "swf": 0.902,
     "shf": 0.77
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/Police_CompactSet_BORN_TO_SHINE.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:32.157Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.04,
+    "syf": 0.268,
+    "swf": 0.91,
+    "shf": 0.517
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/10/Police_CompactSet_BORN_TO_SHINE_HER.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:31.882Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.037,
+    "syf": 0.26,
+    "swf": 0.907,
+    "shf": 0.517
   },
   "https://www.scentstore.com/wp-content/uploads/2022/10/VR-Good-Fortune-EDP-10ml-Free-Gift.jpg": {
     "verdict": "bottle-only",
@@ -1427688,6 +1430383,17 @@
     "syf": 0.16,
     "swf": 0.327,
     "shf": 0.747
+  },
+  "https://www.scentstore.com/wp-content/uploads/2022/11/DG-K-EDT-50ml-Gift-Set-2023.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:32.541Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.028,
+    "syf": 0.177,
+    "swf": 0.943,
+    "shf": 0.642
   },
   "https://www.scentstore.com/wp-content/uploads/2022/11/DKNY-Be-Delicious-2025-30ml-Set.jpg": {
     "verdict": "boxed",
@@ -1429108,6 +1431814,17 @@
     "swf": 0.315,
     "shf": 0.978
   },
+  "https://www.scentstore.com/wp-content/uploads/2023/10/Boss-Bottled-EDP50-DS150.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:32.447Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.022,
+    "syf": 0.325,
+    "swf": 0.945,
+    "shf": 0.665
+  },
   "https://www.scentstore.com/wp-content/uploads/2023/10/Calvin-Klein-Eternity-Men-50ml-Gift-Set-2025.jpg": {
     "verdict": "boxed",
     "score": 1,
@@ -1429152,6 +1431869,17 @@
     "swf": 0.853,
     "shf": 0.947
   },
+  "https://www.scentstore.com/wp-content/uploads/2023/10/Chloe-Nomade-edp50-bl100.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:32.254Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.035,
+    "syf": 0.395,
+    "swf": 0.935,
+    "shf": 0.598
+  },
   "https://www.scentstore.com/wp-content/uploads/2023/10/Chloe-Signature-Naturel-Intense-EDP-100-150x150.jpg": {
     "verdict": "boxed",
     "score": 0.819,
@@ -1429185,6 +1431913,17 @@
     "swf": 0.867,
     "shf": 0.587
   },
+  "https://www.scentstore.com/wp-content/uploads/2023/10/Chloe-Signature-edp100-bl100-edp5.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:32.728Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.005,
+    "syf": 0.45,
+    "swf": 0.985,
+    "shf": 0.535
+  },
   "https://www.scentstore.com/wp-content/uploads/2023/10/DG-Devotion-Gift-Set-2023.jpg": {
     "verdict": "boxed",
     "score": 0.946,
@@ -1429207,6 +1431946,17 @@
     "swf": 0.81,
     "shf": 0.603
   },
+  "https://www.scentstore.com/wp-content/uploads/2023/10/Dolce-Gabana-Light-Blue-EDT-50ml-Xmas-Gift-Set-2024.jpg": {
+    "verdict": "boxed",
+    "score": 0.923,
+    "checkedAt": "2026-12-24T11:58:32.902Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.07,
+    "syf": 0.165,
+    "swf": 0.848,
+    "shf": 0.698
+  },
   "https://www.scentstore.com/wp-content/uploads/2023/10/Dolce-Gabana-The-One-EDP-75ml-Xmas-Gift-Set-2024.jpg": {
     "verdict": "boxed",
     "score": 0.815,
@@ -1429217,6 +1431967,17 @@
     "syf": 0.1,
     "swf": 0.797,
     "shf": 0.797
+  },
+  "https://www.scentstore.com/wp-content/uploads/2023/10/Dolce-Gabana-The-One-Pour-Homme-EDT-75ml-Xmas-Gift-Set-2024.jpg": {
+    "verdict": "boxed",
+    "score": 0.823,
+    "checkedAt": "2026-12-24T11:58:32.997Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.107,
+    "syf": 0.117,
+    "swf": 0.807,
+    "shf": 0.795
   },
   "https://www.scentstore.com/wp-content/uploads/2023/10/Elizabeth-Arden-Miniatures-Gift-Set-2024.jpg": {
     "verdict": "boxed",
@@ -1429239,6 +1432000,17 @@
     "syf": 0.16,
     "swf": 0.887,
     "shf": 0.743
+  },
+  "https://www.scentstore.com/wp-content/uploads/2023/10/Ghost-The-Fragrance-10ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 0.947,
+    "checkedAt": "2026-12-24T11:58:32.631Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.048,
+    "syf": 0.17,
+    "swf": 0.887,
+    "shf": 0.703
   },
   "https://www.scentstore.com/wp-content/uploads/2023/10/Giorgio_BH_90ml_Gift_Set-2023.jpg": {
     "verdict": "boxed",
@@ -1430538,6 +1433310,39 @@
     "swf": 0.853,
     "shf": 0.84
   },
+  "https://www.scentstore.com/wp-content/uploads/2024/05/Jean-Paul-Gaultier-Scandal-Le-Parfum-30ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.807,
+    "checkedAt": "2026-12-24T11:58:54.611Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.107,
+    "syf": 0.107,
+    "swf": 0.787,
+    "shf": 0.8
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/05/Jean-Paul-Gaultier-Scandal-Le-Parfum-50ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.788,
+    "checkedAt": "2026-12-24T11:58:54.409Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.087,
+    "syf": 0.06,
+    "swf": 0.827,
+    "shf": 0.873
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/05/Jean-Paul-Gaultier-Scandal-Le-Parfum-80ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.803,
+    "checkedAt": "2026-12-24T11:58:54.812Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.08,
+    "syf": 0.08,
+    "swf": 0.833,
+    "shf": 0.853
+  },
   "https://www.scentstore.com/wp-content/uploads/2024/05/Jean-Paul-Gaultier-Scandal-Pour-Homme-Eau-de-Toilette-100ml-150x150.jpg": {
     "verdict": "boxed",
     "score": 0.886,
@@ -1430570,6 +1433375,39 @@
     "syf": 0.16,
     "swf": 0.8,
     "shf": 0.747
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/05/Jean-Paul-Gaultier-Scandal-Pour-Homme-Le-Parfum-100ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.854,
+    "checkedAt": "2026-12-24T11:58:54.482Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.027,
+    "syf": 0.093,
+    "swf": 0.927,
+    "shf": 0.86
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/05/Jean-Paul-Gaultier-Scandal-Pour-Homme-Le-Parfum-150ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.886,
+    "checkedAt": "2026-12-24T11:58:54.879Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.04,
+    "syf": 0.14,
+    "swf": 0.913,
+    "shf": 0.8
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/05/Jean-Paul-Gaultier-Scandal-Pour-Homme-Le-Parfum-50ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.852,
+    "checkedAt": "2026-12-24T11:58:54.679Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.053,
+    "syf": 0.107,
+    "swf": 0.88,
+    "shf": 0.82
   },
   "https://www.scentstore.com/wp-content/uploads/2024/05/Lancome-Idole-Eau-de-Toilette-100ml-150x150.jpg": {
     "verdict": "unsure",
@@ -1430802,6 +1433640,28 @@
     "swf": 0.203,
     "shf": 0.812
   },
+  "https://www.scentstore.com/wp-content/uploads/2024/06/Diesel-D-Red-Eau-de-Parfum-150x150.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.895,
+    "checkedAt": "2026-12-24T11:58:54.746Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.333,
+    "syf": 0.133,
+    "swf": 0.347,
+    "shf": 0.847
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/06/Diesel-D-Red-Eau-de-Parfum-50ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.803,
+    "checkedAt": "2026-12-24T11:58:55.121Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.113,
+    "syf": 0.16,
+    "swf": 0.787,
+    "shf": 0.807
+  },
   "https://www.scentstore.com/wp-content/uploads/2024/06/Initio-Parfums-Prives-Oud-For-Greatness-Neo-Eau-de-Parfum-90ml.jpg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1430856,6 +1433716,17 @@
     "syf": 0.24,
     "swf": 0.873,
     "shf": 0.62
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/06/Michael-Kors-Pour-Homme-After-Shave-Balm.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:54.992Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.168,
+    "syf": 0.085,
+    "swf": 0.677,
+    "shf": 0.853
   },
   "https://www.scentstore.com/wp-content/uploads/2024/06/Michael-Kors-Pour-Homme-Eau-de-Parfum-100ml-150x150.jpg": {
     "verdict": "boxed",
@@ -1431099,6 +1433970,17 @@
     "swf": 0.673,
     "shf": 0.827
   },
+  "https://www.scentstore.com/wp-content/uploads/2024/07/Giorgio-Armani-Acqua-di-Gio-Parfum-100ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:33.335Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.025,
+    "syf": 0.205,
+    "swf": 0.932,
+    "shf": 0.655
+  },
   "https://www.scentstore.com/wp-content/uploads/2024/07/Jean-Paul-Gaultier-Divine-Le-Parfum-Eau-de-Parfum-Intense-100ml-150x150.jpg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1431263,6 +1434145,17 @@
     "syf": 0.062,
     "swf": 0.268,
     "shf": 0.887
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/07/Prada-Luna-Rossa-Ocean-Eau-de-Toilette-REFILL-Bottle-150ml.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.949,
+    "checkedAt": "2026-12-24T11:58:55.216Z",
+    "width": 560,
+    "height": 560,
+    "sxf": 0.367,
+    "syf": 0.065,
+    "swf": 0.265,
+    "shf": 0.875
   },
   "https://www.scentstore.com/wp-content/uploads/2024/07/Prada-Paradoxe-Vitual-Flower-REFILL.jpg": {
     "verdict": "bottle-only",
@@ -1431605,6 +1434498,39 @@
     "swf": 0.873,
     "shf": 0.427
   },
+  "https://www.scentstore.com/wp-content/uploads/2024/08/Valentino-Donna-Born-In-Roma-Gold-Eau-de-Parfum-100ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:32.808Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.033,
+    "syf": 0.22,
+    "swf": 0.927,
+    "shf": 0.64
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/08/Valentino-Donna-Born-In-Roma-Gold-Eau-de-Parfum-50ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:33.142Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.053,
+    "syf": 0.2,
+    "swf": 0.907,
+    "shf": 0.66
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/08/Valentino-Uomo-Born-In-Roma-Gold-Eau-de-Toilette-100ml.jpg": {
+    "verdict": "boxed",
+    "score": 0.914,
+    "checkedAt": "2026-12-24T11:58:33.434Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.048,
+    "syf": 0.155,
+    "swf": 0.922,
+    "shf": 0.77
+  },
   "https://www.scentstore.com/wp-content/uploads/2024/08/Versace-Eros-Energy-Eau-de-Parfum-100ml-150x150.jpg": {
     "verdict": "boxed",
     "score": 0.988,
@@ -1431737,6 +1434663,17 @@
     "swf": 0.48,
     "shf": 0.92
   },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Armani-Si-Passione-Intense-Eau-de-Parfum-100ml-REFILL.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.941,
+    "checkedAt": "2026-12-24T11:58:55.521Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.395,
+    "syf": 0.083,
+    "swf": 0.287,
+    "shf": 0.902
+  },
   "https://www.scentstore.com/wp-content/uploads/2024/09/Armani-Si-Passione-Intense-Eau-de-Parfum-30ml-150x150.jpg": {
     "verdict": "bottle-only",
     "score": 0.823,
@@ -1431825,6 +1434762,17 @@
     "swf": 0.718,
     "shf": 0.49
   },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Coach-Eau-de-Parfum-90ml-Giftset.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:33.241Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.022,
+    "syf": 0.29,
+    "swf": 0.94,
+    "shf": 0.497
+  },
   "https://www.scentstore.com/wp-content/uploads/2024/09/Coach-For-Men-Eau-de-Toilette-60ml-Giftset.jpg": {
     "verdict": "boxed",
     "score": 1,
@@ -1431835,6 +1434783,28 @@
     "syf": 0.207,
     "swf": 0.95,
     "shf": 0.58
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Coach-Wild-Love-Eau-de-Parfum-50ml-Giftset.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:33.721Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.02,
+    "syf": 0.255,
+    "swf": 0.96,
+    "shf": 0.573
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Coach-Wild-Rose-Eau-de-Parfum-50ml-Giftset.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:33.533Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.035,
+    "syf": 0.26,
+    "swf": 0.91,
+    "shf": 0.532
   },
   "https://www.scentstore.com/wp-content/uploads/2024/09/Cologne-Twist-Deodrant-50g.jpg": {
     "verdict": "bottle-only",
@@ -1432012,6 +1434982,28 @@
     "swf": 0.855,
     "shf": 0.59
   },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Jean-Paul-Gaultier-Le-Male-Eau-de-Toilette-125ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:33.827Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0,
+    "syf": 0.212,
+    "swf": 0.95,
+    "shf": 0.598
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Jimmy-Choo-I-Want-Choo-Le-Parfum-60ml-Giftset.jpg": {
+    "verdict": "boxed",
+    "score": 0.987,
+    "checkedAt": "2026-12-24T11:58:34.054Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.04,
+    "syf": 0.175,
+    "swf": 0.917,
+    "shf": 0.682
+  },
   "https://www.scentstore.com/wp-content/uploads/2024/09/Jimmy-Choo-I-Want-You-EDP-60ml-Gift-Set.jpg": {
     "verdict": "boxed",
     "score": 0.967,
@@ -1432022,6 +1435014,17 @@
     "syf": 0.225,
     "swf": 0.848,
     "shf": 0.65
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Jimmy-Choo-I-Want-You-With-Love-EDP-60ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 0.919,
+    "checkedAt": "2026-12-24T11:58:33.625Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.06,
+    "syf": 0.145,
+    "swf": 0.882,
+    "shf": 0.73
   },
   "https://www.scentstore.com/wp-content/uploads/2024/09/Jimmy-Choo-Man-EDT-50ml-Gift-Set-2025.jpg": {
     "verdict": "boxed",
@@ -1432055,6 +1435058,17 @@
     "syf": 0.098,
     "swf": 0.49,
     "shf": 0.815
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Jimmy-Choo-Original-EDP-60ml-Gift-Set-2025.jpg": {
+    "verdict": "boxed",
+    "score": 0.973,
+    "checkedAt": "2026-12-24T11:58:34.145Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.075,
+    "syf": 0.203,
+    "swf": 0.853,
+    "shf": 0.647
   },
   "https://www.scentstore.com/wp-content/uploads/2024/09/Lacoste-Original-Eau-de-Parfum-60ml-Giftset.jpg": {
     "verdict": "boxed",
@@ -1432099,6 +1435113,17 @@
     "syf": 0.292,
     "swf": 0.93,
     "shf": 0.475
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Michael-Kors-Pour-Femme-Eau-de-Parfum-50ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:34.441Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.018,
+    "syf": 0.27,
+    "swf": 0.96,
+    "shf": 0.547
   },
   "https://www.scentstore.com/wp-content/uploads/2024/09/Moncler-Pour-Femme-EDP-150ML-REFILL.jpg": {
     "verdict": "bottle-only",
@@ -1432177,6 +1435202,17 @@
     "swf": 0.76,
     "shf": 0.853
   },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Moncler-Pour-Homme-Eau-de-Parfum-100ml-Giftset.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:34.340Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.06,
+    "syf": 0.237,
+    "swf": 0.915,
+    "shf": 0.56
+  },
   "https://www.scentstore.com/wp-content/uploads/2024/09/Moncler-Pour-Homme-Eau-de-Parfum-150ML-150x150.jpg": {
     "verdict": "boxed",
     "score": 0.786,
@@ -1432210,6 +1435246,17 @@
     "swf": 0.807,
     "shf": 0.92
   },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Moncler-Sunrise-Pour-Femme-Eau-de-Parfum-100ml-Giftset.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:34.538Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.033,
+    "syf": 0.263,
+    "swf": 0.925,
+    "shf": 0.535
+  },
   "https://www.scentstore.com/wp-content/uploads/2024/09/Moncler-Sunrise-Pour-Femme-Eau-de-Parfum-60ml-150x150.jpg": {
     "verdict": "boxed",
     "score": 0.753,
@@ -1432231,6 +1435278,17 @@
     "syf": 0.06,
     "swf": 0.8,
     "shf": 0.907
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Moncler-Sunrise-Pour-Homme-Eau-de-Parfum-100ml-Giftset.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:34.243Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.028,
+    "syf": 0.253,
+    "swf": 0.943,
+    "shf": 0.54
   },
   "https://www.scentstore.com/wp-content/uploads/2024/09/Moncler-Sunrise-Pour-Homme-Eau-de-Parfum-60ml-150x150.jpg": {
     "verdict": "boxed",
@@ -1432265,6 +1435323,39 @@
     "swf": 0.882,
     "shf": 0.5
   },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Montblanc-Legend-Eau-de-Toilette-50ml-Giftset.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:34.637Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.02,
+    "syf": 0.287,
+    "swf": 0.948,
+    "shf": 0.527
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Moschino-Toy2-Eau-de-Parfum-30ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:34.969Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.033,
+    "syf": 0.265,
+    "swf": 0.93,
+    "shf": 0.512
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Moschino-Toy2-Pearl-Eau-de-Parfum-30ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:34.733Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.03,
+    "syf": 0.27,
+    "swf": 0.92,
+    "shf": 0.492
+  },
   "https://www.scentstore.com/wp-content/uploads/2024/09/Rabanne-1-Million-EDT-100ml-Gift-Set.jpg": {
     "verdict": "boxed",
     "score": 0.971,
@@ -1432275,6 +1435366,17 @@
     "syf": 0.198,
     "swf": 0.8,
     "shf": 0.61
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Rabanne-Invictus-Eau-de-Toilette-100ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:34.860Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.02,
+    "syf": 0.195,
+    "swf": 0.945,
+    "shf": 0.642
   },
   "https://www.scentstore.com/wp-content/uploads/2024/09/Toy-Boy-2-50ml-Gift-Set-2025.jpg": {
     "verdict": "boxed",
@@ -1432353,6 +1435455,17 @@
     "swf": 0.892,
     "shf": 0.532
   },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Versace-Womens-Mini-Set-x3.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:35.155Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.16,
+    "syf": 0.255,
+    "swf": 0.78,
+    "shf": 0.497
+  },
   "https://www.scentstore.com/wp-content/uploads/2024/09/Viktor-Rolf-Spicebomb-90ml-Gift-Set-2025.jpg": {
     "verdict": "boxed",
     "score": 1,
@@ -1432363,6 +1435476,28 @@
     "syf": 0.205,
     "swf": 0.98,
     "shf": 0.613
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Viktor-Rolf-Spicebomb-Eau-de-Toilette-50ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:35.062Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.02,
+    "syf": 0.177,
+    "swf": 0.948,
+    "shf": 0.665
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/09/Viktor-Rolf-Spicebomb-Eau-de-Toilette-90ml-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:35.444Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.028,
+    "syf": 0.215,
+    "swf": 0.945,
+    "shf": 0.595
   },
   "https://www.scentstore.com/wp-content/uploads/2024/09/issey-sel-eau-de-parfum-150ml-refill.jpg": {
     "verdict": "bottle-only",
@@ -1432473,6 +1435608,39 @@
     "syf": 0.213,
     "swf": 0.927,
     "shf": 0.653
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/10/Elie-Saab-Elixir-Love-Eau-de-Parfum-100ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.977,
+    "checkedAt": "2026-12-24T11:58:55.055Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.02,
+    "syf": 0.16,
+    "swf": 0.953,
+    "shf": 0.72
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/10/Elie-Saab-Elixir-Love-Eau-de-Parfum-30ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.955,
+    "checkedAt": "2026-12-24T11:58:55.429Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.04,
+    "syf": 0.16,
+    "swf": 0.913,
+    "shf": 0.713
+  },
+  "https://www.scentstore.com/wp-content/uploads/2024/10/Elie-Saab-Elixir-Love-Eau-de-Parfum-50ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.993,
+    "checkedAt": "2026-12-24T11:58:55.588Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.033,
+    "syf": 0.16,
+    "swf": 0.94,
+    "shf": 0.693
   },
   "https://www.scentstore.com/wp-content/uploads/2024/10/Elizabeth-Arden-Red-Door-30ml-Gift-Set-2024.jpg": {
     "verdict": "boxed",
@@ -1432782,6 +1435950,83 @@
     "swf": 0.693,
     "shf": 0.847
   },
+  "https://www.scentstore.com/wp-content/uploads/2025/01/Lancome-La-Vie-Est-Belle-EDP-30ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:35.541Z",
+    "width": 1025,
+    "height": 1025,
+    "sxf": 0.022,
+    "syf": 0.223,
+    "swf": 0.902,
+    "shf": 0.578
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/01/Lancome-La-Vie-Est-Belle-EDP-50ml-Gift-Set-1.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:35.722Z",
+    "width": 1025,
+    "height": 1025,
+    "sxf": 0.015,
+    "syf": 0.25,
+    "swf": 0.953,
+    "shf": 0.545
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/01/Lancome-La-Vie-Est-Belle-EDP-50ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:35.348Z",
+    "width": 1025,
+    "height": 1025,
+    "sxf": 0.028,
+    "syf": 0.273,
+    "swf": 0.973,
+    "shf": 0.532
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/01/Lancome-La-Vie-Est-Belle-Elixir-REFILL.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.975,
+    "checkedAt": "2026-12-24T11:58:55.360Z",
+    "width": 1025,
+    "height": 1025,
+    "sxf": 0.38,
+    "syf": 0.048,
+    "swf": 0.225,
+    "shf": 0.902
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/01/Marc-Jacobs-Daisy-Eau-de-Fresh-Glow-Eau-de-Toilette.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.874,
+    "checkedAt": "2026-12-24T11:58:55.771Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.282,
+    "syf": 0.043,
+    "swf": 0.417,
+    "shf": 0.922
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/01/Marc-Jacobs-Daisy-Glow-Eau-de-Toilette.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:55.678Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.18,
+    "syf": 0.05,
+    "swf": 0.635,
+    "shf": 0.902
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/01/Marc-Jacobs-Daisy-Love-Glow-Eau-de-Toilette.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:56.224Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.165,
+    "syf": 0.055,
+    "swf": 0.728,
+    "shf": 0.905
+  },
   "https://www.scentstore.com/wp-content/uploads/2025/01/Mugler-Alien-ExtraIntense-Eau-de-Parfum-Intense-30ml-150x150.jpg": {
     "verdict": "boxed",
     "score": 0.89,
@@ -1432815,6 +1436060,17 @@
     "swf": 0.807,
     "shf": 0.893
   },
+  "https://www.scentstore.com/wp-content/uploads/2025/01/Mugler-Alien-ExtraIntense-Eau-de-Parfum-Intense-REFILL.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.978,
+    "checkedAt": "2026-12-24T11:58:56.134Z",
+    "width": 1025,
+    "height": 1025,
+    "sxf": 0.388,
+    "syf": 0.045,
+    "swf": 0.223,
+    "shf": 0.912
+  },
   "https://www.scentstore.com/wp-content/uploads/2025/01/Narciso-Rodriguez-For-Her-EDP-Intense-150x150.jpg": {
     "verdict": "bottle-only",
     "score": 0.867,
@@ -1432825,6 +1436081,61 @@
     "syf": 0.053,
     "swf": 0.413,
     "shf": 0.887
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/01/Rabanne-FAME-Couture-Eau-de-Parfum.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.838,
+    "checkedAt": "2026-12-24T11:58:56.037Z",
+    "width": 1025,
+    "height": 1025,
+    "sxf": 0.29,
+    "syf": 0.11,
+    "swf": 0.427,
+    "shf": 0.815
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/01/Rabanne-Phantom-Elixir-Parfum-Intense-100ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.965,
+    "checkedAt": "2026-12-24T11:58:55.842Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.02,
+    "syf": 0.16,
+    "swf": 0.953,
+    "shf": 0.733
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/01/Rabanne-Phantom-Elixir-Parfum-Intense-150ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.963,
+    "checkedAt": "2026-12-24T11:58:55.925Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.053,
+    "syf": 0.153,
+    "swf": 0.907,
+    "shf": 0.7
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/01/Rabanne-Phantom-Elixir-Parfum-Intense-50ml-150x150.jpg": {
+    "verdict": "boxed",
+    "score": 0.956,
+    "checkedAt": "2026-12-24T11:58:56.381Z",
+    "width": 150,
+    "height": 150,
+    "sxf": 0.033,
+    "syf": 0.16,
+    "swf": 0.94,
+    "shf": 0.733
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/01/Rabanne-Phantom-Elixir-Parfum-Intense-REFILL.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.948,
+    "checkedAt": "2026-12-24T11:58:56.483Z",
+    "width": 1025,
+    "height": 1025,
+    "sxf": 0.367,
+    "syf": 0.06,
+    "swf": 0.263,
+    "shf": 0.863
   },
   "https://www.scentstore.com/wp-content/uploads/2025/01/Steven-Madden-Goldie-Eau-de-Parfum-100ml-150x150.jpg": {
     "verdict": "boxed",
@@ -1433353,6 +1436664,17 @@
     "syf": 0.08,
     "swf": 0.247,
     "shf": 0.907
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/03/Giorgio-Armani-Si-Eau-de-Parfum-100ml-Refill-Bottle.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.98,
+    "checkedAt": "2026-12-24T11:58:56.316Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.393,
+    "syf": 0.028,
+    "swf": 0.225,
+    "shf": 0.938
   },
   "https://www.scentstore.com/wp-content/uploads/2025/03/Jasper-Conran-Aegean-Man-EDT-100ml.jpg": {
     "verdict": "boxed",
@@ -1434278,6 +1437600,17 @@
     "swf": 0.36,
     "shf": 0.753
   },
+  "https://www.scentstore.com/wp-content/uploads/2025/09/Boss-Bottled-Beyond-Eau-de-Parfum-50ml-Gift-Set-2025.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:35.845Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.065,
+    "syf": 0.205,
+    "swf": 0.87,
+    "shf": 0.627
+  },
   "https://www.scentstore.com/wp-content/uploads/2025/09/Coach-Gold-Eau-de-Parfum-30ml-150x150.jpg": {
     "verdict": "boxed",
     "score": 0.764,
@@ -1434641,6 +1437974,17 @@
     "swf": 0.802,
     "shf": 0.73
   },
+  "https://www.scentstore.com/wp-content/uploads/2025/09/Police-Rich-Guy-Eau-de-Toilette-30ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:35.628Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.083,
+    "syf": 0.323,
+    "swf": 0.835,
+    "shf": 0.443
+  },
   "https://www.scentstore.com/wp-content/uploads/2025/09/Police-Wild-Night-Man-Eau-de-Toilette-100ml-Gift-Set.jpg": {
     "verdict": "boxed",
     "score": 1,
@@ -1434717,6 +1438061,50 @@
     "syf": 0.067,
     "swf": 0.467,
     "shf": 0.887
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/09/YSL-Black-Opium-50ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:35.978Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.04,
+    "syf": 0.16,
+    "swf": 0.953,
+    "shf": 0.667
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/09/YSL-Black-Opium-90ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:36.090Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.037,
+    "syf": 0.228,
+    "swf": 0.953,
+    "shf": 0.565
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/09/YSL-Libre-EDP-50ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:36.597Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.077,
+    "syf": 0.19,
+    "swf": 0.877,
+    "shf": 0.623
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/09/YSL-Libre-EDP-90ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 0.988,
+    "checkedAt": "2026-12-24T11:58:36.283Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.055,
+    "syf": 0.163,
+    "swf": 0.925,
+    "shf": 0.688
   },
   "https://www.scentstore.com/wp-content/uploads/2025/09/YSL-Libre-Eau-de-Parfum-90ml-Gift-Set-2025.jpg": {
     "verdict": "boxed",
@@ -1434838,6 +1438226,17 @@
     "syf": 0.203,
     "swf": 0.88,
     "shf": 0.625
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/10/3614274654158.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:36.691Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.018,
+    "syf": 0.2,
+    "swf": 0.945,
+    "shf": 0.565
   },
   "https://www.scentstore.com/wp-content/uploads/2025/10/3614274668476.jpg": {
     "verdict": "boxed",
@@ -1435026,6 +1438425,17 @@
     "swf": 0.912,
     "shf": 0.398
   },
+  "https://www.scentstore.com/wp-content/uploads/2025/10/Carolina-Herrera-La-Bomba-Gift-Set-Contents.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:36.786Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.138,
+    "syf": 0.268,
+    "swf": 0.723,
+    "shf": 0.49
+  },
   "https://www.scentstore.com/wp-content/uploads/2025/10/Deep-Night-10ml-Gift-Set.jpg": {
     "verdict": "boxed",
     "score": 0.944,
@@ -1435147,6 +1438557,17 @@
     "swf": 0.833,
     "shf": 0.63
   },
+  "https://www.scentstore.com/wp-content/uploads/2025/10/Prada-Paradoxe-50ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-24T11:58:37.100Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.05,
+    "syf": 0.25,
+    "swf": 0.88,
+    "shf": 0.522
+  },
   "https://www.scentstore.com/wp-content/uploads/2025/10/Rabanne-FAME-50ml-Gift-Set.jpg": {
     "verdict": "boxed",
     "score": 0.954,
@@ -1435157,6 +1438578,17 @@
     "syf": 0.287,
     "swf": 0.62,
     "shf": 0.485
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/10/Versace-Crystal-Emerald-Body-Lotion.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.841,
+    "checkedAt": "2026-12-24T11:58:56.679Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.295,
+    "syf": 0.113,
+    "swf": 0.405,
+    "shf": 0.782
   },
   "https://www.scentstore.com/wp-content/uploads/2025/10/Versace-Crystal-Emerald-Eau-de-Parfum-30ml-150x150.jpg": {
     "verdict": "unsure",
@@ -1435223,6 +1438655,17 @@
     "syf": 0.028,
     "swf": 0.237,
     "shf": 0.948
+  },
+  "https://www.scentstore.com/wp-content/uploads/2025/10/YSL-Myslf-EDP-100ml-Gift-Set.jpg": {
+    "verdict": "boxed",
+    "score": 0.962,
+    "checkedAt": "2026-12-24T11:58:37.010Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.04,
+    "syf": 0.125,
+    "swf": 0.948,
+    "shf": 0.733
   },
   "https://www.scentstore.com/wp-content/uploads/2025/11/Ariana-Grande-Mod-Vanilla-100ml-150x150.jpg": {
     "verdict": "boxed",
@@ -1447015,6 +1450458,17 @@
     "syf": 0.172,
     "swf": 0.31,
     "shf": 0.665
+  },
+  "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwc3b974d2/products/BYREDO/UK200027381_BYREDO.jpg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-24T11:58:57.363Z",
+    "width": 1750,
+    "height": 1750,
+    "sxf": 0.225,
+    "syf": 0.1,
+    "swf": 0.552,
+    "shf": 0.77
   },
   "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwc3d87dfa/products/BYREDO/UK200054581_BYREDO.jpg": {
     "verdict": "bottle-only",
