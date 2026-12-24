@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 160,
+ "folded": 159,
  "groups": [
   {
    "canonical": "set-abercrombie-and-fitch-fierce-gift-set-edc-100ml-edc-10ml",
@@ -447,7 +447,6 @@
      "scent": "212 nyc",
      "signature": "1x100body|1x100fragrance|1x10fragrance",
      "shops": [
-      "beaute-boulevard",
       "mybeauty-boutique",
       "p-eleven"
      ]
@@ -4770,38 +4769,6 @@
    ]
   },
   {
-   "canonical": "set-versace-bright-crystal-absolu-gift-set-2-x-30ml-edp",
-   "absorbed": [
-    "set-versace-bright-crystal-absolu-gift-set-2-x-30ml-edp-30ml-edp"
-   ],
-   "members": [
-    {
-     "id": "set-versace-bright-crystal-absolu-gift-set-2-x-30ml-edp",
-     "brand": "Versace",
-     "name": "Bright Crystal Absolu Gift Set 2 x 30ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "absolu bright crystal",
-     "signature": "2x30fragrance",
-     "shops": [
-      "mybeauty-boutique"
-     ]
-    },
-    {
-     "id": "set-versace-bright-crystal-absolu-gift-set-2-x-30ml-edp-30ml-edp",
-     "brand": "Versace",
-     "name": "Bright Crystal Absolu Gift Set 2 x 30ml EDP 30ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "absolu bright crystal",
-     "signature": "2x30fragrance",
-     "shops": [
-      "beaute-boulevard"
-     ]
-    }
-   ]
-  },
-  {
    "canonical": "set-versace-bright-crystal-gift-set-50ml-edt-100ml-body-lotion",
    "absorbed": [
     "set-versace-bright-crystal-gift-set-edt-50ml-body-lotion-100ml"
@@ -7217,6 +7184,38 @@
      "signature": "4x15fragrance",
      "shops": [
       "debenhams"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
      ]
     }
    ]
