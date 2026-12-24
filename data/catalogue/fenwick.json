@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-24T08:14:47.135Z",
-  "seenAt": "2026-12-24T08:14:47.135Z",
+  "updatedAt": "2026-12-24T12:14:41.346Z",
+  "seenAt": "2026-12-24T12:14:41.346Z",
   "source": "live",
   "listings": [
     {
@@ -6615,7 +6615,7 @@
       "priceGbp": 102,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "An ambery-musky fragrance that captures the essence of St. Moritz. A luminous and enveloping winter-inspired scent that invites you to embark on a journey and soak in the beauty of a winter's day.",
       "productType": "Men's Fragrances",
@@ -11100,7 +11100,7 @@
       "priceGbp": 62,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "J'adore hair mist, infused with pearlescent particles and gold glitter, unfurls the iconic fragrance's sensual and floral signature. Worn alone or layered to prolong the trail of J'adore, it delicately perfumes the hair all day long, while leaving a subtle, light shimmering finish. This hair mist provides a sensation of hydration and lightness. Hair is supple, luminous and infinitely soft. Its amphora, a jewel-like bottle, transparently reveals fine gold glitter that captures the light with every movement. Both precious and minimalist, the amphora is crafted with a lighter glass weight¹ to retain only the essential: the fragrance itself. Elegant and desirable, the fragrance defines itself as a personal signature, an essential to carry with you to elevate every moment. A precious daily ritual that illuminates the woman who wears it. ¹ Glass weight reduced by 41% compared to the previous version (40 ml format from 2020)..",
       "productType": "Women's Fragrances",
@@ -26832,7 +26832,7 @@
       "priceGbp": 49,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "The Miss Dior Blooming Bouquet Roller-Pearl 20ml by Dior offers a portable interpretation of the beloved floral fragrance. Designed for effortless application on the go, it reveals fresh and elegant floral notes inspired by a blooming bouquet. A sophisticated addition to any fragrance collection..",
       "productType": "Men's Fragrances",
