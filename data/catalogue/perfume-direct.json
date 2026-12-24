@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-24T04:40:11.066Z",
-  "seenAt": "2026-12-24T04:40:11.066Z",
+  "updatedAt": "2026-12-24T08:14:47.135Z",
+  "seenAt": "2026-12-24T08:14:47.135Z",
   "source": "live",
   "listings": [
     {
@@ -1265,7 +1265,7 @@
       "priceGbp": 46.99,
       "wasPriceGbp": 70,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Elie Saab Elixir Love is a luxurious fruity floral chypre Eau de Parfum inspired by love and passion. Damask rose and a cherry accord open the fragrance, followed by a floral heart of rose absolute, neroli and jasmine. Oakmoss, patchouli, ambroxan and the signature Love Accord form a sensual, long-lasting base. It comes in a pomegranate-hued glass sphere topped with a gold-toned cap.. Fragrance Type: Fruity, Floral, Chypre. Fragrance Notes: - Top notes: Damask Rose Essence, Cherry Accord - Middle notes: Damask Rose Absolute, Neroli, Jasmine Absolute - Base notes: Oakmoss, Patchouli, Ambroxan, Love Accord. Launched: 2024.",
       "productType": "Women's Perfume",
