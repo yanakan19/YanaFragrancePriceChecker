@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-24T00:51:22.330Z",
-  "seenAt": "2026-12-24T00:51:22.330Z",
+  "updatedAt": "2026-12-24T04:40:11.066Z",
+  "seenAt": "2026-12-24T04:40:11.066Z",
   "source": "live",
   "listings": [
     {
@@ -1785,7 +1785,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Blackcurrant, bergamot and lemon open sharp and vivid, a dark berry brightness that feels clean and immediately confident. Lily of the valley, caramel, sandalwood and freesia follow through the heart, soft and warm and gently sweet with a woody undertone that adds quiet elegance. Musk, cedarwood, vetiver, and moss close it cleanly and naturally, grounding the whole composition in a dry, earthy base that lingers with understated refinement.. Top Notes: Blackcurrant, Bergamot, Lemon Heart Notes: Lily of the Valley, Caramel, Sandalwood, Freesia Base Notes: Musk, Cedarwood, Vetiver, Moss.",
       "productType": null,

@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-24T00:51:22.330Z",
-  "seenAt": "2026-12-24T00:51:22.330Z",
+  "updatedAt": "2026-12-24T04:40:11.066Z",
+  "seenAt": "2026-12-24T04:40:11.066Z",
   "source": "live",
   "listings": [
     {
@@ -15504,7 +15504,7 @@
       "priceGbp": 139.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Step into a rugged world of Norse legend with the LEGO Ideas 21343 Viking Village. This immersive set recreates a windswept settlement with intricately designed buildings, dramatic terrain and authentic details throughout. From the forge to the watchtower, each section tells its own story. Built for display as much as enjoyment, it offers a richly rewarding experience for fans of history, craftsmanship and atmospheric LEGO builds.. Age: 18+. Pieces: 2103. Dimensions: 50cm x 39cm x 24cm.",
       "productType": "LEGO",
