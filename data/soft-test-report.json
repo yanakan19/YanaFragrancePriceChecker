@@ -6,6 +6,30 @@
       "file": "tests/dealsBrandDirect.test.ts",
       "title": "surfaces Perfume Click deals like any other shop",
       "message": "expected false to be true // Object.is equality"
+    },
+    {
+      "check": "puts-each-of-those-rows-on-a-product-of-its-own",
+      "file": "tests/perfumeDirectSizes.test.ts",
+      "title": "puts each of those rows on a product of its own size in the built catalogue",
+      "message": "Givenchy Irresistible Eau de Toilette Women's Perfume Spray (100ml) 100ml (74.99): expected 100 to be 80 // Object.is equality"
+    },
+    {
+      "check": "are-a-few-hundred-with-the-owner",
+      "file": "tests/perfumeOil.test.ts",
+      "title": "are a few hundred, with the owner's fifteen Nicchia attars among them",
+      "message": "expected 12 to be greater than or equal to 15"
+    },
+    {
+      "check": "pair-differing-by-pipe",
+      "file": "tests/productNameNoise.test.ts",
+      "title": "has no pair differing only by a pipe segment",
+      "message": "expected [ …(3) ] to deeply equal []"
+    },
+    {
+      "check": "pipe-outside-allowlist",
+      "file": "tests/productNameNoise.test.ts",
+      "title": "has no \"|\" in a name outside the verified allowlist",
+      "message": "expected [ …(5) ] to deeply equal []"
     }
   ]
 }
