@@ -1,7 +1,7 @@
 {
   "retailerId": "bujairami",
-  "updatedAt": "2026-12-25T11:14:32.617Z",
-  "seenAt": "2026-12-25T11:14:32.617Z",
+  "updatedAt": "2026-12-25T15:17:32.708Z",
+  "seenAt": "2026-12-25T15:17:32.708Z",
   "source": "live",
   "listings": [
     {
@@ -1730,7 +1730,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "A bold and elegant fragrance opening with spicy black pepper. The heart reveals the delicate floral sweetness of orange blossom, while woody accords and rich bourbon vanilla create a warm, smooth, and sensual finish.. Fragrance Notes . Top: Black Pepper. Heart: Orange Blossom. Base: Woody Accord, Bourbon Vanilla. Profile: Spicy • Floral • Woody • Sweet • Warm.",
       "productType": null,

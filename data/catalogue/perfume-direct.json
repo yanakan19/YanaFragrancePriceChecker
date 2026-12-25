@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-25T11:14:37.314Z",
-  "seenAt": "2026-12-25T11:14:37.314Z",
+  "updatedAt": "2026-12-25T15:16:06.659Z",
+  "seenAt": "2026-12-25T15:16:06.659Z",
   "source": "live",
   "listings": [
     {
@@ -2431,7 +2431,7 @@
       "priceGbp": 78.99,
       "wasPriceGbp": 80,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Charlotte Tilbury Joyphoria Eau de Parfum is a warm floral fragrance created to boost feelings of happiness. Charlotte worked with a scientist at IFF, using the IFF Scentcube algorithm to identify the notes most associated with joy. Petitgrain, coconut water and neroli open the fragrance, followed by tuberose, jasmine and ylang-ylang, before vanilla, cashmere wood and powdery musks settle into a soft, radiant finish.. Fragrance Type: Warm Floral. Fragrance Notes: - Top notes: Joyful Petitgrain Oil, Euphoric Coconut Water Accord, Uplifting Neroli Oil - Middle notes: Intoxicating Tuberose Absolute, Warm Jasmine Sambac, Radiant Ylang-Ylang - Base notes: Enchanting Vanilla Bean Extract, Velvety Cashmere Wood, Powdery Musks. Launched: 2024.",
       "productType": "Women's Perfume",
