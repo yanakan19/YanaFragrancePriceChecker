@@ -1,7 +1,7 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2026-12-25T15:17:25.468Z",
-  "seenAt": "2026-12-25T15:17:25.468Z",
+  "updatedAt": "2026-12-25T19:11:36.318Z",
+  "seenAt": "2026-12-25T19:11:36.318Z",
   "source": "live",
   "listings": [
     {
@@ -275,9 +275,9 @@
       "variantId": null
     },
     {
-      "retailerSku": "11469621854375-Default Title",
+      "retailerSku": "11469621854375-525 ML",
       "url": "https://assaf.ae/products/مليون-أروقيت-million-arrogate",
-      "rawTitle": "مليون أروقيت | Million Arrogate",
+      "rawTitle": "مليون أروقيت | Million Arrogate 525 ML",
       "rawBrand": "Assaf Trading LLC",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/IMG_8591.png?v=1798035794",
@@ -286,14 +286,15 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "house-direct",
-      "description": "Million Arrogate Collection. Three men's fragrances from ASSAF, combining fresh, fruity and citrus notes with warm woody and amber bases. The collection contains one of each:. Hook Blue – 200 ml. A refreshing fruity and spicy opening, an aromatic heart, and a rich woody finish.. Top: Cardamom, bergamot, pear. Heart: Lavender, patchouli, cumin. Base: Vetiver, cedarwood, sandalwood. Boom Blue – 200 ml. A fresh, energetic blend of pear and apple with patchouli, amber and sandalwood.. Top: Pear, apple, cumin. Heart: Labdanum, orange blossom, patchouli. Base: Vetiver, amber, sandalwood. Addict Blue – 125 ml. An elegant fragrance blending bright citrus and a floral heart with dry amber and tonka beans, ideal for evenings and special occasions.. Top: Bergamot, orange. Heart: Geranium, orange blossom. Base: Dry amber, tonka beans.",
+      "description": "This set includes:. Hook Blue (200 ml); Boom Blue (200 ml); Addict Blue (125 ml).. . Three men's fragrances from ASSAF, combining fresh, fruity and citrus notes with warm woody and amber bases.. Hook Blue – 200 ml. A refreshing fruity and spicy opening, an aromatic heart, and a rich woody finish.. Top: Cardamom, bergamot, pear. Heart: Lavender, patchouli, cumin. Base: Vetiver, cedarwood, sandalwood. Boom Blue – 200 ml. A fresh, energetic blend of pear and apple with patchouli, amber and sandalwood.. Top: Pear, apple, cumin. Heart: Labdanum, orange blossom, patchouli. Base: Vetiver, amber, sandalwood. Addict Blue – 125 ml. An elegant fragrance blending bright citrus and a floral heart with dry amber and tonka beans, ideal for evenings and special occasions.. Top: Bergamot, orange. Heart: Geranium, orange blossom. Base: Dry amber, tonka beans.",
       "productType": "Gift Set",
       "nativePrice": {
         "amount": 199,
         "currency": "AED"
       },
+      "nativeWasPrice": 549,
       "retailerId": "assaf",
-      "firstSeenAt": "2026-12-23T16:47:14.098Z",
+      "firstSeenAt": "2026-12-25T19:11:36.318Z",
       "status": "active",
       "delistedAt": null,
       "relistedAt": null,
@@ -303,7 +304,7 @@
     {
       "retailerSku": "PKG-PHAP-SF-00097",
       "url": "https://assaf.ae/products/pink-box",
-      "rawTitle": "PINK BOX",
+      "rawTitle": "PINK BOX Perfect for gifting 🎁",
       "rawBrand": "Assaf Trading LLC",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/pink-box.png?v=1797897692",
@@ -5920,6 +5921,33 @@
       "delistedAt": null,
       "relistedAt": "2026-10-24T14:21:19.119Z",
       "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
+      "retailerSku": "11469621854375-Default Title",
+      "url": "https://assaf.ae/products/مليون-أروقيت-million-arrogate",
+      "rawTitle": "مليون أروقيت | Million Arrogate",
+      "rawBrand": "Assaf Trading LLC",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/IMG_8591.png?v=1798035794",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "Million Arrogate Collection. Three men's fragrances from ASSAF, combining fresh, fruity and citrus notes with warm woody and amber bases. The collection contains one of each:. Hook Blue – 200 ml. A refreshing fruity and spicy opening, an aromatic heart, and a rich woody finish.. Top: Cardamom, bergamot, pear. Heart: Lavender, patchouli, cumin. Base: Vetiver, cedarwood, sandalwood. Boom Blue – 200 ml. A fresh, energetic blend of pear and apple with patchouli, amber and sandalwood.. Top: Pear, apple, cumin. Heart: Labdanum, orange blossom, patchouli. Base: Vetiver, amber, sandalwood. Addict Blue – 125 ml. An elegant fragrance blending bright citrus and a floral heart with dry amber and tonka beans, ideal for evenings and special occasions.. Top: Bergamot, orange. Heart: Geranium, orange blossom. Base: Dry amber, tonka beans.",
+      "productType": "Gift Set",
+      "nativePrice": {
+        "amount": 199,
+        "currency": "AED"
+      },
+      "retailerId": "assaf",
+      "firstSeenAt": "2026-12-23T16:47:14.098Z",
+      "lastSeenAt": "2026-12-25T15:17:25.468Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-25T19:11:36.318Z",
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
       "variantId": null
     },
     {

@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-25T15:20:39.803Z",
-  "seenAt": "2026-12-25T15:20:39.803Z",
+  "updatedAt": "2026-12-25T19:14:49.735Z",
+  "seenAt": "2026-12-25T19:14:49.735Z",
   "source": "live",
   "listings": [
     {
@@ -934,7 +934,7 @@
       "priceGbp": 13,
       "wasPriceGbp": 19,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Indulge in serene softness with our White Tea & Elderflower Body Butter. Rich and delicate with an uplifting scent..",
       "productType": "Body Butters",
