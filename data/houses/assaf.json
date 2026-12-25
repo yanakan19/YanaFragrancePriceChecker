@@ -1,9 +1,63 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2026-12-25T07:15:15.589Z",
-  "seenAt": "2026-12-25T07:15:15.589Z",
+  "updatedAt": "2026-12-25T11:14:23.639Z",
+  "seenAt": "2026-12-25T11:14:23.639Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "PRP-ON-24000",
+      "url": "https://assaf.ae/products/proino-pegasus-100-ml",
+      "rawTitle": "Proino Pegasus - 100 ML 100 ML",
+      "rawBrand": "Assaf Trading LLC",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/f44492d3-d64b-45cc-80d3-108074d36cd2-1000x1000-rBtomb4XzQOuFTPrFhDfIRknX6VYWrUJF8XFMJVU.webp?v=1766581535",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "Proino Pegasus | 100 ML . Like a cloud of purity embracing the horizon, Proino Pegasus carries a hidden magic that combines authenticity and modernity, where strength meets luxury in a harmony that tells a story of prestige and allure.. Fragrance Notes . Top Notes: Mandarin, Orange, Peach, Strawberry. Heart Notes: Jasmine. Base Notes: Amber, Patchouli, Sandalwood. The Details . Size: 100 ml Type: Eau de Parfum Character: Fresh, fruity, warm. How to Apply . Spray right after a shower, while your pores are open, and it will last longer.. One spray on each wrist and one behind the ear. Don't rub.. Moisturize first; fragrance holds better on hydrated skin..",
+      "productType": "Perfume",
+      "nativePrice": {
+        "amount": 99,
+        "currency": "AED"
+      },
+      "nativeWasPrice": 199,
+      "retailerId": "assaf",
+      "firstSeenAt": "2026-12-25T11:14:23.639Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "SP-MSK-75-004000",
+      "url": "https://assaf.ae/products/miss-sakura-75-ml",
+      "rawTitle": "Miss Sakura - 75 ML 75 ML",
+      "rawBrand": "Assaf Trading LLC",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0621/8081/9111/files/Miss_Sakura_75ML.jpg?v=1797866335",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "Miss Sakura | 75 ML . Miss Sakura is a sakura perfume for women, inspired by the best days of spring. It brings the bright colours of love into every moment of your day and leaves something soft behind that is hard to resist.. Fragrance Notes . Top Notes: Green notes with a touch of cinnamon. Heart Notes: Cherry blossom, rose, jasmine, ylang-ylang. Base Notes: Mimosa, violet, musk, cedarwood. The Details . Size: 75 ml Category: Women's Character: Floral, musky, calm. Longevity . It stays on skin for many hours, thanks to the ingredients in the blend.. How to Apply . Spray right after a shower, while your pores are open, and it will last longer.. One spray on each wrist and one behind the ear. Don't rub.. A light spray on your scarf or bag keeps the scent with you all day..",
+      "productType": "Perfume",
+      "nativePrice": {
+        "amount": 99,
+        "currency": "AED"
+      },
+      "nativeWasPrice": 125,
+      "retailerId": "assaf",
+      "firstSeenAt": "2026-12-25T11:14:23.639Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "TBK-100-ON-05500",
       "url": "https://assaf.ae/products/tobacco-black-40",
@@ -19,7 +73,7 @@
       "description": "اختيار يعزّز حضورك من أول لحظة، توباكو بلاك من عساف يفتتح بنفحات الزعفران والتفاح مع لمسة ورد تعطي انطباعًا غنيًا وواضحًا، يتشكّل القلب حول الفلفل مع طابع حلو يضيف توازنًا عطريا فريدا، وترتكز التركيبــة علـــى قاعــدة مــــــــن الطـــحالــب وخشــــب الأرز والفانيليا والعنبر ما يمنح العطر ثباتًا ممتدًا ورائحة مستقرة تحافظ على وضوحها مع مرور الوقت، في بناء عطري متماسك يعكس أسلوبًا هادئًا وحضورًا ثابتًا . المقدمة : زعفران، تفاح، ورد. القلب : فلفل، طابع حلو. القاعدة : طحالب، خشب الأرز، فانيليا، عنبر. . التصنيف العطري : خشبي، مسكي. الأداء : ثبات طويل، فوحان عالي. الاستخدام: المساء والمناسبات. . .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 109,
+        "amount": 99,
         "currency": "AED"
       },
       "nativeWasPrice": 375,
@@ -46,7 +100,7 @@
       "description": "Tobacco Rage 32: A Perfume Built for Performance and Luxury . Tobacco Rage 32 is a luxury men’s perfume from Assaf, and it’s made to go with you all day. Bergamot and saffron open it up, and the first few minutes feel clean and crisp. The heart turns to cedarwood with a touch of fruit that gives it a different angle. The base settles into dry amber and sandalwood, and the scent builds slowly, getting clearer the longer you wear it. It holds its shape from the first spray to the last trace, and it’s a great pick if you like refined unisex perfumes.. . Fragrance Notes . Top: Bergamot, Saffron. Heart: Cedarwood, Sweet Fruits. Base: Dry Amber, Sandalwood. It moves smoothly between these notes. The opening has the feel of a rich saffron perfume, the base brings the warmth of an elegant amber perfume with a deep sandalwood perfume richness, and the whole thing walks in with confidence. People around you will notice.. Longevity on Clothes . On fabric, Tobacco Rage 32 holds up for a medium to long stretch, and the balance is just Right.. How to Wear It . Spray Right after a shower. Your pores are open, so the scent lasts longer.. Put it on your wrists and behind your ears, and don’t rub. Rubbing breaks the fragrance molecules down.. Moisturize first. It helps the perfume stick around.. Conclusion . Tobacco Rage 32 balances clean and fresh, and it suits someone who’s confident and a little bold. The notes make themselves known, and heads turn.. Frequently Asked Questions . What type of perfume is Tobacco Rage 32? . Tobacco Rage 32 is a woody, fruity, sweet perfume. The balance is easy to notice, and it shows in the quality.. How long does Tobacco Rage 32 last, and how far does it project? . Tobacco Rage 32 lasts well, for many hours, and its notes help it hold on even longer.. When should I wear Tobacco Rage 32? . Tobacco Rage 32 works for formal occasions, and it’s just as good as a daily scent.. What is Assaf’s Golden Guarantee? . At Assaf, we’re sure this fragrance will stay in your memory, and your taste comes first, so we offer our strongest promise:. “Try the fragrance however you like. If it doesn’t live up to your expectations, bring it back and get your money back within 7 days of receiving your order.”. No questions asked. No complications. Because we’re that confident in our quality..",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 109,
+        "amount": 99,
         "currency": "AED"
       },
       "nativeWasPrice": 375,

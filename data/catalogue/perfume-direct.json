@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-25T07:13:52.604Z",
-  "seenAt": "2026-12-25T07:13:52.604Z",
+  "updatedAt": "2026-12-25T11:14:37.314Z",
+  "seenAt": "2026-12-25T11:14:37.314Z",
   "source": "live",
   "listings": [
     {
@@ -4441,7 +4441,7 @@
       "priceGbp": 59.99,
       "wasPriceGbp": 75,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Discover timeless elegance with the Hermes Terre d'Hermes Eau De Toilette Men's Aftershave Spray Gift Set. This luxurious set includes a 50ml Eau De Toilette Spray and a 40ml Hair & Body Shower Gel. Perfect for any occasion, this exquisite collection offers a harmonious blend of earthy and woody notes, providing a sophisticated and long-lasting fragrance experience. Ideal for gifting or personal indulgence.. Fragrance Type: Aromatic, Woody. Fragrance Notes: - Top notes: Orange, Grapefruit - Middle notes: Pepper, Pelargonium - Base notes: Patchouli, Cedar, Vetiver, Benzoin. Launched: 2006. Gift Set Includes: - 50ml EDT - 40ml Hair & Body Shower Gel .",
       "productType": "Men's Aftershave",
@@ -89915,7 +89915,7 @@
       "priceGbp": 48.99,
       "wasPriceGbp": 52.8,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Hermes Eau Des Merveilles is an enchanting woody fragrance for women. A fairy-tale perfume will lead you to a magical world of sparkling femininity imagined without a noticeable floral scent. A fragrance composed of smooth, vanilla toned benzoin and ambergris woody notes, a soothing walk amongst wild orange trees. For the free-spirited soul who lives outside the box and doesn't conform to society. Fragrance Type: Woody Fragrance Notes: - Top notes: Orange, Lemon, Elemi Resin - Middle notes: Amber, Pink Pepper, Violet, Pepper - Base notes: Fir, Oakmoss, Cedar, Madagascar Vetiver Launched: 2004 .",
       "productType": "Women's Perfume",
