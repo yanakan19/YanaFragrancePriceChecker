@@ -1,4 +1,17 @@
 {
   "limit": 4,
-  "findings": []
+  "findings": [
+    {
+      "check": "surfaces-perfume-click-deals-like-any-other-shop",
+      "file": "tests/dealsBrandDirect.test.ts",
+      "title": "surfaces Perfume Click deals like any other shop",
+      "message": "expected false to be true // Object.is equality"
+    },
+    {
+      "check": "missing-sets-and-excluded-kinds",
+      "file": "tests/unnamedSets.test.ts",
+      "title": "holds the sets that were missing, and none of the vial sets or home fragrance sets",
+      "message": "expected false to be true // Object.is equality"
+    }
+  ]
 }
