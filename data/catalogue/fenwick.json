@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-25T03:27:14.386Z",
-  "seenAt": "2026-12-25T03:27:14.386Z",
+  "updatedAt": "2026-12-25T07:13:52.604Z",
+  "seenAt": "2026-12-25T07:13:52.604Z",
   "source": "live",
   "listings": [
     {
@@ -3142,7 +3142,7 @@
       "priceGbp": 135,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "N°5 L'Eau Twist and Spray from CHANEL offers a convenient way to enjoy the iconic fragrance wherever you go. Featuring a fresh, luminous abstract floral bouquet, this refillable purse spray allows you to refresh your scent throughout the day. Presented with three 20ml sprays, it combines timeless elegance with practical portability..",
       "productType": "Fragrance",
@@ -9030,7 +9030,7 @@
       "priceGbp": 175,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "A lightweight oil with a citrussy freshness that gives way to a floral heart of jasmine notes, set against a backdrop of white musk notes. Smooth and sensual in texture, it envelops the body and hair in a delicate scent that combines harmoniously with each of the LES EXCLUSIFS DE CHANEL fragrances. The bottle has been redesigned and now features a flow reducer, offering easier application and a unique multisensory experience. .",
       "productType": "Women's Fragrances",
@@ -28810,7 +28810,7 @@
       "priceGbp": 100,
       "wasPriceGbp": 125,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Molecule 02 consists of the molecule Ambroxan pure and singular. Ambroxan has a subtle sensual quality with a radiant, long-lasting dry down. It is a crystal with a chemical structure identical to the ambrox derived from ambergris..",
       "productType": "Men's Fragrances",
