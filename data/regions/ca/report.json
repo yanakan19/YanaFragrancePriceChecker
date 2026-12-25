@@ -1,35 +1,35 @@
 {
   "region": "CA",
   "currency": "CAD",
-  "builtAt": "2026-12-24T12:55:29.928Z",
+  "builtAt": "2026-12-25T12:40:45.623Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /ca/ pages are built from these files at deploy time.",
   "shopsWired": 20,
   "shopsEnabled": 11,
   "shopsPriced": 11,
-  "crawlMinutes": 10.86,
-  "harvestRanAt": "2026-12-24T12:44:37.578Z",
-  "listingsPriced": 49815,
-  "listingsKept": 39178,
+  "crawlMinutes": 10.49,
+  "harvestRanAt": "2026-12-25T12:30:15.852Z",
+  "listingsPriced": 49824,
+  "listingsKept": 39184,
   "staleAfterDays": 7,
-  "products": 28287,
+  "products": 28293,
   "productsWithTwoOrMoreShops": 6635,
   "shareWithTwoOrMoreShops": 0.235,
   "productsWithTwoOrMoreIndependentShops": 6635,
   "shareWithTwoOrMoreIndependentShops": 0.235,
-  "productsWithThreeOrMoreShops": 2464,
-  "medianPriceGap": 0.238,
+  "productsWithThreeOrMoreShops": 2463,
+  "medianPriceGap": 0.247,
   "listingBarcodeShare": 0.245,
   "productsMatchingUkByBarcode": 2816,
   "shops": [
     {
       "id": "discount-fragrances-ca",
-      "products": 1111,
-      "shared": 829
+      "products": 1113,
+      "shared": 831
     },
     {
       "id": "fragrance-canada",
-      "products": 6027,
+      "products": 6032,
       "shared": 3600
     },
     {
@@ -44,8 +44,8 @@
     },
     {
       "id": "maximum-fragrance",
-      "products": 9717,
-      "shared": 4575
+      "products": 9720,
+      "shared": 4576
     },
     {
       "id": "my-royal-musk",
@@ -54,13 +54,13 @@
     },
     {
       "id": "niche-essence",
-      "products": 1258,
-      "shared": 427
+      "products": 1251,
+      "shared": 424
     },
     {
       "id": "parfum-exquis",
-      "products": 3107,
-      "shared": 351
+      "products": 3109,
+      "shared": 350
     },
     {
       "id": "perfume-factory-ca",
@@ -78,12 +78,12 @@
       "shared": 5504
     }
   ],
-  "productsShown": 28287,
-  "productsWithUkPhoto": 6244,
-  "productsWithUkPhotoByBarcode": 1564,
-  "productsWithUkPhotoByName": 4680,
-  "listingsWithReference": 12797,
-  "offersWithCorroboratedReference": 3916,
+  "productsShown": 28293,
+  "productsWithUkPhoto": 6239,
+  "productsWithUkPhotoByBarcode": 1565,
+  "productsWithUkPhotoByName": 4674,
+  "listingsWithReference": 12801,
+  "offersWithCorroboratedReference": 3914,
   "deals": 1182,
   "shareWithUkPhoto": 0.221,
   "goNoGo": {
