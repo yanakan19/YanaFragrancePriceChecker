@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-24T20:10:20.213Z",
-  "seenAt": "2026-12-24T20:10:20.213Z",
+  "updatedAt": "2026-12-24T23:48:52.682Z",
+  "seenAt": "2026-12-24T23:48:52.682Z",
   "source": "live",
   "listings": [
     {
@@ -114784,7 +114784,7 @@
       "priceGbp": 16.19,
       "wasPriceGbp": 36,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Issey Miyake Pleats Please L'Eau Eau de Toilette Spray 50ml.",
       "productType": "Eau de Toilette",

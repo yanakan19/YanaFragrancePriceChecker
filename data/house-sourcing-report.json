@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T20:14:54.066Z",
+  "checkedAt": "2026-12-24T23:53:26.472Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -299,8 +299,7 @@
       "pricedInGbp": 0,
       "withPhoto": 0,
       "errors": [
-        "storefront currency could not be established — no sterling price recorded",
-        "https://fragranceworld.ae/products.json?limit=250&page=1: HTTP 0 TypeError: fetch failed (SocketError: other side closed)"
+        "storefront currency could not be established — no sterling price recorded"
       ],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
