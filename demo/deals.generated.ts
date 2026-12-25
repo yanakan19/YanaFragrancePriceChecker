@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-24T23:45:35.298Z";
+export const DEALS_GENERATED_AT = "2026-12-25T00:49:04.335Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -10053,11 +10053,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3423473949954",
-    "price": 19.14,
+    "price": 21.83,
     "delivered": true,
     "wasPrice": 36,
-    "percentOff": 46,
-    "retailerId": "the-beauty-store-uk",
+    "percentOff": 39,
+    "retailerId": "scent-warehouse",
     "kind": "retailer",
     "houseName": null
   },
@@ -10233,10 +10233,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3760022734112",
-    "price": 114,
+    "price": 115,
     "delivered": true,
     "wasPrice": 124,
-    "percentOff": 8,
+    "percentOff": 7,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -12753,10 +12753,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3760022731814",
-    "price": 114,
+    "price": 115,
     "delivered": true,
     "wasPrice": 124,
-    "percentOff": 8,
+    "percentOff": 7,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -15493,10 +15493,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3760022734853",
-    "price": 114,
+    "price": 115,
     "delivered": true,
     "wasPrice": 124,
-    "percentOff": 8,
+    "percentOff": 7,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -33137,6 +33137,16 @@ export const DEALS_RAW: RawDeal[] = [
     "delivered": true,
     "wasPrice": 360,
     "percentOff": 39,
+    "retailerId": "debenhams",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-8033488158163",
+    "price": 165.47,
+    "delivered": true,
+    "wasPrice": 250,
+    "percentOff": 33,
     "retailerId": "debenhams",
     "kind": "retailer",
     "houseName": null
