@@ -1,18 +1,18 @@
 {
   "region": "US",
   "currency": "USD",
-  "builtAt": "2026-12-24T16:07:50.818Z",
+  "builtAt": "2026-12-25T16:14:10.456Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /us/ pages are built from these files at deploy time.",
   "shopsWired": 29,
   "shopsEnabled": 26,
   "shopsPriced": 25,
-  "crawlMinutes": 57.07,
-  "harvestRanAt": "2026-12-24T15:10:45.739Z",
-  "listingsPriced": 108593,
-  "listingsKept": 61061,
+  "crawlMinutes": 57,
+  "harvestRanAt": "2026-12-25T15:17:09.937Z",
+  "listingsPriced": 108280,
+  "listingsKept": 60716,
   "staleAfterDays": 7,
-  "products": 40090,
+  "products": 40065,
   "productsWithTwoOrMoreShops": 10850,
   "shareWithTwoOrMoreShops": 0.271,
   "productsWithTwoOrMoreIndependentShops": 7858,
@@ -69,12 +69,12 @@
     },
     {
       "id": "la-belle-perfumes",
-      "products": 4932,
-      "shared": 2511
+      "products": 4934,
+      "shared": 2512
     },
     {
       "id": "luckyscent",
-      "products": 4128,
+      "products": 4127,
       "shared": 854
     },
     {
@@ -104,12 +104,12 @@
     },
     {
       "id": "perfumes-america",
-      "products": 5619,
+      "products": 5627,
       "shared": 3886
     },
     {
       "id": "perfumes4all",
-      "products": 14712,
+      "products": 14710,
       "shared": 4709
     },
     {
@@ -119,13 +119,13 @@
     },
     {
       "id": "the-perfume-spot",
-      "products": 963,
+      "products": 931,
       "shared": 778
     },
     {
       "id": "triple-traders",
       "products": 4744,
-      "shared": 1340
+      "shared": 1339
     },
     {
       "id": "twisted-lily",
@@ -138,13 +138,13 @@
       "shared": 611
     }
   ],
-  "productsShown": 39979,
-  "productsWithUkPhoto": 6744,
-  "productsWithUkPhotoByBarcode": 1943,
-  "productsWithUkPhotoByName": 4801,
-  "listingsWithReference": 37390,
-  "offersWithCorroboratedReference": 15269,
-  "deals": 2874,
+  "productsShown": 39954,
+  "productsWithUkPhoto": 6751,
+  "productsWithUkPhotoByBarcode": 1942,
+  "productsWithUkPhotoByName": 4809,
+  "listingsWithReference": 37407,
+  "offersWithCorroboratedReference": 15270,
+  "deals": 2870,
   "shareWithUkPhoto": 0.169,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
