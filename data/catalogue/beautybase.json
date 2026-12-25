@@ -1,7 +1,7 @@
 {
   "retailerId": "beautybase",
-  "updatedAt": "2026-12-24T23:48:52.682Z",
-  "seenAt": "2026-12-24T23:48:52.682Z",
+  "updatedAt": "2026-12-25T03:27:43.136Z",
+  "seenAt": "2026-12-25T03:27:43.136Z",
   "source": "live",
   "listings": [
     {
@@ -73831,8 +73831,8 @@
       "retailerId": "beautybase",
       "firstSeenAt": "2026-08-08T01:25:07.447Z",
       "lastSeenAt": "2026-12-24T12:14:42.751Z",
-      "status": "active",
-      "delistedAt": null,
+      "status": "delisted",
+      "delistedAt": "2026-12-25T03:27:43.136Z",
       "relistedAt": null,
       "eligibleForNewBadge": true,
       "variantId": null
