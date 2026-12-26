@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-25T10:33:46.408Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-26T10:00:07.376Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -1516,6 +1516,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "armaf|lionsclubcourageux|edp": ["","https://armaf.uk/products/lions-club-rugir-eau-de-parfum-100ml-copy-copy-copy"],
   "armaf|lionsclubferoce|edp": ["","https://armaf.uk/products/lions-club-feroce-eau-de-parfum-100ml"],
   "armaf|lionsclubmajestueux|edp": ["","https://armaf.uk/products/lions-club-rugir-eau-de-parfum-100ml-copy-copy"],
+  "armaf|lionsclubmonarqua|edp": ["","https://armaf.uk/products/lions-club-monarqua-eau-de-parfum-100ml"],
   "armaf|lionsclubmonarque|edp": ["","https://armaf.uk/products/lions-club-monarqua-eau-de-parfum-100ml"],
   "armaf|lionsclubrugir|edp": ["","https://armaf.uk/products/lions-club-rugir-eau-de-parfum-100ml"],
   "armaf|lionsclubvaler|edp": ["","https://armaf.uk/products/lions-club-rugir-eau-de-parfum-100ml-copy"],
