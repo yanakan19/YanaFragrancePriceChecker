@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-26T14:45:39.038Z",
-  "seenAt": "2026-12-26T14:45:39.038Z",
+  "updatedAt": "2026-12-26T18:41:38.237Z",
+  "seenAt": "2026-12-26T18:41:38.237Z",
   "source": "live",
   "listings": [
     {
@@ -14480,7 +14480,7 @@
       "priceGbp": 129.99,
       "wasPriceGbp": 242,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Experience refined sophistication with Hugo Boss The Collection Exuberant Geranium Parfum for Men. Inspired by the elegance of bespoke tailoring, this luxurious fragrance blends the vibrant freshness of aromatic geranium with rich woody accords and warm spices for a confident, modern scent. Expertly crafted with premium ingredients, it delivers impressive longevity and a distinctive signature. Perfect for both daytime refinement and evening occasions, it embodies timeless style and effortless confidence.. Fragrance Type: Aromatic, Fresh Spicy. Fragrance Notes: - Top notes: Clary Sage, Geranium, Leather, Basil, Ambrofix™ - Middle notes: Galbanum, Cumin, Pink Pepper, Cypriol - Base notes: Cedarwood. Launched: 2025.",
       "productType": "Men's Aftershave",
@@ -105801,7 +105801,7 @@
       "priceGbp": 32.99,
       "wasPriceGbp": 86.9,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: . The Hugo Boss Orange women's perfume is the epitome of a free-spirited Boss women's fragrance. Crafted with feminine essence, it celebrates enthusiasm and energy. The top notes burst with a woman's strong personality, blending sweet apple with a heart of white flowers and orange blossom, creating a vibrant and uplifting impression. The base notes of sandalwood, olive wood, and vanilla leave an unforgettable, passionate, and warm finish. Housed in a modern and sophisticated flacon adorned with orange glass stones, it's both an accessory and a fragrance. Make a statement with every spray and embrace the sophistication and playfulness embodied by Boss Orange. . Fragrance Type: . Floral, Fruity . Fragrance Notes: . - Top notes: Crispy Apple, Bergamot, White Peach. - Middle notes: Orange Flowers, Plum, Cinnamon Stick. - Base notes: Creamy Vanilla, Sandalwood, Olivewood . Launched: . 2009.",
       "productType": "Women's Perfume",

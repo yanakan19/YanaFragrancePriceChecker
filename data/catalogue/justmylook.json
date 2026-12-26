@@ -1,7 +1,7 @@
 {
   "retailerId": "justmylook",
-  "updatedAt": "2026-12-26T14:45:39.038Z",
-  "seenAt": "2026-12-26T14:45:39.038Z",
+  "updatedAt": "2026-12-26T18:41:38.237Z",
+  "seenAt": "2026-12-26T18:41:38.237Z",
   "source": "live",
   "listings": [
     {
@@ -294,7 +294,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.8,
-        "count": 83
+        "count": 84
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:32:03.579Z",
@@ -319,7 +319,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.94,
-        "count": 49
+        "count": 50
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:32:03.579Z",
@@ -693,8 +693,8 @@
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {
-        "value": 4.68,
-        "count": 116
+        "value": 4.69,
+        "count": 118
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:42:34.212Z",
@@ -968,8 +968,8 @@
       "inStock": false,
       "sectionId": "sitemap",
       "rating": {
-        "value": 4.87,
-        "count": 63
+        "value": 4.88,
+        "count": 64
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:42:34.212Z",
@@ -2945,7 +2945,7 @@
       "priceGbp": 241.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -5921,7 +5921,7 @@
       "priceGbp": 45.5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -18948,7 +18948,7 @@
       "priceGbp": 76.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -21248,7 +21248,7 @@
       "priceGbp": 245.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -26452,7 +26452,7 @@
       "priceGbp": 44.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -27640,7 +27640,7 @@
       "priceGbp": 123.95,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -34688,7 +34688,7 @@
       "priceGbp": 69.95,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",

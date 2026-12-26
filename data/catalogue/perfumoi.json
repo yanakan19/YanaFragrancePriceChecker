@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-26T14:45:39.038Z",
-  "seenAt": "2026-12-26T14:45:39.038Z",
+  "updatedAt": "2026-12-26T18:41:38.237Z",
+  "seenAt": "2026-12-26T18:41:38.237Z",
   "source": "live",
   "listings": [
     {
@@ -10272,7 +10272,7 @@
       "priceGbp": 49.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Viktor & Rolf Spicebomb Eau de Toilette is a warm fragrance created for customers who enjoy a spicy scent. It opens with a distinctive first impression, develops into a balanced heart, and settles into a smooth lasting base. Suitable for evening wear and special occasions, this fragrance is a strong choice for anyone looking for a scent that feels confident and modern.. Why customers choose it . Well-suited for cooler weather and evenings. A great option for dressier occasions. Designed for customers who prefer spicy and warm scents.",
       "productType": "Eau de Toilette",

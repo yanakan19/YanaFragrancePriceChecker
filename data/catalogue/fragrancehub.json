@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-26T14:45:39.038Z",
-  "seenAt": "2026-12-26T14:45:39.038Z",
+  "updatedAt": "2026-12-26T18:41:38.237Z",
+  "seenAt": "2026-12-26T18:41:38.237Z",
   "source": "live",
   "listings": [
     {
@@ -7351,7 +7351,7 @@
       "priceGbp": 25.99,
       "wasPriceGbp": 41.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "It’s an oriental oud fragrance that surrounds your passionate heart with the peerless beauty of rich, golden oud. Shaghaf Oud opens with precious strands of saffron, also known as red gold. It merges with the seam of agarwood that starts like the source of a river, and threads itself with growing intensity through each layer of the fragrance. As the oud reaches the heart of the fragrance, it awakens an exquisite rose and nuances of delicious praline. Growing in intensity, the oud meets the warm embrace of vanilla, showering you in the perfect combination of rich, resonant agarwood and golden sweetness.. NOTES . TOP NOTES: SAFFRON, OUD. MIDDLE NOTES: ROSE, PRALINE, OUD. BASE NOTES: OUD, VANILLA.",
       "productType": null,

@@ -1,7 +1,7 @@
 {
   "retailerId": "oud-arabian",
-  "updatedAt": "2026-12-26T14:45:39.038Z",
-  "seenAt": "2026-12-26T14:45:39.038Z",
+  "updatedAt": "2026-12-26T18:41:38.237Z",
+  "seenAt": "2026-12-26T18:41:38.237Z",
   "source": "live",
   "listings": [
     {
@@ -1946,7 +1946,6 @@
         "value": 0,
         "count": 0
       },
-      "availability": "preOrder",
       "retailerId": "oud-arabian",
       "firstSeenAt": "2026-11-28T04:03:54.125Z",
       "status": "active",

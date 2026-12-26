@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-26T14:46:01.737Z",
-  "seenAt": "2026-12-26T14:46:01.737Z",
+  "updatedAt": "2026-12-26T18:41:29.687Z",
+  "seenAt": "2026-12-26T18:41:29.687Z",
   "source": "live",
   "listings": [
     {
@@ -33042,7 +33042,7 @@
       "priceGbp": 5.5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About me: . Beauty is simplicity... discover yours with the floral and musk scent of our Pur Blanca Body Lotion. Unwrap the pure allure with delicate white freesia, feminine white peony and soft musk, and enjoy silky-soft skin that's lightly fragranced.. Product specification: . • Top note: white freesia. • Middle note: white peony. • Base note: musk. • 125ml.. How to wear me: . Enjoy beautifully soft skin with this body lotion infused with a floral and musk scent. Make the fragrance last even longer by pairing with the matching perfume..",
       "productType": "FRAGRANCE",
