@@ -1,7 +1,7 @@
 {
   "retailerId": "gulf-orchid",
-  "updatedAt": "2026-12-26T06:46:54.906Z",
-  "seenAt": "2026-12-26T06:46:54.906Z",
+  "updatedAt": "2026-12-26T10:44:31.228Z",
+  "seenAt": "2026-12-26T10:44:31.228Z",
   "source": "live",
   "listings": [
     {
@@ -45,9 +45,10 @@
       "description": "A rose with presence — graceful, luminous, and unmistakably regal. . Royal Rose opens with the soft brightness of pear, peach, and mandarin, creating a fresh and inviting first impression. At the heart, rose blooms alongside peony and violet, bringing a smooth floral elegance that feels both modern and timeless. As the fragrance settles, musk and vanilla blend with a gentle touch of caramel, leaving a warm, velvety trail that lingers beautifully on the skin.. Elegant, feminine, and quietly confident. This is Royal Rose. .",
       "productType": "Body Mist",
       "nativePrice": {
-        "amount": 12.5,
+        "amount": 8.33,
         "currency": "AED"
       },
+      "nativeWasPrice": 12.5,
       "retailerId": "gulf-orchid",
       "firstSeenAt": "2026-11-26T12:43:45.749Z",
       "status": "active",

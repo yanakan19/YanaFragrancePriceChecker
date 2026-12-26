@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-26T06:45:57.580Z",
-  "seenAt": "2026-12-26T06:45:57.580Z",
+  "updatedAt": "2026-12-26T10:43:11.635Z",
+  "seenAt": "2026-12-26T10:43:11.635Z",
   "source": "live",
   "listings": [
     {
@@ -1440,7 +1440,7 @@
       "priceGbp": 34.99,
       "wasPriceGbp": 54.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Experience the refreshing blend of Italian Lemon, Sicilian Bergamot, and Star Anise in Rasasi Hawas Ice. With hints of Plum, Orange Blossom, and Cardamon, this Eau De Parfum for Men exudes a clean, crisp scent that is balanced by warm and earthy notes of Musk, Amber, Driftwood, and Moss. Elevate your fragrance game with Hawas Ice. .",
       "productType": null,
@@ -2038,7 +2038,7 @@
       "priceGbp": 39.99,
       "wasPriceGbp": 49.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Afnan 9PM NIGHT OUT is a sophisticated eau de parfum designed for evening elegance. The fragrance opens with vibrant top notes of dragon fruit, bergamot, cognac, lavender, and apple, creating an invigorating first impression. The heart reveals a luxurious blend of cardamom, mahonial, suede, toffee, and cedar, adding depth and warmth. It settles into a rich base of tonka bean, akigalawood, ambrofix, and patchouli, leaving a lasting, sensual trail. Perfect for night-time wear, this 100ml bottle captures the essence of refined sophistication and modern luxury. An ideal choice for those seeking a distinctive fragrance that transitions seamlessly from evening events to intimate moments.",
       "productType": "Eau De Parfum",
