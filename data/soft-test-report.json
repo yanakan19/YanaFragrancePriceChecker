@@ -2,28 +2,46 @@
   "limit": 4,
   "findings": [
     {
-      "check": "puts-each-of-those-rows-on-a-product-of-its-own",
-      "file": "tests/perfumeDirectSizes.test.ts",
-      "title": "puts each of those rows on a product of its own size in the built catalogue",
-      "message": "Givenchy Irresistible Eau de Toilette Women's Perfume Spray (100ml) 100ml (74.99): expected 100 to be 80 // Object.is equality"
+      "check": "unisex-twin",
+      "file": "tests/sameFragranceNames.test.ts",
+      "title": "list no \"Unisex\" name beside the same name without it (UK)",
+      "message": "expected [ Array(1) ] to deeply equal []"
     },
     {
-      "check": "are-a-few-hundred-with-the-owner",
-      "file": "tests/perfumeOil.test.ts",
-      "title": "are a few hundred, with the owner's fifteen Nicchia attars among them",
-      "message": "expected 12 to be greater than or equal to 15"
+      "check": "ca-launch-ladder",
+      "file": "tests/socialLaunchVideosSitesData.test.ts",
+      "title": "Gucci Rush 75ml: at least 5 shops, each rung under or over its price",
+      "message": "expected 4 to be greater than or equal to 5"
     },
     {
-      "check": "pair-differing-by-pipe",
-      "file": "tests/productNameNoise.test.ts",
-      "title": "has no pair differing only by a pipe segment",
-      "message": "expected [ …(3) ] to deeply equal []"
+      "check": "in-launch-azzaro-chrome-for-him",
+      "file": "tests/socialLaunchVideosSitesData.test.ts",
+      "title": "Azzaro Chrome For Him 100ml: MRP over, price under and the per cent saved hold",
+      "message": "the cheapest in stock price: expected 4750 to be less than 4000"
     },
     {
-      "check": "pipe-outside-allowlist",
-      "file": "tests/productNameNoise.test.ts",
-      "title": "has no \"|\" in a name outside the verified allowlist",
-      "message": "expected [ …(5) ] to deeply equal []"
+      "check": "launch-shops-listed",
+      "file": "tests/socialLaunchVideosSitesData.test.ts",
+      "title": "each named shop has products in its region report",
+      "message": "Dillard's has no products in the us report: expected 0 to be greater than 0"
+    },
+    {
+      "check": "us-launch-gucci-guilty-pour-homme",
+      "file": "tests/socialLaunchVideosSitesData.test.ts",
+      "title": "Gucci Guilty Pour Homme 90ml: over, under and the saving hold",
+      "message": "The Perfume Spot has it in stock: expected Infinity to be less than 100"
+    },
+    {
+      "check": "us-launch-tom-ford-black-orchid",
+      "file": "tests/socialLaunchVideosSitesData.test.ts",
+      "title": "Tom Ford Black Orchid 100ml: over, under and the saving hold",
+      "message": "Fragrance Market has it in stock: expected Infinity to be less than 200"
+    },
+    {
+      "check": "has-no-orto-parisi-farmacia-ss-annunziata-or-lab",
+      "file": "tests/strengthNames.test.ts",
+      "title": "has no Orto Parisi, Farmacia SS. Annunziata or Laboratorio Olfattivo bottle split by Extrait de Parfum against Parfum",
+      "message": "expected [ [ 'xerjoff|gibeon|50', …(1) ], …(1) ] to deeply equal []"
     }
   ]
 }
