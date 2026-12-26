@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-26T06:42:19.928Z";
+export const DEALS_GENERATED_AT = "2026-12-26T07:50:57.827Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -10622,6 +10622,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-3760022732743",
+    "price": 50.94,
+    "delivered": true,
+    "wasPrice": 100,
+    "percentOff": 49,
+    "retailerId": "debenhams",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-3386460059114",
     "price": 24.23,
     "delivered": true,
@@ -16072,6 +16082,16 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
+    "fragranceId": "ean-3701415900097",
+    "price": 221.94,
+    "delivered": true,
+    "wasPrice": 260,
+    "percentOff": 14,
+    "retailerId": "debenhams",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
     "fragranceId": "ean-3701415901421",
     "price": 233.75,
     "delivered": true,
@@ -19950,16 +19970,6 @@ export const DEALS_RAW: RawDeal[] = [
     "retailerId": "emirates-oud",
     "kind": "house",
     "houseName": "Ibrahim Al Qurashi"
-  },
-  {
-    "fragranceId": "ean-3701415900097",
-    "price": 229.5,
-    "delivered": true,
-    "wasPrice": 270,
-    "percentOff": 15,
-    "retailerId": "escentual",
-    "kind": "retailer",
-    "houseName": null
   },
   {
     "fragranceId": "ean-3701415901889",
@@ -40875,8 +40885,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "ean-3760303363154",
     "price": 181,
     "delivered": true,
-    "wasPrice": 226,
-    "percentOff": 19,
+    "wasPrice": 227,
+    "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -42405,8 +42415,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "bloom-perfumery-cacao-azteque-extrait-50-ml-extrait-de-parfum",
     "price": 195,
     "delivered": true,
-    "wasPrice": 243,
-    "percentOff": 19,
+    "wasPrice": 244,
+    "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
