@@ -1,7 +1,7 @@
 {
   "retailerId": "allbeauty",
-  "updatedAt": "2026-12-26T18:41:38.237Z",
-  "seenAt": "2026-12-26T18:41:38.237Z",
+  "updatedAt": "2026-12-26T22:48:47.426Z",
+  "seenAt": "2026-12-26T22:48:47.426Z",
   "source": "live",
   "listings": [
     {
@@ -33411,7 +33411,7 @@
       "priceGbp": 84.95,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "allbeauty",

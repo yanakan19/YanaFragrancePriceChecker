@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-26T18:41:38.237Z",
-  "seenAt": "2026-12-26T18:41:38.237Z",
+  "updatedAt": "2026-12-26T22:48:47.426Z",
+  "seenAt": "2026-12-26T22:48:47.426Z",
   "source": "live",
   "listings": [
     {
@@ -2981,7 +2981,7 @@
       "priceGbp": 96,
       "wasPriceGbp": 120,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The I Will Eau de Parfum 100ml from Giorgio Armani offers a sophisticated addition to your fragrance collection. Designed for those who appreciate contemporary masculine scents, this fragrance is ideal for everyday wear or special occasions. A refined choice for gifting or personal indulgence..",
       "productType": "Men's Fragrances",

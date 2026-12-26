@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-26T18:41:38.237Z",
-  "seenAt": "2026-12-26T18:41:38.237Z",
+  "updatedAt": "2026-12-26T22:48:47.426Z",
+  "seenAt": "2026-12-26T22:48:47.426Z",
   "source": "live",
   "listings": [
     {
@@ -103,7 +103,7 @@
       "rawBrand": "French Avenue",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/Eau-De-Brun-Perfume-100ml-EDP-French-Avenue-194404939.jpg?v=1796593455",
-      "priceGbp": 44.99,
+      "priceGbp": 49.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
       "inStock": true,
@@ -6362,7 +6362,7 @@
       "priceGbp": 29.99,
       "wasPriceGbp": 39.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Rayhaan Kiss is a decadent, ultra-gourmand fragrance that opens with a mouth-watering burst of strawberry and raspberry, wrapped in creamy coconut and nutty praline sweetness. As it develops, the heart becomes richer and smoother — orange blossom adds a soft floral glow while condensed milk and caramel melt together for a warm, dessert-like creaminess, balanced by delicate soft white florals.. The dry-down is irresistibly comforting, with vanilla and tonka delivering an addictive sweetness, anchored by creamy sandalwood and clean musk for a smooth, sensual finish. Playful yet seductive, Rayhaan Kiss feels like a sweet embrace and leaves behind a trail of creamy, luxurious indulgence.. Fragrance Notes. Top Notes: Strawberry, Raspberry, Coconut, Praline. Middle Notes: Orange Blossom, Condensed Milk, Caramel, Soft White Florals. Base Notes: Vanilla, Tonka, Sandalwood, Musk.",
       "productType": null,
