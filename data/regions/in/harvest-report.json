@@ -1,13 +1,13 @@
 {
   "region": "IN",
   "currency": "INR",
-  "ranAt": "2026-12-25T00:21:18.275Z",
-  "minutes": 55.39,
+  "ranAt": "2026-12-26T00:11:36.111Z",
+  "minutes": 55.37,
   "dryRun": false,
   "shopsWired": 21,
   "shopsEnabled": 18,
   "shopsPriced": 18,
-  "listingsKept": 23293,
+  "listingsKept": 23312,
   "shops": [
     {
       "id": "nykaa",
@@ -15,11 +15,11 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1205,
-      "priced": 1205,
-      "kept": 1172,
-      "withBarcode": 154,
-      "pagesFetched": 1360,
+      "listingsRead": 1193,
+      "priced": 1193,
+      "kept": 1162,
+      "withBarcode": 205,
+      "pagesFetched": 1350,
       "seconds": 3301,
       "currency": "JSON-LD offers named: INR",
       "errors": [
@@ -36,7 +36,7 @@
         "https://www.nykaa.com/ulric-de-varens-flash-eau-de-toilette-natural-spray-for-men/p/9329009: HTTP 404",
         "https://www.nykaa.com/giorgio-armani-si-passione-eau-de-parfum-100ml/p/363622: HTTP 404",
         "https://www.nykaa.com/ajmal-india-amir-two-eau-de-perfume-gift/p/21243141: HTTP 404",
-        "sitemap: 3292 product address(es) found, first read https://www.nykaa.com/yves-saint-laurent-libre-eau-de-parfum/p/709516"
+        "sitemap: 3301 product address(es) found, first read https://www.nykaa.com/yves-saint-laurent-libre-eau-de-parfum/p/709516"
       ]
     },
     {
@@ -66,12 +66,9 @@
       "kept": 6884,
       "withBarcode": 0,
       "pagesFetched": 36,
-      "seconds": 90,
-      "currency": "the storefront publishes INR at rate 1",
-      "errors": [],
-      "diagnostics": [
-        "https://perfumepalace.in/meta.json: HTTP 500"
-      ]
+      "seconds": 88,
+      "currency": "the storefront publishes INR at rate 1, settles in INR",
+      "errors": []
     },
     {
       "id": "fridaycharm",
@@ -79,12 +76,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6961,
-      "priced": 6961,
-      "kept": 5785,
+      "listingsRead": 6973,
+      "priced": 6973,
+      "kept": 5798,
       "withBarcode": 0,
-      "pagesFetched": 28,
-      "seconds": 57,
+      "pagesFetched": 29,
+      "seconds": 59,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -99,7 +96,7 @@
       "kept": 1932,
       "withBarcode": 0,
       "pagesFetched": 11,
-      "seconds": 22,
+      "seconds": 21,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -109,11 +106,11 @@
       "route": "og-price",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1084,
-      "priced": 1084,
-      "kept": 1031,
+      "listingsRead": 1101,
+      "priced": 1101,
+      "kept": 1048,
       "withBarcode": 0,
-      "pagesFetched": 1086,
+      "pagesFetched": 1103,
       "seconds": 3301,
       "currency": "og:price tags named: INR",
       "errors": [
@@ -151,7 +148,7 @@
       "kept": 378,
       "withBarcode": 0,
       "pagesFetched": 8,
-      "seconds": 14,
+      "seconds": 13,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -211,7 +208,7 @@
       "kept": 83,
       "withBarcode": 0,
       "pagesFetched": 5,
-      "seconds": 8,
+      "seconds": 9,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -255,8 +252,8 @@
       "route": "shopify",
       "singleBrand": true,
       "status": "priced",
-      "listingsRead": 1025,
-      "priced": 1025,
+      "listingsRead": 1029,
+      "priced": 1029,
       "kept": 0,
       "withBarcode": 0,
       "pagesFetched": 7,
@@ -290,7 +287,7 @@
       "kept": 1428,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 20,
+      "seconds": 19,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -300,12 +297,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6936,
-      "priced": 6771,
-      "kept": 2528,
+      "listingsRead": 6935,
+      "priced": 6770,
+      "kept": 2527,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 22,
+      "seconds": 24,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -336,7 +333,7 @@
       "kept": 1265,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 16,
+      "seconds": 15,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -351,7 +348,7 @@
       "kept": 504,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 12,
+      "seconds": 14,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     }

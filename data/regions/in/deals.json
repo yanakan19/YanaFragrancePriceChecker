@@ -2,10 +2,10 @@
  "region": "IN",
  "currency": "INR",
  "referencePriceName": "MRP",
- "builtAt": "2026-12-25T01:16:41.978Z",
+ "builtAt": "2026-12-26T01:06:58.693Z",
  "rule": "The UK's deal rules (src/services/dealCandidates.ts) on each shop's own stated reference price (compare at, list price or MRP, as published, never converted), kept only where the other shops corroborate it (src/catalogue/wasPriceCredibility.ts), and not against the shop's own recorded prices (src/catalogue/regionDeals.ts).",
- "listingsWithReference": 14910,
- "offersWithCorroboratedReference": 3122,
+ "listingsWithReference": 14921,
+ "offersWithCorroboratedReference": 3125,
  "deals": [
   {
    "fragranceId": "fridaycharm-memo-paris-irish-oud-edp-u-75ml",
@@ -88,6 +88,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "aar-fragrances-rasasi-hawas-tropical",
+   "price": 2900,
+   "delivered": false,
+   "wasPrice": 6600,
+   "percentOff": 56,
+   "retailerId": "perfume-network",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "aar-fragrances-chopard-oud-malaki",
    "price": 5535,
    "delivered": false,
@@ -124,16 +134,6 @@
    "wasPrice": 17300,
    "percentOff": 54,
    "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-rasasi-hawas-tropical",
-   "price": 3025,
-   "delivered": false,
-   "wasPrice": 6600,
-   "percentOff": 54,
-   "retailerId": "all-arabic",
    "kind": "retailer",
    "houseName": null
   },
@@ -242,16 +242,6 @@
    "price": 2750,
    "delivered": false,
    "wasPrice": 5500,
-   "percentOff": 50,
-   "retailerId": "perfume-network",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "aar-fragrances-rasasi-hawas-viper",
-   "price": 3500,
-   "delivered": false,
-   "wasPrice": 7100,
    "percentOff": 50,
    "retailerId": "perfume-network",
    "kind": "retailer",
@@ -1529,6 +1519,16 @@
   },
   {
    "fragranceId": "aar-fragrances-rasasi-hawas-for-him-lava-gold",
+   "price": 3848.9,
+   "delivered": true,
+   "wasPrice": 6600,
+   "percentOff": 41,
+   "retailerId": "perfume-palace",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-rasasi-hawas-viper",
    "price": 3848.9,
    "delivered": true,
    "wasPrice": 6600,
@@ -2898,6 +2898,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fridaycharm-rayhaan-vantage-edp-m-100ml",
+   "price": 2850,
+   "delivered": false,
+   "wasPrice": 4500,
+   "percentOff": 36,
+   "retailerId": "perfume-network",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "perfume-palace-apfahadregal",
    "price": 3199,
    "delivered": true,
@@ -3602,16 +3612,6 @@
    "price": 22900,
    "delivered": true,
    "wasPrice": 34700,
-   "percentOff": 34,
-   "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fridaycharm-rayhaan-vantage-edp-m-100ml",
-   "price": 2790,
-   "delivered": true,
-   "wasPrice": 4250,
    "percentOff": 34,
    "retailerId": "fridaycharm",
    "kind": "retailer",
@@ -4552,6 +4552,16 @@
    "price": 4200,
    "delivered": true,
    "wasPrice": 6000,
+   "percentOff": 30,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-khadlaj-panache-angel-dust",
+   "price": 3850,
+   "delivered": true,
+   "wasPrice": 5500,
    "percentOff": 30,
    "retailerId": "fridaycharm",
    "kind": "retailer",
@@ -5848,16 +5858,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "aar-fragrances-al-ezz-oud-hersh-lahab",
-   "price": 5388.9,
-   "delivered": true,
-   "wasPrice": 7150,
-   "percentOff": 24,
-   "retailerId": "perfume-palace",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "aar-fragrances-armaf-odyssey-homme-white-3",
    "price": 2999,
    "delivered": true,
@@ -6124,6 +6124,16 @@
    "wasPrice": 2999,
    "percentOff": 23,
    "retailerId": "scentopia",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-lattafa-lail-maleki-3",
+   "price": 1750,
+   "delivered": true,
+   "wasPrice": 2300,
+   "percentOff": 23,
+   "retailerId": "fridaycharm",
    "kind": "retailer",
    "houseName": null
   },
@@ -6958,6 +6968,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-0888066075848",
+   "price": 19900,
+   "delivered": true,
+   "wasPrice": 24700,
+   "percentOff": 19,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fridaycharm-ch-good-girl-edp-w-80ml",
    "price": 8950,
    "delivered": true,
@@ -6993,6 +7013,16 @@
    "delivered": true,
    "wasPrice": 18600,
    "percentOff": 19,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-al-ezz-oud-hersh-lahab",
+   "price": 5250,
+   "delivered": true,
+   "wasPrice": 6450,
+   "percentOff": 18,
    "retailerId": "fridaycharm",
    "kind": "retailer",
    "houseName": null
@@ -8042,6 +8072,16 @@
    "price": 1999,
    "delivered": true,
    "wasPrice": 2300,
+   "percentOff": 13,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "ean-8435415012669",
+   "price": 7250,
+   "delivered": true,
+   "wasPrice": 8340,
    "percentOff": 13,
    "retailerId": "fridaycharm",
    "kind": "retailer",
