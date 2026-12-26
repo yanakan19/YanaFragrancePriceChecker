@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-25T23:16:43.295Z";
+export const DEALS_GENERATED_AT = "2026-12-26T00:31:05.788Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -6873,11 +6873,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-8411061133019",
-    "price": 55.99,
+    "price": 61.99,
     "delivered": true,
-    "wasPrice": 81,
-    "percentOff": 30,
-    "retailerId": "perfume-direct",
+    "wasPrice": 90,
+    "percentOff": 31,
+    "retailerId": "beaute-boulevard",
     "kind": "retailer",
     "houseName": null
   },
@@ -14467,16 +14467,6 @@ export const DEALS_RAW: RawDeal[] = [
     "delivered": true,
     "wasPrice": 71,
     "percentOff": 31,
-    "retailerId": "scent-warehouse",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-3614228842839",
-    "price": 36.95,
-    "delivered": true,
-    "wasPrice": 71,
-    "percentOff": 47,
     "retailerId": "scent-warehouse",
     "kind": "retailer",
     "houseName": null
@@ -24512,16 +24502,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "beaute-boulevard-h30052",
-    "price": 25.57,
-    "delivered": true,
-    "wasPrice": 36,
-    "percentOff": 28,
-    "retailerId": "debenhams",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-6299800200312",
     "price": 18.03,
     "delivered": true,
@@ -33523,10 +33503,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "bloom-perfumery-glow-100-ml-extrait-de-parfum",
-    "price": 133,
+    "price": 134,
     "delivered": true,
     "wasPrice": 167,
-    "percentOff": 20,
+    "percentOff": 19,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -38905,8 +38885,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "ean-3760303363154",
     "price": 181,
     "delivered": true,
-    "wasPrice": 226,
-    "percentOff": 19,
+    "wasPrice": 227,
+    "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -40345,8 +40325,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "bloom-perfumery-cacao-azteque-extrait-50-ml-extrait-de-parfum",
     "price": 195,
     "delivered": true,
-    "wasPrice": 243,
-    "percentOff": 19,
+    "wasPrice": 244,
+    "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
