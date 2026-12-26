@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-26T04:03:03.391Z";
+export const DEALS_GENERATED_AT = "2026-12-26T06:42:19.928Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -28698,16 +28698,6 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 59.99,
     "percentOff": 13,
     "retailerId": "soghaat",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "bloom-perfumery-rose-omeyyade-100-ml-edp",
-    "price": 141.49,
-    "delivered": true,
-    "wasPrice": 224.99,
-    "percentOff": 37,
-    "retailerId": "mybeauty-boutique",
     "kind": "retailer",
     "houseName": null
   },
