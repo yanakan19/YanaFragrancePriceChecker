@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-26T03:10:36.798Z",
-  "seenAt": "2026-12-26T03:10:36.798Z",
+  "updatedAt": "2026-12-26T06:45:57.580Z",
+  "seenAt": "2026-12-26T06:45:57.580Z",
   "source": "live",
   "listings": [
     {
@@ -14228,7 +14228,7 @@
       "priceGbp": 190,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover the refined character of Maison Crivelli Papyrus Moleculaire Eau De Parfum. This sophisticated unisex fragrance offers an expressive and contemporary scent experience, balancing distinctive character with an elegant finish on the skin..",
       "productType": "Unisex Fragrance",
@@ -28281,7 +28281,7 @@
       "priceGbp": 207.4,
       "wasPriceGbp": 244,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Lavender? Perhaps you conjured up an image of your grandmother’s wall-papered bathroom, with a bar of purple soap sitting next to the sink. Or an old-fashioned barbershop, with whiffs of lavender mixed with oak-moss floating in the air. In true Le Labo form, LAVANDE 31 knocks all preconceived notions of lavender on its head..",
       "productType": "Women's Fragrances",
