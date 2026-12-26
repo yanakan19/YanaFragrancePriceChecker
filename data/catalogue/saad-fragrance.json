@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-26T10:43:11.635Z",
-  "seenAt": "2026-12-26T10:43:11.635Z",
+  "updatedAt": "2026-12-26T14:45:39.038Z",
+  "seenAt": "2026-12-26T14:45:39.038Z",
   "source": "live",
   "listings": [
     {
@@ -842,7 +842,7 @@
       "priceGbp": 30.99,
       "wasPriceGbp": 37.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Shiyaka Sky Khadlaj 100ml Eau De Parfum features a citrus opening with Bergamot, Verbena, and Mandarin, transitioning to floral heart notes of Neroli, Orange Blossom, Geranium, and Green Accord. The fragrance settles on a warm base of Musk, Ambroxan, Vetiver, and Sandalwood for lasting depth. .",
       "productType": null,
@@ -1463,7 +1463,7 @@
       "priceGbp": 34.99,
       "wasPriceGbp": 54.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Rasasi Hawas is a refreshing blend of fruity and woody scents, perfect for the modern man. With top notes of apple, bergamot, lemon, and cinnamon, complimented by watery notes, plum, and orange blossom, this 100 ml Eau De Parfum will leave a lasting impression. The warm base notes of ambergris, musk, patchouli, and driftwood add depth and masculinity to this luxurious fragrance. .",
       "productType": null,
@@ -1969,7 +1969,7 @@
       "priceGbp": 49.99,
       "wasPriceGbp": 54.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "NICHE BLEND EXTRAIT DE PARFUM offers a complex fragrance profile characterized by a deep, smokey amber base, complemented by floral accents and hints of spiced white tobacco. This blend embodies the opulence of Art Deco, providing an indulgent sensory experience through a carefully curated composition of fine ingredients. .",
       "productType": null,

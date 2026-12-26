@@ -1,7 +1,7 @@
 {
   "retailerId": "scent-warehouse",
-  "updatedAt": "2026-12-26T10:43:11.635Z",
-  "seenAt": "2026-12-26T10:43:11.635Z",
+  "updatedAt": "2026-12-26T14:45:39.038Z",
+  "seenAt": "2026-12-26T14:45:39.038Z",
   "source": "live",
   "listings": [
     {
@@ -30949,7 +30949,7 @@
       "priceGbp": 109,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "La Petite Robe Noire Eau de Parfum Absolue, launched in 2023, is a Floral fragrance for women by Guerlain. This fragrance Is perfect for Winter and Fall. The Fragrance can be worn both night and day. This fragrance contains top notes of Cherry, Almond and Bergamot. Middle notes of this fragrance are Smoke, Rose, Tea and Iris with base notes of Leather, Patchouli and Tonka Bean.",
       "productType": null,

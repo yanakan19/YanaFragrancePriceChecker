@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-26T10:43:11.635Z",
-  "seenAt": "2026-12-26T10:43:11.635Z",
+  "updatedAt": "2026-12-26T14:45:39.038Z",
+  "seenAt": "2026-12-26T14:45:39.038Z",
   "source": "live",
   "listings": [
     {
@@ -5649,7 +5649,7 @@
       "priceGbp": 75,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Supercharged versions of our original Strengthening Shampoo and Daily Weightless Conditioner, this body-building haircare duo is packed with Lustreplex (to enhance shine), Quinoa Pro NPNF™ (17 Amino Acids to help boost moisture), and Prodew 500 (helps improve colour retention of dyed hair). Softens. Smooths. Detangles.. Supersized and supercharged with the newest technology in haircare..",
       "productType": null,
