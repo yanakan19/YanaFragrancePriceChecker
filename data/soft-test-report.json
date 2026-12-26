@@ -2,12 +2,6 @@
   "limit": 4,
   "findings": [
     {
-      "check": "surfaces-perfume-click-deals-like-any-other-shop",
-      "file": "tests/dealsBrandDirect.test.ts",
-      "title": "surfaces Perfume Click deals like any other shop",
-      "message": "expected false to be true // Object.is equality"
-    },
-    {
       "check": "puts-each-of-those-rows-on-a-product-of-its-own",
       "file": "tests/perfumeDirectSizes.test.ts",
       "title": "puts each of those rows on a product of its own size in the built catalogue",
