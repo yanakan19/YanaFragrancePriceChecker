@@ -526560,6 +526560,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cXhwdTc4ZWRsNWhCVzI3a1hCR3BKalJIRTBxaTJ4cDI_3D_c07fefb5-04cf-4b27-bba9-6a88d73d7884.jpg?v=1798351452": {
+    "verdict": "boxed",
+    "score": 0.982,
+    "checkedAt": "2026-12-27T11:28:37.038Z",
+    "width": 160,
+    "height": 120,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cXhwdTc4ZWRsNWhCVzI3a1hCR3BKalJIRTBxaTJ4cDI_3D_c9836a11-41f9-4897-b8eb-3b0564adb385.jpg?v=1797364857": {
     "verdict": "boxed",
     "score": 0.982,
@@ -690812,6 +690823,17 @@
     "swf": 0.425,
     "shf": 0.833
   },
+  "https://cdn.shopify.com/s/files/1/0937/0035/8473/files/111734482alt1.png?v=1798225118": {
+    "verdict": "boxed",
+    "score": 0.868,
+    "checkedAt": "2026-12-27T11:28:38.520Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.048,
+    "syf": 0.1,
+    "swf": 0.938,
+    "shf": 0.848
+  },
   "https://cdn.shopify.com/s/files/1/0937/0035/8473/files/111734488alt1.png?v=1791030481": {
     "verdict": "boxed",
     "score": 0.825,
@@ -690822,6 +690844,17 @@
     "syf": 0.083,
     "swf": 0.897,
     "shf": 0.88
+  },
+  "https://cdn.shopify.com/s/files/1/0937/0035/8473/files/111734489alt1.png?v=1798225120": {
+    "verdict": "boxed",
+    "score": 0.841,
+    "checkedAt": "2026-12-27T11:28:39.064Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.045,
+    "syf": 0.075,
+    "swf": 0.912,
+    "shf": 0.868
   },
   "https://cdn.shopify.com/s/files/1/0937/0035/8473/files/111805623alt1.png?v=1791030494": {
     "verdict": "boxed",
@@ -690867,6 +690900,28 @@
     "swf": 0.463,
     "shf": 0.89
   },
+  "https://cdn.shopify.com/s/files/1/0937/0035/8473/files/113734123alt1.png?v=1798225127": {
+    "verdict": "boxed",
+    "score": 0.9,
+    "checkedAt": "2026-12-27T11:28:38.814Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0,
+    "syf": 0.077,
+    "swf": 1,
+    "shf": 0.855
+  },
+  "https://cdn.shopify.com/s/files/1/0937/0035/8473/files/113734124alt1.png?v=1798225130": {
+    "verdict": "boxed",
+    "score": 0.884,
+    "checkedAt": "2026-12-27T11:28:38.667Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.013,
+    "syf": 0.077,
+    "swf": 0.988,
+    "shf": 0.868
+  },
   "https://cdn.shopify.com/s/files/1/0937/0035/8473/files/113793501alt1_439ede66-e408-4d73-9736-919f15b81107.png?v=1787087166": {
     "verdict": "boxed",
     "score": 0.835,
@@ -690877,6 +690932,17 @@
     "syf": 0.092,
     "swf": 0.86,
     "shf": 0.828
+  },
+  "https://cdn.shopify.com/s/files/1/0937/0035/8473/files/1249287-gallery-3-163304.png?v=1798225133": {
+    "verdict": "boxed",
+    "score": 0.857,
+    "checkedAt": "2026-12-27T11:28:37.925Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.045,
+    "syf": 0.098,
+    "swf": 0.91,
+    "shf": 0.84
   },
   "https://cdn.shopify.com/s/files/1/0937/0035/8473/files/138876-225220-9-52.png?v=1797251237": {
     "verdict": "boxed",
@@ -1009108,6 +1009174,17 @@
     "swf": 0.42,
     "shf": 0.475
   },
+  "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/13716419-1405318193422571.jpg&format=webp&width=1500&height=1500&fit=cover": {
+    "verdict": "bottle-only",
+    "score": 0.757,
+    "checkedAt": "2026-12-27T11:28:38.230Z",
+    "width": 1500,
+    "height": 2000,
+    "sxf": 0.253,
+    "syf": 0.287,
+    "swf": 0.497,
+    "shf": 0.542
+  },
   "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/13716421-1105318193395010.jpg&format=webp&width=1500&height=1500&fit=cover": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1174240,6 +1174317,17 @@
     "swf": 0.711,
     "shf": 0.595
   },
+  "https://mediahub.debenhams.com/m4008832004629_brown_xl.jpeg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-27T11:28:38.919Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0.184,
+    "syf": 0.328,
+    "swf": 0.624,
+    "shf": 0.578
+  },
   "https://mediahub.debenhams.com/m4008832004636_brown_xl.jpeg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1174889,6 +1174977,17 @@
     "swf": 0.975,
     "shf": 0.443
   },
+  "https://mediahub.debenhams.com/m4255664834690_green_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-27T11:28:39.445Z",
+    "width": 4000,
+    "height": 3000,
+    "sxf": 0.013,
+    "syf": 0.237,
+    "swf": 0.975,
+    "shf": 0.517
+  },
   "https://mediahub.debenhams.com/m4255664834706_green_xl.jpeg": {
     "verdict": "boxed",
     "score": 1,
@@ -1175252,6 +1175351,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://mediahub.debenhams.com/m5010792608266_pink_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-27T11:28:39.172Z",
+    "width": 1080,
+    "height": 1080,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://mediahub.debenhams.com/m5010792608280_pink_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.815,
@@ -1175427,6 +1175537,17 @@
     "syf": 0.138,
     "swf": 0.705,
     "shf": 0.777
+  },
+  "https://mediahub.debenhams.com/m5010792776514_black_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-27T11:28:39.707Z",
+    "width": 1080,
+    "height": 1080,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
   },
   "https://mediahub.debenhams.com/m5010792776538_black_xl.jpeg": {
     "verdict": "boxed",
@@ -1176264,6 +1176385,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://mediahub.debenhams.com/m5013692278072_red_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.9,
+    "checkedAt": "2026-12-27T11:28:39.889Z",
+    "width": 2500,
+    "height": 2500,
+    "sxf": 0.325,
+    "syf": 0.068,
+    "swf": 0.347,
+    "shf": 0.868
+  },
   "https://mediahub.debenhams.com/m5013692278089_white_xl.jpeg": {
     "verdict": "bottle-only",
     "score": 0.902,
@@ -1176583,6 +1176715,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://mediahub.debenhams.com/m5024418723752_silver_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-27T11:28:40.156Z",
+    "width": 1100,
+    "height": 1100,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://mediahub.debenhams.com/m5026445000424_white_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.835,
@@ -1176769,6 +1176912,17 @@
     "syf": 0.212,
     "swf": 0.897,
     "shf": 0.667
+  },
+  "https://mediahub.debenhams.com/m5028743097908_beige_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.985,
+    "checkedAt": "2026-12-27T11:28:40.041Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.033,
+    "syf": 0.19,
+    "swf": 0.935,
+    "shf": 0.698
   },
   "https://mediahub.debenhams.com/m5029053582115_white_xl.jpeg": {
     "verdict": "boxed",
@@ -1178904,6 +1179058,17 @@
     "swf": 0.662,
     "shf": 1
   },
+  "https://mediahub.debenhams.com/m5055796537648_pink_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.769,
+    "checkedAt": "2026-12-27T11:28:39.593Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.338,
+    "syf": 0,
+    "swf": 0.662,
+    "shf": 1
+  },
   "https://mediahub.debenhams.com/m5055796537693_red_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.815,
@@ -1179464,6 +1179629,17 @@
     "syf": 0.068,
     "swf": 0.808,
     "shf": 0.875
+  },
+  "https://mediahub.debenhams.com/m5056184064562_black_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.782,
+    "checkedAt": "2026-12-27T11:28:40.571Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0.102,
+    "syf": 0.085,
+    "swf": 0.812,
+    "shf": 0.85
   },
   "https://mediahub.debenhams.com/m5056184064845_black_xl.jpeg": {
     "verdict": "bottle-only",
@@ -1181533,6 +1181709,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://mediahub.debenhams.com/m5056386296693_white_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-27T11:28:40.309Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://mediahub.debenhams.com/m5056386296709_white_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.815,
@@ -1181609,6 +1181796,17 @@
     "syf": 0.138,
     "swf": 1,
     "shf": 0.725
+  },
+  "https://mediahub.debenhams.com/m5056411325787_pink_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.758,
+    "checkedAt": "2026-12-27T11:28:41.062Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0,
+    "syf": 0.125,
+    "swf": 1,
+    "shf": 0.75
   },
   "https://mediahub.debenhams.com/m5056411325794_purple_xl.jpeg": {
     "verdict": "bottle-only",
@@ -1182478,6 +1182676,17 @@
     "syf": 0,
     "swf": 0.882,
     "shf": 0.968
+  },
+  "https://mediahub.debenhams.com/m5056411331597_clear_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.803,
+    "checkedAt": "2026-12-27T11:28:40.839Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.025,
+    "syf": 0,
+    "swf": 0.95,
+    "shf": 0.973
   },
   "https://mediahub.debenhams.com/m5056411331665_clear_xl.jpeg": {
     "verdict": "bottle-only",
@@ -1184162,6 +1184371,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://mediahub.debenhams.com/m5056496504275_bright%20pink_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-27T11:28:40.465Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://mediahub.debenhams.com/m5056496504282_bright%20yellow_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.816,
@@ -1185152,6 +1185372,17 @@
     "swf": 0.883,
     "shf": 0.588
   },
+  "https://mediahub.debenhams.com/m5056564741373_blue_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.92,
+    "checkedAt": "2026-12-27T11:28:40.949Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0.03,
+    "syf": 0.245,
+    "swf": 0.929,
+    "shf": 0.51
+  },
   "https://mediahub.debenhams.com/m5056564741601_black_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.975,
@@ -1186091,6 +1186322,17 @@
     "verdict": "boxed",
     "score": 0.815,
     "checkedAt": "2026-12-09T18:30:26.588Z",
+    "width": 1040,
+    "height": 1040,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://mediahub.debenhams.com/m5056654755662_multi_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-27T11:28:40.678Z",
     "width": 1040,
     "height": 1040,
     "sxf": 0,
@@ -1187054,6 +1187296,17 @@
     "syf": 0.045,
     "swf": 0.876,
     "shf": 0.897
+  },
+  "https://mediahub.debenhams.com/m5056713284843_yellow_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.778,
+    "checkedAt": "2026-12-27T11:28:41.239Z",
+    "width": 2000,
+    "height": 3000,
+    "sxf": 0.06,
+    "syf": 0.043,
+    "swf": 0.872,
+    "shf": 0.9
   },
   "https://mediahub.debenhams.com/m5056713292411_cream_xl.jpeg": {
     "verdict": "boxed",
@@ -1189684,6 +1189937,17 @@
     "swf": 0.868,
     "shf": 0.388
   },
+  "https://mediahub.debenhams.com/m5056791607442_grey_xl.jpeg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-27T11:28:41.493Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.16,
+    "syf": 0.072,
+    "swf": 0.72,
+    "shf": 0.882
+  },
   "https://mediahub.debenhams.com/m5056791607466_red_xl.jpeg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1191114,6 +1191378,17 @@
     "swf": 0.318,
     "shf": 0.75
   },
+  "https://mediahub.debenhams.com/m5060412679800_green_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-27T11:28:41.646Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.025,
+    "syf": 0.022,
+    "swf": 0.96,
+    "shf": 0.96
+  },
   "https://mediahub.debenhams.com/m5060423390190_clear_xl.jpeg": {
     "verdict": "boxed",
     "score": 1,
@@ -1191960,6 +1192235,17 @@
     "syf": 0.018,
     "swf": 0.525,
     "shf": 0.965
+  },
+  "https://mediahub.debenhams.com/m5060686120336_clear_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-27T11:28:41.385Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.122,
+    "syf": 0.318,
+    "swf": 0.755,
+    "shf": 0.365
   },
   "https://mediahub.debenhams.com/m5060696922937_multi_xl.jpeg": {
     "verdict": "boxed",
@@ -1195129,6 +1195415,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://mediahub.debenhams.com/m5063402279561_black_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-27T11:28:42.660Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://mediahub.debenhams.com/m5063402279639_black_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.815,
@@ -1197725,6 +1198022,17 @@
     "swf": 0.515,
     "shf": 0.573
   },
+  "https://mediahub.debenhams.com/m5063886060402_yellow_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.805,
+    "checkedAt": "2026-12-27T11:28:41.758Z",
+    "width": 1080,
+    "height": 1620,
+    "sxf": 0.241,
+    "syf": 0.228,
+    "swf": 0.515,
+    "shf": 0.58
+  },
   "https://mediahub.debenhams.com/m5063886060419_multi_xl.jpeg": {
     "verdict": "bottle-only",
     "score": 0.797,
@@ -1199588,6 +1199896,17 @@
     "verdict": "boxed",
     "score": 0.811,
     "checkedAt": "2026-12-10T20:17:54.580Z",
+    "width": 1080,
+    "height": 1620,
+    "sxf": 0,
+    "syf": 0.165,
+    "swf": 1,
+    "shf": 0.67
+  },
+  "https://mediahub.debenhams.com/m5063886905567_white_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.811,
+    "checkedAt": "2026-12-27T11:28:41.866Z",
     "width": 1080,
     "height": 1620,
     "sxf": 0,
@@ -1214599,6 +1214918,17 @@
     "swf": 0.245,
     "shf": 0.98
   },
+  "https://mediahub.debenhams.com/m850004313565_n/a_xl.jpeg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-27T11:28:42.824Z",
+    "width": 2000,
+    "height": 3000,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://mediahub.debenhams.com/m850018251167_yes_xl.jpeg": {
     "verdict": "bottle-only",
     "score": 0.961,
@@ -1215952,6 +1216282,17 @@
     "swf": 0.929,
     "shf": 0.575
   },
+  "https://mediahub.debenhams.com/m8720181882531_multi_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-27T11:28:41.973Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0.049,
+    "syf": 0.3,
+    "swf": 0.902,
+    "shf": 0.415
+  },
   "https://mediahub.debenhams.com/m8720181882562_multi_xl.jpeg": {
     "verdict": "boxed",
     "score": 1,
@@ -1216754,6 +1217095,17 @@
     "syf": 0,
     "swf": 1,
     "shf": 1
+  },
+  "https://mediahub.debenhams.com/m9781488945793_multi_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.824,
+    "checkedAt": "2026-12-27T11:28:42.297Z",
+    "width": 1080,
+    "height": 1080,
+    "sxf": 0,
+    "syf": 0.018,
+    "swf": 1,
+    "shf": 0.983
   },
   "https://mediahub.debenhams.com/m9781493095261_multi_xl.jpeg": {
     "verdict": "boxed",
@@ -1217569,6 +1217921,17 @@
     "swf": 0.429,
     "shf": 0.657
   },
+  "https://mediahub.debenhams.com/ydd03291_clear_xl": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-27T11:28:42.186Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0.109,
+    "syf": 0.195,
+    "swf": 0.789,
+    "shf": 0.635
+  },
   "https://mediahub.debenhams.com/ydd03536_clear_xl": {
     "verdict": "boxed",
     "score": 0.78,
@@ -1217777,6 +1218140,17 @@
     "syf": 0.323,
     "swf": 0.778,
     "shf": 0.51
+  },
+  "https://mediahub.debenhams.com/ydd11042_misc_xl": {
+    "verdict": "bottle-only",
+    "score": 0.914,
+    "checkedAt": "2026-12-27T11:28:42.077Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0.308,
+    "syf": 0.163,
+    "swf": 0.376,
+    "shf": 0.672
   },
   "https://mediahub.debenhams.com/ydd11050_misc_xl": {
     "verdict": "unsure",
@@ -1218053,6 +1218427,17 @@
     "swf": 0.534,
     "shf": 0.635
   },
+  "https://mediahub.debenhams.com/ydd17540_misc_xl": {
+    "verdict": "boxed",
+    "score": 0.835,
+    "checkedAt": "2026-12-27T11:28:42.402Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0.079,
+    "syf": 0.335,
+    "swf": 0.801,
+    "shf": 0.512
+  },
   "https://mediahub.debenhams.com/ydd17594_misc_xl": {
     "verdict": "bottle-only",
     "score": 0.763,
@@ -1218152,6 +1218537,28 @@
     "swf": 0.519,
     "shf": 0.625
   },
+  "https://mediahub.debenhams.com/ydd19181_misc_xl": {
+    "verdict": "bottle-only",
+    "score": 0.827,
+    "checkedAt": "2026-12-27T11:28:42.509Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0.241,
+    "syf": 0.188,
+    "swf": 0.519,
+    "shf": 0.632
+  },
+  "https://mediahub.debenhams.com/ydd19292_multi_xl": {
+    "verdict": "bottle-only",
+    "score": 0.791,
+    "checkedAt": "2026-12-27T11:28:42.930Z",
+    "width": 1080,
+    "height": 1620,
+    "sxf": 0.241,
+    "syf": 0.215,
+    "swf": 0.534,
+    "shf": 0.575
+  },
   "https://mediahub.debenhams.com/ydd19390_misc_xl": {
     "verdict": "bottle-only",
     "score": 0.864,
@@ -1218196,6 +1218603,17 @@
     "swf": 0.598,
     "shf": 0.593
   },
+  "https://mediahub.debenhams.com/ydd19538_misc_xl": {
+    "verdict": "bottle-only",
+    "score": 0.86,
+    "checkedAt": "2026-12-27T11:28:43.033Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0.271,
+    "syf": 0.19,
+    "swf": 0.451,
+    "shf": 0.625
+  },
   "https://mediahub.debenhams.com/ydd19649_misc_xl": {
     "verdict": "bottle-only",
     "score": 0.82,
@@ -1218217,6 +1218635,28 @@
     "syf": 0.203,
     "swf": 0.665,
     "shf": 0.6
+  },
+  "https://mediahub.debenhams.com/ydd19748_misc_xl": {
+    "verdict": "bottle-only",
+    "score": 0.837,
+    "checkedAt": "2026-12-27T11:28:43.145Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0.237,
+    "syf": 0.185,
+    "swf": 0.541,
+    "shf": 0.685
+  },
+  "https://mediahub.debenhams.com/ydd19787_misc_xl": {
+    "verdict": "boxed",
+    "score": 0.762,
+    "checkedAt": "2026-12-27T11:28:37.289Z",
+    "width": 1080,
+    "height": 1620,
+    "sxf": 0.12,
+    "syf": 0.242,
+    "swf": 0.763,
+    "shf": 0.568
   },
   "https://mediahub.debenhams.com/ydd19806_misc_xl": {
     "verdict": "boxed",
@@ -1218284,6 +1218724,17 @@
     "swf": 0.541,
     "shf": 0.61
   },
+  "https://mediahub.debenhams.com/ydd20033_misc_xl": {
+    "verdict": "bottle-only",
+    "score": 0.806,
+    "checkedAt": "2026-12-27T11:28:37.394Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0.207,
+    "syf": 0.198,
+    "swf": 0.541,
+    "shf": 0.613
+  },
   "https://mediahub.debenhams.com/ydd20036_misc_xl": {
     "verdict": "boxed",
     "score": 0.811,
@@ -1218316,6 +1218767,17 @@
     "syf": 0.193,
     "swf": 0.421,
     "shf": 0.615
+  },
+  "https://mediahub.debenhams.com/ydd20491_misc_xl": {
+    "verdict": "boxed",
+    "score": 0.801,
+    "checkedAt": "2026-12-27T11:28:37.168Z",
+    "width": 1080,
+    "height": 1620,
+    "sxf": 0.105,
+    "syf": 0.388,
+    "swf": 0.895,
+    "shf": 0.613
   },
   "https://mediahub.debenhams.com/ydd21054_misc_xl": {
     "verdict": "boxed",
@@ -1218371,6 +1218833,17 @@
     "syf": 0.18,
     "swf": 0.211,
     "shf": 0.64
+  },
+  "https://mediahub.debenhams.com/ydd22615_multi_xl": {
+    "verdict": "boxed",
+    "score": 0.911,
+    "checkedAt": "2026-12-27T11:28:43.252Z",
+    "width": 1080,
+    "height": 1620,
+    "sxf": 0.12,
+    "syf": 0.37,
+    "swf": 0.767,
+    "shf": 0.427
   },
   "https://mediahub.debenhams.com/ydd22759_misc_xl": {
     "verdict": "bottle-only",
@@ -1218492,6 +1218965,17 @@
     "syf": 0.242,
     "swf": 0.421,
     "shf": 0.547
+  },
+  "https://mediahub.debenhams.com/ydd23972_misc_xl": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-27T11:28:43.364Z",
+    "width": 1080,
+    "height": 1620,
+    "sxf": 0.237,
+    "syf": 0.282,
+    "swf": 0.56,
+    "shf": 0.502
   },
   "https://mediahub.debenhams.com/ydd23979_misc_xl": {
     "verdict": "unsure",
@@ -1218713,6 +1219197,17 @@
     "swf": 0.827,
     "shf": 0.427
   },
+  "https://mediahub.debenhams.com/ydd26443_misc_xl": {
+    "verdict": "bottle-only",
+    "score": 0.85,
+    "checkedAt": "2026-12-27T11:28:43.582Z",
+    "width": 1080,
+    "height": 1620,
+    "sxf": 0.278,
+    "syf": 0.212,
+    "swf": 0.44,
+    "shf": 0.585
+  },
   "https://mediahub.debenhams.com/ydd26463_misc_xl": {
     "verdict": "bottle-only",
     "score": 0.811,
@@ -1218734,6 +1219229,17 @@
     "syf": 0.21,
     "swf": 0.466,
     "shf": 0.588
+  },
+  "https://mediahub.debenhams.com/ydd26684_misc_xl": {
+    "verdict": "bottle-only",
+    "score": 0.771,
+    "checkedAt": "2026-12-27T11:28:43.474Z",
+    "width": 1080,
+    "height": 1620,
+    "sxf": 0.203,
+    "syf": 0.198,
+    "swf": 0.598,
+    "shf": 0.605
   },
   "https://mediahub.debenhams.com/ydd27005_misc_xl": {
     "verdict": "boxed",
@@ -1240778,6 +1241284,17 @@
     "syf": 0,
     "swf": 1,
     "shf": 1
+  },
+  "https://perfumeo.co.uk/wp-content/uploads/2026/12/ejaazi-for-women-perfume-100ml-edp-lattafa-scaled.avif": {
+    "verdict": "bottle-only",
+    "score": 0.835,
+    "checkedAt": "2026-12-27T11:28:43.911Z",
+    "width": 2560,
+    "height": 2560,
+    "sxf": 0.333,
+    "syf": 0.122,
+    "swf": 0.407,
+    "shf": 0.767
   },
   "https://perfumeo.co.uk/wp-content/uploads/2026/12/raha-perfumeo.jpg": {
     "verdict": "boxed",
@@ -1311380,7 +1311897,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/0/4/041.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:24.816Z",
+    "checkedAt": "2026-12-27T11:28:44.452Z",
     "width": 262,
     "height": 262
   },
@@ -1314148,7 +1314665,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/1/6/168_2.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:24.700Z",
+    "checkedAt": "2026-12-27T11:28:44.398Z",
     "width": 262,
     "height": 262
   },
@@ -1314386,7 +1314903,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/0/202506131549yfyx.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:24.870Z",
+    "checkedAt": "2026-12-27T11:28:44.613Z",
     "width": 262,
     "height": 262
   },
@@ -1314734,14 +1315251,14 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/252.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:24.923Z",
+    "checkedAt": "2026-12-27T11:28:44.505Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/254.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:24.975Z",
+    "checkedAt": "2026-12-27T11:28:44.560Z",
     "width": 262,
     "height": 262
   },
@@ -1314759,7 +1315276,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/256.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:24.763Z",
+    "checkedAt": "2026-12-27T11:28:44.668Z",
     "width": 262,
     "height": 262
   },
@@ -1314788,7 +1315305,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/6/265.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:25.029Z",
+    "checkedAt": "2026-12-27T11:28:44.780Z",
     "width": 262,
     "height": 262
   },
@@ -1314817,14 +1315334,14 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/7/277_1.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:25.082Z",
+    "checkedAt": "2026-12-27T11:28:44.725Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/2/8/280.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:25.193Z",
+    "checkedAt": "2026-12-27T11:28:44.836Z",
     "width": 262,
     "height": 262
   },
@@ -1316415,7 +1316932,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/3/6/3614273356053.png": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:25.141Z",
+    "checkedAt": "2026-12-27T11:28:44.952Z",
     "width": 262,
     "height": 262
   },
@@ -1322219,7 +1322736,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/d/-/d-by-diesel-eau-de-toilette_1.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:25.245Z",
+    "checkedAt": "2026-12-27T11:28:44.892Z",
     "width": 262,
     "height": 262
   },
@@ -1322303,35 +1322820,35 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-loverdose-edp-75ml.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:25.296Z",
+    "checkedAt": "2026-12-27T11:28:45.007Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-only-the-brave-eau-de-parfum.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:25.348Z",
+    "checkedAt": "2026-12-27T11:28:45.182Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-unisex-d-red-edp-spray-34-oz-fragrances-3614273924450_2.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:25.401Z",
+    "checkedAt": "2026-12-27T11:28:45.065Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-zero-plus-feminine.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:25.562Z",
+    "checkedAt": "2026-12-27T11:28:45.121Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel_bad_eau_de_toilette_50ml_spray_.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:25.510Z",
+    "checkedAt": "2026-12-27T11:28:45.240Z",
     "width": 262,
     "height": 262
   },
@@ -1325121,7 +1325638,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/r/a/ralph_lauren_polo_big_pony_2_100ml_eau_de_toilette.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-26T11:18:25.457Z",
+    "checkedAt": "2026-12-27T11:28:45.295Z",
     "width": 262,
     "height": 262
   },
@@ -1364812,6 +1365329,17 @@
     "syf": 0.043,
     "swf": 0.415,
     "shf": 0.882
+  },
+  "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/1/_/1_3_4.webp": {
+    "verdict": "bottle-only",
+    "score": 0.888,
+    "checkedAt": "2026-12-27T11:28:45.750Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.295,
+    "syf": 0.005,
+    "swf": 0.422,
+    "shf": 0.995
   },
   "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/1/_/1_4.webp": {
     "verdict": "boxed",
@@ -1452263,6 +1452791,17 @@
     "swf": 0.29,
     "shf": 0.575
   },
+  "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwc0b097ed/products/BULGARI/UK200040137_BULGARI.jpg": {
+    "verdict": "boxed",
+    "score": 0.763,
+    "checkedAt": "2026-12-27T11:28:38.373Z",
+    "width": 1750,
+    "height": 1750,
+    "sxf": 0.31,
+    "syf": 0.223,
+    "swf": 0.56,
+    "shf": 0.625
+  },
   "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwc1288968/products/TOM_FORD/UK200048490_TOM_FORD.jpg": {
     "verdict": "bottle-only",
     "score": 0.858,
@@ -1454484,6 +1455023,17 @@
     "syf": 0.072,
     "swf": 0.51,
     "shf": 0.85
+  },
+  "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwefc52ab3/products/BULGARI/UK200040136_BULGARI.jpg": {
+    "verdict": "boxed",
+    "score": 0.783,
+    "checkedAt": "2026-12-27T11:28:46.801Z",
+    "width": 1750,
+    "height": 1750,
+    "sxf": 0.335,
+    "syf": 0.263,
+    "swf": 0.507,
+    "shf": 0.542
   },
   "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwf07ad372/products/BULGARI/UK200040561_BULGARI.jpg": {
     "verdict": "bottle-only",
