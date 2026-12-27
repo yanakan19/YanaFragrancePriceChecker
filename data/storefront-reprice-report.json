@@ -1,5 +1,5 @@
 {
-  "repricedAt": "2026-12-27T14:39:59.473Z",
+  "repricedAt": "2026-12-27T22:46:45.475Z",
   "dryRun": false,
   "outcomes": [
     {
@@ -10,11 +10,11 @@
       "storefrontCurrency": "GBP",
       "active": 8896,
       "keyed": 8893,
-      "agreed": 1803,
-      "corrected": 7090,
-      "wasOverstated": 6272,
-      "wasUnderstated": 818,
-      "overstatementRemovedGbp": 181974.91,
+      "agreed": 1811,
+      "corrected": 7082,
+      "wasOverstated": 6270,
+      "wasUnderstated": 812,
+      "overstatementRemovedGbp": 181969.41,
       "cleared": 3
     }
   ]
