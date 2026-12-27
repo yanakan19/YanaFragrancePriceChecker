@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-27T10:50:32.500Z",
-  "seenAt": "2026-12-27T10:50:32.500Z",
+  "updatedAt": "2026-12-27T14:48:53.377Z",
+  "seenAt": "2026-12-27T14:48:53.377Z",
   "source": "live",
   "listings": [
     {
@@ -2866,7 +2866,7 @@
       "priceGbp": 10,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Kistna Hair & Body Wash by The Body Shop - A gel to cleanse and condition the body and hair, with a fresh, contemporary, green fragrance inspired by nature..",
       "productType": "Shower Gels",
