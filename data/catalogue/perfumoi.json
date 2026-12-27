@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2026-12-26T22:48:47.426Z",
-  "seenAt": "2026-12-26T22:48:47.426Z",
+  "updatedAt": "2026-12-27T02:41:48.843Z",
+  "seenAt": "2026-12-27T02:41:48.843Z",
   "source": "live",
   "listings": [
     {
@@ -9832,7 +9832,7 @@
       "rawBrand": "Hugo Boss",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0937/0035/8473/files/s-l1600_ccdbaee6-cfda-476d-8cd6-bc75d0a33b48.png?v=1780075712",
-      "priceGbp": 38.99,
+      "priceGbp": 36.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": true,
@@ -9878,7 +9878,7 @@
       "rawBrand": "Hugo Boss",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0937/0035/8473/files/17183201_o.png?v=1780075700",
-      "priceGbp": 33,
+      "priceGbp": 44.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
       "inStock": false,
