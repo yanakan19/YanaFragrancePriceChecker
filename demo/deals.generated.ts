@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-27T07:54:30.355Z";
+export const DEALS_GENERATED_AT = "2026-12-27T11:39:39.788Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -14193,9 +14193,9 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-888066181570",
-    "price": 131,
+    "price": 132,
     "delivered": true,
-    "wasPrice": 145,
+    "wasPrice": 146,
     "percentOff": 9,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
@@ -17665,8 +17665,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "ean-888066098878",
     "price": 325,
     "delivered": true,
-    "wasPrice": 406,
-    "percentOff": 19,
+    "wasPrice": 407,
+    "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -25413,10 +25413,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3700550242536",
-    "price": 174,
+    "price": 175,
     "delivered": true,
     "wasPrice": 218,
-    "percentOff": 20,
+    "percentOff": 19,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
