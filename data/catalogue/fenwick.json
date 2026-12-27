@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-27T02:41:48.843Z",
-  "seenAt": "2026-12-27T02:41:48.843Z",
+  "updatedAt": "2026-12-27T06:43:31.762Z",
+  "seenAt": "2026-12-27T06:43:31.762Z",
   "source": "live",
   "listings": [
     {
@@ -2429,7 +2429,7 @@
       "priceGbp": 68,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The Eau d'Ombré Leather Eau de Toilette from Tom Ford offers a fresh interpretation of the brand's distinctive leather fragrance. Combining warm leather character with sophisticated aromatic notes, this luxurious scent creates a refined and contemporary impression. Perfect for those who appreciate expressive fragrances with a modern edge..",
       "productType": "Men's Fragrances",
@@ -25843,7 +25843,7 @@
       "priceGbp": 107.95,
       "wasPriceGbp": 127,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The No.5 Eau de Toilette 75ml by CHANEL is an iconic fragrance celebrated for its timeless floral composition. Notes of rose, jasmine and aldehydes create a luminous scent that is both elegant and unmistakable. A legendary fragrance designed to bring enduring sophistication to any fragrance wardrobe..",
       "productType": "Women's Fragrances",
