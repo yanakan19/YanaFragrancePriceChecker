@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-27T14:48:48.597Z",
-  "seenAt": "2026-12-27T14:48:48.597Z",
+  "updatedAt": "2026-12-27T18:44:29.876Z",
+  "seenAt": "2026-12-27T18:44:29.876Z",
   "source": "live",
   "listings": [
     {
@@ -2201,7 +2201,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "An expression of depth and quiet allure. Incense and Leather reveal a dark intensity, softened by Patchouli and Myrrh. Cedarwood and Davana leave a warm, sensual trail of timeless elegance..",
       "productType": null,

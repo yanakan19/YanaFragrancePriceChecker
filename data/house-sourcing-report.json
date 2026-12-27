@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T14:48:55.599Z",
+  "checkedAt": "2026-12-27T18:44:36.668Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -75,9 +75,9 @@
       "origin": "https://assaf.ae",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 220,
+      "listings": 222,
       "pricedInGbp": 0,
-      "withPhoto": 220,
+      "withPhoto": 222,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -350,9 +350,7 @@
       "pricedInGbp": 0,
       "withPhoto": 0,
       "errors": [
-        "storefront currency could not be established — no sterling price recorded",
-        "https://www.alrehab.com/products.json?limit=250&page=1: HTTP 403",
-        "https://www.alrehab.com/sitemap.xml: HTTP 403"
+        "storefront currency could not be established — no sterling price recorded"
       ],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",

@@ -1,7 +1,7 @@
 {
   "retailerId": "mykonos",
-  "updatedAt": "2026-12-27T14:45:55.322Z",
-  "seenAt": "2026-12-27T14:45:55.322Z",
+  "updatedAt": "2026-12-27T18:41:28.954Z",
+  "seenAt": "2026-12-27T18:41:28.954Z",
   "source": "live",
   "listings": [
     {
@@ -222,7 +222,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "NAUTILUS Extrait de Parfum 50ml & 100ml . . Nautilus is an oceanic summer freshness dressed in blue and gold. It is a luminous blend of juicy pear, bright bergamot, fresh ginger, and mandarin, softened by orange blossom and jasmine, then anchored by amber, musk, vanilla, guaiac wood, and ambroxan. Fresh on the surface, powerful in the depths. The scent of freedom beneath the sun. . . Top Notes: Pear, Bergamot, Ginger, Mandarin Orange . Middle Notes: Pear, Orange Blossom, Jasmine . Base Notes: Amber, Musk, Vanilla, Guaiac Wood, Ambroxan . . No. BPOM: NA18260606538 .",
       "productType": null,
@@ -1392,7 +1392,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Reflection Elixir Extrait de Parfum 50ml. Reflection Elixr is a vivid burst of citrus energy with a lasting edge, created to elevate the freshness you thought yoy knew.. The spark begins with luminous Grapfruit, Bergamot and Ginger, lifted by airy Rhubarb Leaves that cut through with crisp clarity.. Soft florals of Ylang- Ylang, Juicy Peach, and Magnolia unfold with smooth radiance, adding warmth to the brightness.. It settles into an addictive blend of Ambroxan, Musk, and a modern. Chypre accord, giving the scent its unmistakabke depth and longevity.. Fresh, Refined, Purity with staying power.. . Notes :. Top Notes : Grapefruit, Bergamot, Ginger, Rhubarb Leaves. Middle Notes : Ylang-Ylang, Peach, Magnolia. Base Notes : Ambroxan, Musk, Chypre Accord. . No BPOM : NA18250611889.",
       "productType": null,
@@ -1423,7 +1423,7 @@
       "description": "Mykonos - Pink Beach EDP 50ml Cherished by memories of a vibrant summer vacation, embraced by the freshness of the sea and skin pampered by the most expensive resort styled linen sheets. Imagine a summer afternoon in a high-end beachfront resort, you’re giggling as the foamy edges of the sea playfully chase your toes. Refreshing as it is beautifully presented, one little sip of an icy cold glass of fruit punch sparks a breeze of cold air, accompanied by a burst of tropical fruits. Juniper berries, floral bouquet, and powdery notes balance out the fragrance, creating a calm and serene sensation of linen bed sheets. Chilling on your bed, reading your favorite book with soft ballade music playing in the background with the warm golden sunlight filtering through the large window, caressing you in its calming embrace. Pink Beach is a fresh, juicy summer scent every girl needs in her wardrobe. The story of a youthful summer break with your best friends. Top Notes: Kiwi, Rhubarb, Pink Pepper Middle Notes: Jasmine, Watermelon, Cyclamen Base Notes: Powdery Notes, Sandalwood, Tonka Bean, Cedar, Musk, Juniper Berries No. BPOM: NA18230604418 .",
       "productType": null,
       "nativePrice": {
-        "amount": 449000,
+        "amount": 600000,
         "currency": "IDR"
       },
       "retailerId": "mykonos",
