@@ -1,24 +1,24 @@
 {
   "region": "US",
   "currency": "USD",
-  "builtAt": "2026-12-26T15:26:46.883Z",
+  "builtAt": "2026-12-27T15:51:00.818Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /us/ pages are built from these files at deploy time.",
   "shopsWired": 29,
   "shopsEnabled": 26,
   "shopsPriced": 25,
-  "crawlMinutes": 57.03,
-  "harvestRanAt": "2026-12-26T14:29:44.611Z",
-  "listingsPriced": 108587,
-  "listingsKept": 61021,
+  "crawlMinutes": 56.98,
+  "harvestRanAt": "2026-12-27T14:54:01.484Z",
+  "listingsPriced": 108266,
+  "listingsKept": 60703,
   "staleAfterDays": 7,
-  "products": 40064,
-  "productsWithTwoOrMoreShops": 10850,
+  "products": 40041,
+  "productsWithTwoOrMoreShops": 10849,
   "shareWithTwoOrMoreShops": 0.271,
-  "productsWithTwoOrMoreIndependentShops": 7858,
+  "productsWithTwoOrMoreIndependentShops": 7857,
   "shareWithTwoOrMoreIndependentShops": 0.196,
-  "productsWithThreeOrMoreShops": 6221,
-  "medianPriceGap": 0.408,
+  "productsWithThreeOrMoreShops": 6220,
+  "medianPriceGap": 0.409,
   "listingBarcodeShare": 0.133,
   "productsMatchingUkByBarcode": 2753,
   "shops": [
@@ -74,7 +74,7 @@
     },
     {
       "id": "luckyscent",
-      "products": 4126,
+      "products": 4124,
       "shared": 854
     },
     {
@@ -94,8 +94,8 @@
     },
     {
       "id": "parfums-raffy",
-      "products": 312,
-      "shared": 93
+      "products": 313,
+      "shared": 94
     },
     {
       "id": "perfumania",
@@ -109,8 +109,8 @@
     },
     {
       "id": "perfumes4all",
-      "products": 14710,
-      "shared": 4709
+      "products": 14708,
+      "shared": 4707
     },
     {
       "id": "sol-de-janeiro",
@@ -119,12 +119,12 @@
     },
     {
       "id": "the-perfume-spot",
-      "products": 931,
+      "products": 925,
       "shared": 778
     },
     {
       "id": "triple-traders",
-      "products": 4744,
+      "products": 4745,
       "shared": 1339
     },
     {
@@ -134,17 +134,17 @@
     },
     {
       "id": "ulta",
-      "products": 1621,
-      "shared": 611
+      "products": 1605,
+      "shared": 610
     }
   ],
-  "productsShown": 39953,
-  "productsWithUkPhoto": 6744,
+  "productsShown": 39930,
+  "productsWithUkPhoto": 6751,
   "productsWithUkPhotoByBarcode": 1943,
-  "productsWithUkPhotoByName": 4801,
-  "listingsWithReference": 37407,
+  "productsWithUkPhotoByName": 4808,
+  "listingsWithReference": 37408,
   "offersWithCorroboratedReference": 15269,
-  "deals": 2859,
+  "deals": 2844,
   "shareWithUkPhoto": 0.169,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
