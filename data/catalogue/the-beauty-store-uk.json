@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-27T06:43:45.464Z",
-  "seenAt": "2026-12-27T06:43:45.464Z",
+  "updatedAt": "2026-12-27T10:45:51.715Z",
+  "seenAt": "2026-12-27T10:45:51.715Z",
   "source": "live",
   "listings": [
     {
@@ -63494,7 +63494,7 @@
       "priceGbp": 29.32,
       "wasPriceGbp": 46,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Estee Lauder Nutritious Vita-Mineral Infusing Eye Gel is a refreshing gel that instantly hydrates and delivers an energizing cocktail of nutrients. Eases signs of puffiness and dark circles. The glossy-fresh texture is easy to apply and leaves skin feeling soft and supple. Give your eyes a beautiful new radiance.",
       "productType": "Moisturiser",

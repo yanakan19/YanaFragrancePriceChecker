@@ -1,7 +1,7 @@
 {
   "retailerId": "bujairami",
-  "updatedAt": "2026-12-27T06:43:32.003Z",
-  "seenAt": "2026-12-27T06:43:32.003Z",
+  "updatedAt": "2026-12-27T10:47:18.040Z",
+  "seenAt": "2026-12-27T10:47:18.040Z",
   "source": "live",
   "listings": [
     {
@@ -3628,7 +3628,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "A fresh citrus-floral fragrance that opens with a sparkling mix of lemon, lime, bergamot, mandarin, and blood orange. It develops into a soft tropical floral heart of tiare flower and finishes with a smooth, creamy base of musk and sandalwood.. Fragrance Notes . Top: Lemon, Lime, Bergamot, Mandarin Orange, Blood Orange. Heart: Tiare Flower. Base: Musk, Sandalwood. Profile: Citrus • Floral • Fresh • Musky. Clean, radiant, and effortlessly uplifting..",
       "productType": "Perfume",
