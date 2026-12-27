@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-27T18:39:42.911Z",
-  "seenAt": "2026-12-27T18:39:42.911Z",
+  "updatedAt": "2026-12-27T22:51:51.176Z",
+  "seenAt": "2026-12-27T22:51:51.176Z",
   "source": "live",
   "listings": [
     {
@@ -290,7 +290,7 @@
       "priceGbp": 110.5,
       "wasPriceGbp": 130,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Allure Homme Sport Superleggera Eau de Parfum by CHANEL brings a fresh, energetic character to a refined woody fragrance. Bright citrus notes meet aromatic freshness and a warm, elegant base, creating a distinctive scent that feels equally at home from day to evening. A sophisticated expression of sporty style, with lasting intensity.",
       "productType": "Men's Fragrances",
@@ -28672,7 +28672,7 @@
       "priceGbp": 95.2,
       "wasPriceGbp": 112,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A Limited Edition Gift Box for your fragrance.An ode to masculine freedom expressed in an aromatic-woody fragrance with a captivating trail. A timeless scent housed in a bottle of deep and mysterious blue. BLEU DE CHANEL Eau de Toilette encapsulates simple and passionate elegance..",
       "productType": "Men's Fragrances",

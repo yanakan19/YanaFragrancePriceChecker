@@ -1,7 +1,7 @@
 {
   "retailerId": "sainte-cellier",
-  "updatedAt": "2026-12-27T18:39:42.002Z",
-  "seenAt": "2026-12-27T18:39:42.002Z",
+  "updatedAt": "2026-12-27T22:52:13.875Z",
+  "seenAt": "2026-12-27T22:52:13.875Z",
   "source": "live",
   "listings": [
     {
@@ -152,7 +152,7 @@
       "priceGbp": 150,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Eau de Toilette. . With First Snow, Aromag casts their best-selling Cashmere in colder light. Nutty cardamom opens with a glaze of aldehydic sparkle. Warm shavings of Madagascar cocoa are lifted on a gentle hum of incense in an orris snow globe on a bed of downy white musk. Guaiac wood and sandalwood hold underneath, firmer and more structural than they were in the original.. Composed by perfumer Olivier Cresp, Cashmere First Snow is a limited edition for the winter season that will have your nose in your scarf until spring.. Composition: . Aldehydes. Ambrette Seed, Orris Root. White Musk, Cashmere Wood, Sandalwood, Guaiac Wood, Incense, Madagascar Cocoa, Vanilla. Perfumer: Olivier Cresp, 2026.",
       "productType": "EAU DE TOILETTE",
