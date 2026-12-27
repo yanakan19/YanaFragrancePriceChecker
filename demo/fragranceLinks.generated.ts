@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-26T10:00:07.376Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-27T10:18:35.830Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -2074,6 +2074,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "bellavitauk|klubman34flozbogo|unstated": ["","https://bellavitaluxury.uk/products/klub-man-perfume-3-4-fl-oz-bogo"],
   "bellavitauk|mensperfumegiftsetb160": ["","https://bellavitaluxury.uk/products/mens-perfume-gift-set-b160"],
   "bellavitauk|mensperfumegiftsetb160|unstated": ["","https://bellavitaluxury.uk/products/mens-perfume-gift-set-b160"],
+  "bellavitauk|mensperfumegiftsetb2f1": ["","https://bellavitaluxury.uk/products/mens-perfume-gift-set-b2f1"],
+  "bellavitauk|mensperfumegiftsetb2f1|unstated": ["","https://bellavitaluxury.uk/products/mens-perfume-gift-set-b2f1"],
   "bellavitauk|mensperfumegiftsetboxingday": ["","https://bellavitaluxury.uk/products/mens-perfume-gift-set-boxing-day"],
   "bellavitauk|mensperfumegiftsetboxingday|unstated": ["","https://bellavitaluxury.uk/products/mens-perfume-gift-set-boxing-day"],
   "bellavitauk|nightfeverunisex": ["","https://bellavitaluxury.uk/products/night-fever-unisex-perfume-100ml"],
@@ -2096,6 +2098,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "bellavitauk|senoritawoman34flozb2g1": ["","https://bellavitaluxury.uk/products/senorita-woman-perfume-3-4-fl-oz-b2g1"],
   "bellavitauk|senoritawoman34flozb2g1|unstated": ["","https://bellavitaluxury.uk/products/senorita-woman-perfume-3-4-fl-oz-b2g1"],
   "bellavitauk|senoritawoman34floz|unstated": ["","https://bellavitaluxury.uk/products/senorita-woman-perfume-3-4-fl-oz"],
+  "bellavitauk|unisexperfumegiftsetb160": ["","https://bellavitaluxury.uk/products/unisex-perfume-gift-set-b160"],
+  "bellavitauk|unisexperfumegiftsetb160|unstated": ["","https://bellavitaluxury.uk/products/unisex-perfume-gift-set-b160"],
   "bellavitauk|unisexperfumegiftsetb2f1": ["","https://bellavitaluxury.uk/products/unisex-perfume-gift-set-b2f1"],
   "bellavitauk|unisexperfumegiftsetb2f1|unstated": ["","https://bellavitaluxury.uk/products/unisex-perfume-gift-set-b2f1"],
   "bellavitauk|unisexperfumegiftsetboxingday": ["","https://bellavitaluxury.uk/products/unisex-perfume-gift-set-boxing-day"],
@@ -2120,6 +2124,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "bellavitauk|womensluxuryperfumegiftset|unstated": ["","https://bellavitaluxury.uk/products/womens-luxury-perfume-gift-set"],
   "bellavitauk|womensperfumegiftsetb160": ["","https://bellavitaluxury.uk/products/womens-perfume-gift-set-b160"],
   "bellavitauk|womensperfumegiftsetb160|unstated": ["","https://bellavitaluxury.uk/products/womens-perfume-gift-set-b160"],
+  "bellavitauk|womensperfumegiftsetb2f1": ["","https://bellavitaluxury.uk/products/womens-perfume-gift-set-b2f1"],
+  "bellavitauk|womensperfumegiftsetb2f1|unstated": ["","https://bellavitaluxury.uk/products/womens-perfume-gift-set-b2f1"],
   "bellavitauk|womensperfumegiftsetboxingday": ["","https://bellavitaluxury.uk/products/womens-perfume-gift-set-boxing-day"],
   "bellavitauk|womensperfumegiftsetboxingday|unstated": ["","https://bellavitaluxury.uk/products/womens-perfume-gift-set-boxing-day"],
   "bentley|infiniteintense": ["Bentley/Infinite-Intense-29805",""],
