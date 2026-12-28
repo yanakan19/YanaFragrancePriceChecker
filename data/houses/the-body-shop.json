@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-28T10:50:11.795Z",
-  "seenAt": "2026-12-28T10:50:11.795Z",
+  "updatedAt": "2026-12-28T14:54:05.966Z",
+  "seenAt": "2026-12-28T14:54:05.966Z",
   "source": "live",
   "listings": [
     {
@@ -2061,7 +2061,7 @@
       "priceGbp": 18,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Their hands will love this seasonal Hand Care Trio Gift Set. .",
       "productType": "Bath and Body gifts",

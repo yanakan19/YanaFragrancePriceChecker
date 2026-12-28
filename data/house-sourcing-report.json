@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T10:50:13.109Z",
+  "checkedAt": "2026-12-28T14:54:07.812Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -463,9 +463,9 @@
       "origin": "https://bdkparfums.com",
       "routeUsed": "shopify-products-json",
       "currency": "EUR",
-      "listings": 136,
+      "listings": 135,
       "pricedInGbp": 0,
-      "withPhoto": 136,
+      "withPhoto": 135,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",

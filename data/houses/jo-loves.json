@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-28T10:50:12.525Z",
-  "seenAt": "2026-12-28T10:50:12.525Z",
+  "updatedAt": "2026-12-28T14:54:06.841Z",
+  "seenAt": "2026-12-28T14:54:06.841Z",
   "source": "live",
   "listings": [
     {
@@ -3648,7 +3648,7 @@
       "priceGbp": 48,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Rediscover your creativity with Jo Loves Pomelo Body Lotion, a luxurious blend of Pomelo, Rose, Vetiver, Clove, Patchouli, and Suede notes that transport you to sun-drenched beaches, evoking the scent of new beginnings and the whispers of inspiration. Indulge in its nourishing formula infused with Cocoa Butter, Almond, and Grape Seed Oil for soft, radiant skin.",
       "productType": null,

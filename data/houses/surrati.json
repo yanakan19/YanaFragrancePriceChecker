@@ -1,7 +1,7 @@
 {
   "retailerId": "surrati",
-  "updatedAt": "2026-12-28T10:47:08.769Z",
-  "seenAt": "2026-12-28T10:47:08.769Z",
+  "updatedAt": "2026-12-28T14:51:02.642Z",
+  "seenAt": "2026-12-28T14:51:02.642Z",
   "source": "live",
   "listings": [
     {
@@ -173,7 +173,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Discover an unforgettable journey with this fruity floral / gourmand fragrance. The scent begins with fresh strawberry, passion fruit, revealing a beautiful core of pink rose, violet rose, before settling into a warm base of vanilla sugar, musky. A perfectly balanced unisex fragrance.. Fragrance profile: Fruity Floral / Gourmand. Top notes: Strawberry, Passion Fruit. Heart notes: Pink Rose, Violet Rose. Base notes: Vanilla Sugar, Musky. For: Unisex.",
       "productType": null,

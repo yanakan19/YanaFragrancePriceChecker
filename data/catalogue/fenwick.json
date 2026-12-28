@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-28T10:45:50.108Z",
-  "seenAt": "2026-12-28T10:45:50.108Z",
+  "updatedAt": "2026-12-28T14:49:48.789Z",
+  "seenAt": "2026-12-28T14:49:48.789Z",
   "source": "live",
   "listings": [
     {
@@ -14182,7 +14182,7 @@
       "priceGbp": 190,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Discover the refined character of Maison Crivelli Papyrus Moleculaire Eau De Parfum. This sophisticated unisex fragrance offers an expressive and contemporary scent experience, balancing distinctive character with an elegant finish on the skin..",
       "productType": "Unisex Fragrance",
@@ -25820,7 +25820,7 @@
       "priceGbp": 107.95,
       "wasPriceGbp": 127,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "The No.5 Eau de Toilette 75ml by CHANEL is an iconic fragrance celebrated for its timeless floral composition. Notes of rose, jasmine and aldehydes create a luminous scent that is both elegant and unmistakable. A legendary fragrance designed to bring enduring sophistication to any fragrance wardrobe..",
       "productType": "Women's Fragrances",

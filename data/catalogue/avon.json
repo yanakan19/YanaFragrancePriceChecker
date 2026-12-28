@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-28T10:46:12.881Z",
-  "seenAt": "2026-12-28T10:46:12.881Z",
+  "updatedAt": "2026-12-28T14:49:35.655Z",
+  "seenAt": "2026-12-28T14:49:35.655Z",
   "source": "live",
   "listings": [
     {
@@ -14274,7 +14274,7 @@
       "priceGbp": 15,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Dive into the allure of warm summer nights with this sensual floral scent, with notes of tuberose, lotus and exotic orchid. Limited edition..",
       "productType": "FRAGRANCE",
