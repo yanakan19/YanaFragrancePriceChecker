@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 157,
+ "folded": 156,
  "groups": [
   {
    "canonical": "set-abercrombie-and-fitch-fierce-gift-set-edc-100ml-edc-10ml",
@@ -925,39 +925,6 @@
      "signature": "1x226body|1x50fragrance",
      "shops": [
       "the-beauty-store-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3274872415720",
-   "absorbed": [
-    "set-givenchy-l-interdit-gift-set-80ml-edp-12-5ml-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3274872415720",
-     "brand": "Givenchy",
-     "name": "L'Interdit Eau de Parfum 80ml Spray + 12.5ml Set",
-     "concentration": "Eau de Parfum",
-     "ean": "3274872415720",
-     "scent": "interdit l",
-     "signature": "1x12.5fragrance|1x80fragrance",
-     "shops": [
-      "paco-perfumerias-uk"
-     ]
-    },
-    {
-     "id": "set-givenchy-l-interdit-gift-set-80ml-edp-12-5ml-edp",
-     "brand": "Givenchy",
-     "name": "L'Interdit Gift Set 80ml EDP + 12.5ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "interdit l",
-     "signature": "1x12.5fragrance|1x80fragrance",
-     "shops": [
-      "mybeauty-boutique",
-      "p-eleven"
      ]
     }
    ]
@@ -5328,37 +5295,6 @@
   },
   {
    "reasons": [
-    "price spread 1.65 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-classico-tonino-lamborghini-eau-de-toilette-spray-125ml-after-shave-balm-100ml-shower-gel-100ml",
-     "brand": "Lamborghini Tonino",
-     "name": "Classico Tonino Lamborghini Eau de Toilette Spray 125ml After Shave Balm 100ml, Shower Gel 100ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "classico lamborghini tonino",
-     "signature": "1x100wash|1x125body",
-     "shops": [
-      "debenhams"
-     ]
-    },
-    {
-     "id": "set-ean-810876038423",
-     "brand": "Lamborghini Tonino",
-     "name": "Classico Lamborghini Eau de Toilette Spray 125ml After Shave Balm 100ml, Shower Gel 100ml Lamborghini Tonino",
-     "concentration": "Eau de Toilette",
-     "ean": "810876038423",
-     "scent": "classico lamborghini tonino",
-     "signature": "1x100wash|1x125body",
-     "shops": [
-      "direct-cosmetics"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "a shop lists more than one: armaf"
    ],
    "members": [
@@ -5741,6 +5677,50 @@
      "scent": "cafe rose",
      "signature": "1x10fragrance|1x50fragrance",
      "shops": [
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 3274872415720, 3274872442160"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3274872415720",
+     "brand": "Givenchy",
+     "name": "L'Interdit Eau de Parfum 80ml Spray + 12.5ml Set",
+     "concentration": "Eau de Parfum",
+     "ean": "3274872415720",
+     "scent": "interdit l",
+     "signature": "1x12.5fragrance|1x80fragrance",
+     "shops": [
+      "paco-perfumerias-uk"
+     ]
+    },
+    {
+     "id": "set-ean-3274872442160",
+     "brand": "Givenchy",
+     "name": "L'Interdit Women's Perfume Gift Set (80ml EDP + 12.5ml EDP)",
+     "concentration": "Eau de Parfum",
+     "ean": "3274872442160",
+     "scent": "interdit l",
+     "signature": "1x12.5fragrance|1x80fragrance",
+     "shops": [
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-givenchy-l-interdit-gift-set-80ml-edp-12-5ml-edp",
+     "brand": "Givenchy",
+     "name": "L'Interdit Gift Set 80ml EDP + 12.5ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "interdit l",
+     "signature": "1x12.5fragrance|1x80fragrance",
+     "shops": [
+      "mybeauty-boutique",
       "p-eleven"
      ]
     }
@@ -7089,6 +7069,38 @@
      "signature": "4x15fragrance",
      "shops": [
       "debenhams"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
      ]
     }
    ]
