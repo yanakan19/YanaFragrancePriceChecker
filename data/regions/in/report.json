@@ -1,26 +1,26 @@
 {
   "region": "IN",
   "currency": "INR",
-  "builtAt": "2026-12-27T00:40:35.859Z",
+  "builtAt": "2026-12-28T00:56:06.779Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /in/ pages are built from these files at deploy time.",
   "shopsWired": 21,
   "shopsEnabled": 18,
   "shopsPriced": 18,
-  "crawlMinutes": 55.36,
-  "harvestRanAt": "2026-12-26T23:45:13.652Z",
-  "listingsPriced": 34707,
-  "listingsKept": 23394,
+  "crawlMinutes": 55.35,
+  "harvestRanAt": "2026-12-28T00:00:45.277Z",
+  "listingsPriced": 34683,
+  "listingsKept": 23364,
   "staleAfterDays": 7,
-  "products": 19410,
-  "productsWithTwoOrMoreShops": 3773,
+  "products": 19408,
+  "productsWithTwoOrMoreShops": 3774,
   "shareWithTwoOrMoreShops": 0.194,
-  "productsWithTwoOrMoreIndependentShops": 3773,
+  "productsWithTwoOrMoreIndependentShops": 3774,
   "shareWithTwoOrMoreIndependentShops": 0.194,
   "productsWithThreeOrMoreShops": 1350,
-  "medianPriceGap": 0.218,
+  "medianPriceGap": 0.219,
   "listingBarcodeShare": 0.012,
-  "productsMatchingUkByBarcode": 138,
+  "productsMatchingUkByBarcode": 139,
   "shops": [
     {
       "id": "aar-fragrances",
@@ -55,12 +55,12 @@
     {
       "id": "nykaa",
       "products": 2215,
-      "shared": 376
+      "shared": 378
     },
     {
       "id": "perfume-network",
       "products": 1925,
-      "shared": 875
+      "shared": 876
     },
     {
       "id": "perfume-palace",
@@ -98,13 +98,13 @@
       "shared": 5
     }
   ],
-  "productsShown": 18832,
-  "productsWithUkPhoto": 2929,
-  "productsWithUkPhotoByBarcode": 106,
-  "productsWithUkPhotoByName": 2823,
+  "productsShown": 18830,
+  "productsWithUkPhoto": 2932,
+  "productsWithUkPhotoByBarcode": 107,
+  "productsWithUkPhotoByName": 2825,
   "listingsWithReference": 14952,
-  "offersWithCorroboratedReference": 3127,
-  "deals": 933,
+  "offersWithCorroboratedReference": 3129,
+  "deals": 931,
   "shareWithUkPhoto": 0.156,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
