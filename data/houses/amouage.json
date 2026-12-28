@@ -1,7 +1,7 @@
 {
   "retailerId": "amouage",
-  "updatedAt": "2026-12-28T06:48:34.306Z",
-  "seenAt": "2026-12-28T06:48:34.306Z",
+  "updatedAt": "2026-12-28T10:50:08.109Z",
+  "seenAt": "2026-12-28T10:50:08.109Z",
   "source": "live",
   "listings": [
     {
@@ -1086,32 +1086,6 @@
       "productType": "ESSENCE",
       "nativePrice": {
         "amount": 475,
-        "currency": "USD"
-      },
-      "retailerId": "amouage",
-      "firstSeenAt": "2026-08-05T18:12:05.174Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
-      "retailerSku": "92759",
-      "url": "https://amouage.com/products/new-mans-exceptional-extraits-sampler-set",
-      "rawTitle": "Men's Extraits Set 4x2ml",
-      "rawBrand": "The House of Amouage",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Amouage_CS_Photo_Box_Man_SamplerSet2.jpg?v=1758892281",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "house-direct",
-      "description": "An exclusive discovery sampler set, containing four spray samples of the House of Amouage's Exceptional Extraits: Interlude 53 Man , Reflection 45 Man , Jubilation 40 Man and our latest creation Purpose 50 .. Size: 4 x 2ml individual samples..",
-      "productType": "SET",
-      "nativePrice": {
-        "amount": 64,
         "currency": "USD"
       },
       "retailerId": "amouage",
@@ -2756,6 +2730,33 @@
       "firstSeenAt": "2026-08-05T18:12:05.174Z",
       "status": "active",
       "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
+      "retailerSku": "92759",
+      "url": "https://amouage.com/products/new-mans-exceptional-extraits-sampler-set",
+      "rawTitle": "Men's Extraits Set 4x2ml",
+      "rawBrand": "The House of Amouage",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Amouage_CS_Photo_Box_Man_SamplerSet2.jpg?v=1758892281",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "An exclusive discovery sampler set, containing four spray samples of the House of Amouage's Exceptional Extraits: Interlude 53 Man , Reflection 45 Man , Jubilation 40 Man and our latest creation Purpose 50 .. Size: 4 x 2ml individual samples..",
+      "productType": "SET",
+      "nativePrice": {
+        "amount": 64,
+        "currency": "USD"
+      },
+      "retailerId": "amouage",
+      "firstSeenAt": "2026-08-05T18:12:05.174Z",
+      "lastSeenAt": "2026-12-28T06:48:34.306Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-28T10:50:08.109Z",
       "relistedAt": null,
       "eligibleForNewBadge": false,
       "variantId": null

@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-28T06:48:33.769Z",
-  "seenAt": "2026-12-28T06:48:33.769Z",
+  "updatedAt": "2026-12-28T10:50:07.575Z",
+  "seenAt": "2026-12-28T10:50:07.575Z",
   "source": "live",
   "listings": [
     {
@@ -1958,7 +1958,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Built around its stronger with you parfum character, Fayyad reveals a fresh, bold and warm signature designed to leave a lasting impression..",
       "productType": null,
@@ -2120,7 +2120,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Built around its spicy woody character, Nawal Alexandrite reveals a vibrant, elegant and refined signature designed to leave a lasting impression..",
       "productType": null,
@@ -2498,7 +2498,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Built around its spicy gourmand character, Ain Emarat Extrait reveals a fresh, bold and warm signature designed to leave a lasting impression..",
       "productType": null,

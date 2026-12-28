@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-28T06:45:57.754Z",
-  "seenAt": "2026-12-28T06:45:57.754Z",
+  "updatedAt": "2026-12-28T10:45:50.108Z",
+  "seenAt": "2026-12-28T10:45:50.108Z",
   "source": "live",
   "listings": [
     {
@@ -1490,7 +1490,7 @@
       "priceGbp": 92.99,
       "wasPriceGbp": 126,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Lancôme Poême Eau de Parfum is a feminine fragrance from Lancôme, presented in a 100ml spray bottle.. Fragrance Type: Floral, Oriental. Fragrance Notes: - Top notes: Himalayan Blue Poppy, Lychee - Middle notes: Orange Blossom, Mimosa, Freesia, Jasmine - Base notes: Vanilla, Desert Datura Flower. Launched: 1995.",
       "productType": "Women's Perfume",
