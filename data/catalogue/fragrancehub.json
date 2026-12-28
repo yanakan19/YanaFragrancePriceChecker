@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-28T14:49:48.789Z",
-  "seenAt": "2026-12-28T14:49:48.789Z",
+  "updatedAt": "2026-12-28T18:40:37.897Z",
+  "seenAt": "2026-12-28T18:40:37.897Z",
   "source": "live",
   "listings": [
     {
@@ -9030,7 +9030,7 @@
       "priceGbp": 42.5,
       "wasPriceGbp": 64.99,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Arabs of Obaiah transcends labels, empowering all who encounter it. Whether you seek to command attention at a grand event or add a touch of mystique to your everyday moments, this fragrance is your companion.. Crafted with meticulous care in the Arabian tradition and curated by French expert perfumers, this 100ml bottle holds a timeless treasure. Indulge in the unparalleled sophistication and captivating allure of Arabs of Obaiah, designed to awaken your inner majesty and leave a lasting impression.. Top Note: A vibrant burst of pineapple dances across your senses, hinting at the captivating journey to come. Heart: Luxurious leather unfolds, adding a touch of sophistication and unwavering strength. Base: Rich and enigmatic oud forms the foundation, leaving a trail of unforgettable mystery wherever you go..",
       "productType": null,
@@ -11833,7 +11833,7 @@
       "rawBrand": "French Avenue",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/Liquid-Brun-Perfume-100ml-EDP-French-Avenue-by-Fragrance-World-170030882.jpg?v=1769903803",
-      "priceGbp": 34.99,
+      "priceGbp": 29.99,
       "wasPriceGbp": 49.99,
       "promoEndsAt": null,
       "inStock": true,

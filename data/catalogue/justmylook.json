@@ -1,7 +1,7 @@
 {
   "retailerId": "justmylook",
-  "updatedAt": "2026-12-28T14:49:48.789Z",
-  "seenAt": "2026-12-28T14:49:48.789Z",
+  "updatedAt": "2026-12-28T18:40:37.897Z",
+  "seenAt": "2026-12-28T18:40:37.897Z",
   "source": "live",
   "listings": [
     {
@@ -294,7 +294,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.8,
-        "count": 84
+        "count": 85
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:32:03.579Z",
@@ -594,7 +594,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.94,
-        "count": 68
+        "count": 69
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:42:34.212Z",
@@ -919,7 +919,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 5,
-        "count": 29
+        "count": 30
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:42:34.212Z",
@@ -969,7 +969,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.88,
-        "count": 65
+        "count": 66
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:42:34.212Z",
@@ -9009,7 +9009,7 @@
       "priceGbp": 187,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -17028,7 +17028,7 @@
       "priceGbp": 106.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -22678,7 +22678,7 @@
       "priceGbp": 24.95,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -30867,7 +30867,7 @@
       "priceGbp": 15.5,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": {
         "value": 4.6667,
@@ -32910,7 +32910,7 @@
       "priceGbp": 49.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -33482,7 +33482,7 @@
       "priceGbp": 61.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -43145,7 +43145,7 @@
       "priceGbp": 44.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -46013,7 +46013,7 @@
       "priceGbp": 56.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -46145,7 +46145,7 @@
       "priceGbp": 53.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -47301,7 +47301,7 @@
       "priceGbp": 29.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "sitemap",
       "rating": {
         "value": 4.9347,

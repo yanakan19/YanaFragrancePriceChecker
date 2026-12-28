@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-28T14:49:48.789Z",
-  "seenAt": "2026-12-28T14:49:48.789Z",
+  "updatedAt": "2026-12-28T18:40:37.897Z",
+  "seenAt": "2026-12-28T18:40:37.897Z",
   "source": "live",
   "listings": [
     {
@@ -25107,7 +25107,7 @@
       "priceGbp": 145,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The Lumière D’Issey Eau de Parfum 100ml by Issey Miyake offers a radiant, long-lasting fragrance inspired by light. Designed for everyday elegance, it delivers a refined scent experience. A signature fragrance that enhances your collection with modern sophistication..",
       "productType": "Women's Fragrances",
