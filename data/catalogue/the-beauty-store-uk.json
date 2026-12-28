@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-28T18:40:40.525Z",
-  "seenAt": "2026-12-28T18:40:40.525Z",
+  "updatedAt": "2026-12-28T22:19:55.894Z",
+  "seenAt": "2026-12-28T22:19:55.894Z",
   "source": "live",
   "listings": [
     {
@@ -2638,7 +2638,7 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",
-      "description": "Lancôme Idôle 3 Piece Gift Set: Eau de Parfum 100ml - Eau de Parfum 10ml - Masca.",
+      "description": "Discover a beautiful combination of fragrance and makeup with the Lancôme Idôle 3 Piece Gift Set . Featuring Idôle Eau de Parfum 100ml, a convenient 10ml fragrance and mascara, this luxury beauty collection brings together an elegant floral scent and an eye makeup essential.. Discover the Lancôme Idôle Gift Set. Idôle Eau de Parfum 100ml: A modern floral fragrance combining radiant rose, delicate jasmine and a clean chypre accord.. Idôle Eau de Parfum 10ml: A convenient miniature fragrance, ideal for keeping in your handbag or taking on your travels.. Lancôme Mascara: Complete your beauty routine by adding definition to your lashes.. A Luxury Fragrance Gift for Her. Lancôme Idôle celebrates modern femininity through a sophisticated floral composition that balances freshness with sensuality. Its elegant character makes it a beautiful fragrance choice for everyday wear and special occasions.. With a combined 110ml of fragrance and the addition of mascara, this three-piece collection makes a thoughtful gift for birthdays, anniversaries, Mother's Day or Christmas. It is equally appealing as a luxurious treat for yourself.. How to Use. Spray Idôle Eau de Parfum onto pulse points, including the wrists and neck. Apply the mascara from the roots to the tips of your lashes to complement your favourite makeup look..",
       "productType": "Eau de Parfum",
       "nativePrice": null,
       "retailerId": "the-beauty-store-uk",
@@ -65863,7 +65863,7 @@
       "priceGbp": 15,
       "wasPriceGbp": 80,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Calvin Klein Obsession for Men Eau de Toilette Spray 125ml Tester.",
       "productType": "Eau de Toilette",

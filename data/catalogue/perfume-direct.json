@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-28T18:40:37.897Z",
-  "seenAt": "2026-12-28T18:40:37.897Z",
+  "updatedAt": "2026-12-28T22:19:37.867Z",
+  "seenAt": "2026-12-28T22:19:37.867Z",
   "source": "live",
   "listings": [
     {
@@ -1590,7 +1590,7 @@
       "priceGbp": 67.99,
       "wasPriceGbp": 99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Jimmy Choo Man Parfum is a bold fougere amber fragrance for men. Bergamot, apple and black pepper open the scent, lavender, orange blossom and artemisia form the heart, and amber, benzoin and patchouli leave a rich, lasting trail. It comes in the iconic flask-shaped bottle finished in gold mirror-effect lacquer.. Fragrance Type: Fougere, Amber. Fragrance Notes: - Top notes: Bergamot, Apple, Black Pepper - Middle notes: Lavender, Orange Blossom, Artemisia - Base notes: Amber, Benzoin, Patchouli. Launched: 2026.",
       "productType": "Men's Aftershave",
