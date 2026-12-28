@@ -1,26 +1,26 @@
 {
   "region": "US",
   "currency": "USD",
-  "builtAt": "2026-12-27T15:51:00.818Z",
+  "builtAt": "2026-12-28T19:12:17.745Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /us/ pages are built from these files at deploy time.",
   "shopsWired": 29,
   "shopsEnabled": 26,
   "shopsPriced": 25,
-  "crawlMinutes": 56.98,
-  "harvestRanAt": "2026-12-27T14:54:01.484Z",
-  "listingsPriced": 108266,
-  "listingsKept": 60703,
+  "crawlMinutes": 57.02,
+  "harvestRanAt": "2026-12-28T18:15:15.678Z",
+  "listingsPriced": 108525,
+  "listingsKept": 60943,
   "staleAfterDays": 7,
-  "products": 40041,
-  "productsWithTwoOrMoreShops": 10849,
+  "products": 39962,
+  "productsWithTwoOrMoreShops": 10841,
   "shareWithTwoOrMoreShops": 0.271,
-  "productsWithTwoOrMoreIndependentShops": 7857,
+  "productsWithTwoOrMoreIndependentShops": 7849,
   "shareWithTwoOrMoreIndependentShops": 0.196,
-  "productsWithThreeOrMoreShops": 6220,
-  "medianPriceGap": 0.409,
-  "listingBarcodeShare": 0.133,
-  "productsMatchingUkByBarcode": 2753,
+  "productsWithThreeOrMoreShops": 6217,
+  "medianPriceGap": 0.411,
+  "listingBarcodeShare": 0.134,
+  "productsMatchingUkByBarcode": 2754,
   "shops": [
     {
       "id": "aedes",
@@ -30,7 +30,7 @@
     {
       "id": "beauty-encounter",
       "products": 5133,
-      "shared": 2136
+      "shared": 2133
     },
     {
       "id": "beautyhabit",
@@ -70,11 +70,11 @@
     {
       "id": "la-belle-perfumes",
       "products": 4934,
-      "shared": 2512
+      "shared": 2510
     },
     {
       "id": "luckyscent",
-      "products": 4124,
+      "products": 4120,
       "shared": 854
     },
     {
@@ -105,12 +105,12 @@
     {
       "id": "perfumes-america",
       "products": 5627,
-      "shared": 3886
+      "shared": 3883
     },
     {
       "id": "perfumes4all",
-      "products": 14708,
-      "shared": 4707
+      "products": 14613,
+      "shared": 4687
     },
     {
       "id": "sol-de-janeiro",
@@ -138,11 +138,11 @@
       "shared": 610
     }
   ],
-  "productsShown": 39930,
-  "productsWithUkPhoto": 6751,
-  "productsWithUkPhotoByBarcode": 1943,
-  "productsWithUkPhotoByName": 4808,
-  "listingsWithReference": 37408,
+  "productsShown": 39851,
+  "productsWithUkPhoto": 6729,
+  "productsWithUkPhotoByBarcode": 1926,
+  "productsWithUkPhotoByName": 4803,
+  "listingsWithReference": 37423,
   "offersWithCorroboratedReference": 15269,
   "deals": 2844,
   "shareWithUkPhoto": 0.169,
