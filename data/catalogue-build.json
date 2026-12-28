@@ -1,6 +1,6 @@
 {
  "note": "Written by npm run catalogue:demo. The catalogue modules are built from exactly these data inputs (git blob ids), with this clock, wherever they are read (scripts/catalogueBuild.ts); never edit by hand.",
- "builtAt": "2026-12-28T11:50:16.572Z",
+ "builtAt": "2026-12-28T14:43:13.376Z",
  "files": {
   "data/better-photos.json": "2b1d444a22c4a7ef5db164a8f1d146e2c5881c04",
   "data/catalogue/al-haramain.json": "b53eac82fcce0fb7c6f8a5fe24baa00fb3136d06",
@@ -24,7 +24,7 @@
   "data/catalogue/escentric-molecules.json": "269c32a9d2e6ea0df23c2fbde644e6a7e55414ac",
   "data/catalogue/escentual.json": "605f079c0e7eacce1c7a4d83f3086ca5563972c5",
   "data/catalogue/fenwick.json": "d8114ccb3b79dd809e864e3568cf3702009f6f60",
-  "data/catalogue/fragrance-click.json": "e1d925a621d115a7711dc3b5e25a94bb776755eb",
+  "data/catalogue/fragrance-click.json": "58628cc240cecaed233a108dfe20723d3e782a68",
   "data/catalogue/fragrancehub.json": "78c5470b05a61ab2f92c96c7ebf2ff0e50597597",
   "data/catalogue/french-avenue.json": "d69a9c61f9cf787c6a4a2b075d92a4f1c8eb103a",
   "data/catalogue/glorious-beauty.json": "22abf8c3283c58b6670a6572b4cf2a12959b88a7",
@@ -42,7 +42,7 @@
   "data/catalogue/lookfantastic.json": "faab9cdd04ec72fc14566d09f56eff2264b4bf88",
   "data/catalogue/manchester-ouds.json": "be467546a7b81d2f76088807ec129dd5f4df0e55",
   "data/catalogue/marks-and-spencer.json": "ad5c0a89c0229e53693b7554d0ba4d44980a5cc3",
-  "data/catalogue/mybeauty-boutique.json": "ee31be9a0f930aaa5e8257d4a59ddcbc82350936",
+  "data/catalogue/mybeauty-boutique.json": "65981dd55b7f5c68b12106381318e509ea4ef1a8",
   "data/catalogue/nicchia-luxury-uk.json": "4029d8ff3163fc00698345aae6e0e265fb835e90",
   "data/catalogue/niche-beauty-uk.json": "042f5a1f4b3da8f355d3a4256f0d0f5d39127c42",
   "data/catalogue/notino-uk.json": "6351e2d0a69449b72e0e949ec539454c187ec519",
@@ -102,10 +102,10 @@
   "data/houses/surrati.json": "e4844e7d4a6b6a2b10ead11be0a73514d12fc0a6",
   "data/houses/swiss-arabian.json": "3855aa5aa47a1bf25db5183f9a08f17ffd8bc706",
   "data/houses/the-body-shop.json": "b292d4cb28f928564bfabd25ae42157c26fc1509",
-  "data/id-aliases.json": "c96adc0c851a3f5d174bacbdd7b95f7418be66b8",
-  "data/image-box-verdicts.json": "5f57aedd6f11d1ebf85f0519225acaaa5a0e9de5",
+  "data/id-aliases.json": "316d2207c7400925b53a680c324f1c00db7910aa",
+  "data/image-box-verdicts.json": "515d2b1aa1f51e760a70a0a06c76fbadfe419845",
   "data/note-aliases.json": "7fc4b8f4ba71c29993580bd732815fe7a2d0b6b8",
   "data/note-not-a-note.json": "1aea87ea989e063c380cb00796ff5f3305a93294",
-  "data/product-slugs.json": "274c00c777d7e4152a7bbee2b6935f4f8c42d0bb"
+  "data/product-slugs.json": "f4a52eb583fb5553bf67171b5e4b66fd558e29fc"
  }
 }

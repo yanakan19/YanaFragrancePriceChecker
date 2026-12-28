@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 156,
+ "folded": 157,
  "groups": [
   {
    "canonical": "set-abercrombie-and-fitch-fierce-gift-set-edc-100ml-edc-10ml",
@@ -1431,6 +1431,39 @@
      "ean": null,
      "scent": "aqua man",
      "signature": "1x100wash|1x50fragrance",
+     "shops": [
+      "beaute-boulevard",
+      "p-eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3423222047979",
+   "absorbed": [
+    "set-issey-miyake-l-eau-d-issey-pour-homme-gift-set-75ml-edt-50ml-shower-gel"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3423222047979",
+     "brand": "Issey Miyake",
+     "name": "L'eau D'Issey Pour Homme Men's Gift Set (75ML EDT + 50ML Shower Gel)",
+     "concentration": "Eau de Toilette",
+     "ean": "3423222047979",
+     "scent": "d eau homme issey l pour",
+     "signature": "1x50wash|1x75fragrance",
+     "shops": [
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-issey-miyake-l-eau-d-issey-pour-homme-gift-set-75ml-edt-50ml-shower-gel",
+     "brand": "Issey Miyake",
+     "name": "L'Eau d'Issey Pour Homme Gift Set 75ml EDT + 50ml Shower Gel",
+     "concentration": "Eau de Toilette",
+     "ean": null,
+     "scent": "d eau homme issey l pour",
+     "signature": "1x50wash|1x75fragrance",
      "shops": [
       "beaute-boulevard",
       "p-eleven"
@@ -6527,7 +6560,6 @@
      "signature": "1x30fragrance|1x50body",
      "shops": [
       "beautybase",
-      "direct-cosmetics",
       "paco-perfumerias-uk"
      ]
     }
