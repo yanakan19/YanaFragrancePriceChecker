@@ -5717,38 +5717,6 @@
   },
   {
    "reasons": [
-    "two different barcodes: 3616301102038, 3616304972669",
-    "a shop lists more than one: direct-cosmetics"
-   ],
-   "members": [
-    {
-     "id": "set-ean-03616301102038",
-     "brand": "Burberry",
-     "name": "Burberry Her Eau de Parfum Spray Vial 1.5ml x 12 Burberry",
-     "concentration": "Eau de Parfum",
-     "ean": "03616301102038",
-     "scent": "12 burberry vial x",
-     "signature": "12x1.5fragrance",
-     "shops": [
-      "direct-cosmetics"
-     ]
-    },
-    {
-     "id": "set-ean-03616304972669",
-     "brand": "Burberry",
-     "name": "Burberry Her Eau de Parfum Intense Vial 1.5ml x 12 Burberry",
-     "concentration": "Eau de Parfum",
-     "ean": "03616304972669",
-     "scent": "12 burberry vial x",
-     "signature": "12x1.5fragrance",
-     "shops": [
-      "direct-cosmetics"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "price spread 1.59 is over 1.5"
    ],
    "members": [
@@ -7121,6 +7089,38 @@
      "signature": "4x15fragrance",
      "shops": [
       "debenhams"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
      ]
     }
    ]
