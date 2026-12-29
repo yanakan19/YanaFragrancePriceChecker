@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-29T03:15:27.724Z";
+export const DEALS_GENERATED_AT = "2026-12-29T06:12:04.512Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -1323,10 +1323,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3386460118675",
-    "price": 67.5,
+    "price": 75.95,
     "delivered": true,
     "wasPrice": 126,
-    "percentOff": 46,
+    "percentOff": 39,
     "retailerId": "fragrance-click",
     "kind": "retailer",
     "houseName": null
@@ -10113,11 +10113,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3760022730664",
-    "price": 67.49,
+    "price": 69.99,
     "delivered": true,
-    "wasPrice": 109.99,
-    "percentOff": 38,
-    "retailerId": "mybeauty-boutique",
+    "wasPrice": 140,
+    "percentOff": 50,
+    "retailerId": "perfume-direct",
     "kind": "retailer",
     "houseName": null
   },
@@ -15903,11 +15903,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3614274380415",
-    "price": 50.98,
+    "price": 58.99,
     "delivered": true,
-    "wasPrice": 114.99,
-    "percentOff": 55,
-    "retailerId": "mybeauty-boutique",
+    "wasPrice": 78,
+    "percentOff": 24,
+    "retailerId": "perfume-direct",
     "kind": "retailer",
     "houseName": null
   },
@@ -35872,16 +35872,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "beaute-boulevard-b6516",
-    "price": 21.98,
-    "delivered": true,
-    "wasPrice": 29.99,
-    "percentOff": 26,
-    "retailerId": "mybeauty-boutique",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "beaute-boulevard-m0428",
     "price": 61.99,
     "delivered": true,
@@ -35978,16 +35968,6 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 149,
     "percentOff": 24,
     "retailerId": "fragrance-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "bloom-perfumery-lady-caron-100-ml-edp",
-    "price": 126.99,
-    "delivered": true,
-    "wasPrice": 213.99,
-    "percentOff": 40,
-    "retailerId": "mybeauty-boutique",
     "kind": "retailer",
     "houseName": null
   },

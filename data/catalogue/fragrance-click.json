@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrance-click",
-  "updatedAt": "2026-12-28T22:13:48.696Z",
-  "seenAt": "2026-12-28T22:13:48.696Z",
+  "updatedAt": "2026-12-29T06:09:36.308Z",
+  "seenAt": "2026-12-29T06:09:36.308Z",
   "source": "live",
   "listings": [
     {
@@ -10088,7 +10088,7 @@
       "rawBrand": "Montblanc",
       "ean": "3386460118675",
       "imageUrl": "https://www.fragranceclick.co.uk/media/catalog/product/1/0/1027.jpg",
-      "priceGbp": 67.5,
+      "priceGbp": 75.95,
       "wasPriceGbp": 126,
       "promoEndsAt": null,
       "inStock": true,
@@ -15933,28 +15933,6 @@
       "variantId": null
     },
     {
-      "retailerSku": "8435415060400",
-      "url": "https://www.awin1.com/pclick.php?p=45245914423&a=3026001&m=124166",
-      "merchantUrl": "https://www.fragranceclick.co.uk/jean-paul-gaultier-le-male-deodorant-stick-75g.html",
-      "rawTitle": "Jean Paul Gaultier Le Male Deodorant Stick 75g",
-      "rawBrand": "Jean Paul Gaultier",
-      "ean": "8435415060400",
-      "imageUrl": "https://www.fragranceclick.co.uk/media/catalog/product/j/e/jean_paul_gaultier_le_male_deodorant_stick_75g_.jpg",
-      "priceGbp": 22.95,
-      "wasPriceGbp": 31,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "awin-feed",
-      "description": "#html-body [data-pb-style=TL5XJ90]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}Jean Paul Gaultier Le Male Deodorant Stick carries the aromatic character of the house's 1995 fragrance into a daily grooming format, combining effective underarm protection with the scent that made Le Male a lasting presence in masculine perfumery.\n Cardamom, bergamot, mint and lavender open with a clean, fresh quality that evokes the familiar sharpness of shaving soap, before cinnamon, orange blossom and caraway add a warmer, spiced complexity at the heart. Cedar, vanilla, tonka bean and sandalwood anchor the base with a smooth, creamy warmth that gives the stick a lasting, skin-close trail throughout the day.\n A natural complement to the Le Male eau de toilette, extending the fragrance's presence as part of a wider grooming routine.",
-      "retailerId": "fragrance-click",
-      "firstSeenAt": "2026-08-04T07:59:20.292Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
       "retailerSku": "8435415117487",
       "url": "https://www.awin1.com/pclick.php?p=45245914424&a=3026001&m=124166",
       "merchantUrl": "https://www.fragranceclick.co.uk/jean-paul-gaultier-le-beau-narcisse-eau-de-parfum-7ml.html",
@@ -18350,6 +18328,29 @@
       "delistedAt": null,
       "relistedAt": null,
       "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "8435415060400",
+      "url": "https://www.awin1.com/pclick.php?p=45245914423&a=3026001&m=124166",
+      "merchantUrl": "https://www.fragranceclick.co.uk/jean-paul-gaultier-le-male-deodorant-stick-75g.html",
+      "rawTitle": "Jean Paul Gaultier Le Male Deodorant Stick 75g",
+      "rawBrand": "Jean Paul Gaultier",
+      "ean": "8435415060400",
+      "imageUrl": "https://www.fragranceclick.co.uk/media/catalog/product/j/e/jean_paul_gaultier_le_male_deodorant_stick_75g_.jpg",
+      "priceGbp": 22.95,
+      "wasPriceGbp": 31,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "awin-feed",
+      "description": "#html-body [data-pb-style=TL5XJ90]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}Jean Paul Gaultier Le Male Deodorant Stick carries the aromatic character of the house's 1995 fragrance into a daily grooming format, combining effective underarm protection with the scent that made Le Male a lasting presence in masculine perfumery.\n Cardamom, bergamot, mint and lavender open with a clean, fresh quality that evokes the familiar sharpness of shaving soap, before cinnamon, orange blossom and caraway add a warmer, spiced complexity at the heart. Cedar, vanilla, tonka bean and sandalwood anchor the base with a smooth, creamy warmth that gives the stick a lasting, skin-close trail throughout the day.\n A natural complement to the Le Male eau de toilette, extending the fragrance's presence as part of a wider grooming routine.",
+      "retailerId": "fragrance-click",
+      "firstSeenAt": "2026-08-04T07:59:20.292Z",
+      "lastSeenAt": "2026-12-28T22:13:48.696Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-29T06:09:36.308Z",
+      "relistedAt": null,
+      "eligibleForNewBadge": false,
       "variantId": null
     },
     {
