@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-28T11:31:47.963Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-29T11:01:02.715Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -7391,6 +7391,7 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "perfumerschoice|no9victor|disputed": ["","https://uk.milton-lloyd.com/fragrances/fragrances-for-him/product/no9-victor"],
   "perfumerschoice|no9victor|edp": ["","https://uk.milton-lloyd.com/fragrances/fragrances-for-him/product/no9-victor"],
   "perfumerschoice|no9victor|edt": ["","https://uk.milton-lloyd.com/fragrances/fragrances-for-him/product/no9-victor"],
+  "perfumerschoice|perfumerschoiceno8valerie|edp": ["","https://milton-lloyd.com/products/perfumers-choice-no-8-valerie-50ml-edp"],
   "perrismontecarlo|absoluedosmanthe": ["","https://perrismontecarlo.com/products/absolue-d-osmanthe"],
   "perrismontecarlo|absoluedosmantheextrait|extrait": ["","https://perrismontecarlo.com/products/absolue-d-osmanthe-extrait-de-parfum"],
   "perrismontecarlo|absoluedosmanthe|edp": ["","https://perrismontecarlo.com/products/absolue-d-osmanthe"],
