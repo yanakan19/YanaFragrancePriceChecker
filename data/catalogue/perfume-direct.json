@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-29T14:09:36.522Z",
-  "seenAt": "2026-12-29T14:09:36.522Z",
+  "updatedAt": "2026-12-29T18:09:42.584Z",
+  "seenAt": "2026-12-29T18:09:42.584Z",
   "source": "live",
   "listings": [
     {
@@ -359,7 +359,7 @@
       "priceGbp": 49.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: The Hugo Boss Men's Miniatures Gift Set brings together three 10ml travel sprays from the BOSS men's range, a great way to try or carry a selection of fragrances.. Gift Set Includes: - 10ml Bottled EDT - 10ml The Scent EDT - 10ml Bottled Beyond EDP.",
       "productType": "Men's Aftershave",
@@ -34254,7 +34254,7 @@
       "priceGbp": 69.99,
       "wasPriceGbp": 113.3,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Discover the essence of pure elegance with Chloé Rose Naturelle Intense Eau de Parfum. This sophisticated fragrance combines the delicate beauty of fresh rose petals with warm, sensual undertones, creating a modern, luxurious scent. Perfect for day or evening wear, it embodies femininity, grace, and confidence. Presented in a chic, stylish bottle, this perfume makes a timeless addition to any fragrance collection.. Fragrance Type: Woody, Rose. Fragrance Notes: - Top notes: Neroli, Bergamot - Middle notes: Rose, Oak Tree - Base notes: Sandalwood, Cedar. Launched: 2022.",
       "productType": "Women's Perfume",
@@ -37480,7 +37480,7 @@
       "priceGbp": 24.99,
       "wasPriceGbp": 56,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About the Product: . Roberto Cavalli Paradiso is a sensual, sunny, fruity fragrance for women.. . Reminiscent of sun-drenched Mediterranean beaches Paradiso reveals the natural beauty of a woman.. . Tempting notes of sparkling bergamot and mandarin, with a sultry heart of orange blossom on a base of cypress, parasol pain and pink laurel caress with their invigorating freshness.. . Fragrance Type: . Fruity. . Fragrance Notes: . - Top notes: Peart, Mandarin Orange. - Middle notes: Floral Notes, Jasmine. - Base notes: Precious Woods, Vanilla, Amber. . Launched: . 2018.",
       "productType": "Women's Perfume",

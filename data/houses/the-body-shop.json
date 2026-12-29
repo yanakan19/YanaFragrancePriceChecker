@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-29T14:14:22.679Z",
-  "seenAt": "2026-12-29T14:14:22.679Z",
+  "updatedAt": "2026-12-29T18:14:12.193Z",
+  "seenAt": "2026-12-29T18:14:12.193Z",
   "source": "live",
   "listings": [
     {
@@ -198,7 +198,7 @@
       "priceGbp": 15,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Winter skin wonders, all ready to gift. .",
       "productType": "Bath and Body gifts",

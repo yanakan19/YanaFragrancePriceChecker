@@ -1,7 +1,7 @@
 {
   "retailerId": "jo-loves",
-  "updatedAt": "2026-12-29T14:14:23.922Z",
-  "seenAt": "2026-12-29T14:14:23.922Z",
+  "updatedAt": "2026-12-29T18:14:13.499Z",
+  "seenAt": "2026-12-29T18:14:13.499Z",
   "source": "live",
   "listings": [
     {
@@ -612,7 +612,7 @@
       "priceGbp": 2,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Bring a little Jo Loves magic to your gifts. Our small gift bag is thoughtfully crafted for your most meaningful moments; Elegant in design and perfectly sized to hold a selection of your favourite Jo Loves treasures. Measuring 220mm high, 100mm deep and 270mm wide, it arrives with a signature ribbon for you to tie your own finishing touch, making every present feel truly personal.",
       "productType": "packaging",
@@ -2544,7 +2544,7 @@
       "priceGbp": 175,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Indulge in the enchanting bouquet of porcelain white Norma Jean Rose delicately intertwined with hints of Peppered Citrus. Spoil your loved ones with a collection of their favourite White Rose & Lemon Leaves products thoughtfully presented in an exclusive Jo Loves Hamper. Hamper Contents: 185g Home Candle 190ml Body Crème 275ml Bath & Shower Gel",
       "productType": null,

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T14:14:24.590Z",
+  "checkedAt": "2026-12-29T18:14:14.154Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -75,9 +75,9 @@
       "origin": "https://assaf.ae",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 222,
+      "listings": 223,
       "pricedInGbp": 0,
-      "withPhoto": 222,
+      "withPhoto": 223,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
