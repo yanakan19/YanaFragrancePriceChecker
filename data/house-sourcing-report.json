@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T10:21:02.071Z",
+  "checkedAt": "2026-12-29T14:14:24.590Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -516,9 +516,9 @@
       "origin": "https://www.thebodyshop.com",
       "routeUsed": "shopify-products-json",
       "currency": "GBP",
-      "listings": 269,
-      "pricedInGbp": 269,
-      "withPhoto": 269,
+      "listings": 268,
+      "pricedInGbp": 268,
+      "withPhoto": 268,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",

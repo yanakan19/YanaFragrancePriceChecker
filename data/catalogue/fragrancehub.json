@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-29T10:15:59.207Z",
-  "seenAt": "2026-12-29T10:15:59.207Z",
+  "updatedAt": "2026-12-29T14:09:36.522Z",
+  "seenAt": "2026-12-29T14:09:36.522Z",
   "source": "live",
   "listings": [
     {
@@ -11,7 +11,7 @@
       "rawBrand": "French Avenue",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0804/7365/3577/files/Vulcan-Vox-Perfume-100ml-EDP-French-Avenue-283558368.jpg?v=1797982898",
-      "priceGbp": 49.99,
+      "priceGbp": 44.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
       "inStock": true,
@@ -474,7 +474,7 @@
       "priceGbp": 52.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A bold and captivating fragrance that brings together fresh aromatic nuances and rich, warming accords. Faan Amjad Kingdom opens with an intriguing blend of ambrette, elemi, vetiver and hibiscus, creating a distinctive introduction with an earthy, aromatic freshness.. At its heart, elegant violet meets rich styrax, amber and benzoin, delivering a smooth, warm and resinous character. The fragrance settles into a deep and sophisticated base of labdanum, ambergris, musk and Amber Xtreme, leaving a powerful, long-lasting trail that commands attention.. Fragrance Notes - Top Notes: Ambrette, Elemi, Vetiver, Hibiscus - Heart Notes: Styrax, Violet, Amber, Benzoin - Base Notes: Labdanum, Ambergris, Musk, Amber Xtreme.",
       "productType": null,

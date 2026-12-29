@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-29T10:21:00.287Z",
-  "seenAt": "2026-12-29T10:21:00.287Z",
+  "updatedAt": "2026-12-29T14:14:22.679Z",
+  "seenAt": "2026-12-29T14:14:22.679Z",
   "source": "live",
   "listings": [
     {
@@ -121,7 +121,7 @@
     },
     {
       "retailerSku": "1047890",
-      "url": "https://www.thebodyshop.com/products/white-musk®-bespoke-collection",
+      "url": "https://www.thebodyshop.com/products/white-musk-r-bespoke-collection",
       "rawTitle": "White Musk® Bespoke Collection Gift Box",
       "rawBrand": "The Body Shop",
       "ean": null,
@@ -198,7 +198,7 @@
       "priceGbp": 15,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Winter skin wonders, all ready to gift. .",
       "productType": "Bath and Body gifts",
@@ -3878,7 +3878,7 @@
       "priceGbp": 7,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Lather up with our new, improved Moringa Cleansing Face & Body Bar. A natural soap bar, it leaves you feeling cleansed and refreshed..",
       "productType": "Soaps",
@@ -6185,8 +6185,9 @@
       "nativePrice": null,
       "retailerId": "the-body-shop",
       "firstSeenAt": "2026-08-11T08:11:43.358Z",
-      "status": "active",
-      "delistedAt": null,
+      "lastSeenAt": "2026-12-29T10:21:00.287Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-29T14:14:22.679Z",
       "relistedAt": "2026-12-24T12:19:53.932Z",
       "eligibleForNewBadge": false,
       "variantId": null
