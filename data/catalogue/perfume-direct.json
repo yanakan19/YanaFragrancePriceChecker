@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-29T18:09:42.584Z",
-  "seenAt": "2026-12-29T18:09:42.584Z",
+  "updatedAt": "2026-12-29T22:21:25.310Z",
+  "seenAt": "2026-12-29T22:21:25.310Z",
   "source": "live",
   "listings": [
     {
@@ -3573,7 +3573,7 @@
       "priceGbp": 76.99,
       "wasPriceGbp": 77,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: A vibrant new addition to the iconic Black Opium collection, YSL Black Opium Pink Glaze brings a playful strawberry twist to the signature coffee-floral accord. This addictive Eau de Parfum opens with juicy strawberry, green mandarin and sparkling bergamot, creating an irresistible burst of sweetness and freshness. At its heart, elegant jasmine and orange blossom add a luminous floral touch, while the signature base of rich coffee, creamy vanilla, benzoin, amber woods and patchouli leaves a sensual, long-lasting trail.. . a { text-decoration: none; color: #464feb;\n}\ntr th, tr td { border: 1px solid #e6e6e6;\n}\ntr th { background-color: #f5f5f5;\n} a { text-decoration: none; color: #464feb;\n}\ntr th, tr td { border: 1px solid #e6e6e6;\n}\ntr th { background-color: #f5f5f5;\n} Encased in a striking lacquered pink interpretation of the iconic Black Opium bottle, Pink Glaze is a bold and energetic fragrance that perfectly balances fruity sweetness, white florals and the collection's signature coffee-infused sensuality. Ideal for those who love modern gourmand scents with a glamorous edge.. . Fragrance Type: Floral, Fruity, Gourmand Fragrance Notes: - Top notes: Strawberry, Green Mandarin, Bergamot. - Middle notes: Jasmine, Orange Blossom. - Base notes: Coffee, Vanilla Absolute, Benzoin, Amber Woods, Patchouli. . a { text-decoration: none; color: #464feb;\n}\ntr th, tr td { border: 1px solid #e6e6e6;\n}\ntr th { background-color: #f5f5f5;\n} a { text-decoration: none; color: #464feb;\n}\ntr th, tr td { border: 1px solid #e6e6e6;\n}\ntr th { background-color: #f5f5f5;\n} a { text-decoration: none; color: #464feb;\n}\ntr th, tr td { border: 1px solid #e6e6e6;\n}\ntr th { background-color: #f5f5f5;\n} Launched: 2026. .",
       "productType": "Women's Perfume",
@@ -34254,7 +34254,7 @@
       "priceGbp": 69.99,
       "wasPriceGbp": 113.3,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Discover the essence of pure elegance with Chloé Rose Naturelle Intense Eau de Parfum. This sophisticated fragrance combines the delicate beauty of fresh rose petals with warm, sensual undertones, creating a modern, luxurious scent. Perfect for day or evening wear, it embodies femininity, grace, and confidence. Presented in a chic, stylish bottle, this perfume makes a timeless addition to any fragrance collection.. Fragrance Type: Woody, Rose. Fragrance Notes: - Top notes: Neroli, Bergamot - Middle notes: Rose, Oak Tree - Base notes: Sandalwood, Cedar. Launched: 2022.",
       "productType": "Women's Perfume",

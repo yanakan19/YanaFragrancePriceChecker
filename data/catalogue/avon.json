@@ -1,7 +1,7 @@
 {
   "retailerId": "avon",
-  "updatedAt": "2026-12-29T18:09:36.245Z",
-  "seenAt": "2026-12-29T18:09:36.245Z",
+  "updatedAt": "2026-12-29T22:21:00.938Z",
+  "seenAt": "2026-12-29T22:21:00.938Z",
   "source": "live",
   "listings": [
     {
@@ -14688,7 +14688,7 @@
       "priceGbp": 3.75,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Get to know it: We get it, mornings can be chaotic, so we’ve created a body lotion that delivers the all-day hydration your skin craves. Formulated with vitamin E, our Moisture Lock Complex and enriched with natural watermelon extract, it works to help keep your skin looking smooth and healthy.. Why you’ll love it: • Formulated with vitamin E & enriched with natural watermelon extract. • Instantly hydrates. • Gentle on skin & non-greasy feel. • Absorbs quickly. • All day moisture.* • Refreshing, watermelon scent.. How to use it: After showering, massage a generous amount of this watermelon-scented body lotion for gorgeously hydrated skin.. What’s in: Body lotions that match your life’s pace.. What’s out: Heavy, greasy body lotions that don’t absorb quickly.. *Based on clinical efficacy studies with 28 (hand cream) and 35 (lotion gel cream & lotion mist spray) people and consumer science study 07-693 (body lotion & multipurpose cream)..",
       "productType": "BODY",
