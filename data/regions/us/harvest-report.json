@@ -1,13 +1,13 @@
 {
   "region": "US",
   "currency": "USD",
-  "ranAt": "2026-12-28T18:15:15.678Z",
-  "minutes": 57.02,
+  "ranAt": "2026-12-29T16:01:34.749Z",
+  "minutes": 57.09,
   "dryRun": false,
   "shopsWired": 29,
   "shopsEnabled": 26,
   "shopsPriced": 25,
-  "listingsKept": 60943,
+  "listingsKept": 60969,
   "shops": [
     {
       "id": "perfumania",
@@ -20,7 +20,7 @@
       "kept": 4411,
       "withBarcode": 0,
       "pagesFetched": 21,
-      "seconds": 34,
+      "seconds": 35,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -46,12 +46,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 2622,
-      "priced": 2622,
-      "kept": 2603,
-      "withBarcode": 1012,
-      "pagesFetched": 1435,
-      "seconds": 2100,
+      "listingsRead": 2571,
+      "priced": 2571,
+      "kept": 2552,
+      "withBarcode": 1117,
+      "pagesFetched": 1445,
+      "seconds": 2102,
       "currency": "JSON-LD offers named: USD",
       "errors": [
         "https://www.luckyscent.com/products/black-dragon-by-byron-parfums: HTTP 404",
@@ -67,7 +67,7 @@
         "https://www.luckyscent.com/products/rio-de-janeiro-midnight-city-series-by-memoirs-of-a-perfume-collector: HTTP 404",
         "https://www.luckyscent.com/products/akatsuki-by-tada-parfumeur: HTTP 404",
         "https://www.luckyscent.com/products/aoud-extraordinaire-by-roja-parfums: HTTP 404",
-        "sitemap: 3433 product address(es) found, first read https://www.luckyscent.com/products/black-dragon-by-byron-parfums"
+        "sitemap: 3423 product address(es) found, first read https://www.luckyscent.com/products/black-dragon-by-byron-parfums"
       ]
     },
     {
@@ -76,12 +76,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 2092,
-      "priced": 2092,
-      "kept": 715,
+      "listingsRead": 2090,
+      "priced": 2090,
+      "kept": 714,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 13,
+      "seconds": 17,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -111,7 +111,7 @@
       "kept": 538,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 10,
+      "seconds": 11,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -126,7 +126,7 @@
       "kept": 654,
       "withBarcode": 0,
       "pagesFetched": 26,
-      "seconds": 44,
+      "seconds": 46,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -136,12 +136,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6862,
-      "priced": 6862,
-      "kept": 840,
+      "listingsRead": 6868,
+      "priced": 6868,
+      "kept": 837,
       "withBarcode": 0,
       "pagesFetched": 29,
-      "seconds": 46,
+      "seconds": 53,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -156,7 +156,7 @@
       "kept": 13,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 5,
+      "seconds": 6,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -186,7 +186,7 @@
       "kept": 43,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 5,
+      "seconds": 6,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -216,7 +216,7 @@
       "kept": 0,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 5,
+      "seconds": 6,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -246,7 +246,7 @@
       "kept": 5163,
       "withBarcode": 4548,
       "pagesFetched": 26,
-      "seconds": 43,
+      "seconds": 44,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -261,7 +261,7 @@
       "kept": 4647,
       "withBarcode": 0,
       "pagesFetched": 23,
-      "seconds": 38,
+      "seconds": 40,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -276,7 +276,7 @@
       "kept": 4798,
       "withBarcode": 0,
       "pagesFetched": 22,
-      "seconds": 36,
+      "seconds": 39,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -286,9 +286,9 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1766,
-      "priced": 518,
-      "kept": 518,
+      "listingsRead": 1761,
+      "priced": 517,
+      "kept": 517,
       "withBarcode": 0,
       "pagesFetched": 11,
       "seconds": 17,
@@ -306,7 +306,7 @@
       "kept": 313,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 15,
+      "seconds": 16,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -316,12 +316,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 3197,
-      "priced": 3102,
+      "listingsRead": 3181,
+      "priced": 3097,
       "kept": 1644,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 15,
+      "seconds": 17,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -331,12 +331,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 5756,
-      "priced": 5756,
-      "kept": 4961,
+      "listingsRead": 5757,
+      "priced": 5757,
+      "kept": 4962,
       "withBarcode": 0,
       "pagesFetched": 27,
-      "seconds": 44,
+      "seconds": 45,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -346,12 +346,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1896,
-      "priced": 933,
-      "kept": 892,
-      "withBarcode": 868,
-      "pagesFetched": 986,
-      "seconds": 3303,
+      "listingsRead": 2489,
+      "priced": 1010,
+      "kept": 964,
+      "withBarcode": 944,
+      "pagesFetched": 1064,
+      "seconds": 3301,
       "currency": "JSON-LD offers named: USD, none",
       "errors": [
         "https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093: HTTP 404",
@@ -367,7 +367,7 @@
         "https://www.ulta.com/p/kimono-yui-eau-de-toilette-mkt77002726?sku=77004845: HTTP 404",
         "https://www.ulta.com/p/kimono-kihin-eau-de-toilette-mkt77002727?sku=77004846: HTTP 404",
         "https://www.ulta.com/p/kimono-urara-eau-de-toilette-mkt77002728?sku=77004847: HTTP 404",
-        "sitemap: 3119 product address(es) found, first read https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093"
+        "sitemap: 3115 product address(es) found, first read https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093"
       ]
     },
     {
@@ -376,12 +376,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 568,
-      "priced": 568,
-      "kept": 568,
-      "withBarcode": 415,
-      "pagesFetched": 1019,
-      "seconds": 1500,
+      "listingsRead": 572,
+      "priced": 572,
+      "kept": 572,
+      "withBarcode": 570,
+      "pagesFetched": 1023,
+      "seconds": 1502,
       "currency": "JSON-LD offers named: USD",
       "errors": [
         "https://theperfumespot.com/good-girl-midnight-by-carolina-herrera-2-7-oz-eau-de-parfum-spray-for-women-outlet/: HTTP 404",
@@ -397,7 +397,7 @@
         "https://theperfumespot.com/sweet-like-candy-by-ariana-grande-3-4-oz-eau-de-parfum-spray-for-women-outlet2/: HTTP 404",
         "https://theperfumespot.com/versace-bright-crystal-absolu-by-versace-3-oz-eau-de-parfum-spray-for-women-unboxed-outlet/: HTTP 404",
         "https://theperfumespot.com/baccarat-rouge-540-by-maison-francis-kurkdjian-2-4-oz-extrait-de-parfum-spray-for-unisex-outlet/: HTTP 404",
-        "sitemap: 7849 product address(es) found, first read https://theperfumespot.com/good-girl-midnight-by-carolina-herrera-2-7-oz-eau-de-parfum-spray-for-women-outlet/"
+        "sitemap: 7864 product address(es) found, first read https://theperfumespot.com/good-girl-midnight-by-carolina-herrera-2-7-oz-eau-de-parfum-spray-for-women-outlet/"
       ]
     },
     {
@@ -410,14 +410,14 @@
       "priced": 0,
       "kept": 0,
       "withBarcode": 0,
-      "pagesFetched": 1162,
+      "pagesFetched": 1164,
       "seconds": 2400,
       "currency": "JSON-LD offers named: nothing read",
       "errors": [
         "stopped early: exceeded this shop's time budget"
       ],
       "diagnostics": [
-        "sitemap: 1623 product address(es) found, first read https://www.dillards.com/p/givenchy-eaudemoiselle-eau-florale-eau-de-toilette/518984263"
+        "sitemap: 1646 product address(es) found, first read https://www.dillards.com/p/givenchy-eaudemoiselle-eau-florale-eau-de-toilette/518984263"
       ]
     },
     {
@@ -458,12 +458,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 8718,
-      "priced": 8718,
-      "kept": 5656,
+      "listingsRead": 8722,
+      "priced": 8722,
+      "kept": 5661,
       "withBarcode": 0,
       "pagesFetched": 37,
-      "seconds": 79,
+      "seconds": 81,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -478,7 +478,7 @@
       "kept": 4767,
       "withBarcode": 0,
       "pagesFetched": 31,
-      "seconds": 73,
+      "seconds": 83,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -493,7 +493,7 @@
       "kept": 16704,
       "withBarcode": 0,
       "pagesFetched": 102,
-      "seconds": 228,
+      "seconds": 235,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     }
