@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-29T02:09:24.180Z",
-  "seenAt": "2026-12-29T02:09:24.180Z",
+  "updatedAt": "2026-12-29T06:15:32.694Z",
+  "seenAt": "2026-12-29T06:15:32.694Z",
   "source": "live",
   "listings": [
     {
@@ -5304,7 +5304,7 @@
       "priceGbp": 62,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Intriguing non-conformist fragrance performs the role of perfume, but goes far beyond. Touches the senses and spirit in subtle, pleasing ways. With notes of rose, jasmine, ylang ylang and vetiver..",
       "productType": "Women's Fragrances",
@@ -6937,7 +6937,7 @@
       "priceGbp": 88,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A sophisticated men's fragrance offering an intense interpretation of the distinctive Gucci Guilty signature. Created with a confident and contemporary character, this expressive Eau De Toilette Intense makes a refined addition to a fragrance collection..",
       "productType": "Men's Fragrances",
@@ -15884,7 +15884,7 @@
       "priceGbp": 68,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The Alto Astral Body Mist by Byredo envelops the skin in a lightweight veil of fragrance inspired by the brand's distinctive scent creations. Designed for everyday wear, this body mist offers a refreshing and effortless way to enjoy fragrance throughout the day..",
       "productType": "Unisex Fragrance",

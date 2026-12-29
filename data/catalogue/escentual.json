@@ -1,7 +1,7 @@
 {
   "retailerId": "escentual",
-  "updatedAt": "2026-12-29T02:09:33.465Z",
-  "seenAt": "2026-12-29T02:09:33.465Z",
+  "updatedAt": "2026-12-29T06:15:34.366Z",
+  "seenAt": "2026-12-29T06:15:34.366Z",
   "source": "live",
   "listings": [
     {
@@ -61237,10 +61237,10 @@
       "rawBrand": "GUERLAIN",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/GUERLAIN_Absolus_Allegoria_Rose_Amira_Eau_de_Parfum_Spray_125ml.png?v=1797499313",
-      "priceGbp": 115.5,
-      "wasPriceGbp": 165,
+      "priceGbp": 165,
+      "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Rose Amira is a nocturnal tribute to the queen of flowers, an essential scent and perfumery icon. In this journey to the heart of a Persian garden, rose reveals its most sensual fragrance. Shot through with the sacred swirls of frankincense and the warmth of patchouli, the majestic flower unfolds with a blend of strength and softness in a halo of musks.. Absolus Allegoria, the absolute fragrance collection, is an enchanting and mysterious journey to the heart of the world's wonders once night falls: fragrance trails celebrating deep and powerful nature, revealed by striking contrasts by moonlight.. A contrast Filled Rose - Featured throughout the compostion, from its top notes to its base, rose reveals itself in its bewitching entirely. Together, vegetal-nuanced rose essence, round accents of rose absolute and rose water distilled from rose petals via an innovative upcycling process cature all the subtley and fragility of its facets.. Mysterious Patchouli - To evoke the soil of the Persian garden it is rotted in, rose appears enveloped in dark and earthy patchouli. Meanwhile, a pairing of musks cloak it in a halo of light.. A powerful symbol of Guerlain's commitment to the planet, the Absolus Allegoria fragrances contain more than 90% natural-origin* ingredients. The French beetroot alcohol used in their formulas comes from a network committed to responsible farming. *in accordance with ISO 16128, calculation includes water..",
       "productType": "Fragrance",
