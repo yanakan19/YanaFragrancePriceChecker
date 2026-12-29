@@ -1,18 +1,18 @@
 {
   "region": "CA",
   "currency": "CAD",
-  "builtAt": "2026-12-28T14:51:20.627Z",
+  "builtAt": "2026-12-29T13:58:20.515Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /ca/ pages are built from these files at deploy time.",
   "shopsWired": 20,
   "shopsEnabled": 11,
   "shopsPriced": 11,
-  "crawlMinutes": 7.27,
-  "harvestRanAt": "2026-12-28T14:44:04.140Z",
-  "listingsPriced": 49915,
-  "listingsKept": 39267,
+  "crawlMinutes": 7.23,
+  "harvestRanAt": "2026-12-29T13:51:06.410Z",
+  "listingsPriced": 49939,
+  "listingsKept": 39263,
   "staleAfterDays": 7,
-  "products": 28325,
+  "products": 28321,
   "productsWithTwoOrMoreShops": 6645,
   "shareWithTwoOrMoreShops": 0.235,
   "productsWithTwoOrMoreIndependentShops": 6645,
@@ -20,7 +20,7 @@
   "productsWithThreeOrMoreShops": 2473,
   "medianPriceGap": 0.248,
   "listingBarcodeShare": 0.245,
-  "productsMatchingUkByBarcode": 2815,
+  "productsMatchingUkByBarcode": 2817,
   "shops": [
     {
       "id": "discount-fragrances-ca",
@@ -54,7 +54,7 @@
     },
     {
       "id": "niche-essence",
-      "products": 1256,
+      "products": 1251,
       "shared": 428
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "id": "perfume-factory-ca",
-      "products": 670,
+      "products": 671,
       "shared": 525
     },
     {
@@ -78,13 +78,13 @@
       "shared": 5508
     }
   ],
-  "productsShown": 28325,
-  "productsWithUkPhoto": 6244,
-  "productsWithUkPhotoByBarcode": 1559,
-  "productsWithUkPhotoByName": 4685,
-  "listingsWithReference": 12829,
-  "offersWithCorroboratedReference": 3939,
-  "deals": 1196,
+  "productsShown": 28321,
+  "productsWithUkPhoto": 6238,
+  "productsWithUkPhotoByBarcode": 1555,
+  "productsWithUkPhotoByName": 4683,
+  "listingsWithReference": 12830,
+  "offersWithCorroboratedReference": 3937,
+  "deals": 1189,
   "shareWithUkPhoto": 0.22,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
