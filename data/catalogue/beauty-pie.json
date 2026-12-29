@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-29T06:15:32.694Z",
-  "seenAt": "2026-12-29T06:15:32.694Z",
+  "updatedAt": "2026-12-29T10:15:59.207Z",
+  "seenAt": "2026-12-29T10:15:59.207Z",
   "source": "live",
   "listings": [
     {
@@ -7144,7 +7144,7 @@
       "priceGbp": 40,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "We’ve enriched our original Strengthening Shampoo with new ingredients so it’s even better at repairing brittle, damaged, and/or lacklustre hair. Alongside volumising Rice Protein, there’s Quinoa Pro NPNF™ (with 17 Amino Acids that help boost moisture), plus Lustreplex Shine Enhancer to bring the gleam back. Softens. Smooths. Detangles.. Now in a supersize 450ml bottle. Pairs perfectly with the matching conditioner ..",
       "productType": "Haircare",

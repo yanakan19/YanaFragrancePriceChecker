@@ -1,7 +1,7 @@
 {
   "retailerId": "kayali",
-  "updatedAt": "2026-12-29T06:15:32.694Z",
-  "seenAt": "2026-12-29T06:15:32.694Z",
+  "updatedAt": "2026-12-29T10:15:59.207Z",
+  "seenAt": "2026-12-29T10:15:59.207Z",
   "source": "live",
   "listings": [
     {
@@ -1210,7 +1210,7 @@
       "priceGbp": 12,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Express yourself with the limited-edition KAYALI Freedom Discovery Layering Set! From airy florals to cozy gourmands, this set features four unique creations from the Freedom Collection, all crafted to highlight the beauty of musk. Wear them alone or mix and match to create a scent story that’s unapologetically yours. . This Set Contains:. 0.05 oz / 1.5ml Freedom Musk Bouquet | 27 Eau de Parfum. 0.05 oz /1.5ml Freedom Musk Santal | 34 Eau de Parfum. 0.05 oz / 1.5ml Freedom Musk Matcha | 45 Eau de Parfum. 0.05 oz / 1.5ml Freedom Musk Latte | 41 Eau de Parfum .",
       "productType": "Sets",

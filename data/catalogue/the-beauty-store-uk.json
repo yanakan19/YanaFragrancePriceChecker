@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-29T06:15:34.366Z",
-  "seenAt": "2026-12-29T06:15:34.366Z",
+  "updatedAt": "2026-12-29T10:16:03.477Z",
+  "seenAt": "2026-12-29T10:16:03.477Z",
   "source": "live",
   "listings": [
     {
@@ -175,7 +175,7 @@
       "priceGbp": 70,
       "wasPriceGbp": 103.5,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Prada Paradigme Le Parfum Refillable Spray 100ml Tester.",
       "productType": "Parfum",
@@ -44496,7 +44496,7 @@
       "priceGbp": 6.15,
       "wasPriceGbp": 28,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Shiseido Protective Lip Conditioner 4g.",
       "productType": "Lip Conditioner",
