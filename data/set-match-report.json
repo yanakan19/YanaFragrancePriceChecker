@@ -5296,38 +5296,6 @@
   },
   {
    "reasons": [
-    "strengths differ: Eau de Parfum, Eau de Toilette",
-    "a shop lists more than one: john-lewis"
-   ],
-   "members": [
-    {
-     "id": "set-chanel-n-5-eau-de-parfum-purse-spray-3-x-20ml",
-     "brand": "Chanel",
-     "name": "N°5 Eau de Parfum Purse Spray, 3 x 20ml",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "5 n",
-     "signature": "3x20fragrance",
-     "shops": [
-      "john-lewis"
-     ]
-    },
-    {
-     "id": "set-chanel-n-5-eau-de-toilette-purse-spray-3-x-20ml",
-     "brand": "Chanel",
-     "name": "N°5 Eau de Toilette Purse Spray, 3 x 20ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "5 n",
-     "signature": "3x20fragrance",
-     "shops": [
-      "john-lewis"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "a shop lists more than one: armaf"
    ],
    "members": [
@@ -7101,38 +7069,6 @@
      "signature": "4x15fragrance",
      "shops": [
       "debenhams"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "two different barcodes: 66667150, 66667151",
-    "a shop lists more than one: parfumdreams-uk"
-   ],
-   "members": [
-    {
-     "id": "set-ean-66667150",
-     "brand": "Giorgio Armani",
-     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
-     "concentration": "Eau de Parfum",
-     "ean": "66667150",
-     "scent": "1 armani emporio stk you",
-     "signature": "1x30fragrance|2x50fragrance",
-     "shops": [
-      "parfumdreams-uk"
-     ]
-    },
-    {
-     "id": "set-ean-66667151",
-     "brand": "Giorgio Armani",
-     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
-     "concentration": "Eau de Parfum",
-     "ean": "66667151",
-     "scent": "1 armani emporio stk you",
-     "signature": "1x30fragrance|2x50fragrance",
-     "shops": [
-      "parfumdreams-uk"
      ]
     }
    ]
