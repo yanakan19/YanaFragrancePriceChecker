@@ -526505,6 +526505,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cXhwdTc4ZWRsNWhCVzI3a1hCR3BKalJIRTBxaTJ4cDI_3D_26dfb82a-cedb-4f58-9836-c7a75e66ab6c.jpg?v=1798524142": {
+    "verdict": "boxed",
+    "score": 0.982,
+    "checkedAt": "2026-12-29T13:07:35.375Z",
+    "width": 160,
+    "height": 120,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cXhwdTc4ZWRsNWhCVzI3a1hCR3BKalJIRTBxaTJ4cDI_3D_280c3ea7-cf94-4638-a286-d538b738f7a7.jpg?v=1797919466": {
     "verdict": "boxed",
     "score": 0.982,
@@ -529761,6 +529772,17 @@
     "swf": 0.98,
     "shf": 0.897
   },
+  "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Aromatix-Memento-Mori-Extrait-De-Parfum-100ml-French-Avenue-295132277.png?v=1798501403": {
+    "verdict": "boxed",
+    "score": 0.879,
+    "checkedAt": "2026-12-29T13:07:34.881Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.065,
+    "syf": 0.128,
+    "swf": 0.86,
+    "shf": 0.762
+  },
   "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Aromatix-Naughty-Dates-Perfume-100ml-French-Avenue-183489635.png?v=1768626497": {
     "verdict": "boxed",
     "score": 0.94,
@@ -531795,6 +531817,28 @@
     "syf": 0.105,
     "swf": 0.24,
     "shf": 0.79
+  },
+  "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Blue-Horse-Perfume-100ml-EDP-Lattafa-Pride-295133193.png?v=1798504126": {
+    "verdict": "bottle-only",
+    "score": 0.839,
+    "checkedAt": "2026-12-29T13:08:00.411Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.295,
+    "syf": 0.107,
+    "swf": 0.407,
+    "shf": 0.78
+  },
+  "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Blue-Horse-Perfume-100ml-EDP-Lattafa-Pride-295133288.png?v=1798504367": {
+    "verdict": "bottle-only",
+    "score": 0.843,
+    "checkedAt": "2026-12-29T13:08:00.661Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.302,
+    "syf": 0.107,
+    "swf": 0.4,
+    "shf": 0.777
   },
   "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Blue-Laverne-100ml-EDP-Laverne-179104372.jpg?v=1760647407": {
     "verdict": "bottle-only",
@@ -547130,6 +547174,28 @@
     "swf": 0.825,
     "shf": 0.7
   },
+  "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Ode-to-Rose-Bella-Perfume-100ml-EDP-Zimaya-295132475.png?v=1798502309": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:00.914Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.17,
+    "syf": 0.107,
+    "swf": 0.662,
+    "shf": 0.782
+  },
+  "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Ode-to-Rose-Royale-Perfume-100ml-EDP-Zimaya-295132617.png?v=1798502673": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:01.169Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.175,
+    "syf": 0.115,
+    "swf": 0.667,
+    "shf": 0.787
+  },
   "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Odyssey-Aqua-Elixir-Perfume-100ml-EDP-Armaf-294225081.png?v=1797332648": {
     "verdict": "boxed",
     "score": 0.848,
@@ -551023,6 +551089,17 @@
     "syf": 0.102,
     "swf": 0.885,
     "shf": 0.812
+  },
+  "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Regal-Stag-Perfume-100ml-EDP-Lattafa-Pride-295133378.png?v=1798504649": {
+    "verdict": "bottle-only",
+    "score": 0.844,
+    "checkedAt": "2026-12-29T13:08:01.666Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.307,
+    "syf": 0.115,
+    "swf": 0.393,
+    "shf": 0.767
   },
   "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Regent-Perfume-100ml-EDP-Maison-Asrar-190987270.png?v=1779109448": {
     "verdict": "unsure",
@@ -556314,6 +556391,17 @@
     "syf": 0.105,
     "swf": 0.24,
     "shf": 0.79
+  },
+  "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/White-Tiger-Perfume-100ml-EDP-Lattafa-Pride-295133088.png?v=1798503779": {
+    "verdict": "bottle-only",
+    "score": 0.839,
+    "checkedAt": "2026-12-29T13:08:01.419Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.31,
+    "syf": 0.113,
+    "swf": 0.398,
+    "shf": 0.762
   },
   "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Wicked-Perfume-100ml-EDP-Bujairami-190986255.png?v=1779108552": {
     "verdict": "boxed",
@@ -649672,6 +649760,17 @@
     "swf": 0.988,
     "shf": 0.517
   },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/14270606-1675054321326917.jpg?v=1756986693": {
+    "verdict": "bottle-only",
+    "score": 0.788,
+    "checkedAt": "2026-12-29T13:07:34.635Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.19,
+    "syf": 0.013,
+    "swf": 0.608,
+    "shf": 0.975
+  },
   "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/14271479-1475058771694059.jpg?v=1756992437": {
     "verdict": "bottle-only",
     "score": 0.788,
@@ -664698,6 +664797,3350 @@
     "swf": 0.28,
     "shf": 0.72
   },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-14909532602700-D7186110.jpg?v=1798478520": {
+    "verdict": "bottle-only",
+    "score": 0.945,
+    "checkedAt": "2026-12-29T13:07:35.043Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.362,
+    "syf": 0.052,
+    "swf": 0.278,
+    "shf": 0.897
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-14940831318348-L26653.jpg?v=1798477107": {
+    "verdict": "bottle-only",
+    "score": 0.894,
+    "checkedAt": "2026-12-29T13:08:01.907Z",
+    "width": 2560,
+    "height": 2560,
+    "sxf": 0.305,
+    "syf": 0.03,
+    "swf": 0.388,
+    "shf": 0.94
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-14945048002892-J485081.jpg?v=1798477108": {
+    "verdict": "bottle-only",
+    "score": 0.761,
+    "checkedAt": "2026-12-29T13:08:02.400Z",
+    "width": 1080,
+    "height": 1080,
+    "sxf": 0.172,
+    "syf": 0.022,
+    "swf": 0.647,
+    "shf": 0.955
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-14967187702092-N8765210.jpg?v=1798477107": {
+    "verdict": "bottle-only",
+    "score": 0.899,
+    "checkedAt": "2026-12-29T13:08:02.064Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.325,
+    "syf": 0.045,
+    "swf": 0.365,
+    "shf": 0.91
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-14975033442636-F63551.jpg?v=1798477107": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:08:02.236Z",
+    "width": 1400,
+    "height": 1400,
+    "sxf": 0.185,
+    "syf": 0.398,
+    "swf": 0.642,
+    "shf": 0.395
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-14977258160460-J79481.jpg?v=1798477455": {
+    "verdict": "boxed",
+    "score": 0.976,
+    "checkedAt": "2026-12-29T13:07:35.256Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.025,
+    "syf": 0.273,
+    "swf": 0.953,
+    "shf": 0.72
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-14993819173196-Z139420.jpg?v=1798477107": {
+    "verdict": "bottle-only",
+    "score": 0.952,
+    "checkedAt": "2026-12-29T13:08:02.769Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.352,
+    "syf": 0.048,
+    "swf": 0.268,
+    "shf": 0.905
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-15012544872780-Z231432.jpg?v=1798477107": {
+    "verdict": "bottle-only",
+    "score": 0.896,
+    "checkedAt": "2026-12-29T13:08:02.975Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.3,
+    "syf": 0.005,
+    "swf": 0.403,
+    "shf": 0.988
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-15024849748300-J182781.png?v=1798477457": {
+    "verdict": "boxed",
+    "score": 0.817,
+    "checkedAt": "2026-12-29T13:07:34.454Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.095,
+    "syf": 0.122,
+    "swf": 0.81,
+    "shf": 0.807
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-15026690687308-L726579.jpg?v=1798477455": {
+    "verdict": "boxed",
+    "score": 0.975,
+    "checkedAt": "2026-12-29T13:07:36.129Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.02,
+    "syf": 0.24,
+    "swf": 0.958,
+    "shf": 0.725
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-15042669576524-V961614.jpg?v=1798477107": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:02.612Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.23,
+    "syf": 0.185,
+    "swf": 0.542,
+    "shf": 0.632
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-15042670559564-V121773.jpg?v=1798477107": {
+    "verdict": "bottle-only",
+    "score": 0.934,
+    "checkedAt": "2026-12-29T13:08:03.481Z",
+    "width": 960,
+    "height": 960,
+    "sxf": 0.343,
+    "syf": 0.022,
+    "swf": 0.318,
+    "shf": 0.955
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-15454992499020-J051181.jpg?v=1798477107": {
+    "verdict": "bottle-only",
+    "score": 0.905,
+    "checkedAt": "2026-12-29T13:08:03.145Z",
+    "width": 1280,
+    "height": 1280,
+    "sxf": 0.32,
+    "syf": 0.013,
+    "swf": 0.385,
+    "shf": 0.988
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-15454994039116-L324363.png?v=1798478520": {
+    "verdict": "bottle-only",
+    "score": 0.969,
+    "checkedAt": "2026-12-29T13:07:35.602Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.378,
+    "syf": 0.013,
+    "swf": 0.253,
+    "shf": 0.965
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-15455033262412-N7267214.jpg?v=1798478294": {
+    "verdict": "bottle-only",
+    "score": 0.811,
+    "checkedAt": "2026-12-29T13:08:03.324Z",
+    "width": 1480,
+    "height": 1480,
+    "sxf": 0.282,
+    "syf": 0.175,
+    "swf": 0.438,
+    "shf": 0.757
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-15455035359564-B046494.jpg?v=1798477574": {
+    "verdict": "bottle-only",
+    "score": 0.998,
+    "checkedAt": "2026-12-29T13:08:03.824Z",
+    "width": 1327,
+    "height": 1327,
+    "sxf": 0.417,
+    "syf": 0.102,
+    "swf": 0.165,
+    "shf": 0.807
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-15455044141388-Z997432.jpg?v=1798477574": {
+    "verdict": "bottle-only",
+    "score": 0.787,
+    "checkedAt": "2026-12-29T13:08:03.998Z",
+    "width": 1449,
+    "height": 1449,
+    "sxf": 0.278,
+    "syf": 0.155,
+    "swf": 0.405,
+    "shf": 0.647
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-15455046566220-J650581_ef69dbd8-ea1e-4353-b39e-56a596c0fba8.jpg?v=1798477574": {
+    "verdict": "bottle-only",
+    "score": 0.898,
+    "checkedAt": "2026-12-29T13:08:03.658Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.3,
+    "syf": 0.005,
+    "swf": 0.4,
+    "shf": 0.993
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-15455060853068-Z103433.jpg?v=1798478705": {
+    "verdict": "bottle-only",
+    "score": 0.912,
+    "checkedAt": "2026-12-29T13:08:04.535Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.347,
+    "syf": 0.16,
+    "swf": 0.265,
+    "shf": 0.705
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-15466255089996-L926618.png?v=1798477108": {
+    "verdict": "bottle-only",
+    "score": 0.902,
+    "checkedAt": "2026-12-29T13:07:36.324Z",
+    "width": 1445,
+    "height": 1445,
+    "sxf": 0.312,
+    "syf": 0.03,
+    "swf": 0.372,
+    "shf": 0.94
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-15779861430604-V861990.jpg?v=1798478294": {
+    "verdict": "bottle-only",
+    "score": 0.773,
+    "checkedAt": "2026-12-29T13:08:04.153Z",
+    "width": 850,
+    "height": 850,
+    "sxf": 0.182,
+    "syf": 0.022,
+    "swf": 0.627,
+    "shf": 0.96
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-4711-white-peach-coriander-4011700745371.jpg?v=1798476235": {
+    "verdict": "bottle-only",
+    "score": 0.877,
+    "checkedAt": "2026-12-29T13:07:36.537Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.323,
+    "syf": 0.1,
+    "swf": 0.352,
+    "shf": 0.79
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-correct-14909506552140-J571481.jpg?v=1798482825": {
+    "verdict": "boxed",
+    "score": 0.901,
+    "checkedAt": "2026-12-29T13:07:35.973Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.075,
+    "syf": 0.138,
+    "swf": 0.85,
+    "shf": 0.725
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-correct-14909584900428-J522581.jpg?v=1798482363": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:04.368Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.105,
+    "syf": 0.075,
+    "swf": 0.71,
+    "shf": 0.84
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-correct-14909600203084-N5198213.jpg?v=1798482824": {
+    "verdict": "bottle-only",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:08:05.016Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.44,
+    "syf": 0.075,
+    "swf": 0.12,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-correct-14909627466060-F0703.jpg?v=1798482362": {
+    "verdict": "bottle-only",
+    "score": 0.865,
+    "checkedAt": "2026-12-29T13:07:35.758Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.3,
+    "syf": 0.075,
+    "swf": 0.4,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-correct-14909650698572-Z53434.jpg?v=1798482824": {
+    "verdict": "bottle-only",
+    "score": 0.919,
+    "checkedAt": "2026-12-29T13:07:36.699Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.345,
+    "syf": 0.075,
+    "swf": 0.307,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-correct-14909697360204-T027726.jpg?v=1798482824": {
+    "verdict": "bottle-only",
+    "score": 0.907,
+    "checkedAt": "2026-12-29T13:08:04.852Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.335,
+    "syf": 0.075,
+    "swf": 0.328,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-correct-14909701620044-O63386.jpg?v=1798482824": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:07:37.170Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.075,
+    "syf": 0.247,
+    "swf": 0.85,
+    "shf": 0.502
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-correct-14909714530636-U521213.jpg?v=1798482824": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:07:37.019Z",
+    "width": 879,
+    "height": 879,
+    "sxf": 0.21,
+    "syf": 0.095,
+    "swf": 0.583,
+    "shf": 0.81
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-correct-14909824631116-Z681427.jpg?v=1798482363": {
+    "verdict": "bottle-only",
+    "score": 0.817,
+    "checkedAt": "2026-12-29T13:07:36.863Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.29,
+    "syf": 0.122,
+    "swf": 0.42,
+    "shf": 0.743
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-correct-14910088937804-V743589.jpg?v=1798482824": {
+    "verdict": "boxed",
+    "score": 0.864,
+    "checkedAt": "2026-12-29T13:07:37.339Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.08,
+    "syf": 0.117,
+    "swf": 0.84,
+    "shf": 0.765
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-correct-14925749748044-T504281.jpg?v=1798482362": {
+    "verdict": "bottle-only",
+    "score": 0.776,
+    "checkedAt": "2026-12-29T13:07:37.491Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.225,
+    "syf": 0.075,
+    "swf": 0.55,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-correct-14951689421132-Q291367.jpg?v=1798482824": {
+    "verdict": "bottle-only",
+    "score": 0.946,
+    "checkedAt": "2026-12-29T13:08:04.701Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.367,
+    "syf": 0.075,
+    "swf": 0.263,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-correct-15455007932748-L325485.jpg?v=1798482824": {
+    "verdict": "bottle-only",
+    "score": 0.878,
+    "checkedAt": "2026-12-29T13:08:05.223Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.31,
+    "syf": 0.075,
+    "swf": 0.378,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-elie-saab-le-parfum-in-white-3423473997658.jpg?v=1798476510": {
+    "verdict": "bottle-only",
+    "score": 0.858,
+    "checkedAt": "2026-12-29T13:07:37.695Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.292,
+    "syf": 0.138,
+    "swf": 0.36,
+    "shf": 0.743
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909435052364-B386451.jpg?v=1798484324": {
+    "verdict": "bottle-only",
+    "score": 0.794,
+    "checkedAt": "2026-12-29T13:08:05.380Z",
+    "width": 986,
+    "height": 986,
+    "sxf": 0.233,
+    "syf": 0.065,
+    "swf": 0.532,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909436297548-P53237.jpg?v=1798483367": {
+    "verdict": "bottle-only",
+    "score": 0.912,
+    "checkedAt": "2026-12-29T13:08:05.569Z",
+    "width": 1600,
+    "height": 1600,
+    "sxf": 0.34,
+    "syf": 0.075,
+    "swf": 0.32,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909439705420-B396486.jpg?v=1798484648": {
+    "verdict": "bottle-only",
+    "score": 0.968,
+    "checkedAt": "2026-12-29T13:08:06.098Z",
+    "width": 1136,
+    "height": 1136,
+    "sxf": 0.385,
+    "syf": 0.065,
+    "swf": 0.23,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909449568588-L524606.jpg?v=1798490045": {
+    "verdict": "boxed",
+    "score": 0.77,
+    "checkedAt": "2026-12-29T13:07:38.219Z",
+    "width": 1348,
+    "height": 1348,
+    "sxf": 0.1,
+    "syf": 0.065,
+    "swf": 0.792,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909453009228-Z929431.jpg?v=1798484977": {
+    "verdict": "bottle-only",
+    "score": 0.83,
+    "checkedAt": "2026-12-29T13:07:37.880Z",
+    "width": 1471,
+    "height": 1471,
+    "sxf": 0.265,
+    "syf": 0.065,
+    "swf": 0.47,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909456253260-N3901214.jpg?v=1798484323": {
+    "verdict": "bottle-only",
+    "score": 0.775,
+    "checkedAt": "2026-12-29T13:07:38.040Z",
+    "width": 846,
+    "height": 846,
+    "sxf": 0.217,
+    "syf": 0.065,
+    "swf": 0.565,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909458776396-J618081.jpg?v=1798484020": {
+    "verdict": "bottle-only",
+    "score": 0.917,
+    "checkedAt": "2026-12-29T13:07:38.537Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.362,
+    "syf": 0.122,
+    "swf": 0.275,
+    "shf": 0.752
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909467001164-D6206110.jpg?v=1798490466": {
+    "verdict": "bottle-only",
+    "score": 0.933,
+    "checkedAt": "2026-12-29T13:08:05.937Z",
+    "width": 1056,
+    "height": 1056,
+    "sxf": 0.355,
+    "syf": 0.065,
+    "swf": 0.29,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909471326540-B706479.jpg?v=1798484323": {
+    "verdict": "bottle-only",
+    "score": 0.782,
+    "checkedAt": "2026-12-29T13:07:38.712Z",
+    "width": 1391,
+    "height": 1391,
+    "sxf": 0.225,
+    "syf": 0.065,
+    "swf": 0.552,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909473554764-B146478.jpg?v=1798484020": {
+    "verdict": "bottle-only",
+    "score": 0.795,
+    "checkedAt": "2026-12-29T13:08:05.778Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.235,
+    "syf": 0.065,
+    "swf": 0.53,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909474373964-B666477.jpg?v=1798484323": {
+    "verdict": "boxed",
+    "score": 0.931,
+    "checkedAt": "2026-12-29T13:08:06.625Z",
+    "width": 1126,
+    "height": 1126,
+    "sxf": 0.092,
+    "syf": 0.16,
+    "swf": 0.838,
+    "shf": 0.68
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909477585228-D2666113.jpg?v=1798484020": {
+    "verdict": "bottle-only",
+    "score": 0.945,
+    "checkedAt": "2026-12-29T13:07:38.379Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.365,
+    "syf": 0.065,
+    "swf": 0.27,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909485875532-F577751.jpg?v=1798484323": {
+    "verdict": "boxed",
+    "score": 0.812,
+    "checkedAt": "2026-12-29T13:08:06.253Z",
+    "width": 879,
+    "height": 879,
+    "sxf": 0.068,
+    "syf": 0.065,
+    "swf": 0.865,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909487186252-L326337.jpg?v=1798484648": {
+    "verdict": "bottle-only",
+    "score": 0.979,
+    "checkedAt": "2026-12-29T13:08:06.460Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.395,
+    "syf": 0.065,
+    "swf": 0.21,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909491904844-L126420.jpg?v=1798484323": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:07:39.035Z",
+    "width": 890,
+    "height": 890,
+    "sxf": 0.065,
+    "syf": 0.193,
+    "swf": 0.87,
+    "shf": 0.615
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909492068684-T904280.jpg?v=1798484020": {
+    "verdict": "bottle-only",
+    "score": 0.922,
+    "checkedAt": "2026-12-29T13:07:38.876Z",
+    "width": 1086,
+    "height": 1086,
+    "sxf": 0.345,
+    "syf": 0.065,
+    "swf": 0.31,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909516939596-Z687431.jpg?v=1798490541": {
+    "verdict": "bottle-only",
+    "score": 0.916,
+    "checkedAt": "2026-12-29T13:08:07.140Z",
+    "width": 998,
+    "height": 998,
+    "sxf": 0.34,
+    "syf": 0.065,
+    "swf": 0.32,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909521559884-D8706108.jpg?v=1798483368": {
+    "verdict": "bottle-only",
+    "score": 0.81,
+    "checkedAt": "2026-12-29T13:07:39.242Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.29,
+    "syf": 0.138,
+    "swf": 0.42,
+    "shf": 0.725
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909523853644-D7536110.jpg?v=1798478332": {
+    "verdict": "boxed",
+    "score": 0.844,
+    "checkedAt": "2026-12-29T13:08:06.833Z",
+    "width": 1800,
+    "height": 1800,
+    "sxf": 0.15,
+    "syf": 0.152,
+    "swf": 0.725,
+    "shf": 0.685
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909529162060-P977230.jpg?v=1798490858": {
+    "verdict": "bottle-only",
+    "score": 0.897,
+    "checkedAt": "2026-12-29T13:08:06.985Z",
+    "width": 878,
+    "height": 878,
+    "sxf": 0.323,
+    "syf": 0.065,
+    "swf": 0.352,
+    "shf": 0.868
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909531291980-P345231.jpg?v=1798484976": {
+    "verdict": "bottle-only",
+    "score": 0.911,
+    "checkedAt": "2026-12-29T13:08:07.678Z",
+    "width": 946,
+    "height": 946,
+    "sxf": 0.335,
+    "syf": 0.062,
+    "swf": 0.33,
+    "shf": 0.873
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909532635468-B486474.jpg?v=1798478332": {
+    "verdict": "boxed",
+    "score": 0.94,
+    "checkedAt": "2026-12-29T13:07:39.798Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.095,
+    "syf": 0.158,
+    "swf": 0.81,
+    "shf": 0.647
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909534011724-B176463.jpg?v=1798483367": {
+    "verdict": "bottle-only",
+    "score": 0.943,
+    "checkedAt": "2026-12-29T13:08:07.511Z",
+    "width": 850,
+    "height": 850,
+    "sxf": 0.365,
+    "syf": 0.075,
+    "swf": 0.268,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909542793548-T499277.jpg?v=1798484020": {
+    "verdict": "boxed",
+    "score": 0.941,
+    "checkedAt": "2026-12-29T13:08:07.359Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.065,
+    "syf": 0.152,
+    "swf": 0.87,
+    "shf": 0.695
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909543088460-D4926108.jpg?v=1798483367": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:08:07.990Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.083,
+    "syf": 0.2,
+    "swf": 0.843,
+    "shf": 0.6
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909554327884-F553951.jpg?v=1798485064": {
+    "verdict": "bottle-only",
+    "score": 0.867,
+    "checkedAt": "2026-12-29T13:08:07.836Z",
+    "width": 1006,
+    "height": 1006,
+    "sxf": 0.297,
+    "syf": 0.065,
+    "swf": 0.405,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909557539148-N9491213.jpg?v=1798483367": {
+    "verdict": "boxed",
+    "score": 0.796,
+    "checkedAt": "2026-12-29T13:08:08.144Z",
+    "width": 852,
+    "height": 852,
+    "sxf": 0.09,
+    "syf": 0.075,
+    "swf": 0.818,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909560619340-J522481.jpg?v=1798485064": {
+    "verdict": "bottle-only",
+    "score": 0.895,
+    "checkedAt": "2026-12-29T13:08:08.619Z",
+    "width": 1041,
+    "height": 1041,
+    "sxf": 0.323,
+    "syf": 0.065,
+    "swf": 0.357,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909570580812-B636453.jpg?v=1798484020": {
+    "verdict": "bottle-only",
+    "score": 0.825,
+    "checkedAt": "2026-12-29T13:07:39.637Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.302,
+    "syf": 0.142,
+    "swf": 0.395,
+    "shf": 0.718
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909576053068-P287226.jpg?v=1798490858": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:07:39.426Z",
+    "width": 1577,
+    "height": 1577,
+    "sxf": 0.195,
+    "syf": 0.065,
+    "swf": 0.609,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909588406604-L525994.jpg?v=1798484977": {
+    "verdict": "boxed",
+    "score": 0.991,
+    "checkedAt": "2026-12-29T13:07:40.151Z",
+    "width": 1772,
+    "height": 1772,
+    "sxf": 0.065,
+    "syf": 0.195,
+    "swf": 0.825,
+    "shf": 0.61
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909589455180-T129276.jpg?v=1798483367": {
+    "verdict": "bottle-only",
+    "score": 0.994,
+    "checkedAt": "2026-12-29T13:08:08.455Z",
+    "width": 1080,
+    "height": 1080,
+    "sxf": 0.438,
+    "syf": 0.21,
+    "swf": 0.122,
+    "shf": 0.578
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909590700364-Z439430.jpg?v=1798483367": {
+    "verdict": "bottle-only",
+    "score": 0.969,
+    "checkedAt": "2026-12-29T13:08:08.297Z",
+    "width": 850,
+    "height": 850,
+    "sxf": 0.388,
+    "syf": 0.075,
+    "swf": 0.223,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909593223500-J491381.jpg?v=1798484977": {
+    "verdict": "bottle-only",
+    "score": 0.959,
+    "checkedAt": "2026-12-29T13:08:09.165Z",
+    "width": 1101,
+    "height": 1101,
+    "sxf": 0.378,
+    "syf": 0.065,
+    "swf": 0.245,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909605249356-P487229.jpg?v=1798485064": {
+    "verdict": "bottle-only",
+    "score": 0.794,
+    "checkedAt": "2026-12-29T13:08:09.005Z",
+    "width": 1376,
+    "height": 1376,
+    "sxf": 0.233,
+    "syf": 0.065,
+    "swf": 0.532,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909631693132-N30035.jpg?v=1798490541": {
+    "verdict": "bottle-only",
+    "score": 0.793,
+    "checkedAt": "2026-12-29T13:07:40.303Z",
+    "width": 894,
+    "height": 894,
+    "sxf": 0.233,
+    "syf": 0.065,
+    "swf": 0.535,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909633462604-L21535.jpg?v=1798490542": {
+    "verdict": "bottle-only",
+    "score": 0.789,
+    "checkedAt": "2026-12-29T13:07:39.955Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.25,
+    "syf": 0.102,
+    "swf": 0.495,
+    "shf": 0.795
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909634740556-N2858213.jpg?v=1798484020": {
+    "verdict": "bottle-only",
+    "score": 0.807,
+    "checkedAt": "2026-12-29T13:08:08.835Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.245,
+    "syf": 0.065,
+    "swf": 0.51,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909634937164-E11348.jpg?v=1798490858": {
+    "verdict": "boxed",
+    "score": 0.854,
+    "checkedAt": "2026-12-29T13:07:40.872Z",
+    "width": 1194,
+    "height": 1194,
+    "sxf": 0.065,
+    "syf": 0.098,
+    "swf": 0.868,
+    "shf": 0.805
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909640868172-V81699.jpg?v=1798490466": {
+    "verdict": "bottle-only",
+    "score": 0.847,
+    "checkedAt": "2026-12-29T13:07:40.517Z",
+    "width": 1897,
+    "height": 1897,
+    "sxf": 0.28,
+    "syf": 0.065,
+    "swf": 0.44,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909643948364-T59268.jpg?v=1798483367": {
+    "verdict": "bottle-only",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:08:09.682Z",
+    "width": 1280,
+    "height": 1280,
+    "sxf": 0.422,
+    "syf": 0.08,
+    "swf": 0.152,
+    "shf": 0.845
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909645685068-V601884.jpg?v=1798485064": {
+    "verdict": "bottle-only",
+    "score": 0.906,
+    "checkedAt": "2026-12-29T13:08:09.319Z",
+    "width": 825,
+    "height": 825,
+    "sxf": 0.33,
+    "syf": 0.065,
+    "swf": 0.338,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909660102988-N154217.jpg?v=1798490045": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:07:40.708Z",
+    "width": 1451,
+    "height": 1451,
+    "sxf": 0.125,
+    "syf": 0.065,
+    "swf": 0.745,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909670752588-M123416.jpg?v=1798484020": {
+    "verdict": "boxed",
+    "score": 0.786,
+    "checkedAt": "2026-12-29T13:08:09.515Z",
+    "width": 1698,
+    "height": 1698,
+    "sxf": 0.09,
+    "syf": 0.065,
+    "swf": 0.82,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909682647372-G857627.jpg?v=1798484020": {
+    "verdict": "bottle-only",
+    "score": 0.906,
+    "checkedAt": "2026-12-29T13:07:41.355Z",
+    "width": 1250,
+    "height": 1250,
+    "sxf": 0.333,
+    "syf": 0.065,
+    "swf": 0.338,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909694935372-G937628.jpg?v=1798484322": {
+    "verdict": "bottle-only",
+    "score": 0.835,
+    "checkedAt": "2026-12-29T13:07:41.030Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.287,
+    "syf": 0.105,
+    "swf": 0.417,
+    "shf": 0.787
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909711384908-K745191.jpg?v=1798483367": {
+    "verdict": "bottle-only",
+    "score": 0.785,
+    "checkedAt": "2026-12-29T13:07:41.188Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.325,
+    "syf": 0.228,
+    "swf": 0.345,
+    "shf": 0.547
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909721936204-V221691.jpg?v=1798483367": {
+    "verdict": "bottle-only",
+    "score": 0.845,
+    "checkedAt": "2026-12-29T13:07:41.686Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.302,
+    "syf": 0.115,
+    "swf": 0.393,
+    "shf": 0.77
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909723803980-Q894344.jpg?v=1798483367": {
+    "verdict": "bottle-only",
+    "score": 0.974,
+    "checkedAt": "2026-12-29T13:08:10.202Z",
+    "width": 809,
+    "height": 809,
+    "sxf": 0.393,
+    "syf": 0.075,
+    "swf": 0.215,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909727211852-T635238.jpg?v=1798484323": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:08:10.403Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.065,
+    "syf": 0.217,
+    "swf": 0.868,
+    "shf": 0.565
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909729964364-T520239.jpg?v=1798484020": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:07:41.518Z",
+    "width": 955,
+    "height": 955,
+    "sxf": 0.19,
+    "syf": 0.065,
+    "swf": 0.62,
+    "shf": 0.868
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909743628620-I226586.jpg?v=1798478332": {
+    "verdict": "bottle-only",
+    "score": 0.825,
+    "checkedAt": "2026-12-29T13:08:09.939Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.237,
+    "syf": 0.03,
+    "swf": 0.525,
+    "shf": 0.955
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909751394636-N352883.jpg?v=1798489970": {
+    "verdict": "bottle-only",
+    "score": 0.811,
+    "checkedAt": "2026-12-29T13:07:41.854Z",
+    "width": 1324,
+    "height": 1324,
+    "sxf": 0.247,
+    "syf": 0.065,
+    "swf": 0.502,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909757817164-L803798.jpg?v=1798490947": {
+    "verdict": "bottle-only",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:08:10.709Z",
+    "width": 1034,
+    "height": 1034,
+    "sxf": 0.427,
+    "syf": 0.065,
+    "swf": 0.145,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909767287116-Z617420.jpg?v=1798484020": {
+    "verdict": "bottle-only",
+    "score": 0.945,
+    "checkedAt": "2026-12-29T13:08:10.884Z",
+    "width": 1600,
+    "height": 1600,
+    "sxf": 0.365,
+    "syf": 0.065,
+    "swf": 0.27,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909790880076-V201657.jpg?v=1798484020": {
+    "verdict": "bottle-only",
+    "score": 0.81,
+    "checkedAt": "2026-12-29T13:07:42.449Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.247,
+    "syf": 0.065,
+    "swf": 0.505,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909798318412-Z553422.jpg?v=1798483368": {
+    "verdict": "bottle-only",
+    "score": 0.824,
+    "checkedAt": "2026-12-29T13:07:42.233Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.265,
+    "syf": 0.075,
+    "swf": 0.47,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909800448332-N429032.jpg?v=1798489969": {
+    "verdict": "bottle-only",
+    "score": 0.93,
+    "checkedAt": "2026-12-29T13:08:10.558Z",
+    "width": 1031,
+    "height": 1031,
+    "sxf": 0.352,
+    "syf": 0.065,
+    "swf": 0.295,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909814243660-T109263.jpg?v=1798490947": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:07:42.020Z",
+    "width": 1149,
+    "height": 1149,
+    "sxf": 0.13,
+    "syf": 0.065,
+    "swf": 0.74,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909822566732-Z021426.jpg?v=1798484323": {
+    "verdict": "bottle-only",
+    "score": 0.844,
+    "checkedAt": "2026-12-29T13:08:11.244Z",
+    "width": 1103,
+    "height": 1103,
+    "sxf": 0.278,
+    "syf": 0.065,
+    "swf": 0.445,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909834658124-Z189427.jpg?v=1798484323": {
+    "verdict": "bottle-only",
+    "score": 0.979,
+    "checkedAt": "2026-12-29T13:08:11.086Z",
+    "width": 2044,
+    "height": 2044,
+    "sxf": 0.395,
+    "syf": 0.065,
+    "swf": 0.21,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909843997004-L526018.jpg?v=1798484648": {
+    "verdict": "bottle-only",
+    "score": 0.794,
+    "checkedAt": "2026-12-29T13:08:11.397Z",
+    "width": 985,
+    "height": 985,
+    "sxf": 0.233,
+    "syf": 0.065,
+    "swf": 0.532,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909860708684-M691412.jpg?v=1798483367": {
+    "verdict": "bottle-only",
+    "score": 0.825,
+    "checkedAt": "2026-12-29T13:08:11.749Z",
+    "width": 1280,
+    "height": 1280,
+    "sxf": 0.278,
+    "syf": 0.095,
+    "swf": 0.445,
+    "shf": 0.81
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909864509772-F625751.jpg?v=1798490946": {
+    "verdict": "bottle-only",
+    "score": 0.942,
+    "checkedAt": "2026-12-29T13:08:11.896Z",
+    "width": 838,
+    "height": 838,
+    "sxf": 0.362,
+    "syf": 0.062,
+    "swf": 0.275,
+    "shf": 0.873
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14909996400972-D106789.jpg?v=1798484648": {
+    "verdict": "bottle-only",
+    "score": 0.89,
+    "checkedAt": "2026-12-29T13:08:11.586Z",
+    "width": 907,
+    "height": 907,
+    "sxf": 0.318,
+    "syf": 0.065,
+    "swf": 0.365,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14910025105740-K45186.jpg?v=1798490947": {
+    "verdict": "bottle-only",
+    "score": 0.761,
+    "checkedAt": "2026-12-29T13:08:12.156Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.205,
+    "syf": 0.065,
+    "swf": 0.588,
+    "shf": 0.868
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14910026088780-D4286107.jpg?v=1798483368": {
+    "verdict": "bottle-only",
+    "score": 0.856,
+    "checkedAt": "2026-12-29T13:08:12.359Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.335,
+    "syf": 0.163,
+    "swf": 0.33,
+    "shf": 0.675
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14918905463116-K04749.jpg?v=1798484648": {
+    "verdict": "bottle-only",
+    "score": 0.818,
+    "checkedAt": "2026-12-29T13:08:12.512Z",
+    "width": 1010,
+    "height": 1010,
+    "sxf": 0.255,
+    "syf": 0.065,
+    "swf": 0.49,
+    "shf": 0.868
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14918914081100-D9906109.jpg?v=1798484977": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:08:12.667Z",
+    "width": 1164,
+    "height": 1164,
+    "sxf": 0.065,
+    "syf": 0.253,
+    "swf": 0.865,
+    "shf": 0.497
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14921804054860-T064275.jpg?v=1798478746": {
+    "verdict": "bottle-only",
+    "score": 0.828,
+    "checkedAt": "2026-12-29T13:08:13.002Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.285,
+    "syf": 0.107,
+    "swf": 0.427,
+    "shf": 0.785
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14927690334540-C88920.jpg?v=1798484020": {
+    "verdict": "bottle-only",
+    "score": 0.92,
+    "checkedAt": "2026-12-29T13:07:43.027Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.343,
+    "syf": 0.065,
+    "swf": 0.312,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14929949262156-F523051.jpg?v=1798490947": {
+    "verdict": "bottle-only",
+    "score": 0.847,
+    "checkedAt": "2026-12-29T13:07:42.816Z",
+    "width": 1149,
+    "height": 1149,
+    "sxf": 0.28,
+    "syf": 0.065,
+    "swf": 0.44,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14936890474828-V461979.jpg?v=1798478332": {
+    "verdict": "boxed",
+    "score": 0.98,
+    "checkedAt": "2026-12-29T13:07:42.654Z",
+    "width": 1800,
+    "height": 1800,
+    "sxf": 0.052,
+    "syf": 0.155,
+    "swf": 0.895,
+    "shf": 0.672
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14941457711436-D4736103.jpg?v=1798484648": {
+    "verdict": "bottle-only",
+    "score": 0.767,
+    "checkedAt": "2026-12-29T13:08:12.829Z",
+    "width": 1125,
+    "height": 1125,
+    "sxf": 0.21,
+    "syf": 0.065,
+    "swf": 0.58,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14947644801356-J634781.jpg?v=1798484977": {
+    "verdict": "bottle-only",
+    "score": 0.894,
+    "checkedAt": "2026-12-29T13:08:13.470Z",
+    "width": 1221,
+    "height": 1221,
+    "sxf": 0.32,
+    "syf": 0.062,
+    "swf": 0.36,
+    "shf": 0.873
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14952450589004-Q143237.jpg?v=1798490466": {
+    "verdict": "bottle-only",
+    "score": 0.832,
+    "checkedAt": "2026-12-29T13:07:43.333Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.268,
+    "syf": 0.065,
+    "swf": 0.465,
+    "shf": 0.868
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14952574615884-T824281.jpg?v=1798484323": {
+    "verdict": "bottle-only",
+    "score": 0.777,
+    "checkedAt": "2026-12-29T13:08:13.152Z",
+    "width": 821,
+    "height": 821,
+    "sxf": 0.22,
+    "syf": 0.065,
+    "swf": 0.562,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14955005018444-Z731432.jpg?v=1798490466": {
+    "verdict": "bottle-only",
+    "score": 0.907,
+    "checkedAt": "2026-12-29T13:08:13.305Z",
+    "width": 1061,
+    "height": 1061,
+    "sxf": 0.333,
+    "syf": 0.065,
+    "swf": 0.335,
+    "shf": 0.868
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14966451536204-Z203426.jpg?v=1798489970": {
+    "verdict": "bottle-only",
+    "score": 0.952,
+    "checkedAt": "2026-12-29T13:08:13.985Z",
+    "width": 1479,
+    "height": 1479,
+    "sxf": 0.37,
+    "syf": 0.065,
+    "swf": 0.258,
+    "shf": 0.868
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14972479799628-O56334.jpg?v=1798483367": {
+    "verdict": "bottle-only",
+    "score": 0.897,
+    "checkedAt": "2026-12-29T13:07:43.184Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.328,
+    "syf": 0.075,
+    "swf": 0.345,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14972519088460-T694281.jpg?v=1798483367": {
+    "verdict": "boxed",
+    "score": 0.802,
+    "checkedAt": "2026-12-29T13:08:13.813Z",
+    "width": 910,
+    "height": 910,
+    "sxf": 0.168,
+    "syf": 0.158,
+    "swf": 0.665,
+    "shf": 0.682
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14973669671244-D286752.jpg?v=1798490858": {
+    "verdict": "bottle-only",
+    "score": 0.816,
+    "checkedAt": "2026-12-29T13:08:13.657Z",
+    "width": 1710,
+    "height": 1710,
+    "sxf": 0.253,
+    "syf": 0.065,
+    "swf": 0.492,
+    "shf": 0.868
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14976911769932-D8346114.jpg?v=1798483367": {
+    "verdict": "bottle-only",
+    "score": 0.797,
+    "checkedAt": "2026-12-29T13:08:14.287Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.242,
+    "syf": 0.077,
+    "swf": 0.512,
+    "shf": 0.845
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14979500376396-G00617.jpg?v=1798483367": {
+    "verdict": "bottle-only",
+    "score": 0.815,
+    "checkedAt": "2026-12-29T13:07:43.835Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.258,
+    "syf": 0.075,
+    "swf": 0.485,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-14989284933964-N962030.jpg?v=1798490466": {
+    "verdict": "bottle-only",
+    "score": 0.88,
+    "checkedAt": "2026-12-29T13:07:43.497Z",
+    "width": 1176,
+    "height": 1176,
+    "sxf": 0.307,
+    "syf": 0.065,
+    "swf": 0.383,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15003855290700-P867232.jpg?v=1798483367": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:14.438Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.268,
+    "syf": 0.22,
+    "swf": 0.468,
+    "shf": 0.56
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15005773693260-L926574.jpg?v=1798490947": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:07:43.656Z",
+    "width": 995,
+    "height": 995,
+    "sxf": 0.068,
+    "syf": 0.265,
+    "swf": 0.865,
+    "shf": 0.47
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15012544708940-F091451.jpg?v=1798478331": {
+    "verdict": "bottle-only",
+    "score": 0.941,
+    "checkedAt": "2026-12-29T13:08:14.137Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.345,
+    "syf": 0.025,
+    "swf": 0.31,
+    "shf": 0.975
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15014613942604-Z806810.jpg?v=1798484323": {
+    "verdict": "bottle-only",
+    "score": 0.867,
+    "checkedAt": "2026-12-29T13:08:14.824Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.297,
+    "syf": 0.065,
+    "swf": 0.405,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15454946656588-K45192.jpg?v=1798489970": {
+    "verdict": "bottle-only",
+    "score": 0.863,
+    "checkedAt": "2026-12-29T13:07:43.996Z",
+    "width": 1107,
+    "height": 1107,
+    "sxf": 0.295,
+    "syf": 0.07,
+    "swf": 0.41,
+    "shf": 0.865
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15454946689356-Y35580.jpg?v=1798490396": {
+    "verdict": "boxed",
+    "score": 0.926,
+    "checkedAt": "2026-12-29T13:07:44.147Z",
+    "width": 848,
+    "height": 848,
+    "sxf": 0.068,
+    "syf": 0.145,
+    "swf": 0.865,
+    "shf": 0.708
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15454957175116-B71943.jpg?v=1798485064": {
+    "verdict": "bottle-only",
+    "score": 0.864,
+    "checkedAt": "2026-12-29T13:07:44.468Z",
+    "width": 1218,
+    "height": 1218,
+    "sxf": 0.297,
+    "syf": 0.065,
+    "swf": 0.41,
+    "shf": 0.868
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15454973919564-C563324.jpg?v=1798490858": {
+    "verdict": "bottle-only",
+    "score": 0.817,
+    "checkedAt": "2026-12-29T13:07:44.622Z",
+    "width": 806,
+    "height": 806,
+    "sxf": 0.253,
+    "syf": 0.065,
+    "swf": 0.492,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15454974017868-K420252.jpg?v=1798490396": {
+    "verdict": "boxed",
+    "score": 0.787,
+    "checkedAt": "2026-12-29T13:08:14.987Z",
+    "width": 1236,
+    "height": 1236,
+    "sxf": 0.068,
+    "syf": 0.1,
+    "swf": 0.752,
+    "shf": 0.797
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15454994923852-V881670.jpg?v=1798490397": {
+    "verdict": "bottle-only",
+    "score": 0.857,
+    "checkedAt": "2026-12-29T13:08:14.620Z",
+    "width": 1641,
+    "height": 1641,
+    "sxf": 0.287,
+    "syf": 0.065,
+    "swf": 0.422,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15454997578060-J161581.jpg?v=1798484020": {
+    "verdict": "boxed",
+    "score": 0.783,
+    "checkedAt": "2026-12-29T13:08:15.494Z",
+    "width": 1697,
+    "height": 1697,
+    "sxf": 0.092,
+    "syf": 0.065,
+    "swf": 0.815,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15455001510220-B436371.jpg?v=1798478332": {
+    "verdict": "boxed",
+    "score": 0.902,
+    "checkedAt": "2026-12-29T13:08:15.302Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.01,
+    "syf": 0.1,
+    "swf": 0.978,
+    "shf": 0.833
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15455011504460-B946425.jpg?v=1798490044": {
+    "verdict": "bottle-only",
+    "score": 0.936,
+    "checkedAt": "2026-12-29T13:08:15.142Z",
+    "width": 1033,
+    "height": 1033,
+    "sxf": 0.357,
+    "syf": 0.065,
+    "swf": 0.285,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15455023006028-P359231.jpg?v=1798490542": {
+    "verdict": "bottle-only",
+    "score": 0.913,
+    "checkedAt": "2026-12-29T13:08:15.957Z",
+    "width": 1118,
+    "height": 1118,
+    "sxf": 0.338,
+    "syf": 0.065,
+    "swf": 0.325,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15455049056588-P025233.jpg?v=1798490858": {
+    "verdict": "bottle-only",
+    "score": 0.982,
+    "checkedAt": "2026-12-29T13:08:15.801Z",
+    "width": 1230,
+    "height": 1230,
+    "sxf": 0.398,
+    "syf": 0.065,
+    "swf": 0.205,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15455050858828-D6256115.jpg?v=1798484020": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:15.642Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.165,
+    "syf": 0.107,
+    "swf": 0.665,
+    "shf": 0.782
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15455056331084-J653781.jpg?v=1798484020": {
+    "verdict": "bottle-only",
+    "score": 0.859,
+    "checkedAt": "2026-12-29T13:08:16.109Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.29,
+    "syf": 0.065,
+    "swf": 0.42,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15455064064332-B836496.jpg?v=1798484020": {
+    "verdict": "bottle-only",
+    "score": 0.89,
+    "checkedAt": "2026-12-29T13:08:16.492Z",
+    "width": 1650,
+    "height": 1650,
+    "sxf": 0.318,
+    "syf": 0.065,
+    "swf": 0.365,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15471720726860-N4396214.jpg?v=1798489969": {
+    "verdict": "bottle-only",
+    "score": 0.762,
+    "checkedAt": "2026-12-29T13:07:44.303Z",
+    "width": 948,
+    "height": 948,
+    "sxf": 0.205,
+    "syf": 0.065,
+    "swf": 0.588,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15473244963148-B266496.jpg?v=1798490397": {
+    "verdict": "bottle-only",
+    "score": 0.839,
+    "checkedAt": "2026-12-29T13:08:16.312Z",
+    "width": 2025,
+    "height": 2025,
+    "sxf": 0.273,
+    "syf": 0.065,
+    "swf": 0.455,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15759251079500-B476331.jpg?v=1798489969": {
+    "verdict": "bottle-only",
+    "score": 0.995,
+    "checkedAt": "2026-12-29T13:08:16.821Z",
+    "width": 848,
+    "height": 848,
+    "sxf": 0.407,
+    "syf": 0.065,
+    "swf": 0.182,
+    "shf": 0.868
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15779842949452-B702216.jpg?v=1798490396": {
+    "verdict": "bottle-only",
+    "score": 0.836,
+    "checkedAt": "2026-12-29T13:07:44.959Z",
+    "width": 1461,
+    "height": 1461,
+    "sxf": 0.27,
+    "syf": 0.065,
+    "swf": 0.46,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15779859235148-F633151.jpg?v=1798484649": {
+    "verdict": "bottle-only",
+    "score": 0.879,
+    "checkedAt": "2026-12-29T13:08:16.668Z",
+    "width": 1549,
+    "height": 1549,
+    "sxf": 0.307,
+    "syf": 0.065,
+    "swf": 0.385,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15779864248652-L726649.jpg?v=1798484648": {
+    "verdict": "bottle-only",
+    "score": 0.895,
+    "checkedAt": "2026-12-29T13:08:16.968Z",
+    "width": 930,
+    "height": 930,
+    "sxf": 0.315,
+    "syf": 0.065,
+    "swf": 0.357,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15779867492684-L526656.jpg?v=1798484648": {
+    "verdict": "bottle-only",
+    "score": 0.901,
+    "checkedAt": "2026-12-29T13:08:17.304Z",
+    "width": 960,
+    "height": 960,
+    "sxf": 0.32,
+    "syf": 0.062,
+    "swf": 0.347,
+    "shf": 0.873
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15779867558220-F664151.jpg?v=1798484648": {
+    "verdict": "boxed",
+    "score": 0.947,
+    "checkedAt": "2026-12-29T13:08:17.450Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.142,
+    "syf": 0.22,
+    "swf": 0.705,
+    "shf": 0.557
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15779872309580-T324283.jpg?v=1798484649": {
+    "verdict": "bottle-only",
+    "score": 0.775,
+    "checkedAt": "2026-12-29T13:08:17.156Z",
+    "width": 1689,
+    "height": 1689,
+    "sxf": 0.217,
+    "syf": 0.065,
+    "swf": 0.565,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15779878961484-V2441100.jpg?v=1798490542": {
+    "verdict": "bottle-only",
+    "score": 0.943,
+    "checkedAt": "2026-12-29T13:08:17.603Z",
+    "width": 1045,
+    "height": 1045,
+    "sxf": 0.365,
+    "syf": 0.068,
+    "swf": 0.273,
+    "shf": 0.868
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15779879289164-B276501.jpg?v=1798484648": {
+    "verdict": "bottle-only",
+    "score": 0.821,
+    "checkedAt": "2026-12-29T13:07:45.113Z",
+    "width": 906,
+    "height": 906,
+    "sxf": 0.255,
+    "syf": 0.065,
+    "swf": 0.485,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15779879321932-L726683.jpg?v=1798483367": {
+    "verdict": "boxed",
+    "score": 0.838,
+    "checkedAt": "2026-12-29T13:07:44.782Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.098,
+    "syf": 0.115,
+    "swf": 0.805,
+    "shf": 0.77
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15779883385164-N1002215.jpg?v=1798490045": {
+    "verdict": "boxed",
+    "score": 0.937,
+    "checkedAt": "2026-12-29T13:08:18.018Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.065,
+    "syf": 0.152,
+    "swf": 0.868,
+    "shf": 0.698
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15779883417932-B346503.jpg?v=1798490045": {
+    "verdict": "boxed",
+    "score": 0.934,
+    "checkedAt": "2026-12-29T13:08:17.805Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.065,
+    "syf": 0.15,
+    "swf": 0.87,
+    "shf": 0.703
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15779883483468-V6701100.jpg?v=1798490045": {
+    "verdict": "boxed",
+    "score": 0.926,
+    "checkedAt": "2026-12-29T13:08:18.392Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.065,
+    "syf": 0.145,
+    "swf": 0.868,
+    "shf": 0.71
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-genuine-15779888234828-N2757215.jpg?v=1798483367": {
+    "verdict": "bottle-only",
+    "score": 0.947,
+    "checkedAt": "2026-12-29T13:08:18.538Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.37,
+    "syf": 0.075,
+    "swf": 0.26,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909420372300-L25973.jpg?v=1798478970": {
+    "verdict": "bottle-only",
+    "score": 0.905,
+    "checkedAt": "2026-12-29T13:08:18.188Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.312,
+    "syf": 0.065,
+    "swf": 0.338,
+    "shf": 0.865
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909426499916-Y595596.jpg?v=1798478970": {
+    "verdict": "bottle-only",
+    "score": 0.758,
+    "checkedAt": "2026-12-29T13:07:45.279Z",
+    "width": 1260,
+    "height": 1260,
+    "sxf": 0.235,
+    "syf": 0.105,
+    "swf": 0.542,
+    "shf": 0.792
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909428957516-F0403.jpg?v=1798478969": {
+    "verdict": "bottle-only",
+    "score": 0.922,
+    "checkedAt": "2026-12-29T13:07:45.435Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.375,
+    "syf": 0.1,
+    "swf": 0.275,
+    "shf": 0.772
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909432693068-Z679815.jpg?v=1798478969": {
+    "verdict": "bottle-only",
+    "score": 0.951,
+    "checkedAt": "2026-12-29T13:08:19.029Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.388,
+    "syf": 0.207,
+    "swf": 0.22,
+    "shf": 0.738
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909470343500-L526330.jpg?v=1798479139": {
+    "verdict": "bottle-only",
+    "score": 0.944,
+    "checkedAt": "2026-12-29T13:08:18.882Z",
+    "width": 1800,
+    "height": 1800,
+    "sxf": 0.375,
+    "syf": 0.1,
+    "swf": 0.25,
+    "shf": 0.802
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909487743308-Z545431.jpg?v=1798479308": {
+    "verdict": "bottle-only",
+    "score": 0.873,
+    "checkedAt": "2026-12-29T13:07:45.593Z",
+    "width": 1100,
+    "height": 1100,
+    "sxf": 0.328,
+    "syf": 0.12,
+    "swf": 0.35,
+    "shf": 0.77
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909509173580-L926320.jpg?v=1798479308": {
+    "verdict": "bottle-only",
+    "score": 0.905,
+    "checkedAt": "2026-12-29T13:08:18.698Z",
+    "width": 1300,
+    "height": 1300,
+    "sxf": 0.355,
+    "syf": 0.128,
+    "swf": 0.29,
+    "shf": 0.745
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909520019788-F589651.jpg?v=1798479139": {
+    "verdict": "bottle-only",
+    "score": 0.896,
+    "checkedAt": "2026-12-29T13:07:45.802Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.323,
+    "syf": 0.068,
+    "swf": 0.352,
+    "shf": 0.863
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909527654732-V361929.jpg?v=1798479139": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:19.350Z",
+    "width": 1445,
+    "height": 1445,
+    "sxf": 0.285,
+    "syf": 0.17,
+    "swf": 0.453,
+    "shf": 0.627
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909539647820-T864278.jpg?v=1798479140": {
+    "verdict": "bottle-only",
+    "score": 0.815,
+    "checkedAt": "2026-12-29T13:08:19.179Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.307,
+    "syf": 0.172,
+    "swf": 0.37,
+    "shf": 0.65
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909548396876-N9221213.jpg?v=1798479139": {
+    "verdict": "bottle-only",
+    "score": 0.781,
+    "checkedAt": "2026-12-29T13:08:19.508Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.265,
+    "syf": 0.122,
+    "swf": 0.477,
+    "shf": 0.748
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909550166348-Z237431.jpg?v=1798479309": {
+    "verdict": "bottle-only",
+    "score": 0.848,
+    "checkedAt": "2026-12-29T13:07:45.958Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.328,
+    "syf": 0.16,
+    "swf": 0.343,
+    "shf": 0.68
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909555769676-L726159.jpg?v=1798479139": {
+    "verdict": "bottle-only",
+    "score": 0.912,
+    "checkedAt": "2026-12-29T13:08:19.874Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.338,
+    "syf": 0.098,
+    "swf": 0.307,
+    "shf": 0.82
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909557866828-L326199.jpg?v=1798479479": {
+    "verdict": "boxed",
+    "score": 0.774,
+    "checkedAt": "2026-12-29T13:08:20.031Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.188,
+    "syf": 0.168,
+    "swf": 0.647,
+    "shf": 0.705
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909559013708-D4296108.jpg?v=1798479479": {
+    "verdict": "bottle-only",
+    "score": 0.869,
+    "checkedAt": "2026-12-29T13:08:19.667Z",
+    "width": 1250,
+    "height": 1250,
+    "sxf": 0.32,
+    "syf": 0.102,
+    "swf": 0.362,
+    "shf": 0.785
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909567336780-F537551.jpg?v=1798479479": {
+    "verdict": "bottle-only",
+    "score": 0.924,
+    "checkedAt": "2026-12-29T13:08:20.336Z",
+    "width": 1100,
+    "height": 1100,
+    "sxf": 0.372,
+    "syf": 0.175,
+    "swf": 0.228,
+    "shf": 0.645
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909576905036-J523381.jpg?v=1798479479": {
+    "verdict": "bottle-only",
+    "score": 0.929,
+    "checkedAt": "2026-12-29T13:08:20.488Z",
+    "width": 1100,
+    "height": 1100,
+    "sxf": 0.355,
+    "syf": 0.075,
+    "swf": 0.29,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909580706124-V981903.jpg?v=1798479479": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:07:46.151Z",
+    "width": 1800,
+    "height": 1800,
+    "sxf": 0.085,
+    "syf": 0.345,
+    "swf": 0.825,
+    "shf": 0.31
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909585719628-V561900.jpg?v=1798479479": {
+    "verdict": "bottle-only",
+    "score": 0.96,
+    "checkedAt": "2026-12-29T13:08:20.188Z",
+    "width": 1300,
+    "height": 1300,
+    "sxf": 0.38,
+    "syf": 0.102,
+    "swf": 0.223,
+    "shf": 0.795
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909592994124-F509151.jpg?v=1798479479": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:21.053Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.275,
+    "syf": 0.182,
+    "swf": 0.45,
+    "shf": 0.642
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909595255116-N5873213.jpg?v=1798479479": {
+    "verdict": "bottle-only",
+    "score": 0.841,
+    "checkedAt": "2026-12-29T13:08:20.675Z",
+    "width": 1800,
+    "height": 1800,
+    "sxf": 0.295,
+    "syf": 0.115,
+    "swf": 0.412,
+    "shf": 0.795
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909600399692-F504651.jpg?v=1798479479": {
+    "verdict": "bottle-only",
+    "score": 0.862,
+    "checkedAt": "2026-12-29T13:07:46.315Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.365,
+    "syf": 0.215,
+    "swf": 0.27,
+    "shf": 0.568
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909601972556-L726035.jpg?v=1798479770": {
+    "verdict": "bottle-only",
+    "score": 0.813,
+    "checkedAt": "2026-12-29T13:07:46.632Z",
+    "width": 1150,
+    "height": 1150,
+    "sxf": 0.287,
+    "syf": 0.13,
+    "swf": 0.425,
+    "shf": 0.74
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909602333004-T419275.jpg?v=1798479770": {
+    "verdict": "bottle-only",
+    "score": 0.897,
+    "checkedAt": "2026-12-29T13:07:46.471Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.325,
+    "syf": 0.11,
+    "swf": 0.315,
+    "shf": 0.777
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909608034636-V721896.jpg?v=1798479770": {
+    "verdict": "bottle-only",
+    "score": 0.949,
+    "checkedAt": "2026-12-29T13:08:20.836Z",
+    "width": 1350,
+    "height": 1350,
+    "sxf": 0.378,
+    "syf": 0.085,
+    "swf": 0.25,
+    "shf": 0.83
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909610393932-L525858.jpg?v=1798479770": {
+    "verdict": "bottle-only",
+    "score": 0.959,
+    "checkedAt": "2026-12-29T13:08:21.593Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.378,
+    "syf": 0.062,
+    "swf": 0.245,
+    "shf": 0.87
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909617537356-D6748.jpg?v=1798479769": {
+    "verdict": "bottle-only",
+    "score": 0.754,
+    "checkedAt": "2026-12-29T13:07:46.796Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.335,
+    "syf": 0.26,
+    "swf": 0.33,
+    "shf": 0.477
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909618192716-L4252.jpg?v=1798479770": {
+    "verdict": "bottle-only",
+    "score": 0.837,
+    "checkedAt": "2026-12-29T13:07:47.158Z",
+    "width": 1800,
+    "height": 1800,
+    "sxf": 0.292,
+    "syf": 0.083,
+    "swf": 0.438,
+    "shf": 0.833
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909618684236-F479451.jpg?v=1798479770": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:07:46.964Z",
+    "width": 1250,
+    "height": 1250,
+    "sxf": 0.107,
+    "syf": 0.275,
+    "swf": 0.787,
+    "shf": 0.485
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909620453708-P7225.jpg?v=1798479770": {
+    "verdict": "bottle-only",
+    "score": 0.915,
+    "checkedAt": "2026-12-29T13:07:47.679Z",
+    "width": 1100,
+    "height": 1100,
+    "sxf": 0.362,
+    "syf": 0.107,
+    "swf": 0.292,
+    "shf": 0.79
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909626155340-K864.jpg?v=1798479770": {
+    "verdict": "bottle-only",
+    "score": 0.972,
+    "checkedAt": "2026-12-29T13:08:21.395Z",
+    "width": 1800,
+    "height": 1800,
+    "sxf": 0.393,
+    "syf": 0.095,
+    "swf": 0.215,
+    "shf": 0.84
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909632217420-F5403.jpg?v=1798479770": {
+    "verdict": "bottle-only",
+    "score": 0.859,
+    "checkedAt": "2026-12-29T13:07:47.518Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.32,
+    "syf": 0.125,
+    "swf": 0.36,
+    "shf": 0.748
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909633298764-P8277.jpg?v=1798479770": {
+    "verdict": "bottle-only",
+    "score": 0.974,
+    "checkedAt": "2026-12-29T13:07:47.351Z",
+    "width": 1700,
+    "height": 1700,
+    "sxf": 0.393,
+    "syf": 0.083,
+    "swf": 0.21,
+    "shf": 0.835
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909633659212-L21595.jpg?v=1798479770": {
+    "verdict": "bottle-only",
+    "score": 0.85,
+    "checkedAt": "2026-12-29T13:08:21.211Z",
+    "width": 1250,
+    "height": 1250,
+    "sxf": 0.31,
+    "syf": 0.135,
+    "swf": 0.38,
+    "shf": 0.76
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909637329228-X47441.jpg?v=1798479770": {
+    "verdict": "boxed",
+    "score": 0.798,
+    "checkedAt": "2026-12-29T13:07:48.013Z",
+    "width": 1250,
+    "height": 1250,
+    "sxf": 0.138,
+    "syf": 0.138,
+    "swf": 0.728,
+    "shf": 0.752
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909641261388-P17614.jpg?v=1798479770": {
+    "verdict": "bottle-only",
+    "score": 0.973,
+    "checkedAt": "2026-12-29T13:08:22.095Z",
+    "width": 2104,
+    "height": 2104,
+    "sxf": 0.415,
+    "syf": 0.105,
+    "swf": 0.182,
+    "shf": 0.718
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909641457996-T20236.jpg?v=1798479770": {
+    "verdict": "bottle-only",
+    "score": 0.804,
+    "checkedAt": "2026-12-29T13:07:48.171Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.282,
+    "syf": 0.128,
+    "swf": 0.435,
+    "shf": 0.735
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909648240972-B46410.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 0.967,
+    "checkedAt": "2026-12-29T13:08:21.891Z",
+    "width": 1150,
+    "height": 1150,
+    "sxf": 0.395,
+    "syf": 0.11,
+    "swf": 0.207,
+    "shf": 0.78
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909648666956-V21807.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 0.804,
+    "checkedAt": "2026-12-29T13:08:21.742Z",
+    "width": 1100,
+    "height": 1100,
+    "sxf": 0.302,
+    "syf": 0.165,
+    "swf": 0.395,
+    "shf": 0.667
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909650633036-F297251.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 0.966,
+    "checkedAt": "2026-12-29T13:08:22.279Z",
+    "width": 1800,
+    "height": 1800,
+    "sxf": 0.383,
+    "syf": 0.068,
+    "swf": 0.233,
+    "shf": 0.865
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909651190092-P93229.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 0.919,
+    "checkedAt": "2026-12-29T13:08:22.603Z",
+    "width": 1100,
+    "height": 1100,
+    "sxf": 0.355,
+    "syf": 0.1,
+    "swf": 0.29,
+    "shf": 0.8
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909654335820-V61971.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:08:22.454Z",
+    "width": 1700,
+    "height": 1700,
+    "sxf": 0.445,
+    "syf": 0.087,
+    "swf": 0.115,
+    "shf": 0.848
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909654499660-L26797.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 0.8,
+    "checkedAt": "2026-12-29T13:08:22.773Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.242,
+    "syf": 0.072,
+    "swf": 0.512,
+    "shf": 0.855
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909655089484-D176117.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 0.905,
+    "checkedAt": "2026-12-29T13:08:22.932Z",
+    "width": 1100,
+    "height": 1100,
+    "sxf": 0.367,
+    "syf": 0.147,
+    "swf": 0.265,
+    "shf": 0.68
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909656334668-J64381.jpg?v=1798480213": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:23.085Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.203,
+    "syf": 0.163,
+    "swf": 0.573,
+    "shf": 0.677
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909658235212-N271217.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 0.921,
+    "checkedAt": "2026-12-29T13:08:23.412Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.357,
+    "syf": 0.105,
+    "swf": 0.285,
+    "shf": 0.795
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909659709772-F96351.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 0.946,
+    "checkedAt": "2026-12-29T13:08:23.559Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.383,
+    "syf": 0.125,
+    "swf": 0.233,
+    "shf": 0.752
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909660430668-O46412.jpg?v=1798480213": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:08:23.267Z",
+    "width": 1700,
+    "height": 1700,
+    "sxf": 0.115,
+    "syf": 0.292,
+    "swf": 0.767,
+    "shf": 0.545
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909669114188-E275203.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 0.902,
+    "checkedAt": "2026-12-29T13:08:24.108Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.352,
+    "syf": 0.125,
+    "swf": 0.297,
+    "shf": 0.75
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909671047500-C281097.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 0.814,
+    "checkedAt": "2026-12-29T13:07:47.846Z",
+    "width": 1100,
+    "height": 1100,
+    "sxf": 0.273,
+    "syf": 0.102,
+    "swf": 0.455,
+    "shf": 0.795
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909672390988-C081140.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 0.861,
+    "checkedAt": "2026-12-29T13:07:48.513Z",
+    "width": 1400,
+    "height": 1400,
+    "sxf": 0.34,
+    "syf": 0.177,
+    "swf": 0.318,
+    "shf": 0.665
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909674422604-F3351.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 0.827,
+    "checkedAt": "2026-12-29T13:08:23.951Z",
+    "width": 1700,
+    "height": 1700,
+    "sxf": 0.275,
+    "syf": 0.11,
+    "swf": 0.453,
+    "shf": 0.83
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909674488140-M459416.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 0.868,
+    "checkedAt": "2026-12-29T13:08:23.773Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.37,
+    "syf": 0.17,
+    "swf": 0.305,
+    "shf": 0.657
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909674520908-E755225.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 0.75,
+    "checkedAt": "2026-12-29T13:07:48.715Z",
+    "width": 1900,
+    "height": 1900,
+    "sxf": 0.2,
+    "syf": 0.087,
+    "swf": 0.575,
+    "shf": 0.823
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909675209036-G913853.jpg?v=1798480213": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:07:48.336Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.225,
+    "syf": 0.135,
+    "swf": 0.552,
+    "shf": 0.74
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909688480076-I824092.jpg?v=1798480213": {
+    "verdict": "bottle-only",
+    "score": 0.845,
+    "checkedAt": "2026-12-29T13:07:49.213Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.297,
+    "syf": 0.12,
+    "swf": 0.407,
+    "shf": 0.797
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909695885644-Z403429.jpg?v=1798480546": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:24.410Z",
+    "width": 1050,
+    "height": 1050,
+    "sxf": 0.285,
+    "syf": 0.207,
+    "swf": 0.43,
+    "shf": 0.588
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909696868684-P330610.jpg?v=1798480546": {
+    "verdict": "bottle-only",
+    "score": 0.897,
+    "checkedAt": "2026-12-29T13:08:24.607Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.338,
+    "syf": 0.105,
+    "swf": 0.328,
+    "shf": 0.807
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909700276556-F61025.jpg?v=1798480546": {
+    "verdict": "bottle-only",
+    "score": 0.839,
+    "checkedAt": "2026-12-29T13:08:24.262Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.275,
+    "syf": 0.2,
+    "swf": 0.33,
+    "shf": 0.632
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909702766924-Z954811.jpg?v=1798480546": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:24.952Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.177,
+    "syf": 0.08,
+    "swf": 0.64,
+    "shf": 0.84
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909720658252-B842217.jpg?v=1798480546": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:07:48.889Z",
+    "width": 1250,
+    "height": 1250,
+    "sxf": 0.14,
+    "syf": 0.24,
+    "swf": 0.72,
+    "shf": 0.52
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909725409612-Z821814.jpg?v=1798480546": {
+    "verdict": "bottle-only",
+    "score": 0.892,
+    "checkedAt": "2026-12-29T13:08:24.755Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.335,
+    "syf": 0.1,
+    "swf": 0.333,
+    "shf": 0.8
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909727113548-L603623.jpg?v=1798480546": {
+    "verdict": "boxed",
+    "score": 0.925,
+    "checkedAt": "2026-12-29T13:08:25.106Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.147,
+    "syf": 0.287,
+    "swf": 0.705,
+    "shf": 0.578
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909728457036-R541030.jpg?v=1798480545": {
+    "verdict": "bottle-only",
+    "score": 0.954,
+    "checkedAt": "2026-12-29T13:07:49.047Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.39,
+    "syf": 0.122,
+    "swf": 0.217,
+    "shf": 0.743
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909729734988-L203687.jpg?v=1798480546": {
+    "verdict": "bottle-only",
+    "score": 0.94,
+    "checkedAt": "2026-12-29T13:08:25.460Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.365,
+    "syf": 0.077,
+    "swf": 0.27,
+    "shf": 0.845
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909734289740-V033444.jpg?v=1798480546": {
+    "verdict": "bottle-only",
+    "score": 0.841,
+    "checkedAt": "2026-12-29T13:07:49.545Z",
+    "width": 1400,
+    "height": 1400,
+    "sxf": 0.318,
+    "syf": 0.147,
+    "swf": 0.365,
+    "shf": 0.705
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909734388044-U128217.jpg?v=1798480546": {
+    "verdict": "bottle-only",
+    "score": 0.939,
+    "checkedAt": "2026-12-29T13:08:25.614Z",
+    "width": 1250,
+    "height": 1250,
+    "sxf": 0.398,
+    "syf": 0.18,
+    "swf": 0.223,
+    "shf": 0.69
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909734584652-I009586.jpg?v=1798480546": {
+    "verdict": "bottle-only",
+    "score": 0.956,
+    "checkedAt": "2026-12-29T13:08:25.265Z",
+    "width": 1350,
+    "height": 1350,
+    "sxf": 0.372,
+    "syf": 0.062,
+    "swf": 0.253,
+    "shf": 0.875
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909742612812-I982285.jpg?v=1798480546": {
+    "verdict": "boxed",
+    "score": 0.819,
+    "checkedAt": "2026-12-29T13:08:25.768Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.145,
+    "syf": 0.16,
+    "swf": 0.708,
+    "shf": 0.703
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909765419340-B036306.jpg?v=1798480546": {
+    "verdict": "bottle-only",
+    "score": 0.928,
+    "checkedAt": "2026-12-29T13:08:25.961Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.347,
+    "syf": 0.06,
+    "swf": 0.302,
+    "shf": 0.88
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909767778636-T209269.jpg?v=1798481059": {
+    "verdict": "bottle-only",
+    "score": 0.957,
+    "checkedAt": "2026-12-29T13:08:26.109Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.378,
+    "syf": 0.075,
+    "swf": 0.242,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909772792140-H879775.jpg?v=1798481059": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:07:49.372Z",
+    "width": 1080,
+    "height": 1080,
+    "sxf": 0.333,
+    "syf": 0.263,
+    "swf": 0.338,
+    "shf": 0.472
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909774102860-B936324.jpg?v=1798481059": {
+    "verdict": "bottle-only",
+    "score": 0.782,
+    "checkedAt": "2026-12-29T13:07:49.727Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.23,
+    "syf": 0.075,
+    "swf": 0.54,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909774365004-N5460212.jpg?v=1798481059": {
+    "verdict": "bottle-only",
+    "score": 0.948,
+    "checkedAt": "2026-12-29T13:07:49.896Z",
+    "width": 1204,
+    "height": 1204,
+    "sxf": 0.378,
+    "syf": 0.095,
+    "swf": 0.245,
+    "shf": 0.807
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909777969484-B1920.jpg?v=1798481059": {
+    "verdict": "bottle-only",
+    "score": 0.888,
+    "checkedAt": "2026-12-29T13:07:50.055Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.32,
+    "syf": 0.075,
+    "swf": 0.36,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909778166092-Z861420.jpg?v=1798481059": {
+    "verdict": "bottle-only",
+    "score": 0.852,
+    "checkedAt": "2026-12-29T13:07:50.234Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.302,
+    "syf": 0.102,
+    "swf": 0.395,
+    "shf": 0.795
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909785997644-P307222.jpg?v=1798481059": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:07:50.564Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.155,
+    "syf": 0.092,
+    "swf": 0.703,
+    "shf": 0.81
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909791240524-D326799.jpg?v=1798481059": {
+    "verdict": "bottle-only",
+    "score": 0.889,
+    "checkedAt": "2026-12-29T13:07:50.720Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.343,
+    "syf": 0.122,
+    "swf": 0.318,
+    "shf": 0.752
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909792125260-N3356210.jpg?v=1798481059": {
+    "verdict": "bottle-only",
+    "score": 0.919,
+    "checkedAt": "2026-12-29T13:08:26.304Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.36,
+    "syf": 0.113,
+    "swf": 0.28,
+    "shf": 0.775
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909797269836-B206373.jpg?v=1798481059": {
+    "verdict": "bottle-only",
+    "score": 0.768,
+    "checkedAt": "2026-12-29T13:07:50.401Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.217,
+    "syf": 0.075,
+    "swf": 0.565,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909797957964-J526181.jpg?v=1798481059": {
+    "verdict": "bottle-only",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:08:26.496Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.475,
+    "syf": 0.072,
+    "swf": 0.05,
+    "shf": 0.853
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909801333068-B576342.jpg?v=1798481059": {
+    "verdict": "bottle-only",
+    "score": 0.878,
+    "checkedAt": "2026-12-29T13:07:51.233Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.31,
+    "syf": 0.075,
+    "swf": 0.378,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909801693516-J145281.jpg?v=1798481060": {
+    "verdict": "bottle-only",
+    "score": 0.81,
+    "checkedAt": "2026-12-29T13:07:50.922Z",
+    "width": 1771,
+    "height": 1771,
+    "sxf": 0.282,
+    "syf": 0.125,
+    "swf": 0.435,
+    "shf": 0.75
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909805592908-P725222.jpg?v=1798481059": {
+    "verdict": "bottle-only",
+    "score": 0.861,
+    "checkedAt": "2026-12-29T13:08:26.692Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.297,
+    "syf": 0.077,
+    "swf": 0.405,
+    "shf": 0.848
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909817979212-V201717.jpg?v=1798481059": {
+    "verdict": "bottle-only",
+    "score": 0.888,
+    "checkedAt": "2026-12-29T13:08:27.169Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.32,
+    "syf": 0.075,
+    "swf": 0.36,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909819552076-L324847.jpg?v=1798481059": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:07:51.078Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.072,
+    "syf": 0.223,
+    "swf": 0.853,
+    "shf": 0.555
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909820141900-N8810210.jpg?v=1798481059": {
+    "verdict": "bottle-only",
+    "score": 0.895,
+    "checkedAt": "2026-12-29T13:08:27.016Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.385,
+    "syf": 0.223,
+    "swf": 0.228,
+    "shf": 0.555
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909821550924-N2742212.jpg?v=1798481059": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:07:51.552Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.075,
+    "syf": 0.24,
+    "swf": 0.85,
+    "shf": 0.522
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909823517004-D156951.jpg?v=1798481059": {
+    "verdict": "bottle-only",
+    "score": 0.962,
+    "checkedAt": "2026-12-29T13:08:26.855Z",
+    "width": 1440,
+    "height": 1440,
+    "sxf": 0.388,
+    "syf": 0.092,
+    "swf": 0.225,
+    "shf": 0.815
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909825286476-J246881.jpg?v=1798481060": {
+    "verdict": "boxed",
+    "score": 0.94,
+    "checkedAt": "2026-12-29T13:07:52.740Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.077,
+    "syf": 0.16,
+    "swf": 0.848,
+    "shf": 0.677
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909834494284-T659264.jpg?v=1798481381": {
+    "verdict": "bottle-only",
+    "score": 0.931,
+    "checkedAt": "2026-12-29T13:08:27.519Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.405,
+    "syf": 0.217,
+    "swf": 0.19,
+    "shf": 0.562
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909844390220-B636402.jpg?v=1798481381": {
+    "verdict": "bottle-only",
+    "score": 0.924,
+    "checkedAt": "2026-12-29T13:08:27.665Z",
+    "width": 1010,
+    "height": 1010,
+    "sxf": 0.35,
+    "syf": 0.075,
+    "swf": 0.3,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909864673612-L524952.jpg?v=1798481381": {
+    "verdict": "boxed",
+    "score": 0.903,
+    "checkedAt": "2026-12-29T13:08:27.326Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.075,
+    "syf": 0.138,
+    "swf": 0.85,
+    "shf": 0.723
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909870113100-Z123420.jpg?v=1798481380": {
+    "verdict": "bottle-only",
+    "score": 0.966,
+    "checkedAt": "2026-12-29T13:08:28.086Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.385,
+    "syf": 0.075,
+    "swf": 0.228,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909885776204-O5312.jpg?v=1798481381": {
+    "verdict": "bottle-only",
+    "score": 0.832,
+    "checkedAt": "2026-12-29T13:07:51.394Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.285,
+    "syf": 0.098,
+    "swf": 0.43,
+    "shf": 0.802
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14909988733260-B186348.jpg?v=1798481381": {
+    "verdict": "boxed",
+    "score": 0.796,
+    "checkedAt": "2026-12-29T13:08:27.806Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.122,
+    "syf": 0.092,
+    "swf": 0.757,
+    "shf": 0.787
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14910024122700-V861114.jpg?v=1798481381": {
+    "verdict": "bottle-only",
+    "score": 0.824,
+    "checkedAt": "2026-12-29T13:08:27.945Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.265,
+    "syf": 0.075,
+    "swf": 0.47,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14910032281932-L924206.jpg?v=1798481381": {
+    "verdict": "bottle-only",
+    "score": 0.819,
+    "checkedAt": "2026-12-29T13:07:51.980Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.287,
+    "syf": 0.12,
+    "swf": 0.425,
+    "shf": 0.757
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14910069768524-S38136.jpg?v=1798481381": {
+    "verdict": "bottle-only",
+    "score": 0.851,
+    "checkedAt": "2026-12-29T13:08:28.388Z",
+    "width": 1372,
+    "height": 1372,
+    "sxf": 0.287,
+    "syf": 0.075,
+    "swf": 0.422,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14910101913932-G02837.jpg?v=1798481381": {
+    "verdict": "boxed",
+    "score": 0.934,
+    "checkedAt": "2026-12-29T13:07:52.188Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.102,
+    "syf": 0.177,
+    "swf": 0.795,
+    "shf": 0.642
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14918904840524-C63517.jpg?v=1798481381": {
+    "verdict": "boxed",
+    "score": 0.893,
+    "checkedAt": "2026-12-29T13:07:51.771Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.075,
+    "syf": 0.128,
+    "swf": 0.85,
+    "shf": 0.735
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14918906937676-Z254810.jpg?v=1798481381": {
+    "verdict": "boxed",
+    "score": 0.854,
+    "checkedAt": "2026-12-29T13:08:28.528Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.19,
+    "syf": 0.212,
+    "swf": 0.62,
+    "shf": 0.575
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14918908346700-T925238.jpg?v=1798481380": {
+    "verdict": "bottle-only",
+    "score": 0.916,
+    "checkedAt": "2026-12-29T13:08:28.226Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.343,
+    "syf": 0.075,
+    "swf": 0.312,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14918909165900-R325031.jpg?v=1798481380": {
+    "verdict": "bottle-only",
+    "score": 0.954,
+    "checkedAt": "2026-12-29T13:08:28.670Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.378,
+    "syf": 0.075,
+    "swf": 0.245,
+    "shf": 0.84
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14920160706892-N042293.jpg?v=1798481381": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:07:52.363Z",
+    "width": 1400,
+    "height": 1400,
+    "sxf": 0.075,
+    "syf": 0.333,
+    "swf": 0.85,
+    "shf": 0.338
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14929946575180-J190081.jpg?v=1798481381": {
+    "verdict": "bottle-only",
+    "score": 0.874,
+    "checkedAt": "2026-12-29T13:07:52.515Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.307,
+    "syf": 0.072,
+    "swf": 0.385,
+    "shf": 0.853
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14929946739020-D116862.jpg?v=1798481602": {
+    "verdict": "boxed",
+    "score": 0.911,
+    "checkedAt": "2026-12-29T13:07:53.294Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.16,
+    "syf": 0.215,
+    "swf": 0.68,
+    "shf": 0.57
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14929949720908-P415232.jpg?v=1798481601": {
+    "verdict": "bottle-only",
+    "score": 0.859,
+    "checkedAt": "2026-12-29T13:08:28.973Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.295,
+    "syf": 0.075,
+    "swf": 0.41,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14930215731532-C163504.jpg?v=1798481601": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:08:28.817Z",
+    "width": 1005,
+    "height": 1005,
+    "sxf": 0.08,
+    "syf": 0.23,
+    "swf": 0.843,
+    "shf": 0.54
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14930219368780-T959273.jpg?v=1798481601": {
+    "verdict": "bottle-only",
+    "score": 0.763,
+    "checkedAt": "2026-12-29T13:07:53.135Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.225,
+    "syf": 0.09,
+    "swf": 0.55,
+    "shf": 0.815
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14938881950028-L126434.jpg?v=1798481602": {
+    "verdict": "bottle-only",
+    "score": 0.853,
+    "checkedAt": "2026-12-29T13:08:29.172Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.292,
+    "syf": 0.075,
+    "swf": 0.42,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14941457678668-V741906.jpg?v=1798481602": {
+    "verdict": "boxed",
+    "score": 0.897,
+    "checkedAt": "2026-12-29T13:07:52.952Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.075,
+    "syf": 0.138,
+    "swf": 0.85,
+    "shf": 0.73
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14941458530636-D0116103.jpg?v=1798481602": {
+    "verdict": "boxed",
+    "score": 0.819,
+    "checkedAt": "2026-12-29T13:08:29.544Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.075,
+    "syf": 0.083,
+    "swf": 0.85,
+    "shf": 0.843
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14948968300876-L124712.jpg?v=1798481601": {
+    "verdict": "bottle-only",
+    "score": 0.872,
+    "checkedAt": "2026-12-29T13:07:53.655Z",
+    "width": 1946,
+    "height": 1946,
+    "sxf": 0.355,
+    "syf": 0.182,
+    "swf": 0.29,
+    "shf": 0.635
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14950333808972-O01112.jpg?v=1798481601": {
+    "verdict": "bottle-only",
+    "score": 0.862,
+    "checkedAt": "2026-12-29T13:08:29.341Z",
+    "width": 1600,
+    "height": 1600,
+    "sxf": 0.297,
+    "syf": 0.075,
+    "swf": 0.405,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14966319022412-P44263.jpg?v=1798481601": {
+    "verdict": "bottle-only",
+    "score": 0.85,
+    "checkedAt": "2026-12-29T13:07:53.454Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.287,
+    "syf": 0.075,
+    "swf": 0.425,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14975452512588-F29903.jpg?v=1798481601": {
+    "verdict": "boxed",
+    "score": 0.947,
+    "checkedAt": "2026-12-29T13:08:29.690Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.285,
+    "syf": 0.33,
+    "swf": 0.43,
+    "shf": 0.34
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14977317372236-P915228.jpg?v=1798481601": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:30.029Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.203,
+    "syf": 0.075,
+    "swf": 0.595,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14978643886412-F640951.jpg?v=1798481601": {
+    "verdict": "bottle-only",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:08:29.880Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.425,
+    "syf": 0.075,
+    "swf": 0.152,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14997741633868-L126330.jpg?v=1798481601": {
+    "verdict": "bottle-only",
+    "score": 0.938,
+    "checkedAt": "2026-12-29T13:08:30.528Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.362,
+    "syf": 0.075,
+    "swf": 0.275,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-14999568154956-F642751.jpg?v=1798481601": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:30.387Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.16,
+    "syf": 0.075,
+    "swf": 0.677,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15003855389004-F643451.jpg?v=1798481602": {
+    "verdict": "bottle-only",
+    "score": 0.926,
+    "checkedAt": "2026-12-29T13:08:30.231Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.352,
+    "syf": 0.077,
+    "swf": 0.295,
+    "shf": 0.848
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15010294333772-N241553.jpg?v=1798481601": {
+    "verdict": "bottle-only",
+    "score": 0.815,
+    "checkedAt": "2026-12-29T13:07:54.129Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.255,
+    "syf": 0.075,
+    "swf": 0.485,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15017395880268-Z885432.jpg?v=1798481601": {
+    "verdict": "bottle-only",
+    "score": 0.783,
+    "checkedAt": "2026-12-29T13:07:53.814Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.31,
+    "syf": 0.203,
+    "swf": 0.378,
+    "shf": 0.595
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15017395913036-P885232.jpg?v=1798481601": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:31.050Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.172,
+    "syf": 0.075,
+    "swf": 0.652,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15024847782220-J57781.jpg?v=1798482041": {
+    "verdict": "bottle-only",
+    "score": 0.799,
+    "checkedAt": "2026-12-29T13:08:30.882Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.242,
+    "syf": 0.075,
+    "swf": 0.512,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15050621944140-T37726.jpg?v=1798482040": {
+    "verdict": "bottle-only",
+    "score": 0.885,
+    "checkedAt": "2026-12-29T13:07:53.969Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.318,
+    "syf": 0.077,
+    "swf": 0.365,
+    "shf": 0.848
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15454953242956-U13854.jpg?v=1798482040": {
+    "verdict": "bottle-only",
+    "score": 0.936,
+    "checkedAt": "2026-12-29T13:07:54.285Z",
+    "width": 980,
+    "height": 980,
+    "sxf": 0.378,
+    "syf": 0.125,
+    "swf": 0.245,
+    "shf": 0.748
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15454954029388-W225320.jpg?v=1798482040": {
+    "verdict": "bottle-only",
+    "score": 0.872,
+    "checkedAt": "2026-12-29T13:08:30.677Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.347,
+    "syf": 0.165,
+    "swf": 0.305,
+    "shf": 0.67
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15454969102668-Z183814.jpg?v=1798482040": {
+    "verdict": "boxed",
+    "score": 0.821,
+    "checkedAt": "2026-12-29T13:08:31.356Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.077,
+    "syf": 0.08,
+    "swf": 0.848,
+    "shf": 0.838
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15454976246092-K530265.jpg?v=1798482040": {
+    "verdict": "bottle-only",
+    "score": 0.899,
+    "checkedAt": "2026-12-29T13:08:31.523Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.33,
+    "syf": 0.075,
+    "swf": 0.34,
+    "shf": 0.848
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15454988730700-V763596.jpg?v=1798482040": {
+    "verdict": "bottle-only",
+    "score": 0.847,
+    "checkedAt": "2026-12-29T13:08:31.215Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.287,
+    "syf": 0.08,
+    "swf": 0.425,
+    "shf": 0.84
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15454990106956-B946302.jpg?v=1798482040": {
+    "verdict": "bottle-only",
+    "score": 0.893,
+    "checkedAt": "2026-12-29T13:08:31.671Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.325,
+    "syf": 0.075,
+    "swf": 0.352,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15455025987916-J585581.jpg?v=1798482041": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:07:55.024Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.075,
+    "syf": 0.203,
+    "swf": 0.85,
+    "shf": 0.595
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15455036080460-P949232.jpg?v=1798482041": {
+    "verdict": "bottle-only",
+    "score": 0.88,
+    "checkedAt": "2026-12-29T13:08:31.866Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.315,
+    "syf": 0.08,
+    "swf": 0.37,
+    "shf": 0.84
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15459296280908-P017233.jpg?v=1798482040": {
+    "verdict": "bottle-only",
+    "score": 0.897,
+    "checkedAt": "2026-12-29T13:07:54.806Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.34,
+    "syf": 0.107,
+    "swf": 0.318,
+    "shf": 0.782
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15466254467404-V373422.jpg?v=1798482040": {
+    "verdict": "bottle-only",
+    "score": 0.898,
+    "checkedAt": "2026-12-29T13:08:32.025Z",
+    "width": 1308,
+    "height": 1308,
+    "sxf": 0.335,
+    "syf": 0.092,
+    "swf": 0.33,
+    "shf": 0.815
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15466255024460-T619282.jpg?v=1798482040": {
+    "verdict": "bottle-only",
+    "score": 0.914,
+    "checkedAt": "2026-12-29T13:08:32.569Z",
+    "width": 1024,
+    "height": 1024,
+    "sxf": 0.352,
+    "syf": 0.102,
+    "swf": 0.295,
+    "shf": 0.795
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15476792426828-V841920.jpg?v=1798482041": {
+    "verdict": "bottle-only",
+    "score": 0.871,
+    "checkedAt": "2026-12-29T13:08:32.422Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.305,
+    "syf": 0.072,
+    "swf": 0.39,
+    "shf": 0.853
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15759251833164-V901911.jpg?v=1798482041": {
+    "verdict": "bottle-only",
+    "score": 0.818,
+    "checkedAt": "2026-12-29T13:07:54.495Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.26,
+    "syf": 0.075,
+    "swf": 0.48,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15779836657996-G53849.jpg?v=1798482040": {
+    "verdict": "bottle-only",
+    "score": 0.77,
+    "checkedAt": "2026-12-29T13:07:54.643Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.282,
+    "syf": 0.17,
+    "swf": 0.435,
+    "shf": 0.66
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15779855991116-T304279.jpg?v=1798482041": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:32.222Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.287,
+    "syf": 0.25,
+    "swf": 0.427,
+    "shf": 0.5
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15779863200076-L526644.jpg?v=1798482041": {
+    "verdict": "bottle-only",
+    "score": 0.921,
+    "checkedAt": "2026-12-29T13:08:32.766Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.347,
+    "syf": 0.075,
+    "swf": 0.305,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-lowres-15804345778508-S18129.jpg?v=1798482041": {
+    "verdict": "bottle-only",
+    "score": 0.899,
+    "checkedAt": "2026-12-29T13:08:32.963Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.328,
+    "syf": 0.075,
+    "swf": 0.343,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-missing-15024849977676-P621225.jpg?v=1798482824": {
+    "verdict": "bottle-only",
+    "score": 0.773,
+    "checkedAt": "2026-12-29T13:07:55.185Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.22,
+    "syf": 0.075,
+    "swf": 0.557,
+    "shf": 0.853
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-missing-15455068586316-P155233.jpg?v=1798482824": {
+    "verdict": "boxed",
+    "score": 0.761,
+    "checkedAt": "2026-12-29T13:08:33.128Z",
+    "width": 1302,
+    "height": 1302,
+    "sxf": 0.193,
+    "syf": 0.155,
+    "swf": 0.615,
+    "shf": 0.69
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-missing-15471715483980-B916449.jpg?v=1798482824": {
+    "verdict": "bottle-only",
+    "score": 0.944,
+    "checkedAt": "2026-12-29T13:08:33.656Z",
+    "width": 1200,
+    "height": 1200,
+    "sxf": 0.367,
+    "syf": 0.075,
+    "swf": 0.265,
+    "shf": 0.85
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-valentino-donna-born-in-roma-yellow-dream-3614273261401.jpg?v=1798475813": {
+    "verdict": "bottle-only",
+    "score": 0.779,
+    "checkedAt": "2026-12-29T13:07:55.346Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.203,
+    "syf": 0.075,
+    "swf": 0.583,
+    "shf": 0.907
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BB-versace-yellow-diamond-intense-8011003823093.jpg?v=1798476511": {
+    "verdict": "boxed",
+    "score": 0.924,
+    "checkedAt": "2026-12-29T13:07:55.560Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.205,
+    "syf": 0.263,
+    "swf": 0.588,
+    "shf": 0.482
+  },
   "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/BFFA10181_Voyage_de_Parfumeur_LCP_Pink_ParadiseCandle_and_Pack_RGB350dpi-compressed-scaled-e1613759794459.jpg?v=1756992248": {
     "verdict": "boxed",
     "score": 0.861,
@@ -668547,6 +671990,17 @@
     "syf": 0.105,
     "swf": 0.212,
     "shf": 0.797
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/Roberto-Cavalli-Signature-Parfum.jpg?v=1756986283": {
+    "verdict": "bottle-only",
+    "score": 0.927,
+    "checkedAt": "2026-12-29T13:08:33.312Z",
+    "width": 1701,
+    "height": 1701,
+    "sxf": 0.345,
+    "syf": 0.033,
+    "swf": 0.32,
+    "shf": 0.922
   },
   "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/Rochas-Moustache-EDT-For-Men-125ML-1731389782244_webp.jpg?v=1790589409": {
     "verdict": "bottle-only",
@@ -680911,6 +684365,17 @@
     "syf": 0.135,
     "swf": 0.703,
     "shf": 0.733
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/mCohboYCDN5wgHfl20210701010859.jpg?v=1756990517": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:33.501Z",
+    "width": 1848,
+    "height": 1820,
+    "sxf": 0.155,
+    "syf": 0.089,
+    "swf": 0.688,
+    "shf": 0.822
   },
   "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/maahir-black-air-freshener-300ml-lattafa-emirates-oud_webp.jpg?v=1790588544": {
     "verdict": "bottle-only",
@@ -787546,6 +791011,17 @@
     "swf": 0.833,
     "shf": 0.96
   },
+  "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/charisma-bujairami-perfume-box-and-bottle.webp?v=1798457026": {
+    "verdict": "boxed",
+    "score": 0.81,
+    "checkedAt": "2026-12-29T13:07:55.897Z",
+    "width": 1254,
+    "height": 1254,
+    "sxf": 0.14,
+    "syf": 0.18,
+    "swf": 0.7,
+    "shf": 0.708
+  },
   "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/charming-100ml-perfume-bottle-packaging.webp?v=1796229097": {
     "verdict": "boxed",
     "score": 0.78,
@@ -787655,6 +791131,28 @@
     "syf": 0.22,
     "swf": 0.8,
     "shf": 0.662
+  },
+  "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/date-night-bujairami-100ml-box-and-bottle.webp?v=1798455677": {
+    "verdict": "boxed",
+    "score": 0.804,
+    "checkedAt": "2026-12-29T13:07:55.729Z",
+    "width": 1254,
+    "height": 1254,
+    "sxf": 0.142,
+    "syf": 0.17,
+    "swf": 0.698,
+    "shf": 0.713
+  },
+  "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/dead-serious-bujairami-extrait-de-parfum-100ml-packaging.webp?v=1798459438": {
+    "verdict": "boxed",
+    "score": 0.832,
+    "checkedAt": "2026-12-29T13:07:56.068Z",
+    "width": 1254,
+    "height": 1254,
+    "sxf": 0.08,
+    "syf": 0.17,
+    "swf": 0.743,
+    "shf": 0.718
   },
   "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/delulu-bujairami-100ml-box-bottle.webp?v=1797956022": {
     "verdict": "boxed",
@@ -789756,6 +793254,28 @@
     "syf": 0.185,
     "swf": 0.892,
     "shf": 0.815
+  },
+  "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/qasida-bakhour-faan-200ml-box-bottle.webp?v=1798471394": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:07:56.453Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.203,
+    "syf": 0.175,
+    "swf": 0.54,
+    "shf": 0.713
+  },
+  "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/qasida-purity-faan-200ml-box-and-bottle.webp?v=1798463571": {
+    "verdict": "bottle-only",
+    "score": 0.757,
+    "checkedAt": "2026-12-29T13:08:33.864Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.228,
+    "syf": 0.175,
+    "swf": 0.485,
+    "shf": 0.708
   },
   "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/qimmah-man-2.webp?v=1777395661": {
     "verdict": "boxed",
@@ -793441,6 +796961,17 @@
     "syf": 0.175,
     "swf": 0.762,
     "shf": 0.71
+  },
+  "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/stylish-bujairami-perfume-bottle-box.webp?v=1798454119": {
+    "verdict": "boxed",
+    "score": 0.82,
+    "checkedAt": "2026-12-29T13:07:56.239Z",
+    "width": 1254,
+    "height": 1254,
+    "sxf": 0.135,
+    "syf": 0.172,
+    "swf": 0.713,
+    "shf": 0.705
   },
   "https://cdn.shopify.com/s/files/1/0978/9459/6935/files/sugar-mallow-atralia-bottle-box.jpg?v=1788185388": {
     "verdict": "boxed",
@@ -898294,6 +901825,17 @@
     "swf": 0.831,
     "shf": 0.94
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/absolue-d-osmanthe_perris-monte-carlo_100ml_bottle.jpg?v=1798502743": {
+    "verdict": "bottle-only",
+    "score": 0.916,
+    "checkedAt": "2026-12-29T13:07:56.774Z",
+    "width": 806,
+    "height": 2001,
+    "sxf": 0.068,
+    "syf": 0.028,
+    "swf": 0.863,
+    "shf": 0.945
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/absynthe.jpg?v=1699872558": {
     "verdict": "bottle-only",
     "score": 0.855,
@@ -899163,6 +902705,17 @@
     "swf": 0.858,
     "shf": 0.95
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/beso-pasion_beso-beach_100ml_bottle.jpg?v=1798503125": {
+    "verdict": "bottle-only",
+    "score": 0.884,
+    "checkedAt": "2026-12-29T13:07:56.606Z",
+    "width": 757,
+    "height": 1633,
+    "sxf": 0.059,
+    "syf": 0.028,
+    "swf": 0.881,
+    "shf": 0.945
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/beso_de_sal.jpg?v=1783354178": {
     "verdict": "bottle-only",
     "score": 0.886,
@@ -899184,6 +902737,17 @@
     "syf": 0.037,
     "swf": 0.838,
     "shf": 0.927
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/beso_dorado.jpg?v=1797445878": {
+    "verdict": "bottle-only",
+    "score": 0.883,
+    "checkedAt": "2026-12-29T13:07:56.921Z",
+    "width": 752,
+    "height": 1568,
+    "sxf": 0.073,
+    "syf": 0.033,
+    "swf": 0.848,
+    "shf": 0.932
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/beso_fuego.jpg?v=1783354059": {
     "verdict": "bottle-only",
@@ -901814,6 +905378,17 @@
     "swf": 0.875,
     "shf": 0.938
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/jasmin-de-pays_perris-monte-carlo_100ml_bottle.jpg?v=1798502878": {
+    "verdict": "bottle-only",
+    "score": 0.916,
+    "checkedAt": "2026-12-29T13:07:57.087Z",
+    "width": 811,
+    "height": 2001,
+    "sxf": 0.074,
+    "syf": 0.028,
+    "swf": 0.858,
+    "shf": 0.945
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/jasmin_ylang.jpg?v=1731682971": {
     "verdict": "bottle-only",
     "score": 0.905,
@@ -902913,6 +906488,17 @@
     "syf": 0.033,
     "swf": 0.756,
     "shf": 0.932
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/mimosa-tanneron_perris-monte-carlo_100ml_bottle.jpg?v=1798502711": {
+    "verdict": "bottle-only",
+    "score": 0.916,
+    "checkedAt": "2026-12-29T13:07:57.254Z",
+    "width": 811,
+    "height": 2001,
+    "sxf": 0.074,
+    "syf": 0.028,
+    "swf": 0.858,
+    "shf": 0.945
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/mimosa.jpg?v=1780922199": {
     "verdict": "bottle-only",
@@ -904927,6 +908513,17 @@
     "swf": 0.823,
     "shf": 0.922
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/rose-1_headspace_100ml_bottle.jpg?v=1798503667": {
+    "verdict": "bottle-only",
+    "score": 0.845,
+    "checkedAt": "2026-12-29T13:07:57.391Z",
+    "width": 436,
+    "height": 800,
+    "sxf": 0.055,
+    "syf": 0.028,
+    "swf": 0.885,
+    "shf": 0.945
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/rose_beramote.jpg?v=1731682971": {
     "verdict": "bottle-only",
     "score": 0.906,
@@ -905136,6 +908733,17 @@
     "swf": 0.871,
     "shf": 0.927
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/sal-y-limon_carner_100ml_bottle.jpg?v=1798503295": {
+    "verdict": "bottle-only",
+    "score": 0.83,
+    "checkedAt": "2026-12-29T13:07:57.697Z",
+    "width": 417,
+    "height": 737,
+    "sxf": 0.049,
+    "syf": 0.028,
+    "swf": 0.903,
+    "shf": 0.945
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/saladin-alexander.jpg?v=1692880443": {
     "verdict": "bottle-only",
     "score": 0.868,
@@ -905146,6 +908754,17 @@
     "syf": 0.035,
     "swf": 0.875,
     "shf": 0.943
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/santal-du-pacifique_perris-monte-carlo_100ml_bottle.jpg?v=1798503047": {
+    "verdict": "bottle-only",
+    "score": 0.916,
+    "checkedAt": "2026-12-29T13:07:57.560Z",
+    "width": 806,
+    "height": 2001,
+    "sxf": 0.068,
+    "syf": 0.028,
+    "swf": 0.863,
+    "shf": 0.945
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/santal.jpg?v=1699872586": {
     "verdict": "bottle-only",
@@ -905697,6 +909316,17 @@
     "swf": 0.873,
     "shf": 0.938
   },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/tennis-club_carner_100ml_bottle.jpg?v=1798503325": {
+    "verdict": "bottle-only",
+    "score": 0.826,
+    "checkedAt": "2026-12-29T13:07:58.028Z",
+    "width": 845,
+    "height": 1474,
+    "sxf": 0.048,
+    "syf": 0.028,
+    "swf": 0.904,
+    "shf": 0.945
+  },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/terra_maya.jpg?v=1757078019": {
     "verdict": "bottle-only",
     "score": 0.918,
@@ -905993,6 +909623,17 @@
     "syf": 0.033,
     "swf": 0.861,
     "shf": 0.94
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/vanille-de-tahiti_perris-monte-carlo_100ml_bottle.jpg?v=1798502729": {
+    "verdict": "bottle-only",
+    "score": 0.916,
+    "checkedAt": "2026-12-29T13:07:57.869Z",
+    "width": 806,
+    "height": 2001,
+    "sxf": 0.068,
+    "syf": 0.028,
+    "swf": 0.863,
+    "shf": 0.945
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/vanille.jpg?v=1783068498": {
     "verdict": "bottle-only",
@@ -906389,6 +910030,17 @@
     "syf": 0.033,
     "swf": 0.861,
     "shf": 0.94
+  },
+  "https://cdn.shopify.com/s/files/1/2129/6897/files/ylang-ylang-nosy-be_perris-monte-carlo_100ml_bottle.jpg?v=1798503093": {
+    "verdict": "bottle-only",
+    "score": 0.916,
+    "checkedAt": "2026-12-29T13:07:58.212Z",
+    "width": 806,
+    "height": 2001,
+    "sxf": 0.068,
+    "syf": 0.028,
+    "swf": 0.863,
+    "shf": 0.945
   },
   "https://cdn.shopify.com/s/files/1/2129/6897/files/yuzu-01.jpg?v=1741339275": {
     "verdict": "bottle-only",
@@ -924967,6 +928619,17 @@
     "sxf": 0.152,
     "syf": 0,
     "swf": 0.695,
+    "shf": 1
+  },
+  "https://cdn2.parfumdreams.de/image/product/104765-206096-18-54.webp": {
+    "verdict": "bottle-only",
+    "score": 0.922,
+    "checkedAt": "2026-12-29T13:08:35.146Z",
+    "width": 900,
+    "height": 900,
+    "sxf": 0.323,
+    "syf": 0,
+    "swf": 0.355,
     "shf": 1
   },
   "https://cdn2.parfumdreams.de/image/product/104767-0-0-6.webp": {
@@ -1069322,6 +1072985,17 @@
     "swf": 0.303,
     "shf": 0.6
   },
+  "https://media.johnlewiscontent.com/i/JohnLewis/113477798": {
+    "verdict": "bottle-only",
+    "score": 0.819,
+    "checkedAt": "2026-12-29T13:08:34.834Z",
+    "width": 2250,
+    "height": 3000,
+    "sxf": 0.273,
+    "syf": 0.3,
+    "swf": 0.45,
+    "shf": 0.6
+  },
   "https://media.johnlewiscontent.com/i/JohnLewis/113477799": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1170632,6 +1174306,17 @@
     "swf": 0.763,
     "shf": 0.645
   },
+  "https://mediahub.debenhams.com/m0602478225260_orange_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.76,
+    "checkedAt": "2026-12-29T13:08:35.004Z",
+    "width": 1080,
+    "height": 1619,
+    "sxf": 0,
+    "syf": 0.022,
+    "swf": 0.992,
+    "shf": 0.97
+  },
   "https://mediahub.debenhams.com/m0610985015700_green_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.782,
@@ -1173360,6 +1177045,17 @@
     "swf": 0.333,
     "shf": 0.943
   },
+  "https://mediahub.debenhams.com/m3700458604061_clear_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.923,
+    "checkedAt": "2026-12-29T13:08:34.296Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.328,
+    "syf": 0.05,
+    "swf": 0.33,
+    "shf": 0.932
+  },
   "https://mediahub.debenhams.com/m3700458604856_clear_xl.jpeg": {
     "verdict": "bottle-only",
     "score": 0.924,
@@ -1173370,6 +1177066,17 @@
     "syf": 0.05,
     "swf": 0.328,
     "shf": 0.932
+  },
+  "https://mediahub.debenhams.com/m3700458605358_clear_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.926,
+    "checkedAt": "2026-12-29T13:08:34.504Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.333,
+    "syf": 0.045,
+    "swf": 0.325,
+    "shf": 0.935
   },
   "https://mediahub.debenhams.com/m3700458605600_clear_xl.jpeg": {
     "verdict": "bottle-only",
@@ -1175153,6 +1178860,17 @@
     "swf": 0.978,
     "shf": 0.483
   },
+  "https://mediahub.debenhams.com/m4255664834683_pink_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2026-12-29T13:08:35.537Z",
+    "width": 4000,
+    "height": 3000,
+    "sxf": 0.013,
+    "syf": 0.24,
+    "swf": 0.975,
+    "shf": 0.513
+  },
   "https://mediahub.debenhams.com/m4255664834690_green_xl.jpeg": {
     "verdict": "boxed",
     "score": 1,
@@ -1175262,6 +1178980,17 @@
     "syf": 0.017,
     "swf": 0.708,
     "shf": 0.97
+  },
+  "https://mediahub.debenhams.com/m4791097023367_beige_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.923,
+    "checkedAt": "2026-12-29T13:08:36.762Z",
+    "width": 1080,
+    "height": 1620,
+    "sxf": 0.301,
+    "syf": 0.12,
+    "swf": 0.402,
+    "shf": 0.757
   },
   "https://mediahub.debenhams.com/m4791097315417_red_xl.jpeg": {
     "verdict": "bottle-only",
@@ -1200618,6 +1204347,17 @@
     "swf": 0.789,
     "shf": 0.53
   },
+  "https://mediahub.debenhams.com/m5063886990419_navy_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.769,
+    "checkedAt": "2026-12-29T13:08:35.691Z",
+    "width": 1080,
+    "height": 1620,
+    "sxf": 0.117,
+    "syf": 0.223,
+    "swf": 0.748,
+    "shf": 0.547
+  },
   "https://mediahub.debenhams.com/m5063886990426_pink_xl.jpeg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1202741,6 +1206481,28 @@
     "swf": 0.782,
     "shf": 0.745
   },
+  "https://mediahub.debenhams.com/m5064138634792_white_xl.jpeg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:36.258Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.205,
+    "syf": 0.087,
+    "swf": 0.595,
+    "shf": 0.835
+  },
+  "https://mediahub.debenhams.com/m5064138634822_pink_xl.jpeg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:08:35.868Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.185,
+    "syf": 0.077,
+    "swf": 0.623,
+    "shf": 0.845
+  },
   "https://mediahub.debenhams.com/m5064138634938_multi_xl.jpeg": {
     "verdict": "boxed",
     "score": 1,
@@ -1203940,6 +1207702,17 @@
     "swf": 0.77,
     "shf": 0.733
   },
+  "https://mediahub.debenhams.com/m5138261863470_both_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2026-12-29T13:08:37.674Z",
+    "width": 3933,
+    "height": 3933,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://mediahub.debenhams.com/m5369403948414_both_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.815,
@@ -1204467,6 +1208240,17 @@
     "syf": 0.155,
     "swf": 0.932,
     "shf": 0.69
+  },
+  "https://mediahub.debenhams.com/m6281085040097_green_xl.jpeg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:07:59.140Z",
+    "width": 1024,
+    "height": 1536,
+    "sxf": 0.045,
+    "syf": 0.142,
+    "swf": 0.895,
+    "shf": 0.735
   },
   "https://mediahub.debenhams.com/m6281101820597_black_xl.jpeg": {
     "verdict": "bottle-only",
@@ -1205073,6 +1208857,17 @@
     "swf": 0.273,
     "shf": 0.627
   },
+  "https://mediahub.debenhams.com/m6285952002386_black_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.97,
+    "checkedAt": "2026-12-29T13:07:58.981Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.172,
+    "syf": 0.275,
+    "swf": 0.655,
+    "shf": 0.5
+  },
   "https://mediahub.debenhams.com/m6285952002416_red_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.795,
@@ -1205634,6 +1209429,17 @@
     "swf": 0.223,
     "shf": 0.728
   },
+  "https://mediahub.debenhams.com/m6287042405343_clear_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.782,
+    "checkedAt": "2026-12-29T13:07:58.768Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.188,
+    "syf": 0.022,
+    "swf": 0.605,
+    "shf": 0.953
+  },
   "https://mediahub.debenhams.com/m6288002800161_white_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.899,
@@ -1205711,6 +1209517,17 @@
     "swf": 0.38,
     "shf": 0.568
   },
+  "https://mediahub.debenhams.com/m6290360541297_multi_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.946,
+    "checkedAt": "2026-12-29T13:07:58.584Z",
+    "width": 1600,
+    "height": 1600,
+    "sxf": 0.4,
+    "syf": 0.142,
+    "swf": 0.2,
+    "shf": 0.647
+  },
   "https://mediahub.debenhams.com/m6290360541303_multi_xl.jpeg": {
     "verdict": "bottle-only",
     "score": 0.94,
@@ -1205787,6 +1209604,17 @@
     "syf": 0.128,
     "swf": 0.255,
     "shf": 0.748
+  },
+  "https://mediahub.debenhams.com/m6290360591421_clear_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.892,
+    "checkedAt": "2026-12-29T13:08:36.019Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.357,
+    "syf": 0.155,
+    "swf": 0.287,
+    "shf": 0.693
   },
   "https://mediahub.debenhams.com/m6290360591506_gold_xl.jpeg": {
     "verdict": "bottle-only",
@@ -1207624,6 +1211452,17 @@
     "syf": 0.107,
     "swf": 0.475,
     "shf": 0.79
+  },
+  "https://mediahub.debenhams.com/m6291107456355_clear_xl.jpeg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2026-12-29T13:07:59.328Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.145,
+    "syf": 0.07,
+    "swf": 0.73,
+    "shf": 0.9
   },
   "https://mediahub.debenhams.com/m6291107456744_clear_xl.jpeg": {
     "verdict": "bottle-only",
@@ -1210968,6 +1214807,17 @@
     "syf": 0.172,
     "swf": 0.728,
     "shf": 0.682
+  },
+  "https://mediahub.debenhams.com/m6294015168129_black_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.851,
+    "checkedAt": "2026-12-29T13:08:36.402Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.08,
+    "syf": 0.12,
+    "swf": 0.848,
+    "shf": 0.79
   },
   "https://mediahub.debenhams.com/m6294015168136_black_xl.jpeg": {
     "verdict": "boxed",
@@ -1215050,6 +1218900,17 @@
     "swf": 0.425,
     "shf": 0.958
   },
+  "https://mediahub.debenhams.com/m8054320900900_clear_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.888,
+    "checkedAt": "2026-12-29T13:08:36.607Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.302,
+    "syf": 0.087,
+    "swf": 0.38,
+    "shf": 0.895
+  },
   "https://mediahub.debenhams.com/m8054320901211_clear_xl.jpeg": {
     "verdict": "bottle-only",
     "score": 0.885,
@@ -1215104,6 +1218965,17 @@
     "syf": 0.068,
     "swf": 0.398,
     "shf": 0.912
+  },
+  "https://mediahub.debenhams.com/m8054320903291_clear_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.897,
+    "checkedAt": "2026-12-29T13:08:36.970Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.3,
+    "syf": 0.09,
+    "swf": 0.365,
+    "shf": 0.897
   },
   "https://mediahub.debenhams.com/m8054320903376_clear_xl.jpeg": {
     "verdict": "bottle-only",
@@ -1216006,6 +1219878,17 @@
     "syf": 0.045,
     "swf": 0.62,
     "shf": 0.912
+  },
+  "https://mediahub.debenhams.com/m8581780988334_brown_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.858,
+    "checkedAt": "2026-12-29T13:08:37.127Z",
+    "width": 1080,
+    "height": 1080,
+    "sxf": 0.15,
+    "syf": 0.138,
+    "swf": 0.755,
+    "shf": 0.695
   },
   "https://mediahub.debenhams.com/m8681008055272_clear_xl.jpeg": {
     "verdict": "bottle-only",
@@ -1312535,7 +1316418,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/0/4/041.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:33.246Z",
+    "checkedAt": "2026-12-29T13:08:38.592Z",
     "width": 262,
     "height": 262
   },
@@ -1315303,7 +1319186,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/1/6/168_2.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:33.303Z",
+    "checkedAt": "2026-12-29T13:08:38.674Z",
     "width": 262,
     "height": 262
   },
@@ -1315541,7 +1319424,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/0/202506131549yfyx.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:33.363Z",
+    "checkedAt": "2026-12-29T13:08:38.753Z",
     "width": 262,
     "height": 262
   },
@@ -1315889,14 +1319772,14 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/252.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:33.420Z",
+    "checkedAt": "2026-12-29T13:08:38.836Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/254.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:33.540Z",
+    "checkedAt": "2026-12-29T13:08:38.915Z",
     "width": 262,
     "height": 262
   },
@@ -1315914,7 +1319797,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/256.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:33.483Z",
+    "checkedAt": "2026-12-29T13:08:39.080Z",
     "width": 262,
     "height": 262
   },
@@ -1315943,7 +1319826,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/6/265.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:33.654Z",
+    "checkedAt": "2026-12-29T13:08:38.999Z",
     "width": 262,
     "height": 262
   },
@@ -1315972,14 +1319855,14 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/7/277_1.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:33.597Z",
+    "checkedAt": "2026-12-29T13:08:39.501Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/2/8/280.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:33.711Z",
+    "checkedAt": "2026-12-29T13:08:39.161Z",
     "width": 262,
     "height": 262
   },
@@ -1317570,7 +1321453,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/3/6/3614273356053.png": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:33.774Z",
+    "checkedAt": "2026-12-29T13:08:39.257Z",
     "width": 262,
     "height": 262
   },
@@ -1323374,7 +1327257,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/d/-/d-by-diesel-eau-de-toilette_1.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:33.891Z",
+    "checkedAt": "2026-12-29T13:08:39.744Z",
     "width": 262,
     "height": 262
   },
@@ -1323458,35 +1327341,35 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-loverdose-edp-75ml.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:33.835Z",
+    "checkedAt": "2026-12-29T13:08:39.340Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-only-the-brave-eau-de-parfum.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:34.008Z",
+    "checkedAt": "2026-12-29T13:08:39.419Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-unisex-d-red-edp-spray-34-oz-fragrances-3614273924450_2.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:33.950Z",
+    "checkedAt": "2026-12-29T13:08:39.582Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-zero-plus-feminine.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:34.072Z",
+    "checkedAt": "2026-12-29T13:08:39.663Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel_bad_eau_de_toilette_50ml_spray_.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:34.142Z",
+    "checkedAt": "2026-12-29T13:08:39.906Z",
     "width": 262,
     "height": 262
   },
@@ -1326276,7 +1330159,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/r/a/ralph_lauren_polo_big_pony_2_100ml_eau_de_toilette.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-28T13:43:34.203Z",
+    "checkedAt": "2026-12-29T13:08:39.825Z",
     "width": 262,
     "height": 262
   },
@@ -1371819,6 +1375702,17 @@
     "syf": 0.085,
     "swf": 0.28,
     "shf": 0.897
+  },
+  "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/3/6/3614274000597.webp": {
+    "verdict": "boxed",
+    "score": 0.795,
+    "checkedAt": "2026-12-29T13:08:00.178Z",
+    "width": 1600,
+    "height": 1600,
+    "sxf": 0.055,
+    "syf": 0.045,
+    "swf": 0.917,
+    "shf": 0.955
   },
   "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/3/6/3614274024807_1.webp": {
     "verdict": "bottle-only",
@@ -1454561,6 +1458455,17 @@
     "syf": 0.083,
     "swf": 0.29,
     "shf": 0.835
+  },
+  "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwd76e40b0/products/KAYALI/UK200069782_KAYALI.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.834,
+    "checkedAt": "2026-12-29T13:08:42.431Z",
+    "width": 1750,
+    "height": 1750,
+    "sxf": 0.28,
+    "syf": 0.05,
+    "swf": 0.475,
+    "shf": 0.892
   },
   "https://www.spacenk.com/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwd7d4d4c7/products/BIBBI_PARF/UK200057384_BIBBI_PARF.jpg": {
     "verdict": "bottle-only",
