@@ -7043,6 +7043,38 @@
   },
   {
    "reasons": [
+    "two different barcodes: 66667150, 66667151",
+    "a shop lists more than one: parfumdreams-uk"
+   ],
+   "members": [
+    {
+     "id": "set-ean-66667150",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667150",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    },
+    {
+     "id": "set-ean-66667151",
+     "brand": "Giorgio Armani",
+     "name": "Armani Emporio Armani You Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml Armani Emporio Armani You Eau de Parfum Spray 30.00 ml + Eau de Parfum Spray 50.00 ml / 1 Stk.",
+     "concentration": "Eau de Parfum",
+     "ean": "66667151",
+     "scent": "1 armani emporio stk you",
+     "signature": "1x30fragrance|2x50fragrance",
+     "shops": [
+      "parfumdreams-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "strengths differ: Eau de Parfum, Eau de Toilette",
     "two different barcodes: 8011003903344, 8011003919291",
     "a shop lists more than one: beautybase"
@@ -7540,38 +7572,6 @@
   },
   {
    "reasons": [
-    "strengths differ: Eau de Parfum, Eau de Toilette",
-    "a shop lists more than one: john-lewis"
-   ],
-   "members": [
-    {
-     "id": "set-gucci-guilty-pour-homme-eau-de-parfum-90ml-holiday-fragrance-gift-set",
-     "brand": "Gucci",
-     "name": "Guilty Pour Homme Eau de Parfum 90ml Holiday Fragrance Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "guilty holiday homme pour",
-     "signature": "1x15fragrance|1x50wash|1x90fragrance",
-     "shops": [
-      "john-lewis"
-     ]
-    },
-    {
-     "id": "set-gucci-guilty-pour-homme-eau-de-toilette-holiday-gift-set-90ml",
-     "brand": "Gucci",
-     "name": "Guilty Pour Homme Eau de Toilette Holiday Gift Set, 90ml",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "guilty holiday homme pour",
-     "signature": "1x15fragrance|1x50wash|1x90fragrance",
-     "shops": [
-      "john-lewis"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "a shop lists more than one: mybeauty-boutique"
    ],
    "members": [
@@ -7718,18 +7718,6 @@
      "signature": "1x150deo|1x50fragrance",
      "shops": [
       "mybeauty-boutique"
-     ]
-    },
-    {
-     "id": "set-hugo-boss-boss-bottled-eau-de-toilette-50ml-fragrance-gift-set",
-     "brand": "Hugo Boss",
-     "name": "BOSS Bottled Eau de Toilette 50ml Fragrance Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "boss bottled",
-     "signature": "1x150deo|1x50fragrance",
-     "shops": [
-      "john-lewis"
      ]
     },
     {
