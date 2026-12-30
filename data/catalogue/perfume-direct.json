@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-30T18:06:54.169Z",
-  "seenAt": "2026-12-30T18:06:54.169Z",
+  "updatedAt": "2026-12-30T22:21:55.987Z",
+  "seenAt": "2026-12-30T22:21:55.987Z",
   "source": "live",
   "listings": [
     {
@@ -1240,7 +1240,7 @@
       "priceGbp": 75.99,
       "wasPriceGbp": 115,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Explore the Chloé Atelier Des Fleurs collection with this Eau de Parfum gift set of five 10ml travel sprays. Each fragrance is built around a single signature flower or wood, making it a lovely way to discover and compare the range.. Fragrance Type: Floral, Woody. Gift Set Includes: - 10ml EDP Jasminum Sambac - 10ml EDP Herba Mimosa - 10ml EDP Magnolia Alba - 10ml EDP Rosa Damascena - 10ml EDP Cedrus.",
       "productType": "Women's Perfume",
