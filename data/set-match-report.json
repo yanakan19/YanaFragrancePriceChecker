@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 155,
+ "folded": 154,
  "groups": [
   {
    "canonical": "set-abercrombie-and-fitch-fierce-gift-set-edc-100ml-edc-10ml",
@@ -893,39 +893,6 @@
      "signature": "1x226body|1x50fragrance",
      "shops": [
       "the-beauty-store-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-ean-3274872511200",
-   "absorbed": [
-    "set-givenchy-irresistible-gift-set-35ml-edp-12-5ml-edp"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3274872511200",
-     "brand": "Givenchy",
-     "name": "Irresistible Eau De Parfum Gift Set 30ml",
-     "concentration": "Eau de Parfum",
-     "ean": "3274872511200",
-     "scent": "irresistible",
-     "signature": "1x12.5fragrance|1x35fragrance",
-     "shops": [
-      "justmylook",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-givenchy-irresistible-gift-set-35ml-edp-12-5ml-edp",
-     "brand": "Givenchy",
-     "name": "Irresistible Gift Set 35ml EDP + 12.5ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "irresistible",
-     "signature": "1x12.5fragrance|1x35fragrance",
-     "shops": [
-      "mybeauty-boutique"
      ]
     }
    ]
@@ -5698,6 +5665,38 @@
   },
   {
    "reasons": [
+    "price spread 1.54 is over 1.5"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3274872511200",
+     "brand": "Givenchy",
+     "name": "Irresistible Eau De Parfum Gift Set 30ml",
+     "concentration": "Eau de Parfum",
+     "ean": "3274872511200",
+     "scent": "irresistible",
+     "signature": "1x12.5fragrance|1x35fragrance",
+     "shops": [
+      "justmylook",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-givenchy-irresistible-gift-set-35ml-edp-12-5ml-edp",
+     "brand": "Givenchy",
+     "name": "Irresistible Gift Set 35ml EDP + 12.5ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "irresistible",
+     "signature": "1x12.5fragrance|1x35fragrance",
+     "shops": [
+      "mybeauty-boutique"
+     ]
+    }
+   ]
+  },
+  {
+   "reasons": [
     "two different barcodes: 3349668553006, 3349668628537",
     "a shop lists more than one: perfume-direct"
    ],
@@ -5953,38 +5952,6 @@
      "signature": "1x100body|1x60fragrance",
      "shops": [
       "p-eleven"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "strengths differ: Eau de Toilette, Parfum"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3386460170130",
-     "brand": "Jimmy Choo",
-     "name": "Man Parfum 50ml & Shower Gel 100ml Gift Set",
-     "concentration": "Parfum",
-     "ean": "3386460170130",
-     "scent": "man",
-     "signature": "1x100wash|1x50fragrance",
-     "shops": [
-      "beautybase",
-      "the-fragrance-counter"
-     ]
-    },
-    {
-     "id": "set-jimmy-choo-man-eau-de-toilette-50ml-fragrance-gift-set",
-     "brand": "Jimmy Choo",
-     "name": "Man Eau de Toilette 50ml Fragrance Gift Set",
-     "concentration": "Eau de Toilette",
-     "ean": null,
-     "scent": "man",
-     "signature": "1x100wash|1x50fragrance",
-     "shops": [
-      "john-lewis"
      ]
     }
    ]
