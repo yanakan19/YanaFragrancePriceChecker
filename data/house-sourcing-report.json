@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T22:24:13.963Z",
+  "checkedAt": "2026-12-30T02:12:09.730Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -76,9 +76,9 @@
       "origin": "https://assaf.ae",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 223,
+      "listings": 224,
       "pricedInGbp": 0,
-      "withPhoto": 223,
+      "withPhoto": 224,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -259,13 +259,13 @@
       "houseId": "maison-alhambra",
       "name": "Maison Alhambra",
       "origin": "https://maisonalhambra.co",
-      "routeUsed": "sitemap-jsonld",
+      "routeUsed": null,
       "currency": null,
-      "listings": 57,
+      "listings": 0,
       "pricedInGbp": 0,
-      "withPhoto": 57,
+      "withPhoto": 0,
       "errors": [
-        "storefront currency could not be established — no sterling price recorded"
+        "robots.txt unreachable at https://maisonalhambra.co and https://www.maisonalhambra.co — holding off rather than guessing we are welcome"
       ],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",
@@ -412,13 +412,13 @@
       "houseId": "reef",
       "name": "Reef Perfumes",
       "origin": "https://www.reef-parfum.com",
-      "routeUsed": "sitemap-jsonld",
+      "routeUsed": null,
       "currency": null,
-      "listings": 40,
+      "listings": 0,
       "pricedInGbp": 0,
-      "withPhoto": 40,
+      "withPhoto": 0,
       "errors": [
-        "storefront currency could not be established — no sterling price recorded"
+        "robots.txt unreachable at https://www.reef-parfum.com and https://reef-parfum.com — holding off rather than guessing we are welcome"
       ],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",

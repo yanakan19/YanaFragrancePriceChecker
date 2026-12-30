@@ -1,7 +1,7 @@
 {
   "retailerId": "bujairami",
-  "updatedAt": "2026-12-29T22:20:57.353Z",
-  "seenAt": "2026-12-29T22:20:57.353Z",
+  "updatedAt": "2026-12-30T02:11:49.419Z",
+  "seenAt": "2026-12-30T02:11:49.419Z",
   "source": "live",
   "listings": [
     {
@@ -1600,7 +1600,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "A vibrant woody fragrance opening with sparkling grapefruit, fresh bergamot, and spicy ginger. The heart blends aromatic Akigalawood and cedarwood with juicy lychee, while amber woods, vetiver, tonka bean, and patchouli create a warm, smooth, and sophisticated finish.. Fragrance Notes . Top: Grapefruit, Bergamot, Ginger. Heart: Akigalawood, Cedarwood, Lychee. Base: Amber Woods, Vetiver, Tonka Bean, Patchouli. Profile: Citrus • Woody • Spicy • Fruity • Warm.",
       "productType": null,
@@ -2978,7 +2978,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "A vibrant and elegant fragrance opening with juicy raspberry and sparkling mandarin orange. The heart blooms with delicate freesia, orange blossom, and jasmine, while Akigalawood®, vanilla, and amber create a warm, smooth, and alluring finish.. Fragrance Notes . Top: Raspberry, Mandarin Orange. Heart: Freesia, Orange Blossom, Jasmine. Base: Akigalawood®, Vanilla, Amber. Profile: Fruity • Floral • Sweet • Woody • Warm.",
       "productType": null,

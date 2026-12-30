@@ -1,7 +1,7 @@
 {
   "retailerId": "ibraq",
-  "updatedAt": "2026-12-29T22:21:25.310Z",
-  "seenAt": "2026-12-29T22:21:25.310Z",
+  "updatedAt": "2026-12-30T02:11:47.855Z",
+  "seenAt": "2026-12-30T02:11:47.855Z",
   "source": "live",
   "listings": [
     {
@@ -1325,7 +1325,7 @@
       "priceGbp": 49.99,
       "wasPriceGbp": 59.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Signature Spanish Tobacco Perfume . From the moment this Spanish Tobacco perfume by IBRAQ (Ibrahim Al Qurashi) soars high, its distinctive fragrance spreads with the enveloped notes of saffron and tonka, blending delicately with amber and tobacco, and finally embraced by the delicateness of jasmine flowers and woods to create a wonderful aromatic effect. . Notes: . Top notes: Aquatic Notes, Saffron, Tonka bean . Middle notes: Cocoa, Amber, Spanish Tobacco . Base notes: Iris, Woody Notes . . .",
       "productType": "Arabic Perfumes",
