@@ -1,7 +1,7 @@
 {
   "retailerId": "sainte-cellier",
-  "updatedAt": "2026-12-30T14:17:51.800Z",
-  "seenAt": "2026-12-30T14:17:51.800Z",
+  "updatedAt": "2026-12-30T18:08:56.438Z",
+  "seenAt": "2026-12-30T18:08:56.438Z",
   "source": "live",
   "listings": [
     {
@@ -2038,7 +2038,7 @@
       "priceGbp": 165,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Limited Edition Parfum. Santal Soie is a delicious enveloping gourmand of vanilla-robed sandalwood with a frisson of sticky carnality at its persuasive heart. First impressions are of a capricious caramelised orange, coated lightly in chocolate but a singed lavender and aromatic geranium pairing soon soften this as the ornate build of the base notes begins to assert itself.. The blend of a moreish vanilla glaze and tonka absolute with its almondine clove and hay vibe make for an alluring mantle for Mysore sandalwood and a perfectly judged carnal musk accord that a perfectly judged carnal musk accord that whispers subtly of flesh desired.. The silken flow and drape of Santal Soie is gloriously flattering and while wearing it, one’s nose returns over and over again to an anointed wrist.. Composition: . Bitter Orange, Sicilian Bergamot, Ceylon Cinnamon. Immortelle absolute, Bulgarian Lavender, Bourbon Geranium. Vanilla Glaze Accord, Tonka Bean Absolute, Mysore sandalwood, Carnal Musk Accord. Perfumer: Nata Dishlyiuk, 2026. inci list: Tetramethyl acetyloctahydronaphthalenes, Limonene, Linalyl Acetate, Citrus Aurantium Peel Oil, Citrus Aurantium Bergamia Peel Oil, Santalum Album Oil, Santalol, Vanillin, Linalool, Coumarin, Lavandula Oil, Pelargonium Graveolens Flower Oil, BHT, Alpha Terpeniol, Geraniol, Citronellol, Geranyl Acetate, Terpineol, Camphor, Beta-Caryophyllene, Terpinolene .",
       "productType": "PARFUM",

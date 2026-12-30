@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-30T14:17:36.553Z",
-  "seenAt": "2026-12-30T14:17:36.553Z",
+  "updatedAt": "2026-12-30T18:06:54.169Z",
+  "seenAt": "2026-12-30T18:06:54.169Z",
   "source": "live",
   "listings": [
     {
@@ -20645,7 +20645,7 @@
       "priceGbp": 105,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "The Florabloom Forte Eau de Parfum 75ml by Guerlain blends rich floral notes with a sophisticated depth, creating a long-lasting, radiant signature scent..",
       "productType": "Women's Fragrances",
@@ -23014,7 +23014,7 @@
       "priceGbp": 111,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "A compact bottle of Colonia Intensa - intense, woody, and refined. A perfect expression of modern Italian masculinity..",
       "productType": "Unisex Fragrance",
@@ -23244,7 +23244,7 @@
       "priceGbp": 156,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "The signature Acqua di Parma Colonia - a refined citrus-woody fragrance crafted with Sicilian fruits and herbs. Light, sophisticated, and unmistakably Italian..",
       "productType": "Unisex Fragrance",
