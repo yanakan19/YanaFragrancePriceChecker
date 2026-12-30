@@ -4983,12 +4983,12 @@ export const RETAILERS: readonly Retailer[] = [
       // us.thebeautystore.com/policies/shipping-policy, whose UK section
       // carries the same £2.95 line quoted below).
       estimatedDays: [5, 7],
-      verifiedAt: '2026-10-03',
+      verifiedAt: '2026-12-30',
       confidence: 'confirmed',
       source: {
         url: 'https://www.thebeautystore.com/policies/shipping-policy',
         quote: 'Standard Delivery (UK Mainland) : £2.95',
-        readAt: '2026-10-01',
+        readAt: '2026-12-30',
       },
       notes:
         'Read off their own policy page by npm run shipping:discover on 2026-08-05, which quoted '  +
