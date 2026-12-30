@@ -5902,8 +5902,7 @@
   },
   {
    "reasons": [
-    "two different barcodes: 3386460146289, 3386460167321",
-    "price spread 1.58 is over 1.5"
+    "two different barcodes: 3386460146289, 3386460167321"
    ],
    "members": [
     {
@@ -5928,18 +5927,6 @@
      "signature": "1x100body|1x60fragrance",
      "shops": [
       "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-jimmy-choo-i-want-choo-eau-de-parfum-60ml-fragrance-gift-set",
-     "brand": "Jimmy Choo",
-     "name": "I Want Choo Eau de Parfum 60ml Fragrance Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "choo i want",
-     "signature": "1x100body|1x60fragrance",
-     "shops": [
-      "john-lewis"
      ]
     },
     {
