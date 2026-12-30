@@ -1,46 +1,46 @@
 {
   "region": "US",
   "currency": "USD",
-  "builtAt": "2026-12-29T16:58:40.664Z",
+  "builtAt": "2026-12-30T16:34:45.301Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /us/ pages are built from these files at deploy time.",
   "shopsWired": 29,
   "shopsEnabled": 26,
   "shopsPriced": 25,
-  "crawlMinutes": 57.09,
-  "harvestRanAt": "2026-12-29T16:01:34.749Z",
-  "listingsPriced": 108558,
-  "listingsKept": 60969,
+  "crawlMinutes": 57.11,
+  "harvestRanAt": "2026-12-30T15:37:37.863Z",
+  "listingsPriced": 108543,
+  "listingsKept": 61262,
   "staleAfterDays": 7,
-  "products": 39942,
-  "productsWithTwoOrMoreShops": 10840,
+  "products": 39965,
+  "productsWithTwoOrMoreShops": 10846,
   "shareWithTwoOrMoreShops": 0.271,
-  "productsWithTwoOrMoreIndependentShops": 7848,
+  "productsWithTwoOrMoreIndependentShops": 7853,
   "shareWithTwoOrMoreIndependentShops": 0.196,
-  "productsWithThreeOrMoreShops": 6215,
-  "medianPriceGap": 0.412,
-  "listingBarcodeShare": 0.134,
-  "productsMatchingUkByBarcode": 2754,
+  "productsWithThreeOrMoreShops": 6209,
+  "medianPriceGap": 0.414,
+  "listingBarcodeShare": 0.133,
+  "productsMatchingUkByBarcode": 2751,
   "shops": [
     {
       "id": "aedes",
-      "products": 714,
+      "products": 711,
       "shared": 202
     },
     {
       "id": "beauty-encounter",
       "products": 5133,
-      "shared": 2133
+      "shared": 2129
     },
     {
       "id": "beautyhabit",
-      "products": 837,
+      "products": 839,
       "shared": 264
     },
     {
       "id": "bluemercury",
-      "products": 652,
-      "shared": 337
+      "products": 653,
+      "shared": 338
     },
     {
       "id": "ds-and-durga",
@@ -49,13 +49,13 @@
     },
     {
       "id": "ellis-brooklyn",
-      "products": 43,
+      "products": 42,
       "shared": 0
     },
     {
       "id": "fragrance-market",
       "products": 4704,
-      "shared": 4349
+      "shared": 4350
     },
     {
       "id": "fragrance-outlet",
@@ -69,13 +69,13 @@
     },
     {
       "id": "la-belle-perfumes",
-      "products": 4935,
-      "shared": 2512
+      "products": 4937,
+      "shared": 2514
     },
     {
       "id": "luckyscent",
-      "products": 4111,
-      "shared": 852
+      "products": 4093,
+      "shared": 848
     },
     {
       "id": "maison-louis-marie",
@@ -85,12 +85,12 @@
     {
       "id": "microperfumes",
       "products": 516,
-      "shared": 401
+      "shared": 402
     },
     {
       "id": "ministry-of-scent",
-      "products": 1644,
-      "shared": 663
+      "products": 1643,
+      "shared": 662
     },
     {
       "id": "parfums-raffy",
@@ -100,17 +100,17 @@
     {
       "id": "perfumania",
       "products": 4315,
-      "shared": 4161
+      "shared": 4162
     },
     {
       "id": "perfumes-america",
       "products": 5632,
-      "shared": 3885
+      "shared": 3889
     },
     {
       "id": "perfumes4all",
-      "products": 14611,
-      "shared": 4686
+      "products": 14661,
+      "shared": 4699
     },
     {
       "id": "sol-de-janeiro",
@@ -125,7 +125,7 @@
     {
       "id": "triple-traders",
       "products": 4745,
-      "shared": 1339
+      "shared": 1340
     },
     {
       "id": "twisted-lily",
@@ -134,17 +134,17 @@
     },
     {
       "id": "ulta",
-      "products": 1595,
-      "shared": 610
+      "products": 1594,
+      "shared": 609
     }
   ],
-  "productsShown": 39831,
-  "productsWithUkPhoto": 6731,
-  "productsWithUkPhotoByBarcode": 1919,
-  "productsWithUkPhotoByName": 4812,
-  "listingsWithReference": 37421,
-  "offersWithCorroboratedReference": 15270,
-  "deals": 2834,
+  "productsShown": 39854,
+  "productsWithUkPhoto": 6721,
+  "productsWithUkPhotoByBarcode": 1917,
+  "productsWithUkPhotoByName": 4804,
+  "listingsWithReference": 37733,
+  "offersWithCorroboratedReference": 15260,
+  "deals": 2820,
   "shareWithUkPhoto": 0.169,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
