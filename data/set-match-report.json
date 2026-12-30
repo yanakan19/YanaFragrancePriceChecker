@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 156,
+ "folded": 155,
  "groups": [
   {
    "canonical": "set-abercrombie-and-fitch-fierce-gift-set-edc-100ml-edc-10ml",
@@ -332,38 +332,6 @@
      "signature": "3x12fragrance",
      "shops": [
       "john-lewis"
-     ]
-    }
-   ]
-  },
-  {
-   "canonical": "set-calvin-klein-eternity-eau-de-parfum-50ml-fragrance-gift-set",
-   "absorbed": [
-    "set-calvin-klein-eternity-gift-set-50ml-edp-100ml-shower-gel-100ml-body-lotion"
-   ],
-   "members": [
-    {
-     "id": "set-calvin-klein-eternity-eau-de-parfum-50ml-fragrance-gift-set",
-     "brand": "Calvin Klein",
-     "name": "Eternity Eau de Parfum 50ml Fragrance Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "eternity",
-     "signature": "1x100body|1x100wash|1x50fragrance",
-     "shops": [
-      "john-lewis"
-     ]
-    },
-    {
-     "id": "set-calvin-klein-eternity-gift-set-50ml-edp-100ml-shower-gel-100ml-body-lotion",
-     "brand": "Calvin Klein",
-     "name": "Eternity Gift Set 50ml EDP + 100ml Shower Gel + 100ml Body Lotion",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "eternity",
-     "signature": "1x100body|1x100wash|1x50fragrance",
-     "shops": [
-      "mybeauty-boutique"
      ]
     }
    ]
