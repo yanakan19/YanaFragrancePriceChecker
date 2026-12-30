@@ -1,7 +1,7 @@
 {
   "retailerId": "dumont",
-  "updatedAt": "2026-12-30T10:19:59.677Z",
-  "seenAt": "2026-12-30T10:19:59.677Z",
+  "updatedAt": "2026-12-30T14:22:01.301Z",
+  "seenAt": "2026-12-30T14:22:01.301Z",
   "source": "live",
   "listings": [
     {
@@ -223,7 +223,7 @@
       "rawTitle": "AMPRO L'AMOR - أمبرو لامور",
       "rawBrand": "Dumont Paris",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0742/3105/4646/files/Luxury_Amber_Perfume_Set.png?v=1791973504",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0742/3105/4646/files/ampro-lamor-1-zoom_89444441-dbe9-454b-b64a-93bf0af62ebf.jpg?v=1798640142",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
@@ -354,7 +354,7 @@
       "rawTitle": "AMPRO L'AMOR",
       "rawBrand": "Dumont Paris",
       "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0742/3105/4646/files/Luxury_Amber_Perfume_Set.png?v=1791973504",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0742/3105/4646/files/ampro-lamor-1-zoom.jpg?v=1798640142",
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
@@ -390,7 +390,7 @@
       "description": "Dumont Nitro Gold is a unisex, woody-spicy extrait de parfum launched in 2025. . The vibe is fresh, fruity, and aquatic upfront that transitions into a warm, slightly boozy, and sweet gourmand dry-down. . . Fragrance Notes: . Opening: Pink pepper, grapefruit, tangerine, apple, black pepper, and pineapple. . Heart: Cedarwood, salt, marine notes, cognac, and vetiver. . Base: Amberwood, musk, sandalwood, vanilla, and toffee. . . . .",
       "productType": "Perfume",
       "nativePrice": {
-        "amount": 230,
+        "amount": 210,
         "currency": "AED"
       },
       "retailerId": "dumont",

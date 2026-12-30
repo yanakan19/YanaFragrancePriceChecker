@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2026-12-30T10:21:24.927Z",
-  "seenAt": "2026-12-30T10:21:24.927Z",
+  "updatedAt": "2026-12-30T14:23:26.627Z",
+  "seenAt": "2026-12-30T14:23:26.627Z",
   "source": "live",
   "listings": [
     {
@@ -2130,7 +2130,7 @@
       "priceGbp": 25,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Win them over with our British Rose Essentials. Filled with body care infused with rose extract, this fabulously floral gift set is sure to impress. .",
       "productType": "Bath and Body gifts",
@@ -3280,7 +3280,7 @@
       "priceGbp": 15,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Go-all-in on zing with our Cranberry Favourites Gift Set; fresh, fruity, and full of festive joy..",
       "productType": "Bath and Body gifts",
@@ -3878,7 +3878,7 @@
       "priceGbp": 7,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Lather up with our new, improved Moringa Cleansing Face & Body Bar. A natural soap bar, it leaves you feeling cleansed and refreshed..",
       "productType": "Soaps",

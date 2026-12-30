@@ -1,9 +1,35 @@
 {
   "retailerId": "bujairami",
-  "updatedAt": "2026-12-30T10:18:16.657Z",
-  "seenAt": "2026-12-30T10:18:16.657Z",
+  "updatedAt": "2026-12-30T14:20:19.230Z",
+  "seenAt": "2026-12-30T14:20:19.230Z",
   "source": "live",
   "listings": [
+    {
+      "retailerSku": "11237487444279-Default Title",
+      "url": "https://bujairami.ae/products/drip-inspired-by-afternoon-swim-louis-vuitton-extrait",
+      "rawTitle": "Drip Inspired By Afternoon Swim Louis Vuitton - Extrait",
+      "rawBrand": "Bujairami UAE",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1005/1957/5863/files/Blue.webp?v=1798631961",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "A bright and refreshing citrus fragrance that opens with the juicy sweetness of mandarin. The heart reveals the vibrant, zesty freshness of orange, while bergamot adds a sparkling citrus touch, creating a clean, uplifting, and invigorating finish. . Fragrance Notes . Top: Mandarin . . Heart: Orange . . Base: Bergamot . . Profile: Citrus • Fresh • Zesty • Fruity • Bright • Refreshing .",
+      "productType": "Perfume",
+      "nativePrice": {
+        "amount": 170,
+        "currency": "AED"
+      },
+      "retailerId": "bujairami",
+      "firstSeenAt": "2026-12-30T14:20:19.230Z",
+      "status": "active",
+      "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
     {
       "retailerSku": "11225255215415-Default Title",
       "url": "https://bujairami.ae/products/shadow-script-inspired-by-purpose-50-amouage-extrait",
