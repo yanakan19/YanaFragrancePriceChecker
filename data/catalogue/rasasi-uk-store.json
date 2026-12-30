@@ -1,7 +1,7 @@
 {
   "retailerId": "rasasi-uk-store",
-  "updatedAt": "2026-12-30T06:16:56.168Z",
-  "seenAt": "2026-12-30T06:16:56.168Z",
+  "updatedAt": "2026-12-30T10:17:07.815Z",
+  "seenAt": "2026-12-30T10:17:07.815Z",
   "source": "live",
   "listings": [
     {
@@ -484,7 +484,10 @@
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "sitemap",
-      "rating": null,
+      "rating": {
+        "value": 3,
+        "count": 1
+      },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-12-20T21:10:07.966Z",
       "status": "active",

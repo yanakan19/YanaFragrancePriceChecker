@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T06:22:12.621Z",
+  "checkedAt": "2026-12-30T10:21:26.793Z",
   "outcomes": [
     {
       "houseId": "rasasi",
@@ -430,9 +430,9 @@
       "origin": "https://www.alwataniah.com",
       "routeUsed": "shopify-products-json",
       "currency": "AED",
-      "listings": 124,
+      "listings": 126,
       "pricedInGbp": 0,
-      "withPhoto": 124,
+      "withPhoto": 126,
       "errors": [],
       "blockers": [
         "storefront currency and UK delivery terms not yet established",

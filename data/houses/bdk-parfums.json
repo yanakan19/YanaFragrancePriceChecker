@@ -1,7 +1,7 @@
 {
   "retailerId": "bdk-parfums",
-  "updatedAt": "2026-12-30T06:22:08.596Z",
-  "seenAt": "2026-12-30T06:22:08.596Z",
+  "updatedAt": "2026-12-30T10:21:21.011Z",
+  "seenAt": "2026-12-30T10:21:21.011Z",
   "source": "live",
   "listings": [
     {
@@ -92,7 +92,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": null,
       "productType": null,
@@ -638,7 +638,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Le duo Eau de Parfum et Parfum pour Cheveux.",
       "productType": "Product Bundle",
@@ -1964,7 +1964,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "Eau de Parfum.",
       "productType": "eau de parfum",

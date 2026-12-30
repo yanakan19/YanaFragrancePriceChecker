@@ -1,7 +1,7 @@
 {
   "retailerId": "beauty-pie",
-  "updatedAt": "2026-12-30T06:17:20.776Z",
-  "seenAt": "2026-12-30T06:17:20.776Z",
+  "updatedAt": "2026-12-30T10:16:46.329Z",
+  "seenAt": "2026-12-30T10:16:46.329Z",
   "source": "live",
   "listings": [
     {
@@ -5787,7 +5787,7 @@
       "priceGbp": 35,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Imported from one of the leading labs in Italy, this oil-free tinted SPF delivers beautiful, natural, sheer coverage, broad-spectrum (UVA/UVB) sun protection, and a radiant, all-day gorgeous soft-focus glow. Fragrance-free, cruelty-free, clean. Apply it over your favorite moisturiser..",
       "productType": "Makeup",
