@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-30T22:17:18.568Z";
+export const DEALS_GENERATED_AT = "2026-12-30T23:32:30.108Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -3032,7 +3032,7 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "beauty-flash-htg1601108",
+    "fragranceId": "beauty-flash-mgl1601053",
     "price": 79.28,
     "delivered": true,
     "wasPrice": 97,
@@ -5232,16 +5232,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3423473020776",
-    "price": 44.95,
-    "delivered": true,
-    "wasPrice": 93,
-    "percentOff": 51,
-    "retailerId": "fragrance-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3423473021384",
     "price": 43.95,
     "delivered": true,
@@ -6748,6 +6738,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 74,
     "percentOff": 60,
     "retailerId": "perfume-direct",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-8057971180424",
+    "price": 44.95,
+    "delivered": true,
+    "wasPrice": 93,
+    "percentOff": 51,
+    "retailerId": "fragrance-click",
     "kind": "retailer",
     "houseName": null
   },
@@ -16443,11 +16443,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3700578509505",
-    "price": 218.45,
+    "price": 229.5,
     "delivered": true,
     "wasPrice": 270,
-    "percentOff": 19,
-    "retailerId": "debenhams",
+    "percentOff": 15,
+    "retailerId": "escentual",
     "kind": "retailer",
     "houseName": null
   },
@@ -23692,16 +23692,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3701415900066",
-    "price": 233.75,
-    "delivered": true,
-    "wasPrice": 275,
-    "percentOff": 15,
-    "retailerId": "escentual",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3701415905955",
     "price": 233.75,
     "delivered": true,
@@ -26800,16 +26790,6 @@ export const DEALS_RAW: RawDeal[] = [
     "retailerId": "the-beauty-store-uk",
     "kind": "house",
     "houseName": "Al Haramain"
-  },
-  {
-    "fragranceId": "ean-6285091001776",
-    "price": 44.99,
-    "delivered": true,
-    "wasPrice": 54.99,
-    "percentOff": 18,
-    "retailerId": "soghaat",
-    "kind": "retailer",
-    "houseName": null
   },
   {
     "fragranceId": "aromique-10648362680659-default-title",
@@ -37873,11 +37853,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "lloyds-pharmacy-0155462",
-    "price": 31.79,
+    "price": 40.48,
     "delivered": true,
-    "wasPrice": 72,
-    "percentOff": 55,
-    "retailerId": "lloyds-pharmacy",
+    "wasPrice": 71.99,
+    "percentOff": 43,
+    "retailerId": "mybeauty-boutique",
     "kind": "retailer",
     "houseName": null
   },
