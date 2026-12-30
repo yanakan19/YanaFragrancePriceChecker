@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-30T03:23:25.998Z";
+export const DEALS_GENERATED_AT = "2026-12-30T06:13:23.572Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -35672,16 +35672,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "les-senteurs-10001265",
-    "price": 298.99,
-    "delivered": true,
-    "wasPrice": 543.99,
-    "percentOff": 45,
-    "retailerId": "mybeauty-boutique",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "beaute-boulevard-d786125",
     "price": 13.99,
     "delivered": true,
@@ -37512,16 +37502,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-7640164030432",
-    "price": 72.99,
-    "delivered": true,
-    "wasPrice": 129.99,
-    "percentOff": 43,
-    "retailerId": "mybeauty-boutique",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-7640164030821",
     "price": 57.27,
     "delivered": true,
@@ -38758,16 +38738,6 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 47,
     "percentOff": 31,
     "retailerId": "beaute-boulevard",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "mybeauty-boutique-shopify-gb-8416707444873-45147078688905",
-    "price": 32.98,
-    "delivered": true,
-    "wasPrice": 44.99,
-    "percentOff": 26,
-    "retailerId": "mybeauty-boutique",
     "kind": "retailer",
     "houseName": null
   },
