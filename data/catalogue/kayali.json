@@ -1,7 +1,7 @@
 {
   "retailerId": "kayali",
-  "updatedAt": "2026-12-30T02:11:47.855Z",
-  "seenAt": "2026-12-30T02:11:47.855Z",
+  "updatedAt": "2026-12-30T06:17:20.776Z",
+  "seenAt": "2026-12-30T06:17:20.776Z",
   "source": "live",
   "listings": [
     {
@@ -221,7 +221,7 @@
       "priceGbp": 80,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Sprinkled with a little extra joy, the limited-edition Yum Vanilla Cupcake | 108 Eau de Parfum turns a fave gourmand into a collectible gem!. It opens with a burst of bright lemon sugar and rainbow sprinkles tossed in like confetti, sinking into a decadent heart of white caramel, toasted coconut flakes, and warm sweet milk. It then settles into a rich vanilla frosting base, turning little joys into lasting memories worth treasuring forever..",
       "productType": "Fragrances",
@@ -359,7 +359,7 @@
       "priceGbp": 24,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Indulge in twice the yumminess with this limited-edition KAYALI Yum Mini Duo set in our NEW 5ml Mini Bottles! Perfect to gift or collect, this coveted set features the delicious Yum Pistachio Gelato | 33 Eau de Parfum Intense and the irresistible Yum Boujee Marshmallow | 81 Eau de Parfum Intense - great to collect or on-the-go layering!Yummy, happy, irresistible, KAYALI Yum Pistachio Gelato | 33 is a delightful explosion of delicious notes including pistachio, voluptuous whipped cream, roasted hazelnut, sweet rum, fluffy marshmallow, and fizzy cotton candy. A truly yummy fragrance that charms with an unforgettably intense, gourmand scent trail that will have you smelling good enough to eat.Boujee, fluffy, delicious, Yum Boujee Marshmallow | 81 is an invitation to indulge in life’s most delicious pleasures! This fragrance features a tempting menu of mouthwatering notes including fluffy pink marshmallow, succulent strawberry, creamy coconut, delicate freesia, whipped vanilla, and pink musk. This luxurious scent will linger with sweet temptation with every spritz.. This set contains: • 1 x Yum Pistachio Gelato | 33 Eau de Parfum Intense 5ml Mini Bottle • 1 x Yum Boujee Marshmallow | 81Eau de Parfum Intense 5ml Mini Bottle.",
       "productType": "Sets",
@@ -4499,7 +4499,7 @@
       "priceGbp": 22,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Déjà vu White Flower | 57 is a seductive, yet warm and comforting scent that is steeped in nostalgia and reminiscent of that memory of falling in love yet also laying the foundations for new exciting memories to come; memories that you can revisit with every spritz.. Evoking the dreamy spirit of nostalgia, the warm and sultry scent is a fresh, bouquet of white florals. Déjà vu White Flower | 57 combines aromatic sandalwood and fruity notes of white nectarine and orange flower, creating a sensual scent that truly seduces the senses. The notes of jasmine, tuberose, patchouli and gardenia come together in a seductive and unique blend..",
       "productType": "Fragrances",

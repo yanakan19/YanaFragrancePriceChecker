@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-30T02:11:47.855Z",
-  "seenAt": "2026-12-30T02:11:47.855Z",
+  "updatedAt": "2026-12-30T06:17:20.776Z",
+  "seenAt": "2026-12-30T06:17:20.776Z",
   "source": "live",
   "listings": [
     {
@@ -5327,7 +5327,7 @@
       "priceGbp": 190,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover the distinctive character of Maison Crivelli Lys Solaberg Eau De Parfum. Refined and expressive, this unisex fragrance brings contemporary sophistication and an elegant sense of depth to the skin..",
       "productType": "Unisex Fragrance",
@@ -5373,7 +5373,7 @@
       "priceGbp": 190,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover Maison Crivelli Bois Datchai Eau De Parfum, a distinctive unisex fragrance with a refined and expressive character. Sophisticated and contemporary, it creates a memorable scent experience with elegant depth..",
       "productType": "Unisex Fragrance",

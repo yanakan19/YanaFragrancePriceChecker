@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2026-12-30T02:11:41.588Z",
-  "seenAt": "2026-12-30T02:11:41.588Z",
+  "updatedAt": "2026-12-30T06:16:56.168Z",
+  "seenAt": "2026-12-30T06:16:56.168Z",
   "source": "live",
   "listings": [
     {
@@ -11629,7 +11629,7 @@
       "priceGbp": 44.24,
       "wasPriceGbp": 72,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Estée Lauder Bronze Goddess Eau de Parfum 50ml.",
       "productType": "Eau de Parfum",
@@ -16896,7 +16896,7 @@
       "priceGbp": 31.28,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Jo Malone Basil & Mandarin Conditioner 250ml.",
       "productType": "Conditioner",
@@ -20231,7 +20231,7 @@
       "priceGbp": 25.52,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Carolina Herrera Good Girl Blush Elixir Eau de Parfum 10ml.",
       "productType": "Eau de Parfum",
