@@ -1,6 +1,6 @@
 {
  "note": "Written by npm run catalogue:demo. The catalogue modules are built from exactly these data inputs (git blob ids), with this clock, wherever they are read (scripts/catalogueBuild.ts); never edit by hand.",
- "builtAt": "2026-12-31T11:18:16.977Z",
+ "builtAt": "2026-12-31T14:10:54.268Z",
  "files": {
   "data/better-photos.json": "2b1d444a22c4a7ef5db164a8f1d146e2c5881c04",
   "data/catalogue/al-haramain.json": "8f50377d6cf80637115a90cba9177f07784843b9",
@@ -24,7 +24,7 @@
   "data/catalogue/escentric-molecules.json": "16362130634c6eabeb1200f63a8fa39f9c7d1cef",
   "data/catalogue/escentual.json": "b2c52ef45b34e1fc646a20866883aefcf2fe9754",
   "data/catalogue/fenwick.json": "bc08a4b0a0a0bbcdd624b4d3b8506ebedccee7e2",
-  "data/catalogue/fragrance-click.json": "623ba64f4ec6f09ce6b2ec1189cb59c951213b9b",
+  "data/catalogue/fragrance-click.json": "25b14eb769d708446a913f0b39a5fb417134c8a9",
   "data/catalogue/fragrancehub.json": "711a6545687b059ee699594f6d2ccf383aae1836",
   "data/catalogue/french-avenue.json": "6af0ade88f57bf9817434bf0fbda61cab56bb5e9",
   "data/catalogue/glorious-beauty.json": "a09974285c563dc008d92d34db0ff3659fab8460",
@@ -42,7 +42,7 @@
   "data/catalogue/lookfantastic.json": "2222787a9959b552ec203da65ef0c4d24070f87f",
   "data/catalogue/manchester-ouds.json": "eb03cc0bdc7d41246560579314af0cb6e0fff4a6",
   "data/catalogue/marks-and-spencer.json": "ef4d67325ca1ea972fec2834c7b530a11e56f941",
-  "data/catalogue/mybeauty-boutique.json": "bbb7d3dd279eb1883b89606c23c8b2154265c0ee",
+  "data/catalogue/mybeauty-boutique.json": "b34877e61051a798d0c77c95c7e4a05c2b7cc166",
   "data/catalogue/nicchia-luxury-uk.json": "9e1b0eeae524e33b35d9673bcd2ee9745c27bf47",
   "data/catalogue/niche-beauty-uk.json": "1b45174745788950810b7e98e5f5450c138fd591",
   "data/catalogue/notino-uk.json": "6351e2d0a69449b72e0e949ec539454c187ec519",
@@ -103,7 +103,7 @@
   "data/houses/swiss-arabian.json": "8273570e92b40f7b7054fc52cc3b81ee466a9533",
   "data/houses/the-body-shop.json": "021786afafc55b48bfad277a3a04c72c7c2ec4fe",
   "data/id-aliases.json": "d8fcff22645e41679cced4ea59ed4aad1121aa35",
-  "data/image-box-verdicts.json": "e19ae1492ef68f1fa7d466b74c2e35b43dd2f53e",
+  "data/image-box-verdicts.json": "850c30cb09fb26b3e2275b1bfa9478e82eb27e83",
   "data/note-aliases.json": "7fc4b8f4ba71c29993580bd732815fe7a2d0b6b8",
   "data/note-not-a-note.json": "1aea87ea989e063c380cb00796ff5f3305a93294",
   "data/product-slugs.json": "bffd9539b2ccab4a95f4a88ec648ba92220ece84"
