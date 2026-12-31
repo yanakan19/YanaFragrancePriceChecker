@@ -7525,37 +7525,6 @@
   },
   {
    "reasons": [
-    "a shop lists more than one: john-lewis"
-   ],
-   "members": [
-    {
-     "id": "set-hermes-barenia-eau-de-parfum-fragrance-gift-set",
-     "brand": "Hermès",
-     "name": "Barénia Eau de Parfum Fragrance Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "barenia",
-     "signature": "1x15fragrance|1x60fragrance",
-     "shops": [
-      "john-lewis"
-     ]
-    },
-    {
-     "id": "set-hermes-barenia-eau-de-parfum-intense-fragrance-gift-set",
-     "brand": "Hermès",
-     "name": "Barénia Eau de Parfum Intense Fragrance Gift Set",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "barenia",
-     "signature": "1x15fragrance|1x60fragrance",
-     "shops": [
-      "john-lewis"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
     "strengths differ: Eau de Parfum, Eau de Toilette",
     "a shop lists more than one: mybeauty-boutique"
    ],
