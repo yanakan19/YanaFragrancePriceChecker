@@ -1,7 +1,7 @@
 {
   "retailerId": "justmylook",
-  "updatedAt": "2026-12-31T18:10:56.778Z",
-  "seenAt": "2026-12-31T18:10:56.778Z",
+  "updatedAt": "2026-12-31T22:20:18.858Z",
+  "seenAt": "2026-12-31T22:20:18.858Z",
   "source": "live",
   "listings": [
     {
@@ -615,7 +615,7 @@
       "priceGbp": 115.99,
       "wasPriceGbp": null,
       "promoEndsAt": "2027-12-31T00:00:00.000Z",
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": {
         "value": 4.86,
@@ -893,8 +893,8 @@
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {
-        "value": 4.71,
-        "count": 28
+        "value": 4.72,
+        "count": 29
       },
       "retailerId": "justmylook",
       "firstSeenAt": "2026-08-01T21:42:34.212Z",
@@ -3736,7 +3736,7 @@
       "priceGbp": 74.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": {
         "value": 4.95,
@@ -8107,7 +8107,7 @@
       "priceGbp": 19.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -14037,7 +14037,7 @@
       "priceGbp": 151.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -20183,7 +20183,7 @@
       "priceGbp": 29.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -32122,7 +32122,7 @@
       "priceGbp": 35.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",
@@ -35743,7 +35743,7 @@
       "priceGbp": 131.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "justmylook",

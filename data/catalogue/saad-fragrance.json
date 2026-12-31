@@ -1,7 +1,7 @@
 {
   "retailerId": "saad-fragrance",
-  "updatedAt": "2026-12-31T18:10:56.778Z",
-  "seenAt": "2026-12-31T18:10:56.778Z",
+  "updatedAt": "2026-12-31T22:20:18.858Z",
+  "seenAt": "2026-12-31T22:20:18.858Z",
   "source": "live",
   "listings": [
     {
@@ -1095,7 +1095,7 @@
       "priceGbp": 27.99,
       "wasPriceGbp": 34.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "9pm by Afnan is a Amber Vanilla fragrance for men. Top notes are Apple, Cinnamon, Wild Lavender and Bergamot; middle notes are Orange Blossom and Lily-of-the-Valley; base notes are Vanilla, Tonka Bean, Amber and Patchouli. .",
       "productType": null,
@@ -1670,7 +1670,7 @@
       "priceGbp": 33.99,
       "wasPriceGbp": 34.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Indulge in the intoxicating warmth of Azhrance Spiced, a 100ml EDP perfume. This unique blend of cinnamon, nutmeg, and cognac is perfectly complemented by notes of plum, vanilla, and patchouli. Add a touch of richness to any occasion with this inviting fragrance..",
       "productType": "Eau De Parfum",
