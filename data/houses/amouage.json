@@ -1,7 +1,7 @@
 {
   "retailerId": "amouage",
-  "updatedAt": "2026-12-31T06:19:23.738Z",
-  "seenAt": "2026-12-31T06:19:23.738Z",
+  "updatedAt": "2026-12-31T10:20:04.944Z",
+  "seenAt": "2026-12-31T10:20:04.944Z",
   "source": "live",
   "listings": [
     {
@@ -2059,32 +2059,6 @@
       "variantId": null
     },
     {
-      "retailerSku": "41037",
-      "url": "https://amouage.com/products/meander",
-      "rawTitle": "Meander 100ml",
-      "rawBrand": "vendor-unknown",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Meander_-_100ML1.jpg?v=1758876894",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "house-direct",
-      "description": "Meander explores the exhilarating feeling of happiness in a land of fog, lush green mountains and running streams.. . 25% oil concentration, 6 weeks ageing: 3 weeks maceration, 3 weeks maturation.",
-      "productType": "EDP",
-      "nativePrice": {
-        "amount": 395,
-        "currency": "USD"
-      },
-      "retailerId": "amouage",
-      "firstSeenAt": "2026-08-05T18:12:05.174Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
       "retailerSku": "41025",
       "url": "https://amouage.com/products/imitation-woman",
       "rawTitle": "Imitation Woman 100ml",
@@ -2149,32 +2123,6 @@
       "inStock": true,
       "sectionId": "house-direct",
       "description": "Journey for Woman, expressive with enigmatic undertones of radiance this floral, fruity and leather fragrance illustrates an enchanting journey. . . 20% oil concentration, 6 weeks ageing: 3 weeks maceration, 3 weeks maturation .",
-      "productType": "EDP",
-      "nativePrice": {
-        "amount": 395,
-        "currency": "USD"
-      },
-      "retailerId": "amouage",
-      "firstSeenAt": "2026-08-05T18:12:05.174Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": false,
-      "variantId": null
-    },
-    {
-      "retailerSku": "41027",
-      "url": "https://amouage.com/products/portrayal-woman",
-      "rawTitle": "Portrayal Woman 100ml",
-      "rawBrand": "vendor-unknown",
-      "ean": null,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/PORTRAYAL_100ML_WOMAN.jpg?v=1758802513",
-      "priceGbp": null,
-      "wasPriceGbp": null,
-      "promoEndsAt": null,
-      "inStock": true,
-      "sectionId": "house-direct",
-      "description": "An olfactive portrayal of the 1920s cultural liberation, this floral fragrance is poised with a playful refinement.. 25% oil concentration, 6 weeks ageing: 3 weeks maceration, 3 weeks maturation.",
       "productType": "EDP",
       "nativePrice": {
         "amount": 395,
@@ -2709,6 +2657,60 @@
       "variantId": null
     },
     {
+      "retailerSku": "41037",
+      "url": "https://amouage.com/products/meander",
+      "rawTitle": "Meander 100ml",
+      "rawBrand": "vendor-unknown",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/Meander_-_100ML1.jpg?v=1758876894",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "Meander explores the exhilarating feeling of happiness in a land of fog, lush green mountains and running streams.. . 25% oil concentration, 6 weeks ageing: 3 weeks maceration, 3 weeks maturation.",
+      "productType": "EDP",
+      "nativePrice": {
+        "amount": 395,
+        "currency": "USD"
+      },
+      "retailerId": "amouage",
+      "firstSeenAt": "2026-08-05T18:12:05.174Z",
+      "lastSeenAt": "2026-12-31T06:19:23.738Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-31T10:20:04.944Z",
+      "relistedAt": null,
+      "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
+      "retailerSku": "41027",
+      "url": "https://amouage.com/products/portrayal-woman",
+      "rawTitle": "Portrayal Woman 100ml",
+      "rawBrand": "vendor-unknown",
+      "ean": null,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0823/5099/7796/files/PORTRAYAL_100ML_WOMAN.jpg?v=1758802513",
+      "priceGbp": null,
+      "wasPriceGbp": null,
+      "promoEndsAt": null,
+      "inStock": true,
+      "sectionId": "house-direct",
+      "description": "An olfactive portrayal of the 1920s cultural liberation, this floral fragrance is poised with a playful refinement.. 25% oil concentration, 6 weeks ageing: 3 weeks maceration, 3 weeks maturation.",
+      "productType": "EDP",
+      "nativePrice": {
+        "amount": 395,
+        "currency": "USD"
+      },
+      "retailerId": "amouage",
+      "firstSeenAt": "2026-08-05T18:12:05.174Z",
+      "lastSeenAt": "2026-12-31T06:19:23.738Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-31T10:20:04.944Z",
+      "relistedAt": null,
+      "eligibleForNewBadge": false,
+      "variantId": null
+    },
+    {
       "retailerSku": "41006",
       "url": "https://amouage.com/products/reflection-woman",
       "rawTitle": "Reflection Woman 100ml",
@@ -2728,8 +2730,9 @@
       },
       "retailerId": "amouage",
       "firstSeenAt": "2026-08-05T18:12:05.174Z",
-      "status": "active",
-      "delistedAt": null,
+      "lastSeenAt": "2026-12-31T06:19:23.738Z",
+      "status": "delisted",
+      "delistedAt": "2026-12-31T10:20:04.944Z",
       "relistedAt": null,
       "eligibleForNewBadge": false,
       "variantId": null
