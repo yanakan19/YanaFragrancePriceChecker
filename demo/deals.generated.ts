@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2026-12-31T06:12:38.629Z";
+export const DEALS_GENERATED_AT = "2026-12-31T07:23:30.818Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -5283,11 +5283,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-6298042000957",
-    "price": 32.99,
-    "delivered": false,
+    "price": 28.99,
+    "delivered": true,
     "wasPrice": 36,
-    "percentOff": 8,
-    "retailerId": "beevora",
+    "percentOff": 19,
+    "retailerId": "justmylook",
     "kind": "house",
     "houseName": "French Avenue"
   },
@@ -24285,8 +24285,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "ean-3700550242536",
     "price": 174,
     "delivered": true,
-    "wasPrice": 218,
-    "percentOff": 20,
+    "wasPrice": 217,
+    "percentOff": 19,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -33845,8 +33845,8 @@ export const DEALS_RAW: RawDeal[] = [
     "fragranceId": "bloom-perfumery-glow-100-ml-extrait-de-parfum",
     "price": 133,
     "delivered": true,
-    "wasPrice": 167,
-    "percentOff": 20,
+    "wasPrice": 166,
+    "percentOff": 19,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -39143,20 +39143,20 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-3770004394685",
-    "price": 144,
+    "price": 143,
     "delivered": true,
     "wasPrice": 179,
-    "percentOff": 19,
+    "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
   },
   {
     "fragranceId": "ean-3770004394500",
-    "price": 144,
+    "price": 143,
     "delivered": true,
     "wasPrice": 179,
-    "percentOff": 19,
+    "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
@@ -40453,10 +40453,10 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "bloom-perfumery-cacao-azteque-extrait-50-ml-extrait-de-parfum",
-    "price": 195,
+    "price": 194,
     "delivered": true,
     "wasPrice": 243,
-    "percentOff": 19,
+    "percentOff": 20,
     "retailerId": "nicchia-luxury-uk",
     "kind": "retailer",
     "houseName": null
