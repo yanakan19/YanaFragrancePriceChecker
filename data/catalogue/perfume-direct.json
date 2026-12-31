@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-31T02:11:25.010Z",
-  "seenAt": "2026-12-31T02:11:25.010Z",
+  "updatedAt": "2026-12-31T06:15:44.619Z",
+  "seenAt": "2026-12-31T06:15:44.619Z",
   "source": "live",
   "listings": [
     {
@@ -12763,7 +12763,7 @@
       "priceGbp": 21.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: . Fresh, radiant and effortlessly elegant, Maison Alhambra Glacier Bella captures the beauty of crisp florals and soft fruity accords with a warm, musky finish. This long-lasting Eau de Parfum offers a clean yet sophisticated scent that transitions seamlessly from day to night, making it a versatile addition to any fragrance collection. . . Fragrance Type: . Vanilla, Powdery . . Fragrance Notes: . Top Notes: Green Pear . Middle Notes: Bergamot . Base Notes: Vanilla Pod . . Launched: . 2024 .",
       "productType": "Unisex Perfume",

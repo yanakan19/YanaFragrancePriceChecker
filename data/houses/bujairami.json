@@ -1,7 +1,7 @@
 {
   "retailerId": "bujairami",
-  "updatedAt": "2026-12-31T02:12:51.026Z",
-  "seenAt": "2026-12-31T02:12:51.026Z",
+  "updatedAt": "2026-12-31T06:15:50.010Z",
+  "seenAt": "2026-12-31T06:15:50.010Z",
   "source": "live",
   "listings": [
     {
@@ -950,7 +950,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "A luxurious and captivating fragrance that opens with the elegant floral warmth of rose and the exotic spice of saffron. At its heart, rich agarwood (oud) adds depth and intensity, while ambergris and black pepper create a warm, spicy, and sophisticated finish. . Fragrance Notes . Top: Rose, Saffron . . Heart: Agarwood (Oud) . . Base: Ambergris, Black Pepper . . Profile: Floral • Spicy • Woody • Warm • Rich • Sophisticated .",
       "productType": "Perfume",
