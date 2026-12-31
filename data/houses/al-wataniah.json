@@ -1,7 +1,7 @@
 {
   "retailerId": "al-wataniah",
-  "updatedAt": "2026-12-31T10:20:04.260Z",
-  "seenAt": "2026-12-31T10:20:04.260Z",
+  "updatedAt": "2026-12-31T14:15:03.662Z",
+  "seenAt": "2026-12-31T14:15:03.662Z",
   "source": "live",
   "listings": [
     {
@@ -14,9 +14,9 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
-      "description": "Built around its floral woody leather character, Kayaan Classic reveals a fresh, elegant and refined signature designed to leave a lasting impression..",
+      "description": "Built around its floral woody leather character, Kayaan Classic reveals a fresh, elegant and refined signature designed to leave a lasting impression. *Pre-orders are now open. Delivery processing will begin from 5th January* .",
       "productType": null,
       "nativePrice": {
         "amount": 81.25,
@@ -2280,7 +2280,7 @@
       "priceGbp": null,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "house-direct",
       "description": "An expression of depth and quiet allure. Incense and Leather reveal a dark intensity, softened by Patchouli and Myrrh. Cedarwood and Davana leave a warm, sensual trail of timeless elegance..",
       "productType": null,

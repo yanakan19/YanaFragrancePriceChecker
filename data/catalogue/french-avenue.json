@@ -1,7 +1,7 @@
 {
   "retailerId": "french-avenue",
-  "updatedAt": "2026-12-31T10:15:45.606Z",
-  "seenAt": "2026-12-31T10:15:45.606Z",
+  "updatedAt": "2026-12-31T14:15:14.909Z",
+  "seenAt": "2026-12-31T14:15:14.909Z",
   "source": "live",
   "listings": [
     {
@@ -106,7 +106,7 @@
       "priceGbp": 15,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": null,
       "productType": "Storable Product",

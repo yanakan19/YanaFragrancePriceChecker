@@ -1,7 +1,7 @@
 {
   "retailerId": "beaute-boulevard",
-  "updatedAt": "2026-12-31T10:15:45.606Z",
-  "seenAt": "2026-12-31T10:15:45.606Z",
+  "updatedAt": "2026-12-31T14:15:14.909Z",
+  "seenAt": "2026-12-31T14:15:14.909Z",
   "source": "live",
   "listings": [
     {
@@ -24532,7 +24532,7 @@
       "priceGbp": 31.99,
       "wasPriceGbp": 47,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Experience the vibrant spirit of DKNY Be Delicious Eau de Parfum , a modern classic that captures the essence of urban sophistication and natural freshness. This exquisite 100ml spray unfolds like a crisp, sun-kissed apple in full bloom—invigorating the senses with its sparkling fusion of juicy green apple, succulent grapefruit, and luscious cucumber.. At the heart, delicate floral notes of magnolia and violet weave a soft, feminine elegance, while a warm embrace of creamy woods and sensual amber lingers on the skin, embodying confidence and allure. Be Delicious isn’t just a fragrance—it’s a vibrant expression of vitality, bursting with youthful energy and effortless charm.. Perfect for the woman who embodies modern grace and playful sophistication, this fragrance invites you to celebrate every moment with a fresh and fruity sparkle that captivates and inspires. Elevate your signature scent with DKNY’s iconic Be Delicious Eau de Parfum —where bold freshness meets timeless elegance..",
       "productType": "Cosmetics",
@@ -49372,7 +49372,7 @@
       "priceGbp": 65.99,
       "wasPriceGbp": 95,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "The Gucci Bamboo Eau de Parfum is a sophisticated and alluring scent that embodies the essence of Gucci's signature style. This fragrance is characterised by its delicate balance of Bergamot, Orange Blossom, and Ylang-Ylang, which evoke the exotic allure of a tropical paradise.. Suited to the modern woman who values elegance and refinement, Gucci Bamboo Eau de Parfum is a versatile fragrance that can be worn for both everyday occasions and more formal events. Its subtle yet distinctive scent is designed to leave a lasting impression, making it the perfect choice for anyone who wants to make a statement without drawing attention away from their true character.. Gucci is a renowned luxury fashion house that has been synonymous with style and sophistication for generations. From its iconic handbags to its stunning fragrances, Gucci continues to inspire and delight those who value high-quality craftsmanship and timeless design. Discover Gucci at Beaute Boulevard..",
       "productType": "Cosmetics",
