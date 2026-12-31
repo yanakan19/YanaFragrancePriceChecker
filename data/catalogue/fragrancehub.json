@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrancehub",
-  "updatedAt": "2026-12-30T22:21:55.987Z",
-  "seenAt": "2026-12-30T22:21:55.987Z",
+  "updatedAt": "2026-12-31T02:11:25.010Z",
+  "seenAt": "2026-12-31T02:11:25.010Z",
   "source": "live",
   "listings": [
     {
@@ -3372,7 +3372,7 @@
       "priceGbp": 44.99,
       "wasPriceGbp": 54.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Liquid Brun – Limited Edition Extrait de Parfum (150ml). Liquid Brun Limited Edition Extrait is a rich, warm, and seductive fragrance with a refined gourmand edge. It opens with bright bergamot, spiced cardamom and cinnamon, softened by elegant orange blossom. The heart reveals resinous elemi blended with smooth vanilla, adding depth and creaminess. The dry-down is powerful and long-lasting, featuring modern ambroxan, sweet praline, smoky guaiac wood, and soft musk.. Bold, luxurious, and long-lasting, Liquid Brun is designed for confident wearers who appreciate depth and presence.. Notes: . Top: Bergamot, Cardamom, Cinnamon, Orange Blossom. Middle: Elemi, Vanilla. Base: Ambroxan, Praline, Guaiac Wood, Musk.",
       "productType": null,
