@@ -6,7 +6,7 @@
 //
 // Regenerate: npm run links:resolve
 
-export const FRAGRANCE_LINKS_AT = "2026-12-30T10:47:26.681Z";
+export const FRAGRANCE_LINKS_AT = "2026-12-31T10:56:35.395Z";
 
 export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "100bon|davanavanille": ["","https://www.100bon.com/products/davana-vanille-50ml"],
@@ -8018,6 +8018,8 @@ export const FRAGRANCE_LINKS: Record<string, readonly [string, string]> = {
   "risala|touqsilver": ["","https://risala.ae/products/touq-silver"],
   "risala|touqsilver|edp": ["","https://risala.ae/products/touq-silver"],
   "risala|zafer|edp": ["","https://risala.ae/products/zafer-eau-de-parfum"],
+  "rituals|fleursdelhimalaya": ["","https://www.rituals.com/en-gb/fleurs-de-lhimalaya-50ml-1110006.html"],
+  "rituals|fleursdelhimalaya|edp": ["","https://www.rituals.com/en-gb/fleurs-de-lhimalaya-50ml-1110006.html"],
   "rituals|theritualofayurvedahome": ["","https://www.rituals.com/en-gb/the-ritual-of-ayurveda-home-perfume-200ml-1120788.html"],
   "rituals|theritualofayurvedahome|unstated": ["","https://www.rituals.com/en-gb/the-ritual-of-ayurveda-home-perfume-200ml-1120788.html"],
   "rituals|theritualofkarmahome": ["","https://www.rituals.com/en-gb/the-ritual-of-karma-home-perfume-200ml-1120791.html"],
