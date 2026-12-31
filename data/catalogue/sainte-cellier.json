@@ -1,7 +1,7 @@
 {
   "retailerId": "sainte-cellier",
-  "updatedAt": "2026-12-31T14:15:14.909Z",
-  "seenAt": "2026-12-31T14:15:14.909Z",
+  "updatedAt": "2026-12-31T18:10:44.709Z",
+  "seenAt": "2026-12-31T18:10:44.709Z",
   "source": "live",
   "listings": [
     {
@@ -628,7 +628,7 @@
     {
       "retailerSku": "SCISA9",
       "url": "https://saintecellier.com/products/dafneis",
-      "rawTitle": "DAFNEÏS Full Size 50ml | 1.7oz",
+      "rawTitle": "DAFNEÏS Full Size 50ml | 1.7oz (Pre-order, ships mid-January)",
       "rawBrand": "ISABELLE LARIGNON",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/IsabelleLarignon_1_-5.png?v=1792598193",
@@ -637,9 +637,10 @@
       "promoEndsAt": null,
       "inStock": false,
       "sectionId": "shopify-products-json",
-      "description": "Eau de Parfum. . Dafneïs began with an aesthetic revelation. Standing before Gian Lorenzo Bernini's Apollo and Daphne, Isabelle Larignon found herself undone by it, and the perfume that followed is a tribute to the sculptor, to Italy, and to woman.. Built around an accord of iris, orange blossom and woods, Dafneïs holds the minerality of white marble, the deep-rootedness and melancholy of a woman mid-metamorphosis, and the composed elegance of the Italian Renaissance.. The formula follows Ovid. First the whiteness and cold mineral surface of Bernini's marble, in white sandalwood and orange blossom. Then Apollo's pursuit and Daphne's frantic flight, her body exhausted and overcome by the exertion, in styrax. Then the heavy torpor that seizes her: once-nimble feet becoming immobile roots in Corps Racine®, iris and patchouli; her chest enveloped in a thin bark of cedar and vetiver; her hair becoming foliage and her arms branches, in galbazine and laurel. Immortelle closes the composition, a tribute to a woman's vow to remain her own for ever.. The box tells the myth in four stages, illustrated like engravings by the French artist Dimitri Rybaltchenko. Its lid shows Eros drawing two arrows, gold for Apollo and lead for Daphne; the four sides carry the chase; the cross-shaped interior of the base shows the metamorphosis beginning, seen from Bernini's own angle; and the case for the travel size completes it, Daphne now a laurel bush with her heart still beating beneath the bark. The details reveal themselves slowly, to anyone curious enough to look for them.. . Some of the ingredients used: . Iris, Corps Racine®, Orange Blossom, Peruvian Balsam, Sandalwood, Styrax, Amyris, Virginia Cedar, Immortelle, Patchouli, Vetiver. Perfumer: Isabelle Larignon, 2026. . inci list: Alcohol Denat. (75% VOL.), Parfum (Fragrance), Aqua (Water), Juniperus Virginiana Oil, Citrus Aurantium Bergamia Peel Oil, Pogostemon Cablin Oil, Limonene, Linalyl Acetate, Linalool, Alpha-Isomethyl Ionone, Acetyl Cedrene, Pinene, Beta-Caryophyllene, Santalum Album Oil, Santalol, Farnesol, Myroxylon Pereirae Oil/Extract, Benzyl Benzoate, Geraniol, Carvone, Hydroxycitronellal, Benzyl Cinnamate, Cinnamyl Alcohol, Citral, Geranyl Acetate, Alpha-Terpinene, Terpinolene, Benzyl Alcohol, Terpineol, Citronellol, Eugenol, Laurus Nobilis Leaf Oil, Cinnamal, Trimethylcyclopentenyl Methylisopentenol, Menthol .",
+      "description": "Eau de Parfum. Pre-order: Dafneïs is being restocked. Order the 50ml by Thursday 7 January for 10% off, applied automatically at checkout. Pre-orders are expected to ship from mid-January.. . Dafneïs began with an aesthetic revelation. Standing before Gian Lorenzo Bernini's Apollo and Daphne, Isabelle Larignon found herself undone by it, and the perfume that followed is a tribute to the sculptor, to Italy, and to woman.. Built around an accord of iris, orange blossom and woods, Dafneïs holds the minerality of white marble, the deep-rootedness and melancholy of a woman mid-metamorphosis, and the composed elegance of the Italian Renaissance.. The formula follows Ovid. First the whiteness and cold mineral surface of Bernini's marble, in white sandalwood and orange blossom. Then Apollo's pursuit and Daphne's frantic flight, her body exhausted and overcome by the exertion, in styrax. Then the heavy torpor that seizes her: once-nimble feet becoming immobile roots in Corps Racine®, iris and patchouli; her chest enveloped in a thin bark of cedar and vetiver; her hair becoming foliage and her arms branches, in galbazine and laurel. Immortelle closes the composition, a tribute to a woman's vow to remain her own for ever.. The box tells the myth in four stages, illustrated like engravings by the French artist Dimitri Rybaltchenko. Its lid shows Eros drawing two arrows, gold for Apollo and lead for Daphne; the four sides carry the chase; the cross-shaped interior of the base shows the metamorphosis beginning, seen from Bernini's own angle; and the case for the travel size completes it, Daphne now a laurel bush with her heart still beating beneath the bark. The details reveal themselves slowly, to anyone curious enough to look for them.. . Some of the ingredients used: . Iris, Corps Racine®, Orange Blossom, Peruvian Balsam, Sandalwood, Styrax, Amyris, Virginia Cedar, Immortelle, Patchouli, Vetiver. Perfumer: Isabelle Larignon, 2026. . inci list: Alcohol Denat. (75% VOL.), Parfum (Fragrance), Aqua (Water), Juniperus Virginiana Oil, Citrus Aurantium Bergamia Peel Oil, Pogostemon Cablin Oil, Limonene, Linalyl Acetate, Linalool, Alpha-Isomethyl Ionone, Acetyl Cedrene, Pinene, Beta-Caryophyllene, Santalum Album Oil, Santalol, Farnesol, Myroxylon Pereirae Oil/Extract, Benzyl Benzoate, Geraniol, Carvone, Hydroxycitronellal, Benzyl Cinnamate, Cinnamyl Alcohol, Citral, Geranyl Acetate, Alpha-Terpinene, Terpinolene, Benzyl Alcohol, Terpineol, Citronellol, Eugenol, Laurus Nobilis Leaf Oil, Cinnamal, Trimethylcyclopentenyl Methylisopentenol, Menthol .",
       "productType": "EAU DE PARFUM",
       "nativePrice": null,
+      "availability": "preOrder",
       "retailerId": "sainte-cellier",
       "firstSeenAt": "2026-10-21T18:04:26.200Z",
       "status": "active",
@@ -858,7 +859,7 @@
     {
       "retailerSku": "SCNOS3",
       "url": "https://saintecellier.com/products/teen",
-      "rawTitle": "TEEN",
+      "rawTitle": "TEEN Full Size 50ml | 1.7oz",
       "rawBrand": "NOSTOS",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/Nostos-3.png?v=1790260098",
@@ -881,7 +882,7 @@
     {
       "retailerSku": "SCNOS2",
       "url": "https://saintecellier.com/products/shiver",
-      "rawTitle": "SHIVER",
+      "rawTitle": "SHIVER Full Size 50ml | 1.7oz",
       "rawBrand": "NOSTOS",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/Nostos-2.png?v=1790258590",
@@ -904,7 +905,7 @@
     {
       "retailerSku": "SCNOS1",
       "url": "https://saintecellier.com/products/calico",
-      "rawTitle": "CALICO",
+      "rawTitle": "CALICO Full Size 50ml | 1.7oz",
       "rawBrand": "NOSTOS",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0635/8328/9569/files/Nostos-1.png?v=1790257302",

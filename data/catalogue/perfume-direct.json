@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2026-12-31T14:15:28.773Z",
-  "seenAt": "2026-12-31T14:15:28.773Z",
+  "updatedAt": "2026-12-31T18:10:56.778Z",
+  "seenAt": "2026-12-31T18:10:56.778Z",
   "source": "live",
   "listings": [
     {
@@ -11022,7 +11022,7 @@
       "priceGbp": 69.99,
       "wasPriceGbp": 90.2,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: . Carolina Herrera Bad Boy Cobalt Absolute Eau de Parfum is a bold and magnetic men’s fragrance with a powerful, sophisticated character. Aromatic and spicy notes combine with rich woody and sensual accords to create an intense scent with captivating depth. Presented in the iconic lightning bolt bottle, this Eau de Parfum is perfect for evenings, special occasions and making a confident statement. . . Fragrance Type: . Aromatic, Woody . . Fragrance Notes: . - Top notes: Blue Lavender, Blue Sage, Elemi . - Middle notes: Truffle, Geranium, Oud . - Base notes: Vanilla, Oak, Vetiver . . Launched: . 2025 .",
       "productType": "Men's Aftershave",
@@ -30718,7 +30718,7 @@
       "priceGbp": 84.99,
       "wasPriceGbp": 89.99,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Products: Bring the elegance of a tuxedo cat to your home with this LEGO Ideas set. With 1,710 pieces , it recreates the classic black-and-white feline in stunning detail, standing over 32 cm tall . Adjustable features let you pose the head, ears, paws, and tail, while optional yellow or blue eyes and an open or closed mouth let you customise its expression. Designed for adult builders, it’s a display-focused set that combines creative construction with aesthetic appeal. Perfect for cat lovers and LEGO enthusiasts, it makes a striking decorative piece or a standout addition to any LEGO collection.. Age Restrictions: 18+. No. of Pieces: 1710. Dimensions: H 32cm x W 18cm x D 17cm.",
       "productType": "LEGO",

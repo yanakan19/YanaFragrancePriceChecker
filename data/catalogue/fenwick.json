@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2026-12-31T14:15:28.773Z",
-  "seenAt": "2026-12-31T14:15:28.773Z",
+  "updatedAt": "2026-12-31T18:10:56.778Z",
+  "seenAt": "2026-12-31T18:10:56.778Z",
   "source": "live",
   "listings": [
     {
@@ -3510,7 +3510,7 @@
       "priceGbp": 255,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover an intensified interpretation of Outcast Blue from Maison Ex Nihilo. This luxurious unisex Extrait de Parfum offers a concentrated expression of the signature fragrance..",
       "productType": "Unisex Fragrance",
@@ -24808,7 +24808,7 @@
       "priceGbp": 80,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": false,
+      "inStock": true,
       "sectionId": "shopify-products-json",
       "description": "Chance Eau Splendide Eau de Parfum by CHANEL elevates the fragrance wardrobe with a bright, modern signature. Refined yet expressive, it transforms everyday wear into a more memorable scent statement..",
       "productType": "Women's Fragrances",
