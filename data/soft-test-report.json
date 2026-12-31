@@ -41,7 +41,7 @@
       "check": "ca-launch-ladder",
       "file": "tests/socialLaunchVideosSitesData.test.ts",
       "title": "Gucci Rush 75ml: at least 5 shops, each rung under or over its price",
-      "message": "expected 3 to be greater than or equal to 5"
+      "message": "expected 4 to be greater than or equal to 5"
     },
     {
       "check": "in-launch-azzaro-chrome-for-him",
