@@ -7236,7 +7236,7 @@
   },
   {
    "reasons": [
-    "two different barcodes: 8435415022958, 8435415066105, 8435415092081, 8435415118651",
+    "two different barcodes: 8435415022958, 8435415066105, 8435415092081",
     "a shop lists more than one: paco-perfumerias-uk"
    ],
    "members": [
@@ -7274,18 +7274,6 @@
      "signature": "1x125fragrance|1x20fragrance",
      "shops": [
       "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-ean-8435415118651",
-     "brand": "Jean Paul Gaultier",
-     "name": "Le Male 125ml Eau de Toilette + 20ml Set",
-     "concentration": "Eau de Toilette",
-     "ean": "8435415118651",
-     "scent": "le male",
-     "signature": "1x125fragrance|1x20fragrance",
-     "shops": [
-      "fragrance-click"
      ]
     },
     {
