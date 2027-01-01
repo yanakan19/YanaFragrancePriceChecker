@@ -1,26 +1,26 @@
 {
   "region": "CA",
   "currency": "CAD",
-  "builtAt": "2026-12-31T13:30:44.339Z",
+  "builtAt": "2027-01-01T14:02:52.307Z",
   "published": true,
   "note": "Public beta (docs/INTERNATIONAL-PLAN.md): the /ca/ pages are built from these files at deploy time.",
   "shopsWired": 20,
   "shopsEnabled": 11,
   "shopsPriced": 11,
-  "crawlMinutes": 6.78,
-  "harvestRanAt": "2026-12-31T13:23:56.828Z",
-  "listingsPriced": 49951,
-  "listingsKept": 39274,
+  "crawlMinutes": 8.6,
+  "harvestRanAt": "2027-01-01T13:54:15.460Z",
+  "listingsPriced": 49959,
+  "listingsKept": 39281,
   "staleAfterDays": 7,
-  "products": 28319,
+  "products": 28325,
   "productsWithTwoOrMoreShops": 6651,
   "shareWithTwoOrMoreShops": 0.235,
   "productsWithTwoOrMoreIndependentShops": 6651,
   "shareWithTwoOrMoreIndependentShops": 0.235,
-  "productsWithThreeOrMoreShops": 2476,
+  "productsWithThreeOrMoreShops": 2477,
   "medianPriceGap": 0.248,
   "listingBarcodeShare": 0.245,
-  "productsMatchingUkByBarcode": 2816,
+  "productsMatchingUkByBarcode": 2815,
   "shops": [
     {
       "id": "discount-fragrances-ca",
@@ -34,7 +34,7 @@
     },
     {
       "id": "fragrance-online-co",
-      "products": 961,
+      "products": 965,
       "shared": 571
     },
     {
@@ -45,12 +45,12 @@
     {
       "id": "maximum-fragrance",
       "products": 9720,
-      "shared": 4581
+      "shared": 4582
     },
     {
       "id": "my-royal-musk",
       "products": 1610,
-      "shared": 552
+      "shared": 551
     },
     {
       "id": "niche-essence",
@@ -59,7 +59,7 @@
     },
     {
       "id": "parfum-exquis",
-      "products": 3110,
+      "products": 3113,
       "shared": 355
     },
     {
@@ -75,17 +75,17 @@
     {
       "id": "perfumeonline-ca",
       "products": 13509,
-      "shared": 5509
+      "shared": 5510
     }
   ],
-  "productsShown": 28319,
-  "productsWithUkPhoto": 6244,
+  "productsShown": 28325,
+  "productsWithUkPhoto": 6216,
   "productsWithUkPhotoByBarcode": 1556,
-  "productsWithUkPhotoByName": 4688,
-  "listingsWithReference": 12839,
-  "offersWithCorroboratedReference": 3941,
-  "deals": 1183,
-  "shareWithUkPhoto": 0.22,
+  "productsWithUkPhotoByName": 4660,
+  "listingsWithReference": 12843,
+  "offersWithCorroboratedReference": 3943,
+  "deals": 1177,
+  "shareWithUkPhoto": 0.219,
   "goNoGo": {
     "bar": "Proceed if at least a quarter of products have two or more shops (plan section 7).",
     "meetsBar": false,
