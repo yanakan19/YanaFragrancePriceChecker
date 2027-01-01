@@ -1,6 +1,6 @@
 {
  "note": "Written by scripts/build-demo-catalogue.ts (src/catalogue/setMatch.ts). groups were folded into one set; refused were left apart for a person to look at.",
- "folded": 157,
+ "folded": 158,
  "groups": [
   {
    "canonical": "set-abercrombie-and-fitch-fierce-gift-set-edc-100ml-edc-10ml",
@@ -893,6 +893,39 @@
      "signature": "1x226body|1x50fragrance",
      "shops": [
       "the-beauty-store-uk"
+     ]
+    }
+   ]
+  },
+  {
+   "canonical": "set-ean-3274872511200",
+   "absorbed": [
+    "set-givenchy-irresistible-gift-set-35ml-edp-12-5ml-edp"
+   ],
+   "members": [
+    {
+     "id": "set-ean-3274872511200",
+     "brand": "Givenchy",
+     "name": "Irresistible Eau De Parfum Gift Set 30ml",
+     "concentration": "Eau de Parfum",
+     "ean": "3274872511200",
+     "scent": "irresistible",
+     "signature": "1x12.5fragrance|1x35fragrance",
+     "shops": [
+      "justmylook",
+      "perfume-direct"
+     ]
+    },
+    {
+     "id": "set-givenchy-irresistible-gift-set-35ml-edp-12-5ml-edp",
+     "brand": "Givenchy",
+     "name": "Irresistible Gift Set 35ml EDP + 12.5ml EDP",
+     "concentration": "Eau de Parfum",
+     "ean": null,
+     "scent": "irresistible",
+     "signature": "1x12.5fragrance|1x35fragrance",
+     "shops": [
+      "mybeauty-boutique"
      ]
     }
    ]
@@ -5788,38 +5821,6 @@
      "signature": "1x80fragrance|3p",
      "shops": [
       "paco-perfumerias-uk"
-     ]
-    }
-   ]
-  },
-  {
-   "reasons": [
-    "price spread 1.54 is over 1.5"
-   ],
-   "members": [
-    {
-     "id": "set-ean-3274872511200",
-     "brand": "Givenchy",
-     "name": "Irresistible Eau De Parfum Gift Set 30ml",
-     "concentration": "Eau de Parfum",
-     "ean": "3274872511200",
-     "scent": "irresistible",
-     "signature": "1x12.5fragrance|1x35fragrance",
-     "shops": [
-      "justmylook",
-      "perfume-direct"
-     ]
-    },
-    {
-     "id": "set-givenchy-irresistible-gift-set-35ml-edp-12-5ml-edp",
-     "brand": "Givenchy",
-     "name": "Irresistible Gift Set 35ml EDP + 12.5ml EDP",
-     "concentration": "Eau de Parfum",
-     "ean": null,
-     "scent": "irresistible",
-     "signature": "1x12.5fragrance|1x35fragrance",
-     "shops": [
-      "mybeauty-boutique"
      ]
     }
    ]
