@@ -1,7 +1,7 @@
 {
   "retailerId": "reef",
-  "updatedAt": "2027-01-01T02:15:25.868Z",
-  "seenAt": "2027-01-01T02:15:25.868Z",
+  "updatedAt": "2027-01-01T10:18:59.352Z",
+  "seenAt": "2027-01-01T10:18:59.352Z",
   "source": "live",
   "listings": [
     {
@@ -274,7 +274,7 @@
       "description": "Fall in love with Princess Reef, which combines the freshness of citrus with the delicacy of Damask rose and the warmth of vanilla and amber.",
       "priceGbp": null,
       "wasPriceGbp": null,
-      "promoEndsAt": "2027-12-31T00:00:00.000Z",
+      "promoEndsAt": "2028-12-31T00:00:00.000Z",
       "inStock": true,
       "sectionId": "house-direct",
       "rating": null,
@@ -482,7 +482,7 @@
       "description": "Order Reef 15 from Reef Parfum. A men's fragrance that blends aromatic freshness, floral notes, and the woody depth of oud.",
       "priceGbp": null,
       "wasPriceGbp": null,
-      "promoEndsAt": "2027-12-31T00:00:00.000Z",
+      "promoEndsAt": "2028-12-31T00:00:00.000Z",
       "inStock": true,
       "sectionId": "house-direct",
       "rating": null,
