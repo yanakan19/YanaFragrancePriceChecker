@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2027-01-01T10:14:34.576Z",
-  "seenAt": "2027-01-01T10:14:34.576Z",
+  "updatedAt": "2027-01-01T14:15:12.574Z",
+  "seenAt": "2027-01-01T14:15:12.574Z",
   "source": "live",
   "listings": [
     {
@@ -44387,7 +44387,7 @@
       "priceGbp": 27.99,
       "wasPriceGbp": 66,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Polo Sport Fresh by Ralph Lauren is a an aromatic aquatic fragrance for men. A fresh and energetic fragrance with a cooling citrus mixed with a woody twist. Polo Sport Fresh is a clean, crisp scent that keeps you cool all day long. The masculine fragrance is perfect for daily use, in the office or the gym. Mandarin contrasts with vibrant and aromatic sage and frozen wood accord. Fragrance Type: Aromatic, Aquatic Fragrance Notes: - Top Notes: Mint - Middle Notes: Seaweed, Algae - Base Notes: Nutmeg, Oakmoss & Sandalwood Launched: 2021",
       "productType": "Men's Aftershave",

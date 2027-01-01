@@ -1,7 +1,7 @@
 {
   "retailerId": "assaf",
-  "updatedAt": "2027-01-01T10:15:45.353Z",
-  "seenAt": "2027-01-01T10:15:45.353Z",
+  "updatedAt": "2027-01-01T14:16:39.972Z",
+  "seenAt": "2027-01-01T14:16:39.972Z",
   "source": "live",
   "listings": [
     {
@@ -1764,10 +1764,10 @@
       "description": "This set includes:. Tobacco Jam; Miss Gris; Miss Sakura; Pink Lady; Gris Erik; Frankel Aventus. Six samples, 3 ml each.. .",
       "productType": "Gift Set",
       "nativePrice": {
-        "amount": 75,
+        "amount": 49,
         "currency": "AED"
       },
-      "nativeWasPrice": 199,
+      "nativeWasPrice": 99,
       "retailerId": "assaf",
       "firstSeenAt": "2026-12-01T15:11:07.420Z",
       "status": "active",
@@ -2678,7 +2678,7 @@
       "description": "This set includes:. Troy Enable (150 ml); I’m Here Enable (150 ml); Rebel Enable (150 ml); A pair of ASSAF sunglasses.. .",
       "productType": "Gift Set",
       "nativePrice": {
-        "amount": 175,
+        "amount": 179,
         "currency": "AED"
       },
       "nativeWasPrice": 459,
