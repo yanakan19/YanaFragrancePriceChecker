@@ -1,7 +1,7 @@
 {
   "retailerId": "oud-arabian",
-  "updatedAt": "2027-01-01T18:10:49.304Z",
-  "seenAt": "2027-01-01T18:10:49.304Z",
+  "updatedAt": "2027-01-01T22:24:08.482Z",
+  "seenAt": "2027-01-01T22:24:08.482Z",
   "source": "live",
   "listings": [
     {
@@ -543,8 +543,8 @@
       "inStock": true,
       "sectionId": "sitemap",
       "rating": {
-        "value": 3,
-        "count": 5
+        "value": 2.67,
+        "count": 6
       },
       "retailerId": "oud-arabian",
       "firstSeenAt": "2026-08-05T12:50:37.260Z",
