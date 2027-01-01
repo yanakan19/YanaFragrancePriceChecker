@@ -1,13 +1,13 @@
 {
   "region": "IN",
   "currency": "INR",
-  "ranAt": "2026-12-31T01:07:42.607Z",
-  "minutes": 55.34,
+  "ranAt": "2027-01-01T01:27:46.316Z",
+  "minutes": 55.35,
   "dryRun": false,
   "shopsWired": 21,
   "shopsEnabled": 18,
   "shopsPriced": 18,
-  "listingsKept": 23378,
+  "listingsKept": 23382,
   "shops": [
     {
       "id": "nykaa",
@@ -15,11 +15,11 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1220,
-      "priced": 1220,
-      "kept": 1190,
-      "withBarcode": 163,
-      "pagesFetched": 1378,
+      "listingsRead": 1202,
+      "priced": 1202,
+      "kept": 1171,
+      "withBarcode": 210,
+      "pagesFetched": 1364,
       "seconds": 3300,
       "currency": "JSON-LD offers named: INR",
       "errors": [
@@ -36,7 +36,7 @@
         "https://www.nykaa.com/ulric-de-varens-flash-eau-de-toilette-natural-spray-for-men/p/9329009: HTTP 404",
         "https://www.nykaa.com/giorgio-armani-si-passione-eau-de-parfum-100ml/p/363622: HTTP 404",
         "https://www.nykaa.com/ajmal-india-amir-two-eau-de-perfume-gift/p/21243141: HTTP 404",
-        "sitemap: 3259 product address(es) found, first read https://www.nykaa.com/yves-saint-laurent-libre-eau-de-parfum/p/709516"
+        "sitemap: 3250 product address(es) found, first read https://www.nykaa.com/yves-saint-laurent-libre-eau-de-parfum/p/709516"
       ]
     },
     {
@@ -66,7 +66,7 @@
       "kept": 6920,
       "withBarcode": 0,
       "pagesFetched": 37,
-      "seconds": 69,
+      "seconds": 68,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -76,12 +76,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 6996,
-      "priced": 6996,
-      "kept": 5818,
+      "listingsRead": 7022,
+      "priced": 7022,
+      "kept": 5834,
       "withBarcode": 0,
       "pagesFetched": 29,
-      "seconds": 47,
+      "seconds": 52,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -106,11 +106,11 @@
       "route": "og-price",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1070,
-      "priced": 1070,
-      "kept": 1017,
+      "listingsRead": 1077,
+      "priced": 1077,
+      "kept": 1024,
       "withBarcode": 0,
-      "pagesFetched": 1072,
+      "pagesFetched": 1079,
       "seconds": 3301,
       "currency": "og:price tags named: INR",
       "errors": [
@@ -119,7 +119,7 @@
       ],
       "diagnostics": [
         "https://www.aarfragrances.com/product/naseem-aura-3: HTTP 404",
-        "sitemap: 2396 product address(es)"
+        "sitemap: 2395 product address(es)"
       ]
     },
     {
@@ -148,7 +148,7 @@
       "kept": 378,
       "withBarcode": 0,
       "pagesFetched": 8,
-      "seconds": 13,
+      "seconds": 12,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -193,7 +193,7 @@
       "kept": 0,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 6,
+      "seconds": 7,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
@@ -223,7 +223,7 @@
       "kept": 2,
       "withBarcode": 0,
       "pagesFetched": 12,
-      "seconds": 37,
+      "seconds": 36,
       "currency": "JSON-LD offers named: INR",
       "errors": [],
       "diagnostics": [
@@ -282,12 +282,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 1745,
-      "priced": 1731,
+      "listingsRead": 1740,
+      "priced": 1726,
       "kept": 1440,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 18,
+      "seconds": 19,
       "currency": "the storefront publishes INR at rate 1, settles in INR",
       "errors": []
     },
