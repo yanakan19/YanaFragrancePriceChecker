@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2027-01-01T02:10:35.849Z",
-  "seenAt": "2027-01-01T02:10:35.849Z",
+  "updatedAt": "2027-01-01T06:15:23.440Z",
+  "seenAt": "2027-01-01T06:15:23.440Z",
   "source": "live",
   "listings": [
     {
@@ -56709,7 +56709,7 @@
       "priceGbp": 19.99,
       "wasPriceGbp": 95,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Kenzo Amour. Indulge in the captivating allure of Kenzo Amour , a fragrance that embodies the essence of love and adventure. This exquisite Eau de Parfum offers a harmonious blend of floral and oriental notes, creating a warm and inviting scent that lingers throughout the day. With top notes of cherry blossom and rice, it transitions beautifully into a heart of frangipani and white musk, evoking a sense of serenity and comfort.. The Kenzo Amour is perfect for the modern woman who seeks a signature scent that is both unique and memorable. Its elegant bottle design reflects the beauty of the fragrance within, making it a stunning addition to your perfume collection. Ideal for any occasion, this perfume enhances your natural charm and leaves a lasting impression.. Experience the enchanting journey of Kenzo Amour and let its captivating aroma take you to far-off places. Whether you’re dressing up for a special event or enjoying a casual day out, this fragrance is your perfect companion. Elevate your fragrance game with KENZO Amour!.",
       "productType": "Eau de Parfum",

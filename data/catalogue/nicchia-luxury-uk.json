@@ -1,7 +1,7 @@
 {
   "retailerId": "nicchia-luxury-uk",
-  "updatedAt": "2027-01-01T02:10:59.211Z",
-  "seenAt": "2027-01-01T02:10:59.211Z",
+  "updatedAt": "2027-01-01T06:15:02.700Z",
+  "seenAt": "2027-01-01T06:15:02.700Z",
   "source": "live",
   "listings": [
     {
@@ -78375,7 +78375,7 @@
       "priceGbp": 8,
       "wasPriceGbp": 10,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Alla spirulina.. Con la sua fragranza intensa e dai sentori salati, questo shampoo delicato rievoca il sole, la brezza marina e la sabbia. Ricca di proteine, oliogelementi, vitamine e minerali, l’alga spirulina è nota per il suo potere rivitalizzante: le sue naturali proprietà rinforzanti conferiscono volume, elasticità e tono ai capelli, riportando il cuoio capelluto al suo naturale equilibrio..",
       "productType": "Shampoo",

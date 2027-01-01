@@ -1,7 +1,7 @@
 {
   "retailerId": "beaute-boulevard",
-  "updatedAt": "2027-01-01T02:10:35.849Z",
-  "seenAt": "2027-01-01T02:10:35.849Z",
+  "updatedAt": "2027-01-01T06:15:23.440Z",
+  "seenAt": "2027-01-01T06:15:23.440Z",
   "source": "live",
   "listings": [
     {
@@ -5511,7 +5511,7 @@
       "priceGbp": 40.99,
       "wasPriceGbp": 55.5,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Lanvin Rumeur 2 Rose Eau de Parfum is a poetic celebration of modern femininity, where delicate elegance meets daring spirit. This enchanting 50ml spray envelops you in a luminous bouquet that effortlessly blends softness with intrigue, inviting you to embrace your boldest, most captivating self.. At its heart, the fragrance unfolds a lush symphony of dewy roses, blooming with fresh vibrancy and tender warmth. Accents of jasmin and peony intertwine, creating a floral embrace that's both sensual and uplifting. The subtle whisper of fruity notes adds a playful sparkle, while a base of creamy woods and amber lingers like a lingering secret, leaving a trail of irresistible allure.. Rumeur 2 Rose is more than a scent—it’s an expression of confidence and grace. Perfect for the woman who moves through life with passion and poise, it transforms everyday moments into memories touched by elegance. Embrace the romance, the mystery, and the strength within with every spritz of this exquisite Eau de Parfum.. ```",
       "productType": "Cosmetics",
