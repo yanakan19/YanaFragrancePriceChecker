@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2027-01-01T03:08:44.971Z";
+export const DEALS_GENERATED_AT = "2027-01-01T06:12:07.607Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -2582,16 +2582,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-0085715950024",
-    "price": 35.48,
-    "delivered": true,
-    "wasPrice": 46.99,
-    "percentOff": 24,
-    "retailerId": "mybeauty-boutique",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-022548173701",
     "price": 23.48,
     "delivered": true,
@@ -3338,16 +3328,6 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 97,
     "percentOff": 28,
     "retailerId": "fragrance-click",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-8011003993819",
-    "price": 62.48,
-    "delivered": true,
-    "wasPrice": 73.99,
-    "percentOff": 15,
-    "retailerId": "mybeauty-boutique",
     "kind": "retailer",
     "houseName": null
   },
@@ -33648,16 +33628,6 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 41,
     "percentOff": 25,
     "retailerId": "escentual",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
-    "fragranceId": "ean-085715167507",
-    "price": 39.48,
-    "delivered": true,
-    "wasPrice": 53.99,
-    "percentOff": 26,
-    "retailerId": "mybeauty-boutique",
     "kind": "retailer",
     "houseName": null
   },

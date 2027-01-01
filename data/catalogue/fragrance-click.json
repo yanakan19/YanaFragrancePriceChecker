@@ -1,7 +1,7 @@
 {
   "retailerId": "fragrance-click",
-  "updatedAt": "2026-12-31T22:14:30.819Z",
-  "seenAt": "2026-12-31T22:14:30.819Z",
+  "updatedAt": "2027-01-01T06:09:49.423Z",
+  "seenAt": "2027-01-01T06:09:49.423Z",
   "source": "live",
   "listings": [
     {
@@ -17693,28 +17693,6 @@
       "variantId": null
     },
     {
-      "retailerSku": "8435415012720",
-      "url": "https://www.awin1.com/pclick.php?p=47021407123&a=3026001&m=124166",
-      "merchantUrl": "https://www.fragranceclick.co.uk/jean-paul-gaultier-le-male-125ml-aftershave-lotion.html",
-      "rawTitle": "Jean Paul Gaultier Le Male 125ml Aftershave Lotion",
-      "rawBrand": "Jean Paul Gaultier",
-      "ean": "8435415012720",
-      "imageUrl": "https://www.fragranceclick.co.uk/media/catalog/product/t/u/turquoise_sculpted_torso_fragrance_bottle.png",
-      "priceGbp": 47.95,
-      "wasPriceGbp": 129,
-      "promoEndsAt": null,
-      "inStock": false,
-      "sectionId": "awin-feed",
-      "description": "Jean Paul Gaultier Le Male 125ml After Shave Lotion is a refreshing addition to your daily grooming routine, delicately scenting the skin with the iconic Le Male fragrance. Designed to refresh and comfort the skin after shaving, it leaves a clean, smooth and pleasantly fragranced finish.\n \n The classic scent combines fresh mint, lavender and bergamot with warm cinnamon and orange blossom. A comforting base of vanilla, tonka bean and sandalwood creates the distinctive masculine fragrance that has made Le Male a favourite for generations.\n \n Top notes: Mint, lavender, bergamot, cardamom and artemisia.\n Heart notes: Cinnamon, orange blossom and caraway.\n Base notes: Vanilla, tonka bean, sandalwood, amber and cedarwood.\n \n Fragrance family: Amber Fougère.",
-      "retailerId": "fragrance-click",
-      "firstSeenAt": "2026-12-03T02:40:01.856Z",
-      "status": "active",
-      "delistedAt": null,
-      "relistedAt": null,
-      "eligibleForNewBadge": true,
-      "variantId": null
-    },
-    {
       "retailerSku": "888066023948",
       "url": "https://www.awin1.com/pclick.php?p=47021407125&a=3026001&m=124166",
       "merchantUrl": "https://www.fragranceclick.co.uk/tom-ford-velvet-orchid-50ml-eau-de-parfum.html",
@@ -18040,6 +18018,29 @@
       "firstSeenAt": "2026-12-11T23:09:42.078Z",
       "status": "active",
       "delistedAt": null,
+      "relistedAt": null,
+      "eligibleForNewBadge": true,
+      "variantId": null
+    },
+    {
+      "retailerSku": "8435415012720",
+      "url": "https://www.awin1.com/pclick.php?p=47021407123&a=3026001&m=124166",
+      "merchantUrl": "https://www.fragranceclick.co.uk/jean-paul-gaultier-le-male-125ml-aftershave-lotion.html",
+      "rawTitle": "Jean Paul Gaultier Le Male 125ml Aftershave Lotion",
+      "rawBrand": "Jean Paul Gaultier",
+      "ean": "8435415012720",
+      "imageUrl": "https://www.fragranceclick.co.uk/media/catalog/product/t/u/turquoise_sculpted_torso_fragrance_bottle.png",
+      "priceGbp": 47.95,
+      "wasPriceGbp": 129,
+      "promoEndsAt": null,
+      "inStock": false,
+      "sectionId": "awin-feed",
+      "description": "Jean Paul Gaultier Le Male 125ml After Shave Lotion is a refreshing addition to your daily grooming routine, delicately scenting the skin with the iconic Le Male fragrance. Designed to refresh and comfort the skin after shaving, it leaves a clean, smooth and pleasantly fragranced finish.\n \n The classic scent combines fresh mint, lavender and bergamot with warm cinnamon and orange blossom. A comforting base of vanilla, tonka bean and sandalwood creates the distinctive masculine fragrance that has made Le Male a favourite for generations.\n \n Top notes: Mint, lavender, bergamot, cardamom and artemisia.\n Heart notes: Cinnamon, orange blossom and caraway.\n Base notes: Vanilla, tonka bean, sandalwood, amber and cedarwood.\n \n Fragrance family: Amber Fougère.",
+      "retailerId": "fragrance-click",
+      "firstSeenAt": "2026-12-03T02:40:01.856Z",
+      "lastSeenAt": "2026-12-31T22:14:30.819Z",
+      "status": "delisted",
+      "delistedAt": "2027-01-01T06:09:49.423Z",
       "relistedAt": null,
       "eligibleForNewBadge": true,
       "variantId": null
