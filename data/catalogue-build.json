@@ -1,6 +1,6 @@
 {
  "note": "Written by npm run catalogue:demo. The catalogue modules are built from exactly these data inputs (git blob ids), with this clock, wherever they are read (scripts/catalogueBuild.ts); never edit by hand.",
- "builtAt": "2027-01-01T11:10:24.150Z",
+ "builtAt": "2027-01-01T14:11:02.332Z",
  "files": {
   "data/better-photos.json": "2b1d444a22c4a7ef5db164a8f1d146e2c5881c04",
   "data/catalogue/al-haramain.json": "2d9b45fca54b6ecb6d609474646ab2cf97d20342",
@@ -42,7 +42,7 @@
   "data/catalogue/lookfantastic.json": "9fc544820423a4ef752bdcdbbfd203730b812e47",
   "data/catalogue/manchester-ouds.json": "cd15dfea8cedd152b7982762ac09f1935c95e50a",
   "data/catalogue/marks-and-spencer.json": "6adcd07538b0f1cc6e631b465130836139fd17dd",
-  "data/catalogue/mybeauty-boutique.json": "7552d9a1c8994617d257dcd8ab6dd462d6c25bf2",
+  "data/catalogue/mybeauty-boutique.json": "c1f12f7f9cde7246c4d35a214fc440503025624f",
   "data/catalogue/nicchia-luxury-uk.json": "d3a3f933014353e144f8652628d374a8d4cece48",
   "data/catalogue/niche-beauty-uk.json": "1c5de931a145996beb48c2ff4dddd6612e20f0cf",
   "data/catalogue/notino-uk.json": "6351e2d0a69449b72e0e949ec539454c187ec519",
@@ -104,7 +104,7 @@
   "data/houses/swiss-arabian.json": "233879884d2aff12b7fa45fe599dbfb99f007b03",
   "data/houses/the-body-shop.json": "3bfa0f58e19f40f1cadf51f6e434353918268a41",
   "data/id-aliases.json": "9ead11864b2300abac5f8ac0448a3fa3b86ded0f",
-  "data/image-box-verdicts.json": "850c30cb09fb26b3e2275b1bfa9478e82eb27e83",
+  "data/image-box-verdicts.json": "67e2c7dd9ab46a42a973bf2eb7969d86cf539c11",
   "data/note-aliases.json": "7fc4b8f4ba71c29993580bd732815fe7a2d0b6b8",
   "data/note-not-a-note.json": "1aea87ea989e063c380cb00796ff5f3305a93294",
   "data/product-slugs.json": "caeee9dc9b835773ffb6dbc18f15da266c2872c4"
