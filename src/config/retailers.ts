@@ -3276,12 +3276,12 @@ export const RETAILERS: readonly Retailer[] = [
       // Was [2, 4], a placeholder from before the page was read. The quoted
       // sentence itself says 2–5 working days.
       estimatedDays: [2, 5],
-      verifiedAt: '2026-11-17',
+      verifiedAt: '2027-01-01',
       confidence: 'confirmed',
       source: {
         url: 'https://mybeauty.boutique/policies/shipping-policy',
         quote: 'Standard Delivery (0–10kg): £3.99 / 2–5 working days',
-        readAt: '2026-11-17',
+        readAt: '2027-01-01',
       },
       notes:
         'Read off their own policy page by npm run shipping:discover on 2026-08-05, which quoted '  +
@@ -4525,12 +4525,12 @@ export const RETAILERS: readonly Retailer[] = [
       // Was [2, 4], against the quoted sentence's own "3–5 working days".
       // Re-read 2026-10-03, unchanged.
       estimatedDays: [3, 5],
-      verifiedAt: '2026-11-17',
+      verifiedAt: '2027-01-01',
       confidence: 'confirmed',
       source: {
         url: 'https://oudarabian.co.uk/pages/shipping-policy',
         quote: 'Standard Delivery (3–5 Working Days): £3.99 Our standard delivery option ensures your order arrives within 3–5 working days .',
-        readAt: '2026-11-17',
+        readAt: '2027-01-01',
       },
       notes:
         'Read off their own policy page by npm run shipping:discover on 2026-08-05, which quoted '  +
@@ -7190,12 +7190,12 @@ export const RETAILERS: readonly Retailer[] = [
       // and "Orders over £50 : FREE": "Tracked Delivery (1 - 3 days)"
       // (perfume-click.co.uk/Delivery-Information/, read 2026-10-03).
       estimatedDays: [1, 3],
-      verifiedAt: '2026-11-17',
+      verifiedAt: '2027-01-01',
       confidence: 'confirmed',
       source: {
         url: 'https://www.perfume-click.co.uk/Delivery-Information/',
         quote: 'Standard Delivery (Collection also available) ~ £2.95',
-        readAt: '2026-11-17',
+        readAt: '2027-01-01',
       },
       notes:
         'Awin programme accepted — advertiser 6561 reads membershipStatus "active" in the ' +
@@ -9532,12 +9532,12 @@ export const RETAILERS: readonly Retailer[] = [
       standardGbp: 2.99,
       freeOverGbp: 50,
       estimatedDays: [2, 4],
-      verifiedAt: '2026-11-17',
+      verifiedAt: '2027-01-01',
       confidence: 'confirmed',
       source: {
         url: 'https://www.perfumedirect.com/pages/delivery-options',
         quote: 'Standard Delivery - £2.99 (2-4 business days)',
-        readAt: '2026-11-17',
+        readAt: '2027-01-01',
       },
       notes:
         'Same page: "Orders over £50 will qualify for Free Shipping". The shipping policy page ' +
