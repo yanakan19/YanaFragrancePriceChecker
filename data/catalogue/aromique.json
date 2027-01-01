@@ -1,7 +1,7 @@
 {
   "retailerId": "aromique",
-  "updatedAt": "2027-01-01T14:15:29.211Z",
-  "seenAt": "2027-01-01T14:15:29.211Z",
+  "updatedAt": "2027-01-01T18:10:45.892Z",
+  "seenAt": "2027-01-01T18:10:45.892Z",
   "source": "live",
   "listings": [
     {
@@ -13558,8 +13558,8 @@
       "rawBrand": "Ahmed Al Maghribi",
       "ean": null,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1004/5508/8467/files/Oud-_-Roses-Perfume-60ml-EDP-Ahmed-Al-Maghribi-178723730.webp?v=1781725243",
-      "priceGbp": 39.99,
-      "wasPriceGbp": 49.99,
+      "priceGbp": 44.95,
+      "wasPriceGbp": 59.99,
       "promoEndsAt": null,
       "inStock": true,
       "sectionId": "shopify-products-json",

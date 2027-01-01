@@ -1,7 +1,7 @@
 {
   "retailerId": "roullier-white",
-  "updatedAt": "2027-01-01T14:15:12.574Z",
-  "seenAt": "2027-01-01T14:15:12.574Z",
+  "updatedAt": "2027-01-01T18:10:49.304Z",
+  "seenAt": "2027-01-01T18:10:49.304Z",
   "source": "live",
   "listings": [
     {
@@ -5833,7 +5833,7 @@
       "priceGbp": 149,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "A a nectar of citrus fruit and luminous flowers in a soft marine breeze. The petals of rose, magnolia and geranium, sprinkled with salty dew, float lazily, like bodies relaxing on the water. An embrace that indulges in the profound silage of precious woods, amber, patchouli and musk.. Fragrance Notes Top: Neroli and Marine Accord Middle: Turkish Rose, Moroccan Rose Absolute, Magnolia, Geranium and Pelargonium Bottom: Amber, Patchouli, Precious Woods and Musk. Fragrance House New Notes is a new generation of extrait de parfum that transcends the codes of perfumery and breaks down the boundaries of role and gender, to explore new olfactory directions. . . From the encounter between the best natural raw materials and noble hi-tech molecules, mélange with a subversive touch are born. . . The notes, reworked and refracted, translated and mixed, run through divergent chords and eclectic assonances, to create disruptive alchemy rich in nuances and contrasts, with an unconventional elegance. .",
       "productType": "Perfume",

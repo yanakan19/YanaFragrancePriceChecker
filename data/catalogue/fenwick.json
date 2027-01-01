@@ -1,7 +1,7 @@
 {
   "retailerId": "fenwick",
-  "updatedAt": "2027-01-01T14:15:12.574Z",
-  "seenAt": "2027-01-01T14:15:12.574Z",
+  "updatedAt": "2027-01-01T18:10:49.304Z",
+  "seenAt": "2027-01-01T18:10:49.304Z",
   "source": "live",
   "listings": [
     {
@@ -24233,7 +24233,7 @@
       "priceGbp": 118,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Discover the rich and captivating scent of Gaultier Divine Elixir Parfum 50ml by Jean Paul Gaultier. This floral fragrance highlights the intoxicating aroma of tuberose, creating a luxurious and elegant experience. Perfect for those seeking a sophisticated and lasting perfume, it blends sensual notes to enhance your presence effortlessly. Ideal for daily wear or special occasions, this parfum offers a refined touch that leaves a memorable impression..",
       "productType": "Unisex Fragrance",

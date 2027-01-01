@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2027-01-01T14:15:29.211Z",
-  "seenAt": "2027-01-01T14:15:29.211Z",
+  "updatedAt": "2027-01-01T18:10:45.892Z",
+  "seenAt": "2027-01-01T18:10:45.892Z",
   "source": "live",
   "listings": [
     {
@@ -116854,7 +116854,7 @@
       "priceGbp": 14.13,
       "wasPriceGbp": 24,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Karl Lagerfeld Fleur De Pecher 50ml EDP Spray.",
       "productType": "Eau de Parfum",
