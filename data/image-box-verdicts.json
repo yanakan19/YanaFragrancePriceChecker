@@ -51708,6 +51708,17 @@
     "swf": 0.36,
     "shf": 0.657
   },
+  "https://bellavitaluxury.uk/cdn/shop/files/Artboard_10_37569998-c900-4c6b-a4a2-70fdefba4280_1.jpg?v=1756199024": {
+    "verdict": "bottle-only",
+    "score": 0.824,
+    "checkedAt": "2027-01-01T13:14:37.105Z",
+    "width": 805,
+    "height": 803,
+    "sxf": 0.32,
+    "syf": 0.173,
+    "swf": 0.36,
+    "shf": 0.654
+  },
   "https://bellavitaluxury.uk/cdn/shop/files/Artboard_11_f2828f37-3fdf-4694-ae56-767f67ddab5d.jpg?v=1749471077": {
     "verdict": "bottle-only",
     "score": 0.81,
@@ -51862,6 +51873,17 @@
     "swf": 0.263,
     "shf": 0.703
   },
+  "https://bellavitaluxury.uk/cdn/shop/files/FRESHCEOMAN_HONEYOUD1.jpg?v=1761810401": {
+    "verdict": "bottle-only",
+    "score": 0.913,
+    "checkedAt": "2027-01-01T13:14:39.541Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.315,
+    "syf": 0.15,
+    "swf": 0.265,
+    "shf": 0.71
+  },
   "https://bellavitaluxury.uk/cdn/shop/files/GLAMCEOMAN_HONEYOUD1.jpg?v=1761816681": {
     "verdict": "bottle-only",
     "score": 0.912,
@@ -51883,6 +51905,17 @@
     "syf": 0.155,
     "swf": 0.278,
     "shf": 0.705
+  },
+  "https://bellavitaluxury.uk/cdn/shop/files/KLUBMANCEOMAN_HONEYOUD1.jpg?v=1761809272": {
+    "verdict": "bottle-only",
+    "score": 0.907,
+    "checkedAt": "2027-01-01T13:14:40.455Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.312,
+    "syf": 0.155,
+    "swf": 0.273,
+    "shf": 0.708
   },
   "https://bellavitaluxury.uk/cdn/shop/files/OUDCEOMAN_HONEYOUD1.jpg?v=1761809446": {
     "verdict": "bottle-only",
@@ -371774,6 +371807,17 @@
     "swf": 0.547,
     "shf": 0.955
   },
+  "https://cdn.shopify.com/s/files/1/0257/1046/0991/files/Ralph-Lauren-Polo-67-Eau-de-Parfum-125ml-64240379494668.jpg?v=1781185639": {
+    "verdict": "boxed",
+    "score": 0.839,
+    "checkedAt": "2027-01-01T13:14:40.949Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.005,
+    "syf": 0.035,
+    "swf": 0.973,
+    "shf": 0.927
+  },
   "https://cdn.shopify.com/s/files/1/0257/1046/0991/files/Ralph-Lauren-Polo-67-Eau-de-Parfum-75ml-64240381591820.jpg?v=1781185649": {
     "verdict": "bottle-only",
     "score": 0.813,
@@ -527539,6 +527583,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cXhwdTc4ZWRsNWhCVzI3a1hCR3BKalJIRTBxaTJ4cDI_3D_afed2719-ac06-49d2-9046-f4fe821a8e37.jpg?v=1798783236": {
+    "verdict": "boxed",
+    "score": 0.982,
+    "checkedAt": "2027-01-01T13:14:37.223Z",
+    "width": 160,
+    "height": 120,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cXhwdTc4ZWRsNWhCVzI3a1hCR3BKalJIRTBxaTJ4cDI_3D_b6b9d3b4-8d51-4a70-a83f-6e46218eb24e.jpg?v=1798178630": {
     "verdict": "boxed",
     "score": 0.982,
@@ -528891,6 +528946,17 @@
     "syf": 0.188,
     "swf": 0.927,
     "shf": 0.6
+  },
+  "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/29-Perfume-100ml-EDP-Bujairami-295488130.png?v=1798771410": {
+    "verdict": "bottle-only",
+    "score": 0.789,
+    "checkedAt": "2027-01-01T13:14:37.694Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.27,
+    "syf": 0.092,
+    "swf": 0.502,
+    "shf": 0.807
   },
   "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/33-Perfume-100ml-EDP-Bujairami-190924622.png?v=1778672172": {
     "verdict": "bottle-only",
@@ -540156,6 +540222,17 @@
     "swf": 0.338,
     "shf": 0.797
   },
+  "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/High-Society-100ml-Extrait-De-Parfum-Bujairami-295488299.png?v=1798771717": {
+    "verdict": "bottle-only",
+    "score": 0.928,
+    "checkedAt": "2027-01-01T13:14:37.938Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.36,
+    "syf": 0.107,
+    "swf": 0.27,
+    "shf": 0.785
+  },
   "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Hikma-Perfume-100ml-EDP-Gulf-Orchid-197099157.jpg?v=1790188661": {
     "verdict": "bottle-only",
     "score": 0.892,
@@ -541244,6 +541321,17 @@
     "syf": 0.14,
     "swf": 0.542,
     "shf": 0.73
+  },
+  "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/It_s-All-Roses-100ml-Extrait-De-Parfum-Bujairami-295488399.png?v=1798771973": {
+    "verdict": "bottle-only",
+    "score": 0.927,
+    "checkedAt": "2027-01-01T13:14:38.185Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.365,
+    "syf": 0.117,
+    "swf": 0.268,
+    "shf": 0.772
   },
   "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Italian-Tobacco-150ml-Extrait-De-Parfum-Surrati-194851150.png?v=1784545169": {
     "verdict": "boxed",
@@ -550474,6 +550562,17 @@
     "swf": 0.32,
     "shf": 0.78
   },
+  "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Pure-Chemistry-Perfume-100ml-EDP-Bujairami-295488018.png?v=1798771177": {
+    "verdict": "bottle-only",
+    "score": 0.846,
+    "checkedAt": "2027-01-01T13:14:37.451Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.3,
+    "syf": 0.107,
+    "swf": 0.395,
+    "shf": 0.777
+  },
   "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Pure-Crystal-Perfume-100ml-EDP-Lattafa-Pride-180407865.png?v=1763158005": {
     "verdict": "boxed",
     "score": 0.893,
@@ -557150,6 +557249,17 @@
     "syf": 0.113,
     "swf": 0.863,
     "shf": 0.775
+  },
+  "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Voyage-Miniature-Perfume-Set-Maison-Asrar-295488457.png?v=1798772493": {
+    "verdict": "boxed",
+    "score": 0.971,
+    "checkedAt": "2027-01-01T13:14:39.379Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.03,
+    "syf": 0.117,
+    "swf": 0.938,
+    "shf": 0.715
   },
   "https://cdn.shopify.com/s/files/1/0798/6898/5693/files/Voyage-Perfume-100ml-EDP-Omanluxury-284755284.png?v=1795405372": {
     "verdict": "bottle-only",
@@ -655688,6 +655798,17 @@
     "syf": 0.242,
     "swf": 0.93,
     "shf": 0.752
+  },
+  "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/1509527175-1.jpg?v=1790898126": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2027-01-01T13:14:41.449Z",
+    "width": 500,
+    "height": 423,
+    "sxf": 0.037,
+    "syf": 0.186,
+    "swf": 0.92,
+    "shf": 0.784
   },
   "https://cdn.shopify.com/s/files/1/0930/7694/7276/files/1517256016-1.jpg?v=1790898128": {
     "verdict": "boxed",
@@ -1051810,6 +1051931,17 @@
     "swf": 0.993,
     "shf": 0.75
   },
+  "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/17958366-1395349203436486.jpg&format=webp&width=1500&height=1500&fit=cover": {
+    "verdict": "bottle-only",
+    "score": 1,
+    "checkedAt": "2027-01-01T13:14:41.135Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.432,
+    "syf": 0.3,
+    "swf": 0.138,
+    "shf": 0.7
+  },
   "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/17958374-6565349202924911.jpg&format=webp&width=1500&height=1500&fit=cover": {
     "verdict": "bottle-only",
     "score": 0.772,
@@ -1054967,6 +1055099,28 @@
     "swf": 0.365,
     "shf": 0.7
   },
+  "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/18111567-8935391790447074.jpg&format=webp&width=1500&height=1500&fit=cover": {
+    "verdict": "bottle-only",
+    "score": 0.885,
+    "checkedAt": "2027-01-01T13:14:41.313Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.32,
+    "syf": 0.152,
+    "swf": 0.362,
+    "shf": 0.843
+  },
+  "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/18111567-9125391792500397.jpg&format=webp&width=1500&height=1500&fit=cover": {
+    "verdict": "bottle-only",
+    "score": 0.884,
+    "checkedAt": "2027-01-01T13:14:38.409Z",
+    "width": 1500,
+    "height": 2000,
+    "sxf": 0.327,
+    "syf": 0.23,
+    "swf": 0.347,
+    "shf": 0.603
+  },
   "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/18111568-5305391792528696.jpg&format=webp&width=1500&height=1500&fit=cover": {
     "verdict": "bottle-only",
     "score": 0.889,
@@ -1054977,6 +1055131,17 @@
     "syf": 0.383,
     "swf": 0.253,
     "shf": 0.45
+  },
+  "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/18111568-8505391790460625.jpg&format=webp&width=1500&height=1500&fit=cover": {
+    "verdict": "bottle-only",
+    "score": 0.892,
+    "checkedAt": "2027-01-01T13:14:38.586Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.37,
+    "syf": 0.367,
+    "swf": 0.263,
+    "shf": 0.63
   },
   "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/18114103-1835381092032684.jpg&format=webp&width=1500&height=1500&fit=cover": {
     "verdict": "boxed",
@@ -1055065,6 +1055230,17 @@
     "syf": 0.502,
     "swf": 0.42,
     "shf": 0.495
+  },
+  "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/18173752-8385390734178592.jpg&format=webp&width=1500&height=1500&fit=cover": {
+    "verdict": "boxed",
+    "score": 0.911,
+    "checkedAt": "2027-01-01T13:14:38.770Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.01,
+    "syf": 0.172,
+    "swf": 0.98,
+    "shf": 0.823
   },
   "https://manchesterouds.com/cdn/shop/files/abaq-pomegranate-musk-edp-75ml-ibrahim-al-qurashi-ibraq-4480298.webp?v=1784480731&width=1920": {
     "verdict": "bottle-only",
@@ -1098575,6 +1098751,17 @@
     "verdict": "bottle-only",
     "score": 0.912,
     "checkedAt": "2026-12-17T11:18:14.553Z",
+    "width": 277,
+    "height": 700,
+    "sxf": 0.038,
+    "syf": 0.018,
+    "swf": 0.924,
+    "shf": 0.97
+  },
+  "https://media.niche-beauty.com/images/generated/rdet/11/18/oribe.jpg": {
+    "verdict": "bottle-only",
+    "score": 0.912,
+    "checkedAt": "2027-01-01T13:14:43.127Z",
     "width": 277,
     "height": 700,
     "sxf": 0.038,
@@ -1175912,6 +1176099,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://mediahub.debenhams.com/m0033616728563_white_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.811,
+    "checkedAt": "2027-01-01T13:14:41.607Z",
+    "width": 1000,
+    "height": 1500,
+    "sxf": 0,
+    "syf": 0.165,
+    "swf": 1,
+    "shf": 0.67
+  },
   "https://mediahub.debenhams.com/m0035017008145_white_xl.jpeg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1178105,6 +1178303,17 @@
     "verdict": "boxed",
     "score": 0.815,
     "checkedAt": "2026-10-19T10:23:26.631Z",
+    "width": 700,
+    "height": 700,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://mediahub.debenhams.com/m194111043992_black_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2027-01-01T13:14:39.132Z",
     "width": 700,
     "height": 700,
     "sxf": 0,
@@ -1180443,6 +1180652,17 @@
     "syf": 0.05,
     "swf": 0.432,
     "shf": 0.9
+  },
+  "https://mediahub.debenhams.com/m3760303363284_clear_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.882,
+    "checkedAt": "2027-01-01T13:14:41.827Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.328,
+    "syf": 0.092,
+    "swf": 0.345,
+    "shf": 0.792
   },
   "https://mediahub.debenhams.com/m3760303363444_clear_xl.jpeg": {
     "verdict": "bottle-only",
@@ -1197890,6 +1198110,17 @@
     "swf": 0.365,
     "shf": 0.792
   },
+  "https://mediahub.debenhams.com/m5060412111065_clear_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.872,
+    "checkedAt": "2027-01-01T13:14:42.566Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.323,
+    "syf": 0.095,
+    "swf": 0.355,
+    "shf": 0.777
+  },
   "https://mediahub.debenhams.com/m5060412674348_clear_xl.jpeg": {
     "verdict": "bottle-only",
     "score": 0.812,
@@ -1198219,6 +1198450,17 @@
     "syf": 0.1,
     "swf": 0.51,
     "shf": 0.807
+  },
+  "https://mediahub.debenhams.com/m5060523017447_clear_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2027-01-01T13:14:38.981Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.068,
+    "syf": 0.275,
+    "swf": 0.86,
+    "shf": 0.458
   },
   "https://mediahub.debenhams.com/m5060523017539_clear_xl.jpeg": {
     "verdict": "unsure",
@@ -1209418,6 +1209660,17 @@
     "swf": 0.56,
     "shf": 0.86
   },
+  "https://mediahub.debenhams.com/m5081304448595_clear_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.768,
+    "checkedAt": "2027-01-01T13:14:42.356Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.122,
+    "syf": 0,
+    "swf": 0.877,
+    "shf": 0.968
+  },
   "https://mediahub.debenhams.com/m5098858163515_clear_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.89,
@@ -1210760,6 +1211013,17 @@
     "swf": 0.812,
     "shf": 0.665
   },
+  "https://mediahub.debenhams.com/m6281085039992_pink_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.756,
+    "checkedAt": "2027-01-01T13:14:42.143Z",
+    "width": 1024,
+    "height": 1536,
+    "sxf": 0.094,
+    "syf": 0.22,
+    "swf": 0.786,
+    "shf": 0.593
+  },
   "https://mediahub.debenhams.com/m6281085040035_grey_xl.jpeg": {
     "verdict": "unsure",
     "score": 0.5,
@@ -1210792,6 +1211056,28 @@
     "syf": 0.142,
     "swf": 0.895,
     "shf": 0.735
+  },
+  "https://mediahub.debenhams.com/m6281085040110_white_xl.jpeg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2027-01-01T13:14:41.986Z",
+    "width": 1024,
+    "height": 1536,
+    "sxf": 0.102,
+    "syf": 0.217,
+    "swf": 0.778,
+    "shf": 0.62
+  },
+  "https://mediahub.debenhams.com/m6281085042015_turquoise_xl.jpeg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2027-01-01T13:14:39.866Z",
+    "width": 1066,
+    "height": 1600,
+    "sxf": 0.049,
+    "syf": 0.135,
+    "swf": 0.898,
+    "shf": 0.73
   },
   "https://mediahub.debenhams.com/m6281101820597_black_xl.jpeg": {
     "verdict": "bottle-only",
@@ -1211706,6 +1211992,17 @@
     "swf": 1,
     "shf": 1
   },
+  "https://mediahub.debenhams.com/m6287020283444_na_xl.jpeg": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2027-01-01T13:14:40.102Z",
+    "width": 2000,
+    "height": 3000,
+    "sxf": 0.263,
+    "syf": 0.172,
+    "swf": 0.583,
+    "shf": 0.547
+  },
   "https://mediahub.debenhams.com/m6287020283451_na_xl.jpeg": {
     "verdict": "bottle-only",
     "score": 0.944,
@@ -1211969,6 +1212266,17 @@
     "syf": 0.147,
     "swf": 0.223,
     "shf": 0.728
+  },
+  "https://mediahub.debenhams.com/m6287042405084_black_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.791,
+    "checkedAt": "2027-01-01T13:14:40.281Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.253,
+    "syf": 0.18,
+    "swf": 0.46,
+    "shf": 0.745
   },
   "https://mediahub.debenhams.com/m6287042405213_red_xl.jpeg": {
     "verdict": "unsure",
@@ -1217701,6 +1218009,17 @@
     "swf": 0.81,
     "shf": 0.777
   },
+  "https://mediahub.debenhams.com/m6294015188134_black_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.817,
+    "checkedAt": "2027-01-01T13:14:42.736Z",
+    "width": 1280,
+    "height": 1280,
+    "sxf": 0.29,
+    "syf": 0.13,
+    "swf": 0.42,
+    "shf": 0.743
+  },
   "https://mediahub.debenhams.com/m6294015189582_white_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.968,
@@ -1218272,6 +1218591,17 @@
     "syf": 0,
     "swf": 1,
     "shf": 1
+  },
+  "https://mediahub.debenhams.com/m6297000201863_clear_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.837,
+    "checkedAt": "2027-01-01T13:14:39.696Z",
+    "width": 1000,
+    "height": 1000,
+    "sxf": 0.147,
+    "syf": 0.163,
+    "swf": 0.705,
+    "shf": 0.675
   },
   "https://mediahub.debenhams.com/m6298043070003_clear_xl.jpeg": {
     "verdict": "bottle-only",
@@ -1222695,6 +1223025,17 @@
     "swf": 0.233,
     "shf": 0.71
   },
+  "https://mediahub.debenhams.com/m8691541197537_clear_xl.jpeg": {
+    "verdict": "bottle-only",
+    "score": 0.934,
+    "checkedAt": "2027-01-01T13:14:42.922Z",
+    "width": 1500,
+    "height": 1500,
+    "sxf": 0.375,
+    "syf": 0.11,
+    "swf": 0.258,
+    "shf": 0.777
+  },
   "https://mediahub.debenhams.com/m8710341002848_multi_xl.jpeg": {
     "verdict": "boxed",
     "score": 0.782,
@@ -1224063,6 +1224404,17 @@
     "verdict": "boxed",
     "score": 0.815,
     "checkedAt": "2026-12-10T20:19:26.764Z",
+    "width": 1080,
+    "height": 1080,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://mediahub.debenhams.com/m9781068204784_multi_xl.jpeg": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2027-01-01T13:14:43.287Z",
     "width": 1080,
     "height": 1080,
     "sxf": 0,
@@ -1318992,7 +1319344,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/0/4/041.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:06.751Z",
+    "checkedAt": "2027-01-01T13:14:43.783Z",
     "width": 262,
     "height": 262
   },
@@ -1321760,7 +1322112,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/1/6/168_2.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:06.832Z",
+    "checkedAt": "2027-01-01T13:14:43.884Z",
     "width": 262,
     "height": 262
   },
@@ -1321998,7 +1322350,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/0/202506131549yfyx.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:06.916Z",
+    "checkedAt": "2027-01-01T13:14:44.162Z",
     "width": 262,
     "height": 262
   },
@@ -1322346,14 +1322698,14 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/252.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:06.999Z",
+    "checkedAt": "2027-01-01T13:14:43.987Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/254.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:07.082Z",
+    "checkedAt": "2027-01-01T13:14:44.075Z",
     "width": 262,
     "height": 262
   },
@@ -1322371,7 +1322723,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/256.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:07.165Z",
+    "checkedAt": "2027-01-01T13:14:44.249Z",
     "width": 262,
     "height": 262
   },
@@ -1322400,7 +1322752,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/6/265.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:07.252Z",
+    "checkedAt": "2027-01-01T13:14:44.339Z",
     "width": 262,
     "height": 262
   },
@@ -1322429,14 +1322781,14 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/7/277_1.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:07.334Z",
+    "checkedAt": "2027-01-01T13:14:44.802Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/2/8/280.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:07.677Z",
+    "checkedAt": "2027-01-01T13:14:44.437Z",
     "width": 262,
     "height": 262
   },
@@ -1324027,7 +1324379,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/3/6/3614273356053.png": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:07.511Z",
+    "checkedAt": "2027-01-01T13:14:44.534Z",
     "width": 262,
     "height": 262
   },
@@ -1329831,7 +1330183,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/d/-/d-by-diesel-eau-de-toilette_1.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:07.420Z",
+    "checkedAt": "2027-01-01T13:14:44.624Z",
     "width": 262,
     "height": 262
   },
@@ -1329915,35 +1330267,35 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-loverdose-edp-75ml.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:07.594Z",
+    "checkedAt": "2027-01-01T13:14:44.714Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-only-the-brave-eau-de-parfum.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:07.764Z",
+    "checkedAt": "2027-01-01T13:14:44.892Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-unisex-d-red-edp-spray-34-oz-fragrances-3614273924450_2.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:07.849Z",
+    "checkedAt": "2027-01-01T13:14:44.987Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-zero-plus-feminine.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:08.117Z",
+    "checkedAt": "2027-01-01T13:14:45.078Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel_bad_eau_de_toilette_50ml_spray_.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:08.029Z",
+    "checkedAt": "2027-01-01T13:14:45.166Z",
     "width": 262,
     "height": 262
   },
@@ -1332733,7 +1333085,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/r/a/ralph_lauren_polo_big_pony_2_100ml_eau_de_toilette.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2026-12-31T12:46:07.937Z",
+    "checkedAt": "2027-01-01T13:14:45.258Z",
     "width": 262,
     "height": 262
   },
@@ -1375252,6 +1375604,17 @@
     "swf": 0.55,
     "shf": 0.823
   },
+  "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/3/3/3346130009849_1.webp": {
+    "verdict": "bottle-only",
+    "score": 0.766,
+    "checkedAt": "2027-01-01T13:14:45.619Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0.228,
+    "syf": 0.083,
+    "swf": 0.55,
+    "shf": 0.823
+  },
   "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/3/3/3346130018957.webp": {
     "verdict": "bottle-only",
     "score": 0.953,
@@ -1378490,6 +1378853,17 @@
     "verdict": "boxed",
     "score": 1,
     "checkedAt": "2026-10-21T09:42:49.652Z",
+    "width": 800,
+    "height": 800,
+    "sxf": 0,
+    "syf": 0.21,
+    "swf": 0.985,
+    "shf": 0.62
+  },
+  "https://www.pacoperfumerias.co.uk/media/iopt/catalog/product/cache/74393fe3c262cb817c43f0665acf60b6/3/6/3614274417593_1.webp": {
+    "verdict": "boxed",
+    "score": 1,
+    "checkedAt": "2027-01-01T13:14:40.717Z",
     "width": 800,
     "height": 800,
     "sxf": 0,
