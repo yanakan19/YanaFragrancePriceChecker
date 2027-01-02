@@ -28,7 +28,7 @@ export interface RawDeal {
 }
 
 /** When this snapshot was last taken. */
-export const DEALS_GENERATED_AT = "2027-01-02T07:21:01.575Z";
+export const DEALS_GENERATED_AT = "2027-01-02T11:16:18.742Z";
 
 export const DEALS_RAW: RawDeal[] = [
   {
@@ -2932,16 +2932,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3386460129893",
-    "price": 40.99,
-    "delivered": true,
-    "wasPrice": 53,
-    "percentOff": 22,
-    "retailerId": "beaute-boulevard",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3386460160827",
     "price": 60.95,
     "delivered": true,
@@ -4248,6 +4238,16 @@ export const DEALS_RAW: RawDeal[] = [
     "wasPrice": 109,
     "percentOff": 29,
     "retailerId": "the-beauty-store-uk",
+    "kind": "retailer",
+    "houseName": null
+  },
+  {
+    "fragranceId": "ean-3386460129893",
+    "price": 40.99,
+    "delivered": true,
+    "wasPrice": 53,
+    "percentOff": 22,
+    "retailerId": "beaute-boulevard",
     "kind": "retailer",
     "houseName": null
   },
@@ -10402,16 +10402,6 @@ export const DEALS_RAW: RawDeal[] = [
     "houseName": null
   },
   {
-    "fragranceId": "ean-3616305187314",
-    "price": 60,
-    "delivered": true,
-    "wasPrice": 100,
-    "percentOff": 40,
-    "retailerId": "escentual",
-    "kind": "retailer",
-    "houseName": null
-  },
-  {
     "fragranceId": "ean-3616302025930",
     "price": 29.95,
     "delivered": true,
@@ -10843,11 +10833,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-614514339206",
-    "price": 25.76,
+    "price": 25.9,
     "delivered": true,
     "wasPrice": 29.99,
-    "percentOff": 14,
-    "retailerId": "the-beauty-store-uk",
+    "percentOff": 13,
+    "retailerId": "scentsational",
     "kind": "house",
     "houseName": "Rasasi"
   },
@@ -17363,11 +17353,11 @@ export const DEALS_RAW: RawDeal[] = [
   },
   {
     "fragranceId": "ean-6290360617459",
-    "price": 23.98,
-    "delivered": true,
-    "wasPrice": 35,
-    "percentOff": 31,
-    "retailerId": "emirates-oud",
+    "price": 27.5,
+    "delivered": false,
+    "wasPrice": 29.99,
+    "percentOff": 8,
+    "retailerId": "beevora",
     "kind": "retailer",
     "houseName": null
   },
