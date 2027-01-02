@@ -1,7 +1,7 @@
 {
   "retailerId": "the-body-shop",
-  "updatedAt": "2027-01-02T06:18:20.654Z",
-  "seenAt": "2027-01-02T06:18:20.654Z",
+  "updatedAt": "2027-01-02T10:19:46.672Z",
+  "seenAt": "2027-01-02T10:19:46.672Z",
   "source": "live",
   "listings": [
     {
@@ -3418,7 +3418,7 @@
       "priceGbp": 7,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "house-direct",
       "description": "Go-all-in on zing with our Cranberry Body Butter; rich, nourishing and bursting with festive cheer. .",
       "productType": "Body Butters",
