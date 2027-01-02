@@ -1,7 +1,7 @@
 {
   "retailerId": "the-fragrance-counter",
-  "updatedAt": "2027-01-02T02:12:20.177Z",
-  "seenAt": "2027-01-02T02:12:20.177Z",
+  "updatedAt": "2027-01-02T14:17:03.224Z",
+  "seenAt": "2027-01-02T14:17:03.224Z",
   "source": "live",
   "listings": [
     {
@@ -2731,7 +2731,7 @@
       "priceGbp": 17.55,
       "wasPriceGbp": null,
       "promoEndsAt": "2028-01-02T00:00:00.000Z",
-      "inStock": true,
+      "inStock": false,
       "sectionId": "sitemap",
       "rating": null,
       "retailerId": "the-fragrance-counter",

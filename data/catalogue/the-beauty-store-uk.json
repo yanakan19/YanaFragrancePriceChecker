@@ -1,7 +1,7 @@
 {
   "retailerId": "the-beauty-store-uk",
-  "updatedAt": "2027-01-02T10:14:55.602Z",
-  "seenAt": "2027-01-02T10:14:55.602Z",
+  "updatedAt": "2027-01-02T14:17:03.224Z",
+  "seenAt": "2027-01-02T14:17:03.224Z",
   "source": "live",
   "listings": [
     {
@@ -152504,7 +152504,7 @@
       "priceGbp": 1.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "This Saffron Black & White Eyeliner is a high-quality double-ended pencil that expertly lines, defines, and allows for stunning effects. A must-have for any makeup bag, this versatile eyeliner duo is perfect for achieving a professional look. With a black contour eyeliner for the outer edge and a white contour eyeliner for the inner edge, this is the ultimate tool for creating a flawless finish. With a net weight of 1.2g, this eyeliner is perfect for on-the-go touch ups and precise application.",
       "productType": "Eyeliner",

@@ -1,7 +1,7 @@
 {
   "retailerId": "perfume-direct",
-  "updatedAt": "2027-01-02T10:14:48.461Z",
-  "seenAt": "2027-01-02T10:14:48.461Z",
+  "updatedAt": "2027-01-02T14:17:05.850Z",
+  "seenAt": "2027-01-02T14:17:05.850Z",
   "source": "live",
   "listings": [
     {
@@ -93434,7 +93434,7 @@
       "priceGbp": 44.99,
       "wasPriceGbp": 81.4,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "About The Product: Dolce&Gabbana Pour Homme is an aromatic fougere fragrance for men. A masculine, re-launched fragrance with a little bit of fine-tuning to the original. A dry and floral scent that opens with notes of tangerine, bergamot and neroli. The heart consists of lavender, sage and pepper and the base includes tobacco, cedar and tonka accords. A classic and timeless scent for the modern, elegant man with the style and iconic power of an Italian gentleman. Fragrance Type: Aromatic, Fougere Fragrance Notes: - Top notes: Citruses, Bergamot, Neroli, Mandarin Orange - Middle notes: Lavender, Sage, Pepper - Base notes: Tobacco, Tonka Bean, Cedar Launched: 2012 .",
       "productType": "Men's Aftershave",

@@ -1,7 +1,7 @@
 {
   "retailerId": "perfumoi",
-  "updatedAt": "2027-01-02T10:14:48.461Z",
-  "seenAt": "2027-01-02T10:14:48.461Z",
+  "updatedAt": "2027-01-02T14:17:05.850Z",
+  "seenAt": "2027-01-02T14:17:05.850Z",
   "source": "live",
   "listings": [
     {
@@ -6224,7 +6224,7 @@
       "priceGbp": 25.99,
       "wasPriceGbp": null,
       "promoEndsAt": null,
-      "inStock": true,
+      "inStock": false,
       "sectionId": "shopify-products-json",
       "description": "Guy Laroche Drakkar Noir Eau de Toilette is a woody fragrance created for customers who enjoy a confident, modern scent. It opens with fresh green and citrus notes, develops into a warm and spicy heart, and settles into a rich, polished base. Suitable for everyday and evening wear, this fragrance is a strong choice for anyone looking for an elegant and versatile scent.. Why customers choose it . Well-suited for all seasons and various occasions. A great option for daily wear or evening events. Designed for customers who prefer fresh, woody, and spicy scents.",
       "productType": "Eau de Toilette",

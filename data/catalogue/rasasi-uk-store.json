@@ -1,7 +1,7 @@
 {
   "retailerId": "rasasi-uk-store",
-  "updatedAt": "2027-01-02T10:14:55.602Z",
-  "seenAt": "2027-01-02T10:14:55.602Z",
+  "updatedAt": "2027-01-02T14:17:03.224Z",
+  "seenAt": "2027-01-02T14:17:03.224Z",
   "source": "live",
   "listings": [
     {
@@ -267,7 +267,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.9,
-        "count": 13
+        "count": 14
       },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-12-20T21:10:07.966Z",
@@ -292,7 +292,7 @@
       "sectionId": "sitemap",
       "rating": {
         "value": 4.6,
-        "count": 117
+        "count": 118
       },
       "retailerId": "rasasi-uk-store",
       "firstSeenAt": "2026-12-20T21:10:07.966Z",
