@@ -1,13 +1,13 @@
 {
   "region": "US",
   "currency": "USD",
-  "ranAt": "2027-01-01T16:10:00.326Z",
-  "minutes": 57.08,
+  "ranAt": "2027-01-02T14:53:52.401Z",
+  "minutes": 57.01,
   "dryRun": false,
   "shopsWired": 29,
   "shopsEnabled": 26,
   "shopsPriced": 25,
-  "listingsKept": 61517,
+  "listingsKept": 61163,
   "shops": [
     {
       "id": "perfumania",
@@ -20,7 +20,7 @@
       "kept": 4411,
       "withBarcode": 0,
       "pagesFetched": 21,
-      "seconds": 35,
+      "seconds": 34,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -46,12 +46,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 2626,
-      "priced": 2626,
-      "kept": 2604,
-      "withBarcode": 1020,
-      "pagesFetched": 1457,
-      "seconds": 2102,
+      "listingsRead": 2412,
+      "priced": 2412,
+      "kept": 2397,
+      "withBarcode": 1054,
+      "pagesFetched": 1387,
+      "seconds": 2101,
       "currency": "JSON-LD offers named: USD",
       "errors": [
         "https://www.luckyscent.com/products/black-dragon-by-byron-parfums: HTTP 404",
@@ -81,7 +81,7 @@
       "kept": 711,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 17,
+      "seconds": 16,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -96,7 +96,7 @@
       "kept": 98,
       "withBarcode": 0,
       "pagesFetched": 7,
-      "seconds": 11,
+      "seconds": 10,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -111,7 +111,7 @@
       "kept": 536,
       "withBarcode": 0,
       "pagesFetched": 6,
-      "seconds": 10,
+      "seconds": 8,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -126,7 +126,7 @@
       "kept": 655,
       "withBarcode": 0,
       "pagesFetched": 26,
-      "seconds": 47,
+      "seconds": 44,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -141,7 +141,7 @@
       "kept": 837,
       "withBarcode": 0,
       "pagesFetched": 29,
-      "seconds": 55,
+      "seconds": 50,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -231,7 +231,7 @@
       "kept": 354,
       "withBarcode": 0,
       "pagesFetched": 4,
-      "seconds": 6,
+      "seconds": 5,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -246,7 +246,7 @@
       "kept": 5163,
       "withBarcode": 4548,
       "pagesFetched": 26,
-      "seconds": 44,
+      "seconds": 43,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -261,7 +261,7 @@
       "kept": 4647,
       "withBarcode": 0,
       "pagesFetched": 23,
-      "seconds": 40,
+      "seconds": 38,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -276,7 +276,7 @@
       "kept": 4798,
       "withBarcode": 0,
       "pagesFetched": 22,
-      "seconds": 38,
+      "seconds": 37,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -306,7 +306,7 @@
       "kept": 313,
       "withBarcode": 0,
       "pagesFetched": 10,
-      "seconds": 16,
+      "seconds": 15,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -316,12 +316,12 @@
       "route": "shopify",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 3180,
-      "priced": 3098,
-      "kept": 1644,
+      "listingsRead": 3172,
+      "priced": 3093,
+      "kept": 1641,
       "withBarcode": 0,
       "pagesFetched": 9,
-      "seconds": 17,
+      "seconds": 15,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -336,7 +336,7 @@
       "kept": 4963,
       "withBarcode": 0,
       "pagesFetched": 27,
-      "seconds": 45,
+      "seconds": 44,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -346,12 +346,12 @@
       "route": "sitemap",
       "singleBrand": false,
       "status": "priced",
-      "listingsRead": 2164,
-      "priced": 1010,
-      "kept": 971,
-      "withBarcode": 947,
-      "pagesFetched": 1060,
-      "seconds": 3300,
+      "listingsRead": 2053,
+      "priced": 859,
+      "kept": 827,
+      "withBarcode": 807,
+      "pagesFetched": 913,
+      "seconds": 3301,
       "currency": "JSON-LD offers named: USD, none",
       "errors": [
         "https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093: HTTP 404",
@@ -367,7 +367,7 @@
         "https://www.ulta.com/p/kimono-yui-eau-de-toilette-mkt77002726?sku=77004845: HTTP 404",
         "https://www.ulta.com/p/kimono-kihin-eau-de-toilette-mkt77002727?sku=77004846: HTTP 404",
         "https://www.ulta.com/p/kimono-urara-eau-de-toilette-mkt77002728?sku=77004847: HTTP 404",
-        "sitemap: 3138 product address(es) found, first read https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093"
+        "sitemap: 3137 product address(es) found, first read https://www.ulta.com/p/n5-leau-eau-de-toilette-spray-pimprod2015925?sku=2309093"
       ]
     },
     {
@@ -379,7 +379,7 @@
       "listingsRead": 585,
       "priced": 585,
       "kept": 585,
-      "withBarcode": 453,
+      "withBarcode": 583,
       "pagesFetched": 1058,
       "seconds": 1500,
       "currency": "JSON-LD offers named: USD",
@@ -397,7 +397,7 @@
         "https://theperfumespot.com/sweet-like-candy-by-ariana-grande-3-4-oz-eau-de-parfum-spray-for-women-outlet2/: HTTP 404",
         "https://theperfumespot.com/versace-bright-crystal-absolu-by-versace-3-oz-eau-de-parfum-spray-for-women-unboxed-outlet/: HTTP 404",
         "https://theperfumespot.com/baccarat-rouge-540-by-maison-francis-kurkdjian-2-4-oz-extrait-de-parfum-spray-for-unisex-outlet/: HTTP 404",
-        "sitemap: 7914 product address(es) found, first read https://theperfumespot.com/good-girl-midnight-by-carolina-herrera-2-7-oz-eau-de-parfum-spray-for-women-outlet/"
+        "sitemap: 7895 product address(es) found, first read https://theperfumespot.com/good-girl-midnight-by-carolina-herrera-2-7-oz-eau-de-parfum-spray-for-women-outlet/"
       ]
     },
     {
@@ -410,7 +410,7 @@
       "priced": 0,
       "kept": 0,
       "withBarcode": 0,
-      "pagesFetched": 1167,
+      "pagesFetched": 1155,
       "seconds": 2401,
       "currency": "JSON-LD offers named: nothing read",
       "errors": [
@@ -478,7 +478,7 @@
       "kept": 4767,
       "withBarcode": 0,
       "pagesFetched": 31,
-      "seconds": 80,
+      "seconds": 76,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     },
@@ -493,7 +493,7 @@
       "kept": 17169,
       "withBarcode": 0,
       "pagesFetched": 102,
-      "seconds": 235,
+      "seconds": 228,
       "currency": "the storefront publishes USD at rate 1, settles in USD",
       "errors": []
     }
