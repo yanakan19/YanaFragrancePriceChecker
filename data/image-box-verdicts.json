@@ -493384,6 +493384,17 @@
     "swf": 0.944,
     "shf": 0.995
   },
+  "https://cdn.shopify.com/s/files/1/0725/8003/8975/files/Candidmid-stepingraphiteandnavymenswear_0004_CandidStepinGraphiteCamoJacket.jpg?v=1798861726": {
+    "verdict": "bottle-only",
+    "score": 0.779,
+    "checkedAt": "2027-01-02T11:47:26.686Z",
+    "width": 1200,
+    "height": 1800,
+    "sxf": 0.019,
+    "syf": 0,
+    "swf": 0.966,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/0725/8003/8975/files/CaramelOudardalzaafaranEDPboxandbottle.jpg?v=1746113821": {
     "verdict": "boxed",
     "score": 0.89,
@@ -527620,6 +527631,17 @@
     "verdict": "boxed",
     "score": 0.982,
     "checkedAt": "2026-12-16T00:47:11.032Z",
+    "width": 160,
+    "height": 120,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
+  "https://cdn.shopify.com/s/files/1/0746/9580/3188/files/cXhwdTc4ZWRsNWhCVzI3a1hCR3BKalJIRTBxaTJ4cDI_3D_d769641c-16d7-4600-8aad-5acc2d5ece3f.jpg?v=1798869817": {
+    "verdict": "boxed",
+    "score": 0.982,
+    "checkedAt": "2027-01-02T11:47:24.419Z",
     "width": 160,
     "height": 120,
     "sxf": 0,
@@ -802429,6 +802451,17 @@
     "swf": 0.613,
     "shf": 0.9
   },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Aromatix_Memento_Mori_Extrait_De_Parfum_100ml_French_Avenue_2.jpg?v=1798808880": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2027-01-02T11:47:24.045Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.223,
+    "syf": 0.11,
+    "swf": 0.55,
+    "shf": 0.785
+  },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Aroosat_Al_Arab_Perfume_100ml_EDP_Risala_Elite.png?v=1764855568": {
     "verdict": "boxed",
     "score": 0.753,
@@ -805167,6 +805200,17 @@
     "syf": 0.077,
     "swf": 0.388,
     "shf": 0.82
+  },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Evermore_Inspired_By_Gold_Immortals_Ex_Nihilo.jpg?v=1798814152": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2027-01-02T11:47:24.557Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
   },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Exotic_Oud_Perfume_100ml_EDP_Gulf_Orchid.png?v=1764855552": {
     "verdict": "bottle-only",
@@ -809183,6 +809227,17 @@
     "swf": 0.677,
     "shf": 0.843
   },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Love_in_Bloom.jpg?v=1798814084": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2027-01-02T11:47:24.698Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Lueur-dEspoir-Arena-Intense-Perfume-100ml-EDP-Emir-by-Paris-Corner.png?v=1786608036": {
     "verdict": "unsure",
     "score": 0.5,
@@ -809380,6 +809435,17 @@
     "syf": 0.275,
     "swf": 0.625,
     "shf": 0.605
+  },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Magna_Perfume_100ml_EDP_Bujairami.jpg?v=1798814238": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2027-01-02T11:47:24.343Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
   },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Magnetiq_Aromatix_Perfume_100ml_EDP_French_Avenue.png?v=1766071314": {
     "verdict": "bottle-only",
@@ -811031,6 +811097,28 @@
     "swf": 0.588,
     "shf": 0.885
   },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Ode_to_Rose_Bella_Perfume_100ml_EDP_Zimaya_2.jpg?v=1798814361": {
+    "verdict": "bottle-only",
+    "score": 0.918,
+    "checkedAt": "2027-01-02T11:47:24.199Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.36,
+    "syf": 0.105,
+    "swf": 0.285,
+    "shf": 0.782
+  },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Ode_to_Rose_Royale_Perfume_100ml_EDP_Zimaya_1.jpg?v=1798814564": {
+    "verdict": "bottle-only",
+    "score": 0.913,
+    "checkedAt": "2027-01-02T11:47:25.189Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.352,
+    "syf": 0.105,
+    "swf": 0.295,
+    "shf": 0.79
+  },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Odyssey-BA-HA-MAS-Perfume-100ml-EDP-by-Armaf.png?v=1789971559": {
     "verdict": "boxed",
     "score": 1,
@@ -812318,6 +812406,17 @@
     "swf": 0.907,
     "shf": 0.887
   },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Qasida_Bidaya_Perfume_200ml_EDP_Faan_1.jpg?v=1798808778": {
+    "verdict": "bottle-only",
+    "score": 0.949,
+    "checkedAt": "2027-01-02T11:47:26.988Z",
+    "width": 4500,
+    "height": 4500,
+    "sxf": 0.405,
+    "syf": 0.16,
+    "swf": 0.22,
+    "shf": 0.728
+  },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Qimmah-Perfume-for-Men.jpg?v=1777374606": {
     "verdict": "boxed",
     "score": 0.881,
@@ -813275,6 +813374,17 @@
     "swf": 0.73,
     "shf": 0.765
   },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Santal_Obsession.jpg?v=1798813896": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2027-01-02T11:47:24.881Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
+  },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Sapphirus-auraa-desire.png?v=1795356529": {
     "verdict": "unsure",
     "score": 0.5,
@@ -814011,6 +814121,17 @@
     "syf": 0.068,
     "swf": 0.295,
     "shf": 0.865
+  },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Sun_Drunk_I.jpg?v=1798809048": {
+    "verdict": "boxed",
+    "score": 0.815,
+    "checkedAt": "2027-01-02T11:47:25.327Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0,
+    "syf": 0,
+    "swf": 1,
+    "shf": 1
   },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Supreme-Chic-Girl-Perfume-80ml-EDP-by-Fragrance-World-163821444_1.jpg?v=1764856130": {
     "verdict": "boxed",
@@ -815310,6 +815431,17 @@
     "swf": 0.703,
     "shf": 0.69
   },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/Vulcan_Feu_200ml_Extrai_1.jpg?v=1798814767": {
+    "verdict": "bottle-only",
+    "score": 0.949,
+    "checkedAt": "2027-01-02T11:47:27.129Z",
+    "width": 2048,
+    "height": 2048,
+    "sxf": 0.393,
+    "syf": 0.087,
+    "swf": 0.237,
+    "shf": 0.787
+  },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/WILDCOLT.jpg?v=1794844293": {
     "verdict": "bottle-only",
     "score": 0.94,
@@ -816520,6 +816652,17 @@
     "swf": 0.82,
     "shf": 0.79
   },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/ameerat-al-arab-noble-soleil-perfume.jpg?v=1798806304": {
+    "verdict": "bottle-only",
+    "score": 0.864,
+    "checkedAt": "2027-01-02T11:47:25.035Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.312,
+    "syf": 0.105,
+    "swf": 0.372,
+    "shf": 0.79
+  },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/ample-ocena-auraa-desire.png?v=1795360446": {
     "verdict": "bottle-only",
     "score": 0.863,
@@ -817135,6 +817278,17 @@
     "syf": 0.165,
     "swf": 0.892,
     "shf": 0.818
+  },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/between-us-perfume-100ml-edp-by-maison-alhambra.jpg?v=1798808019": {
+    "verdict": "bottle-only",
+    "score": 0.839,
+    "checkedAt": "2027-01-02T11:47:25.482Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.28,
+    "syf": 0.1,
+    "swf": 0.417,
+    "shf": 0.8
   },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/beyond-time-perfume-aura-desire.png?v=1795359977": {
     "verdict": "bottle-only",
@@ -819820,6 +819974,17 @@
     "swf": 0.378,
     "shf": 0.735
   },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/hourglass-perfume-100ml-by-atralia.jpg?v=1798808358": {
+    "verdict": "bottle-only",
+    "score": 0.773,
+    "checkedAt": "2027-01-02T11:47:25.929Z",
+    "width": 4096,
+    "height": 4096,
+    "sxf": 0.24,
+    "syf": 0.113,
+    "swf": 0.56,
+    "shf": 0.858
+  },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/hulm-perfume-100ml-edp-by-riiffs.jpg?v=1782183692": {
     "verdict": "bottle-only",
     "score": 0.925,
@@ -821536,6 +821701,17 @@
     "swf": 0.955,
     "shf": 0.57
   },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/mystic-muse-perfume-100ml-edp-atralia.jpg?v=1798808539": {
+    "verdict": "bottle-only",
+    "score": 0.779,
+    "checkedAt": "2027-01-02T11:47:25.649Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.228,
+    "syf": 0.075,
+    "swf": 0.545,
+    "shf": 0.85
+  },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/nabatieh-perfume-100ml-edp-french-avenue.png?v=1764854906": {
     "verdict": "bottle-only",
     "score": 0.849,
@@ -823175,6 +823351,17 @@
     "swf": 0.945,
     "shf": 0.953
   },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/sawaar-flore-delicio-perfume-100ml-edp-by-khadlaj.jpg?v=1798807759": {
+    "verdict": "bottle-only",
+    "score": 0.836,
+    "checkedAt": "2027-01-02T11:47:26.226Z",
+    "width": 2000,
+    "height": 2000,
+    "sxf": 0.25,
+    "syf": 0.03,
+    "swf": 0.5,
+    "shf": 0.948
+  },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/scandant-belle-celine-women-so-nice-perfume-100ml-edp-fragrance-world.png?v=1790691172": {
     "verdict": "boxed",
     "score": 0.758,
@@ -823493,6 +823680,17 @@
     "syf": 0.135,
     "swf": 0.32,
     "shf": 0.74
+  },
+  "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/so-glam-rouge-intense-perfume-100ml-edp-by-maison-alhambra.jpg?v=1798808184": {
+    "verdict": "bottle-only",
+    "score": 0.864,
+    "checkedAt": "2027-01-02T11:47:26.084Z",
+    "width": 2400,
+    "height": 2400,
+    "sxf": 0.315,
+    "syf": 0.11,
+    "swf": 0.367,
+    "shf": 0.78
   },
   "https://cdn.shopify.com/s/files/1/1000/6170/8620/files/soft-vanilla-perfume-100ml-extrait-de-parfum-bujairam.jpg?v=1782746785": {
     "verdict": "bottle-only",
@@ -1002585,6 +1002783,17 @@
     "swf": 0.76,
     "shf": 0.92
   },
+  "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/960/960/11210240-1364379359679514.jpg&format=webp&width=1500&height=1500&fit=cover": {
+    "verdict": "unsure",
+    "score": 0.5,
+    "checkedAt": "2027-01-02T11:47:27.279Z",
+    "width": 960,
+    "height": 960,
+    "sxf": 0.152,
+    "syf": 0.013,
+    "swf": 0.695,
+    "shf": 0.98
+  },
   "https://main.thgimages.com/?url=https://static.thcdn.com/productimg/original/10002628-1625318185223088.jpg&format=webp&width=1500&height=1500&fit=cover": {
     "verdict": "bottle-only",
     "score": 0.971,
@@ -1091035,6 +1091244,17 @@
     "syf": 0.3,
     "swf": 0.457,
     "shf": 0.605
+  },
+  "https://media.johnlewiscontent.com/i/JohnLewis/237643349": {
+    "verdict": "bottle-only",
+    "score": 0.884,
+    "checkedAt": "2027-01-02T11:47:26.380Z",
+    "width": 1907,
+    "height": 2541,
+    "sxf": 0.327,
+    "syf": 0.301,
+    "swf": 0.347,
+    "shf": 0.604
   },
   "https://media.johnlewiscontent.com/i/JohnLewis/237643357": {
     "verdict": "bottle-only",
@@ -1319344,7 +1319564,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/0/4/041.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:43.783Z",
+    "checkedAt": "2027-01-02T11:47:28.022Z",
     "width": 262,
     "height": 262
   },
@@ -1322112,7 +1322332,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/1/6/168_2.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:43.884Z",
+    "checkedAt": "2027-01-02T11:47:27.909Z",
     "width": 262,
     "height": 262
   },
@@ -1322350,7 +1322570,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/0/202506131549yfyx.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:44.162Z",
+    "checkedAt": "2027-01-02T11:47:27.851Z",
     "width": 262,
     "height": 262
   },
@@ -1322698,14 +1322918,14 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/252.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:43.987Z",
+    "checkedAt": "2027-01-02T11:47:27.965Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/254.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:44.075Z",
+    "checkedAt": "2027-01-02T11:47:28.079Z",
     "width": 262,
     "height": 262
   },
@@ -1322723,7 +1322943,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/5/256.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:44.249Z",
+    "checkedAt": "2027-01-02T11:47:28.134Z",
     "width": 262,
     "height": 262
   },
@@ -1322752,7 +1322972,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/6/265.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:44.339Z",
+    "checkedAt": "2027-01-02T11:47:28.193Z",
     "width": 262,
     "height": 262
   },
@@ -1322781,14 +1323001,14 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/2/7/277_1.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:44.802Z",
+    "checkedAt": "2027-01-02T11:47:28.248Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/2/8/280.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:44.437Z",
+    "checkedAt": "2027-01-02T11:47:28.476Z",
     "width": 262,
     "height": 262
   },
@@ -1324379,7 +1324599,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/3/6/3614273356053.png": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:44.534Z",
+    "checkedAt": "2027-01-02T11:47:28.421Z",
     "width": 262,
     "height": 262
   },
@@ -1330183,7 +1330403,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/d/-/d-by-diesel-eau-de-toilette_1.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:44.624Z",
+    "checkedAt": "2027-01-02T11:47:28.305Z",
     "width": 262,
     "height": 262
   },
@@ -1330267,35 +1330487,35 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-loverdose-edp-75ml.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:44.714Z",
+    "checkedAt": "2027-01-02T11:47:28.359Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-only-the-brave-eau-de-parfum.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:44.892Z",
+    "checkedAt": "2027-01-02T11:47:28.534Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-unisex-d-red-edp-spray-34-oz-fragrances-3614273924450_2.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:44.987Z",
+    "checkedAt": "2027-01-02T11:47:28.592Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel-zero-plus-feminine.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:45.078Z",
+    "checkedAt": "2027-01-02T11:47:28.704Z",
     "width": 262,
     "height": 262
   },
   "https://www.fragranceclick.co.uk/media/catalog/product/d/i/diesel_bad_eau_de_toilette_50ml_spray_.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:45.166Z",
+    "checkedAt": "2027-01-02T11:47:28.649Z",
     "width": 262,
     "height": 262
   },
@@ -1333085,7 +1333305,7 @@
   "https://www.fragranceclick.co.uk/media/catalog/product/r/a/ralph_lauren_polo_big_pony_2_100ml_eau_de_toilette.jpg": {
     "verdict": "unsure",
     "score": 0,
-    "checkedAt": "2027-01-01T13:14:45.258Z",
+    "checkedAt": "2027-01-02T11:47:28.763Z",
     "width": 262,
     "height": 262
   },
