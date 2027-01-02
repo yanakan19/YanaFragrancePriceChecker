@@ -2,10 +2,10 @@
  "region": "IN",
  "currency": "INR",
  "referencePriceName": "MRP",
- "builtAt": "2027-01-01T02:23:07.746Z",
+ "builtAt": "2027-01-02T02:11:27.973Z",
  "rule": "The UK's deal rules (src/services/dealCandidates.ts) on each shop's own stated reference price (compare at, list price or MRP, as published, never converted), kept only where the other shops corroborate it (src/catalogue/wasPriceCredibility.ts), and not against the shop's own recorded prices (src/catalogue/regionDeals.ts).",
- "listingsWithReference": 14996,
- "offersWithCorroboratedReference": 3134,
+ "listingsWithReference": 14995,
+ "offersWithCorroboratedReference": 3142,
  "deals": [
   {
    "fragranceId": "fridaycharm-memo-paris-irish-oud-edp-u-75ml",
@@ -714,16 +714,6 @@
    "wasPrice": 6000,
    "percentOff": 46,
    "retailerId": "scentopia",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "all-arabic-aapasnoi016",
-   "price": 4299,
-   "delivered": false,
-   "wasPrice": 8000,
-   "percentOff": 46,
-   "retailerId": "all-arabic",
    "kind": "retailer",
    "houseName": null
   },
@@ -1528,10 +1518,10 @@
    "houseName": null
   },
   {
-   "fragranceId": "aar-fragrances-lattafa-najdia-intense",
-   "price": 2000,
+   "fragranceId": "aar-fragrances-lattafa-the-kingdom-for-women",
+   "price": 2900,
    "delivered": false,
-   "wasPrice": 3500,
+   "wasPrice": 5000,
    "percentOff": 42,
    "retailerId": "perfume-network",
    "kind": "retailer",
@@ -2493,7 +2483,7 @@
    "delivered": false,
    "wasPrice": 4500,
    "percentOff": 38,
-   "retailerId": "perfume-network",
+   "retailerId": "all-arabic",
    "kind": "retailer",
    "houseName": null
   },
@@ -4508,6 +4498,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "ean-8018365500037",
+   "price": 5550,
+   "delivered": true,
+   "wasPrice": 8100,
+   "percentOff": 31,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fridaycharm-ado-musccuir-sacre-edp-100ml",
    "price": 14490,
    "delivered": true,
@@ -4572,16 +4572,6 @@
    "price": 25500,
    "delivered": true,
    "wasPrice": 37300,
-   "percentOff": 31,
-   "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
-   "fragranceId": "fridaycharm-versace-eau-fraiche-edt-perfume-100ml",
-   "price": 5550,
-   "delivered": true,
-   "wasPrice": 8100,
    "percentOff": 31,
    "retailerId": "fridaycharm",
    "kind": "retailer",
@@ -5448,16 +5438,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "fridaycharm-parfums-de-marly-galloway-edp-men-125ml",
-   "price": 18500,
-   "delivered": true,
-   "wasPrice": 25600,
-   "percentOff": 27,
-   "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fridaycharm-pdm-palatine-edp-w-75ml",
    "price": 22500,
    "delivered": true,
@@ -5474,6 +5454,16 @@
    "wasPrice": 5500,
    "percentOff": 27,
    "retailerId": "scentopia",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-ajmal-white-oud-3",
+   "price": 1475,
+   "delivered": false,
+   "wasPrice": 2000,
+   "percentOff": 26,
+   "retailerId": "fridaycharm",
    "kind": "retailer",
    "houseName": null
   },
@@ -6488,6 +6478,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "aar-fragrances-lattafa-maahir-black",
+   "price": 2990,
+   "delivered": true,
+   "wasPrice": 3850,
+   "percentOff": 22,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "aar-fragrances-mykonos-inferno",
    "price": 3899,
    "delivered": true,
@@ -6628,7 +6628,17 @@
    "houseName": null
   },
   {
-   "fragranceId": "perfume-palace-tubbeesbubblegum",
+   "fragranceId": "fridaycharm-tubbees-bubble-gum-edp-u-50ml",
+   "price": 850,
+   "delivered": false,
+   "wasPrice": 1100,
+   "percentOff": 22,
+   "retailerId": "scentira",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fridaycharm-tubbees-cotton-candy-edp-u-50ml",
    "price": 850,
    "delivered": false,
    "wasPrice": 1100,
@@ -7308,6 +7318,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fridaycharm-tubbees-chocolate-fudge-edp-u-50ml",
+   "price": 982.3,
+   "delivered": true,
+   "wasPrice": 1210,
+   "percentOff": 18,
+   "retailerId": "perfume-palace",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fridaycharm-valentino-uomo-born-in-roma-coral-fantasy-edt-m-100ml",
    "price": 8350,
    "delivered": true,
@@ -7858,6 +7878,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "aar-fragrances-tubbees-sweet-mango-melody",
+   "price": 1099,
+   "delivered": false,
+   "wasPrice": 1300,
+   "percentOff": 15,
+   "retailerId": "scentopia",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-6085010044712",
    "price": 4037,
    "delivered": true,
@@ -8208,16 +8238,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "ean-8435415012669",
-   "price": 7250,
-   "delivered": true,
-   "wasPrice": 8340,
-   "percentOff": 13,
-   "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "fridaycharm-bdk-gris-charnel-edp-unisex-100ml",
    "price": 17500,
    "delivered": true,
@@ -8374,6 +8394,16 @@
    "wasPrice": 2000,
    "percentOff": 12,
    "retailerId": "scentopia",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-rasasi-wow-woody-for-men",
+   "price": 2400,
+   "delivered": true,
+   "wasPrice": 2750,
+   "percentOff": 12,
+   "retailerId": "fridaycharm",
    "kind": "retailer",
    "houseName": null
   },
@@ -8618,16 +8648,6 @@
    "houseName": null
   },
   {
-   "fragranceId": "aar-fragrances-rasasi-afshan",
-   "price": 1650,
-   "delivered": true,
-   "wasPrice": 1849,
-   "percentOff": 10,
-   "retailerId": "fridaycharm",
-   "kind": "retailer",
-   "houseName": null
-  },
-  {
    "fragranceId": "aar-fragrances-rayhaan-pacific-for-him",
    "price": 2250,
    "delivered": true,
@@ -8748,6 +8768,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "fridaycharm-parfums-de-marly-galloway-edp-men-125ml",
+   "price": 26460,
+   "delivered": false,
+   "wasPrice": 29400,
+   "percentOff": 10,
+   "retailerId": "perfume-network",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "fridaycharm-riiffs-lunar-pulse-extrait-de-parfum-u-100ml",
    "price": 8548,
    "delivered": true,
@@ -8844,6 +8874,46 @@
    "wasPrice": 4250,
    "percentOff": 9,
    "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-tubbees-candy-pop",
+   "price": 999,
+   "delivered": false,
+   "wasPrice": 1100,
+   "percentOff": 9,
+   "retailerId": "scentopia",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-tubbees-cookies-cream",
+   "price": 999,
+   "delivered": false,
+   "wasPrice": 1100,
+   "percentOff": 9,
+   "retailerId": "scentopia",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-tubbees-sweet-caramel",
+   "price": 999,
+   "delivered": false,
+   "wasPrice": 1100,
+   "percentOff": 9,
+   "retailerId": "scentopia",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "aar-fragrances-tubbees-tropical-island",
+   "price": 999,
+   "delivered": false,
+   "wasPrice": 1100,
+   "percentOff": 9,
+   "retailerId": "scentopia",
    "kind": "retailer",
    "houseName": null
   },
@@ -9128,6 +9198,16 @@
    "houseName": null
   },
   {
+   "fragranceId": "aar-fragrances-lattafa-najdia-intense",
+   "price": 2350,
+   "delivered": true,
+   "wasPrice": 2500,
+   "percentOff": 6,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
    "fragranceId": "ean-3607348938230",
    "price": 2850,
    "delivered": true,
@@ -9142,6 +9222,16 @@
    "price": 7490,
    "delivered": true,
    "wasPrice": 8000,
+   "percentOff": 6,
+   "retailerId": "fridaycharm",
+   "kind": "retailer",
+   "houseName": null
+  },
+  {
+   "fragranceId": "fridaycharm-ysl-libre-le-parfum-w-90ml",
+   "price": 11750,
+   "delivered": true,
+   "wasPrice": 12500,
    "percentOff": 6,
    "retailerId": "fridaycharm",
    "kind": "retailer",
